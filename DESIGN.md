@@ -1,4 +1,4 @@
-# Design: JSON data architecture
+# Design: HSK 4 Chinese Lessons
 
 This document describes how the HSK 4 Chinese Lessons site is built, the JSON schema for chapter content, and the reasons behind the design.
 
@@ -22,7 +22,8 @@ This document describes how the HSK 4 Chinese Lessons site is built, the JSON sc
 │   ├── style.css               # Stylesheet (look unchanged; a few tiny additions)
 │   ├── common.js               # Shared helpers: fetch JSON, rich-text rendering, DOM builder
 │   ├── index.js                # Renders the home page from data/
-│   └── lesson.js               # Renders one chapter from data/chapters/chapter-XX.json
+│   ├── lesson.js               # Renders one chapter from data/chapters/chapter-XX.json
+│   └── hanzi-practice.js           # Stroke order & writing practice panels (loads Hanzi Writer lazily)
 ├── data/
 │   ├── index.json              # Chapter manifest (ordered list of chapters + site text)
 │   └── chapters/
@@ -51,6 +52,7 @@ This document describes how the HSK 4 Chinese Lessons site is built, the JSON sc
 - The rendered markup reproduces the original class names and element structure (same tags, same classes, `lang="zh-Hans"` on Chinese text), so `assets/style.css` produces the original look, including the 600px mobile rules.
 - Derived values are computed, not stored: the "Chapter N" label (`parseInt(id)`), "n / total", the subtitle word list, TOC entries, page title, meta description, footer text, and previous/next chapter (manifest order).
 - No inline styles or inline event handlers are used. The 10px gap above the dialogue note comes from `.dialogue + .note` in the stylesheet, and "Back to top" is a normal anchor to `id="top"` on `<body>` with CSS smooth scrolling.
+- Stroke practice panels are built by `assets/hanzi-practice.js` with the same DOM-only approach; the Hanzi Writer library creates its own SVG inside the panel's target element.
 
 ### Error handling
 
@@ -68,6 +70,19 @@ This document describes how the HSK 4 Chinese Lessons site is built, the JSON sc
 - "Back to top ↑" at the end, linking to `#top`
 
 With only Chapter 1, only "All chapters" and "Back to top ↑" appear. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The TOC lists "Practice exercises" only when the chapter has exercises.
+
+## Stroke order & writing practice
+
+Each word card on the lesson page ends with a collapsible `<details class="stroke-practice">` panel, "Stroke order & writing practice", implemented in `assets/hanzi-practice.js` with [Hanzi Writer](https://hanziwriter.org/) 3.7.3 (MIT).
+
+- **Data**: the characters come from `word.hanzi`, split into code points and filtered to Han characters (`/\p{Script=Han}/u`). No JSON field is added; `schemaVersion` stays 1.
+- **Hook**: `lesson.js` calls `window.HSKHanziPractice.createPanel(word.hanzi)` at the end of `renderWord` when that global exists, and appends the returned panel (or nothing if it returns `null`).
+- **Lazy loading**: `lesson.html` does not reference the CDN. The first time any panel is opened, `hanzi-practice.js` injects `https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js` with `integrity="sha384-xd6VpwMU5AxPFzG/nyhXrW70SSR2usiUNV8RrA0wlOjYlCrZyzZC6JiR/mT51pm2"` and `crossorigin="anonymous"`. Hanzi Writer then loads stroke data per character from `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/<char>.json` (Arphic Public License).
+- **Characters**: words with 2+ Han characters get selector pills; the first is active. Switching cancels any quiz or animation and shows the new character.
+- **Controls**: **Animate** plays the stroke order; **Practice** starts a stroke-by-stroke quiz (outline shown by default, hint after 3 misses, `drawingWidth: 8`, `leniency: 1`); **Outline** toggles the guide outline (`aria-pressed`). A live status line (`role="status"`) reports progress, mistakes and completion with the mistake count.
+- **Touch**: the 240 px square board uses `touch-action: none`, `user-select: none` and `-webkit-touch-callout: none`, so drawing with a finger neither scrolls nor selects. A CSS 田字格 grid sits behind the SVG.
+- **One writer per panel**, reused with `setCharacter()`; tokens discard callbacks from a previous character or mode.
+- **Errors**: if the library cannot load, the panel says "Stroke practice could not be loaded. Check your internet connection and try again." and retries on the next open. If a character's stroke data fails (`onLoadCharDataError`), the panel says so and other characters stay selectable. The lesson itself is unaffected.
 
 ## JSON schema reference
 
@@ -267,6 +282,7 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 - **Interactive quizzes / answer checking**: every exercise item may carry an optional `answer` (canonical answer) and optional `choices`; the visible answer key stays as authored rich text. Future renderers can switch items into inputs without changing existing fields.
 - **localStorage progress**: stable keys = chapter id + word position (e.g. `"01/w3"`) and chapter id + exercise id + item index. An optional future `key` field on words is allowed as an additive extension.
 - **Schema evolution**: every JSON file has `"schemaVersion": 1`. New optional fields may be added; renderers ignore unknown fields. Breaking changes bump the version.
+- **Self-hosted Hanzi Writer and stroke data** (`assets/vendor/` plus `charDataLoader`) if offline practice or avoiding third-party requests becomes a requirement.
 
 ## Rationale
 
@@ -276,6 +292,9 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 - **Structured rich text instead of HTML strings**: content authors cannot inject markup or scripts, rendering stays safe, and segments such as blanks or patterns remain machine-readable for future features (quizzes, toggles).
 - **One `lesson.html` with `?chapter=`**: adding a chapter needs no new HTML page.
 - **Client-side rendering**: keeps hosting free and static while separating content from presentation.
+- **Hanzi Writer from a pinned CDN with SRI**: no vendored code, no build step, and the integrity hash prevents silent changes.
+- **Lazy loading on panel open**: readers who only read never contact the CDN, and the lesson renders at the same speed as before.
+- **No schema change for stroke practice**: `word.hanzi` already contains the characters.
 
 ## Decision log
 
@@ -286,3 +305,6 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 | 2026-12-23 | Keep `lessons/chapter-01.html` as a redirect stub to `../lesson.html?chapter=01`. |
 | 2026-12-23 | Remove `lessons/template.html`; replace it with `data/chapters/_template.json`. |
 | 2026-12-23 | Allow a language wrapper around a whole list (`answers.list` / `items`) so `lang="zh-Hans"` on the original Exercise A answer `<ol>` is reproduced exactly. |
+| 2026-12-23 | Add stroke order animation and touch handwriting practice with Hanzi Writer 3.7.3, loaded lazily from jsDelivr with SRI. |
+| 2026-12-23 | Derive practice characters from `word.hanzi`; no JSON schema change. |
+| 2026-12-23 | Keep stroke practice in a separate `assets/hanzi-practice.js`, attached through an optional hook in `lesson.js`. |
