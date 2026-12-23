@@ -93,6 +93,10 @@
         );
       }))
     );
+    if (window.HSKHanziPractice && typeof window.HSKHanziPractice.createPanel === "function") {
+      var panel = window.HSKHanziPractice.createPanel(word.hanzi);
+      if (panel) section.appendChild(panel);
+    }
     return section;
   }
 
