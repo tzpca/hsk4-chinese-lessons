@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "id": "01",
+  "title": "Planning, Time & Certainty",
+  "words": [
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to arrange, to plan, to schedule; an arrangement, a plan",
+      "shortMeaning": "to arrange",
+      "usage": [
+        [
+          "As a verb, ",
+          {
+            "pattern": "安排 + noun"
+          },
+          ": 安排时间 (arrange time), 安排工作 (arrange work), 安排会议 (schedule a meeting)."
+        ],
+        "As a noun: 有安排 (have plans), 旅行安排 (travel arrangements). A common question is 你周末有什么安排？“What are your plans for the weekend?”",
+        [
+          {
+            "pattern": "安排 + person + verb"
+          },
+          ": assign someone to do something, e.g. 经理安排我去上海出差。“The manager arranged for me to go to Shanghai on business.”"
+        ],
+        "Often followed by a time or place: 把会议安排在星期五。“Schedule the meeting for Friday.”"
+      ],
+      "examples": [
+        {
+          "zh": "请帮我安排一下明天的会议。",
+          "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān de huìyì.",
+          "en": "Please help me arrange tomorrow’s meeting."
+        },
+        {
+          "zh": "这个周末你有什么安排？",
+          "pinyin": "Zhège zhōumò nǐ yǒu shénme ānpái?",
+          "en": "What plans do you have for this weekend?"
+        },
+        {
+          "zh": "公司安排他去北京学习三个月。",
+          "pinyin": "Gōngsī ānpái tā qù Běijīng xuéxí sān ge yuè.",
+          "en": "The company arranged for him to study in Beijing for three months."
+        }
+      ]
+    },
+    {
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "on time, on schedule, punctually",
+      "shortMeaning": "on time",
+      "usage": [
+        [
+          "Placed before the verb: ",
+          {
+            "pattern": "按时 + verb"
+          },
+          ", e.g. 按时上班 (arrive at work on time), 按时交作业 (hand in homework on time)."
+        ],
+        "按时 means “at the agreed or scheduled time”; 准时 (zhǔnshí) is very close but stresses exact punctuality.",
+        "Common in work, school and health contexts: 按时吃药 (take medicine on schedule), 按时完成任务 (finish a task on time)."
+      ],
+      "examples": [
+        {
+          "zh": "请按时参加明天上午九点的会议。",
+          "pinyin": "Qǐng ànshí cānjiā míngtiān shàngwǔ jiǔ diǎn de huìyì.",
+          "en": "Please attend tomorrow’s 9 a.m. meeting on time."
+        },
+        {
+          "zh": "医生让我按时吃药，每天三次。",
+          "pinyin": "Yīshēng ràng wǒ ànshí chī yào, měitiān sān cì.",
+          "en": "The doctor told me to take my medicine on schedule, three times a day."
+        },
+        {
+          "zh": "只要大家按时完成自己的工作，项目就不会晚。",
+          "pinyin": "Zhǐyào dàjiā ànshí wánchéng zìjǐ de gōngzuò, xiàngmù jiù bú huì wǎn.",
+          "en": "As long as everyone finishes their own work on time, the project won’t be late."
+        }
+      ]
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "ànzhào",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "according to, in accordance with, following",
+      "shortMeaning": "according to",
+      "usage": [
+        [
+          {
+            "pattern": "按照 + noun/plan/rule + verb"
+          },
+          ": 按照计划 (according to plan), 按照规定 (according to the rules), 按照要求 (as required)."
+        ],
+        "Similar to 根据 (gēnjù, “based on”), but 按照 stresses following a standard, plan or instruction when doing something.",
+        "Do not confuse with 按时: 按照 needs an object (按照 + something), while 按时 is an adverb used directly before a verb."
+      ],
+      "examples": [
+        {
+          "zh": "请按照说明书使用这台机器。",
+          "pinyin": "Qǐng ànzhào shuōmíngshū shǐyòng zhè tái jīqì.",
+          "en": "Please use this machine according to the instruction manual."
+        },
+        {
+          "zh": "我们按照计划，下个月开始新项目。",
+          "pinyin": "Wǒmen ànzhào jìhuà, xià ge yuè kāishǐ xīn xiàngmù.",
+          "en": "According to the plan, we will start the new project next month."
+        },
+        {
+          "zh": "一切都按照你说的做了。",
+          "pinyin": "Yíqiè dōu ànzhào nǐ shuō de zuò le.",
+          "en": "Everything was done the way you said."
+        }
+      ]
+    },
+    {
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to protect, to safeguard; protection",
+      "shortMeaning": "to protect",
+      "usage": [
+        [
+          {
+            "pattern": "保护 + object"
+          },
+          ": 保护环境 (protect the environment), 保护眼睛 (protect your eyes), 保护自己 (protect yourself)."
+        ],
+        "As a noun: 受到保护 (be protected), 环境保护 (environmental protection).",
+        "Often used with 应该 (should) or 要 (must) to give advice: 我们应该保护环境。"
+      ],
+      "examples": [
+        {
+          "zh": "保护环境是每个人的责任。",
+          "pinyin": "Bǎohù huánjìng shì měi ge rén de zérèn.",
+          "en": "Protecting the environment is everyone’s responsibility."
+        },
+        {
+          "zh": "长时间看电脑，要注意保护眼睛。",
+          "pinyin": "Cháng shíjiān kàn diànnǎo, yào zhùyì bǎohù yǎnjing.",
+          "en": "When looking at a computer for a long time, pay attention to protecting your eyes."
+        },
+        {
+          "zh": "冬天出门要穿厚衣服，保护好身体。",
+          "pinyin": "Dōngtiān chūmén yào chuān hòu yīfu, bǎohù hǎo shēntǐ.",
+          "en": "In winter, wear thick clothes when going out to protect your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎozhèng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to guarantee, to assure, to promise; a guarantee",
+      "shortMeaning": "to guarantee",
+      "usage": [
+        [
+          {
+            "pattern": "保证 + verb / clause"
+          },
+          ": 保证完成 (guarantee to finish), 我保证不告诉别人 (I promise not to tell anyone)."
+        ],
+        [
+          {
+            "pattern": "保证 + noun"
+          },
+          ": 保证质量 (guarantee quality), 保证安全 (guarantee safety)."
+        ],
+        "As a noun: 质量保证 (quality guarantee). In shops you may see 保证质量.",
+        "保证 is stronger than 答应 (dāying, “agree/promise”): it says you will definitely make something happen."
+      ],
+      "examples": [
+        {
+          "zh": "我保证按时完成这个任务。",
+          "pinyin": "Wǒ bǎozhèng ànshí wánchéng zhège rènwù.",
+          "en": "I guarantee I will finish this task on time."
+        },
+        {
+          "zh": "这家公司保证产品质量。",
+          "pinyin": "Zhè jiā gōngsī bǎozhèng chǎnpǐn zhìliàng.",
+          "en": "This company guarantees the quality of its products."
+        },
+        {
+          "zh": "你能保证明天不迟到吗？",
+          "pinyin": "Nǐ néng bǎozhèng míngtiān bù chídào ma?",
+          "en": "Can you guarantee you won’t be late tomorrow?"
+        }
+      ]
+    },
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "originally, at first; (as an adjective) original",
+      "shortMeaning": "originally",
+      "usage": [
+        "Contrasts the original situation with what happened later, often with 后来 (later) or 现在 (now): 我本来想去，后来太累了，就没去。",
+        "Can mean “of course / naturally” when something is expected: 学生本来就应该努力学习。",
+        "As an adjective before a noun: 本来的样子 (the original appearance), 本来的计划 (the original plan)."
+      ],
+      "examples": [
+        {
+          "zh": "我本来想周末去旅行，可是突然要加班。",
+          "pinyin": "Wǒ běnlái xiǎng zhōumò qù lǚxíng, kěshì tūrán yào jiābān.",
+          "en": "I originally wanted to travel this weekend, but suddenly I had to work overtime."
+        },
+        {
+          "zh": "他本来不喜欢运动，现在每天都跑步。",
+          "pinyin": "Tā běnlái bù xǐhuan yùndòng, xiànzài měitiān dōu pǎobù.",
+          "en": "He didn’t like exercise originally, but now he runs every day."
+        },
+        {
+          "zh": "会议本来安排在星期一，后来改到了星期三。",
+          "pinyin": "Huìyì běnlái ānpái zài xīngqīyī, hòulái gǎi dào le xīngqīsān.",
+          "en": "The meeting was originally scheduled for Monday, but was later moved to Wednesday."
+        }
+      ]
+    },
+    {
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "pos": [
+        "verb",
+        "adverb"
+      ],
+      "meaning": "to seem, to be like; as if, apparently",
+      "shortMeaning": "to seem",
+      "usage": [
+        [
+          "Expresses an uncertain impression: ",
+          {
+            "pattern": "好像 + clause"
+          },
+          ", e.g. 他好像生病了。“He seems to be sick.”"
+        ],
+        [
+          {
+            "pattern": "好像…一样 / 似的"
+          },
+          " makes a comparison: 她好像很累一样。“She looks as if she is very tired.”"
+        ],
+        "Often softened with 吧 at the end: 好像要下雨了吧。“It looks like it’s going to rain, doesn’t it?”",
+        "Unlike 像 (xiàng, “to resemble”), 好像 usually expresses a guess rather than a statement of fact."
+      ],
+      "examples": [
+        {
+          "zh": "外面好像下雨了，你带伞了吗？",
+          "pinyin": "Wàimiàn hǎoxiàng xià yǔ le, nǐ dài sǎn le ma?",
+          "en": "It seems to be raining outside. Did you bring an umbrella?"
+        },
+        {
+          "zh": "他好像不太高兴，是不是遇到了什么问题？",
+          "pinyin": "Tā hǎoxiàng bú tài gāoxìng, shì bu shì yùdào le shénme wèntí?",
+          "en": "He doesn’t seem very happy. Did he run into some problem?"
+        },
+        {
+          "zh": "这个菜的味道好像妈妈做的一样。",
+          "pinyin": "Zhège cài de wèidào hǎoxiàng māma zuò de yíyàng.",
+          "en": "This dish tastes just like the ones my mother makes."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "要求填写这张表。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天早上我都",
+            {
+              "blank": ""
+            },
+            "上班，从来不迟到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "秘书已经把下周的会议",
+            {
+              "blank": ""
+            },
+            "好了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "为了",
+            {
+              "blank": ""
+            },
+            "森林，政府禁止在这里砍树。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "以后再也不迟到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "是个老师，后来改做生意了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天上有很多黑云，",
+            {
+              "blank": ""
+            },
+            "要下雨了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "按照（请按照要求填写这张表。Please fill in this form as required.）",
+            "按时（每天早上我都按时上班。I arrive at work on time every morning.）",
+            "安排（秘书已经把下周的会议安排好了。The secretary has already arranged next week’s meetings.）",
+            "保护（为了保护森林… In order to protect the forest…）",
+            "保证（我保证以后再也不迟到了。I promise I will never be late again.）",
+            "本来（他本来是个老师… He was originally a teacher…）",
+            "好像（…好像要下雨了。…it looks like it’s going to rain.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I originally planned to go to the library this afternoon, but it seems to be raining.”",
+        "Translate into Chinese: “Please finish the work on time according to the manager’s arrangement.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这家商店保证它的产品质量很好。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们应该（　）环境，不要乱扔垃圾。"
+          },
+          " A. 保证　B. 保护　C. 按照"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你（　）很累，先休息一下吧。"
+          },
+          " A. 好像　B. 按时　C. 安排"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "按时"
+          },
+          " and ",
+          {
+            "zh": "按照"
+          },
+          " in one or two sentences."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "我本来打算今天下午去图书馆，可是好像要下雨了。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "请按照经理的安排按时完成工作。"
+          },
+          "This store guarantees that the quality of its products is very good.",
+          "B. 保护 — “We should protect the environment and not litter.”",
+          "A. 好像 — “You seem very tired; rest a bit first.”",
+          "按时 is an adverb meaning “on time” and goes directly before a verb (按时完成). 按照 is a preposition meaning “according to” and must be followed by a noun such as a plan, rule or request (按照计划完成)."
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": [
+            "经理，下个月的出差你",
+            {
+              "blank": "（1）"
+            },
+            "好了吗？"
+          ]
+        },
+        {
+          "speaker": "经理",
+          "text": [
+            "我",
+            {
+              "blank": "（2）"
+            },
+            "打算星期一出发，可是客户说那天没有时间。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "客户",
+            {
+              "blank": "（3）"
+            },
+            "希望星期三见面，我们改到星期三吧。"
+          ]
+        },
+        {
+          "speaker": "经理",
+          "text": [
+            "好，请你",
+            {
+              "blank": "（4）"
+            },
+            "客户的时间来安排。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "没问题，我",
+            {
+              "blank": "（5）"
+            },
+            "在星期五以前把所有事情都准备好，而且会",
+            {
+              "blank": "（6）"
+            },
+            "把计划发给您。"
+          ]
+        },
+        {
+          "speaker": "经理",
+          "text": [
+            "谢谢。那边冬天很冷，记得带厚衣服，",
+            {
+              "blank": "（7）"
+            },
+            "好身体。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像"
+        },
+        ". Then answer: ",
+        {
+          "zh": "他们原来打算哪天出发？为什么改了？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）安排　（2）本来　（3）好像　（4）按照　（5）保证　（6）按时　（7）保护"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他们原来打算星期一出发，因为客户说那天没有时间，所以改到了星期三。"
+          },
+          "They originally planned to leave on Monday, but the client said they had no time that day, so it was moved to Wednesday."
+        ]
+      }
+    }
+  ]
+}

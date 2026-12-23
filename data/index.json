@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "site": {
+    "title": "HSK 4 Chinese Lessons · 汉语水平考试四级",
+    "description": "Ongoing Mandarin Chinese HSK Level 4 practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.",
+    "kicker": "Mandarin Chinese · HSK Level 4",
+    "heading": "Practice lessons",
+    "intro": "Each chapter covers a small group of HSK 4 words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.",
+    "footer": "HSK 4 Chinese Lessons · new chapters are added as they are studied"
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "file": "chapters/chapter-01.json"
+    }
+  ]
+}
