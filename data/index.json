@@ -16,7 +16,8 @@
       "labelZh": "HSK 四级",
       "kicker": "HSK Level 4",
       "chapters": [
-        { "id": "01", "file": "chapters/hsk4/chapter-01.json" }
+        { "id": "01", "file": "chapters/hsk4/chapter-01.json" },
+        { "id": "02", "file": "chapters/hsk4/chapter-02.json" }
       ]
     }
   ]
