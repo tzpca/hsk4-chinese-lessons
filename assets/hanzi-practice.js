@@ -1,12 +1,12 @@
 /* Stroke order & writing practice panels (Hanzi Writer, loaded lazily from jsDelivr).
-   Attached by lesson.js through window.HSKHanziPractice.createPanel(word.hanzi).
+   Attached by lesson.js through window.HanziPractice.createPanel(word.hanzi).
    Each panel has two panes: a compact stroke-order preview (Replay, Loop) and a
    larger writing canvas that starts in quiz mode (Outline, Try again, status).
-   All markup is built with HSK.el / DOM APIs, never from HTML strings. */
+   All markup is built with ChineseLessons.el / DOM APIs, never from HTML strings. */
 (function () {
   "use strict";
 
-  var H = window.HSK;
+  var H = window.ChineseLessons;
   var el = H.el;
 
   var LIB_URL = "https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js";
@@ -498,5 +498,5 @@
     return p.details;
   }
 
-  window.HSKHanziPractice = { createPanel: createPanel };
+  window.HanziPractice = { createPanel: createPanel };
 })();

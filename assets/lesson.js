@@ -1,13 +1,13 @@
-/* Lesson page: renders one chapter (lesson.html?level=hsk4&chapter=01; a missing ?level= uses the
+/* Lesson page: renders one chapter (lesson.html?level=4&chapter=01; a missing ?level= uses the
    default level, so legacy lesson.html?chapter=01 keeps working) from data/. */
 (function () {
   "use strict";
 
-  var H = window.HSK;
+  var H = window.ChineseLessons;
   var el = H.el;
 
   var main = document.getElementById("content");
-  var SITE_NAME = "HSK Chinese Lessons";
+  var SITE_NAME = "Chinese Lessons";
 
   function levelLabel(level) {
     return typeof level.label === "string" && level.label ? level.label : String(level.id || "");
@@ -61,7 +61,7 @@
   function showLevelNotFound() {
     document.title = "Level not found · " + SITE_NAME;
     main.replaceChildren(statusMessage("Level not found.",
-      "This HSK level does not exist.", null));
+      "This level does not exist.", null));
   }
 
   function showLoadError(level) {
@@ -124,8 +124,8 @@
         );
       }))
     );
-    if (window.HSKHanziPractice && typeof window.HSKHanziPractice.createPanel === "function") {
-      var panel = window.HSKHanziPractice.createPanel(word.hanzi);
+    if (window.HanziPractice && typeof window.HanziPractice.createPanel === "function") {
+      var panel = window.HanziPractice.createPanel(word.hanzi);
       if (panel) section.appendChild(panel);
     }
     return section;
@@ -203,7 +203,7 @@
     var label = H.chapterLabel(id);
     var title = String(chapter.title || "");
     var name = levelLabel(level);
-    document.title = label + " · " + title + " · " + name + " Chinese Lessons";
+    document.title = label + " · " + title + " · " + name + " · Chinese Lessons";
     var meta = document.querySelector('meta[name="description"]');
     if (meta) {
       var words = chapter.words.map(function (w) { return String(w.hanzi || ""); }).join(", ");
@@ -211,7 +211,7 @@
         " — characters, pinyin, meaning, usage, examples and exercises.");
     }
     var footer = document.getElementById("footer");
-    if (footer) footer.textContent = label + " · " + title + " · " + name + " Chinese Lessons";
+    if (footer) footer.textContent = label + " · " + title + " · " + name + " · Chinese Lessons";
   }
 
   /* Scroll to the element named by the URL hash, once it exists. */

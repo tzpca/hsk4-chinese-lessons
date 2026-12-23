@@ -186,7 +186,7 @@ details.stroke-practice[open] > summary { margin-bottom: 12px; }
   .stroke-write .stroke-target { width: 200px; }
 }
 
-/* Multi-level HSK: level selector and level heading */
+/* Multi-level: level selector and level heading */
 .level-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 4px; }
 .level-pill { display: inline-block; padding: 6px 18px; min-height: 44px; line-height: 30px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font-weight: 600; }
 .level-pill:hover { text-decoration: none; border-color: var(--accent); }

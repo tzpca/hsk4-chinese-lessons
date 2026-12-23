@@ -1,6 +1,6 @@
-# Design: HSK Chinese Lessons
+# Design: Chinese Lessons
 
-This document describes how the HSK Chinese Lessons site is built, the JSON schema for levels and chapter content, and the reasons behind the design. Lessons are grouped by HSK level; HSK 4 is currently the only level with chapters.
+This document describes how the Chinese Lessons site is built, the JSON schema for levels and chapter content, and the reasons behind the design. Lessons are grouped by level; Level 4 is currently the only level with chapters.
 
 ## Goals and constraints
 
@@ -9,7 +9,7 @@ This document describes how the HSK Chinese Lessons site is built, the JSON sche
 - Mobile-friendly, keeping the existing visual design.
 - Content editable by non-developers: adding or editing a chapter means editing JSON only.
 - Old links keep working.
-- Support multiple HSK levels (selector on the home page, level-scoped chapters and navigation) without adding content ahead of time.
+- Support multiple levels (selector on the home page, level-scoped chapters and navigation) without adding content ahead of time.
 - Keep old chapter links working (`lesson.html?chapter=01`, `lessons/chapter-01.html`).
 
 ## Architecture
@@ -19,7 +19,7 @@ This document describes how the HSK Chinese Lessons site is built, the JSON sche
 ```
 .
 ├── index.html                  # Home shell with level selector; rendered by assets/index.js
-├── lesson.html                 # Single reusable lesson page: lesson.html?level=hsk4&chapter=01
+├── lesson.html                 # Single reusable lesson page: lesson.html?level=4&chapter=01
 ├── assets/
 │   ├── style.css               # Stylesheet (look unchanged; small additions for rendered pages, stroke practice, level selector)
 │   ├── common.js               # Shared helpers: fetch JSON, levels, URLs, rich-text rendering, DOM builder
@@ -29,24 +29,26 @@ This document describes how the HSK Chinese Lessons site is built, the JSON sche
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
-│       ├── hsk4/
-│       │   └── chapter-01.json # HSK 4 Chapter 1 content
+│       ├── level-4/
+│       │   ├── chapter-01.json # Level 4 Chapter 1 content
+│       │   └── chapter-02.json # Level 4 Chapter 2 content
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
-│   └── chapter-01.html         # Redirect stub to ../lesson.html?level=hsk4&chapter=01
+│   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01
+├── robots.txt                  # Disallow all crawling
 ├── .nojekyll
 ├── README.md
 └── DESIGN.md
 ```
 
 - `lessons/template.html` was removed; `data/chapters/_template.json` replaces it. The leading underscore keeps it out of the manifest; it is still technically reachable but contains only placeholders.
-- `lessons/chapter-01.html` is a redirect stub so bookmarks and old links keep working on GitHub Pages (which cannot do server redirects). It uses a meta refresh, `rel="canonical"`, `location.replace("../lesson.html?level=hsk4&chapter=01" + location.hash)` (so a `#wN` / `#exercises` fragment is preserved) and a fallback link.
-- Scripts are plain classic scripts (no modules, no bundler), loaded with `defer`. They share helpers through the global `window.HSK`. All paths are relative, so the site works under the `/hsk4-chinese-lessons/` project path.
+- `lessons/chapter-01.html` is a redirect stub so bookmarks and old links keep working on GitHub Pages (which cannot do server redirects). It uses a meta refresh, `rel="canonical"`, `location.replace("../lesson.html?level=4&chapter=01" + location.hash)` (so a `#wN` / `#exercises` fragment is preserved) and a fallback link.
+- Scripts are plain classic scripts (no modules, no bundler), loaded with `defer`. They share helpers through the global `window.ChineseLessons`. All paths are relative, so the site works under the `/hsk4-chinese-lessons/` project path.
 - Data is fetched with `fetch()` at runtime, so opening files via `file://` does not work; preview with a static server.
 
 ### Data flow
 
-- **`index.js`**: fetch `data/index.json` → apply `site` text → resolve the active level from `?level=` (absent → `defaultLevel`, else first level; present but unknown → unknown-level state) → build the level selector (`nav.level-nav`, one `a.level-pill` per level linking to `index.html?level=<id>`; the active one gets `aria-current="page"`) → set the level heading (`label`) and optional `summary` → fetch only the active level's chapter files → build one chapter card per entry, linking to `lesson.html?level=<levelId>&chapter=<id>`. The header "Latest chapter" link points to the last chapter of the active level and stays hidden until the data has loaded (and if the level has no chapters). Unknown level: selector with no current pill, message "This HSK level is not available." and a "Go to <default label>" button. Load failure: "Could not load the chapter list." and the selector stays hidden.
+- **`index.js`**: fetch `data/index.json` → apply `site` text → resolve the active level from `?level=` (absent → `defaultLevel`, else first level; present but unknown → unknown-level state) → build the level selector (`nav.level-nav`, one `a.level-pill` per level linking to `index.html?level=<id>`; the active one gets `aria-current="page"`) → set the level heading (`label`) and optional `summary` → fetch only the active level's chapter files → build one chapter card per entry, linking to `lesson.html?level=<levelId>&chapter=<id>`. The header "Latest chapter" link points to the last chapter of the active level and stays hidden until the data has loaded (and if the level has no chapters). Unknown level: selector with no current pill, message "This level is not available." and a "Go to <default label>" button. Load failure: "Could not load the chapter list." and the selector stays hidden.
 - **`lesson.js`**: read `?chapter=` (digits; unpadded values such as `1` are normalised to `01`) and `?level=` (absent or empty → `defaultLevel`; unknown → "Level not found.") → look the chapter id up **within that level only** → fetch its file → render head / TOC / words / exercises / bottom navigation → set the header back-link "← All <label> chapters" → `index.html?level=<levelId>`, `document.title`, meta description and footer (using the level `label`), and scroll to the URL hash. Previous/next are computed from the level's chapter list only and link to `lesson.html?level=<levelId>&chapter=<id>`.
 
 ### Rendering and safety
@@ -59,9 +61,9 @@ This document describes how the HSK Chinese Lessons site is built, the JSON sche
 
 ### Error handling
 
-- Missing, malformed or unknown `?chapter=` (e.g. `lesson.html`, `?chapter=99`, `?chapter=abc`) → "Chapter not found." inside `main`, with a link to the level's chapters ("← All HSK 4 chapters") when the level is known, otherwise "← All chapters".
+- Missing, malformed or unknown `?chapter=` (e.g. `lesson.html`, `?chapter=99`, `?chapter=abc`) → "Chapter not found." inside `main`, with a link to the level's chapters ("← All Level 4 chapters") when the level is known, otherwise "← All chapters".
 - Present but unknown `?level=` on `lesson.html` → "Level not found." with "← All chapters" → `index.html`.
-- Present but unknown `?level=` on `index.html` → "This HSK level is not available." with a "Go to <default label>" button; the level selector is shown with no current pill.
+- Present but unknown `?level=` on `index.html` → "This level is not available." with a "Go to <default label>" button; the level selector is shown with no current pill.
 - A failed manifest/chapter fetch, a non-OK HTTP status, invalid JSON, or a manifest without a non-empty `levels` array → "Could not load this chapter." / "Could not load the chapter list."
 - Error messages are fixed strings created with DOM APIs; raw error text and URL values are never rendered.
 
@@ -70,28 +72,28 @@ This document describes how the HSK Chinese Lessons site is built, the JSON sche
 `.lesson-nav`, in order:
 
 - left: "← Previous chapter" (only if a previous chapter exists in the same level) → `lesson.html?level=<levelId>&chapter=<prevId>`
-- "All <label> chapters" (e.g. "All HSK 4 chapters") → `index.html?level=<levelId>`
+- "All <label> chapters" (e.g. "All Level 4 chapters") → `index.html?level=<levelId>`
 - "Next chapter →" (only if a next chapter exists in the same level) → `lesson.html?level=<levelId>&chapter=<nextId>`
 - "Back to top ↑" at the end, linking to `#top`
 
-With only HSK 4 Chapter 1, only "All HSK 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The TOC lists "Practice exercises" only when the chapter has exercises.
+On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 2 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The TOC lists "Practice exercises" only when the chapter has exercises.
 
 ## Levels and URLs
 
-- The manifest lists HSK levels in display order. Each level has an `id` (`hsk4`), a `label` (`HSK 4`), optional `labelZh` (`HSK 四级`, stored for future use, not rendered yet), optional `kicker` (`HSK Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
-- Chapter files live in a per-level folder (`data/chapters/hsk4/chapter-01.json`), so chapters with the same number in different levels never collide.
+- The manifest lists levels in display order. Each level has an `id` (`"4"`), a `label` (`Level 4`), optional `labelZh` (`第四级`, stored for future use, not rendered yet), optional `kicker` (`Chinese Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
+- Chapter files live in a per-level folder (`data/chapters/level-4/chapter-01.json`), so chapters with the same number in different levels never collide.
 - Home: `index.html` (default level) or `index.html?level=<id>`. Lesson: `lesson.html?level=<id>&chapter=<NN>`. Legacy `lesson.html?chapter=<NN>` uses `defaultLevel`.
 - `?level=` is trimmed and compared case-insensitively; an empty value counts as absent. Level and chapter values from the URL are only matched against manifest values and never used to build file paths.
 - The level selector is a navigation list of links, not ARIA tabs: every level is a real URL that works with keyboard, middle-click and new tabs without script. The current level is marked with `aria-current="page"`.
 - The selector is shown even when only one level exists, so the multi-level structure is visible and grows automatically.
-- Site-wide branding ("HSK Chinese Lessons", "汉语水平考试", "HSK Practice Lessons") does not name a level. Level labels appear in the selector, the level heading, lesson kickers/titles/meta/footers and level back-links.
+- Site-wide branding ("Chinese Lessons", "中文练习", "Chinese Practice Lessons") does not name a level. Level labels appear in the selector, the level heading, lesson kickers/titles/meta/footers and level back-links.
 
 ## Stroke order & writing practice
 
 Each word card on the lesson page ends with a collapsible `<details class="stroke-practice">` panel, "Stroke order & writing practice", implemented in `assets/hanzi-practice.js` with [Hanzi Writer](https://hanziwriter.org/) 3.7.3 (MIT).
 
 - **Data**: the characters come from `word.hanzi`, split into code points and filtered to Han characters (`/\p{Script=Han}/u`). No JSON field is added.
-- **Hook**: `lesson.js` calls `window.HSKHanziPractice.createPanel(word.hanzi)` at the end of `renderWord` when that global exists, and appends the returned panel (or nothing if it returns `null`).
+- **Hook**: `lesson.js` calls `window.HanziPractice.createPanel(word.hanzi)` at the end of `renderWord` when that global exists, and appends the returned panel (or nothing if it returns `null`).
 - **Lazy loading**: `lesson.html` does not reference the CDN. The first time any panel is opened, `hanzi-practice.js` injects `https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js` with `integrity="sha384-xd6VpwMU5AxPFzG/nyhXrW70SSR2usiUNV8RrA0wlOjYlCrZyzZC6JiR/mT51pm2"` and `crossorigin="anonymous"`. Hanzi Writer then loads stroke data per character from `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/<char>.json` (Arphic Public License).
 - **Characters**: words with 2+ Han characters get selector pills; the first is active. Switching stops the preview loop, cancels the quiz, and mounts both writers for the new character, keeping the Loop and Outline settings.
 - **Layout**: two panes inside `.stroke-layout`. From 560 px up they sit side by side: a compact preview column (120 × 120 box, Replay and Loop stacked) and the writing pane (240 × 240 box, Outline and Try again, status line). Below 560 px they stack: a compact strip with the preview box on the left (96 × 96; 88 × 88 below 360 px) and its label plus Replay/Loop on the right, above the writing pane (220 × 220; 200 × 200 below 360 px). On a 390 × 664 phone the open panel is about 607 px tall, so the preview and the whole writing canvas are visible together.
@@ -111,23 +113,23 @@ Notation: required unless marked optional. "RichText" is defined below.
 {
   "schemaVersion": 2,
   "site": {                          // optional; the HTML shell holds the current text as defaults
-    "title": "HSK Chinese Lessons · 汉语水平考试",
-    "description": "Ongoing Mandarin Chinese HSK practice lessons: …",
-    "kicker": "Mandarin Chinese · 汉语水平考试",
+    "title": "Chinese Lessons · 中文练习",
+    "description": "Ongoing Mandarin Chinese practice lessons: …",
+    "kicker": "Mandarin Chinese · 中文练习",
     "heading": "Practice lessons",
-    "intro": "Each chapter covers a small group of HSK words: …",
-    "footer": "HSK Chinese Lessons · new chapters are added as they are studied"
+    "intro": "Each chapter covers a small group of Chinese words: …",
+    "footer": "Chinese Lessons · new chapters are added as they are studied"
   },
-  "defaultLevel": "hsk4",            // optional; level used when ?level= is absent; falls back to levels[0]
+  "defaultLevel": "4",            // optional; level used when ?level= is absent; falls back to levels[0]
   "levels": [                        // required, 1+, display order in the level selector
     {
-      "id": "hsk4",                  // unique, lowercase /^hsk[1-9][0-9]*$/, used in URLs and folder name
-      "label": "HSK 4",              // pills, level heading, back-links, lesson title/meta/footer
-      "labelZh": "HSK 四级",         // optional; reserved, not rendered yet
-      "kicker": "HSK Level 4",       // optional; lesson kicker "Chapter N · <kicker>"; defaults to label
-      "summary": "…",                // optional; shown under the level heading (omitted for hsk4 today)
+      "id": "4",                     // unique, digits /^[1-9][0-9]*$/ as a string, used in URLs (?level=4); folder is level-<id>
+      "label": "Level 4",              // pills, level heading, back-links, lesson title/meta/footer
+      "labelZh": "第四级",         // optional; reserved, not rendered yet
+      "kicker": "Chinese Level 4",       // optional; lesson kicker "Chapter N · <kicker>"; defaults to label
+      "summary": "…",                // optional; shown under the level heading (omitted for level 4 today)
       "chapters": [                  // required array (may be empty); order defines cards, previous/next, latest
-        { "id": "01", "file": "chapters/hsk4/chapter-01.json" }
+        { "id": "01", "file": "chapters/level-4/chapter-01.json" }
       ]
     }
   ]
@@ -296,26 +298,39 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 
 ## Conventions
 
-- **Level IDs**: lowercase `hsk` + number (`hsk4`); URL `?level=hsk4`; folder `data/chapters/hsk4/`.
+- **Level IDs**: the level number as a string (`"4"`); URL `?level=4`; folder `data/chapters/level-4/`.
 - **Chapter IDs and filenames**: zero-padded, at least two digits: id `"01"`, file `data/chapters/<level>/chapter-01.json`, URL `lesson.html?level=<level>&chapter=01`. Unpadded `?chapter=1` is normalised to `"01"`. Chapter ids are unique within a level, not across levels.
 - **Legacy URLs**: `lesson.html?chapter=01` and `lessons/chapter-01.html` keep working (default level / redirect to the canonical URL).
 - **Display**: "Chapter 1" (no zero) in kickers, headings, buttons and footers.
-- **Headings**: card h2 "Chapter 1 · Title"; lesson h1 "Chapter 1: Title"; lesson kicker "Chapter 1 · HSK Level 4"; home level heading "HSK 4".
-- **Branding**: site-wide text uses "HSK Chinese Lessons" / "汉语水平考试" / "HSK Practice Lessons"; level names only label a level.
+- **Headings**: card h2 "Chapter 1 · Title"; lesson h1 "Chapter 1: Title"; lesson kicker "Chapter 1 · Chinese Level 4"; home level heading "Level 4".
+- **Branding**: site-wide text uses "Chinese Lessons" / "中文练习" / "Chinese Practice Lessons"; level names only label a level.
 - **Exercise C heading**: standardised on "C. Short dialogue" (what Chapter 1 uses). Headings are data, so a future chapter may use "C. Short reading" if needed.
 - **Target words in examples**: supported via bold segments, rendered as `<b>` inside `.example .zh` (styled accent by the existing CSS). Chapter 1 examples stay unbolded to preserve the current look.
 - **Bottom navigation**: see "Bottom lesson navigation" above.
 - **Word anchors**: `id="w1"`, `"w2"`, … by position; exercises anchor `id="exercises"`.
+
+## Search engines
+
+The site is a personal reference tool and should not be indexed.
+
+- Every HTML page (`index.html`, `lesson.html`, `lessons/chapter-01.html`, and any future page) carries `<meta name="robots" content="noindex, nofollow">` in `<head>`.
+- `robots.txt` at the repository root:
+  ```
+  User-agent: *
+  Disallow: /
+  ```
+- On GitHub Pages **project** sites (`tzpca.github.io/<repo>/`), crawlers only read `/robots.txt` at the domain root (`https://tzpca.github.io/robots.txt`), which this repository does not control. So the `noindex, nofollow` meta tag on every page is the primary mechanism that blocks indexing. `robots.txt` in this repository is served at `/hsk4-chinese-lessons/robots.txt`; it protects the site if it is ever moved to a custom domain or a user/organization root site.
+- One caveat of `Disallow: /`: a crawler that obeys it will not fetch the pages and so will not see the meta tag. Pages already indexed can then linger as URL-only entries. This is acceptable for a personal tool; the meta tag covers crawlers that do fetch pages.
 
 ## Future extensions (without schema breaks)
 
 - **Pinyin/English toggles**: pinyin and English are separate fields (`.py`, `.en`), so a toggle only adds/removes a body class.
 - **Browser TTS**: hanzi strings are stored plainly (`examples.zh` as segments whose text concatenates to the sentence), so `speechSynthesis` can read them.
 - **Interactive quizzes / answer checking**: every exercise item may carry an optional `answer` (canonical answer) and optional `choices`; the visible answer key stays as authored rich text. Future renderers can switch items into inputs without changing existing fields.
-- **localStorage progress**: stable keys = level id + chapter id + word position (e.g. `"hsk4/01/w3"`) and level id + chapter id + exercise id + item index, so chapters with the same number in different levels never share progress. An optional future `key` field on words is allowed as an additive extension.
+- **localStorage progress**: stable keys = level id + chapter id + word position (e.g. `"4/01/w3"`) and level id + chapter id + exercise id + item index, so chapters with the same number in different levels never share progress. An optional future `key` field on words is allowed as an additive extension.
 - **Schema evolution**: every JSON file has `"schemaVersion": 2`. New optional fields may be added; renderers ignore unknown fields. Breaking changes bump the version.
-- **Levels without chapters / HSK 7–9**: the structure allows them (`chapters: []` shows "No chapters in <label> yet."), but levels are added only when they have content.
-- **Rendering `labelZh`** (e.g. "HSK 4 · HSK 四级" in the level heading) if bilingual labels are wanted later.
+- **Levels without chapters / higher levels (e.g. 7–9)**: the structure allows them (`chapters: []` shows "No chapters in <label> yet."), but levels are added only when they have content.
+- **Rendering `labelZh`** (e.g. "Level 4 · 第四级" in the level heading) if bilingual labels are wanted later.
 - **Self-hosted Hanzi Writer and stroke data** (`assets/vendor/` plus `charDataLoader`) if offline practice or avoiding third-party requests becomes a requirement.
 
 ## Rationale
@@ -348,11 +363,15 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 | 2026-12-23 | Add stroke order animation and touch handwriting practice with Hanzi Writer 3.7.3, loaded lazily from jsDelivr with SRI. |
 | 2026-12-23 | Derive practice characters from `word.hanzi`; no JSON schema change. |
 | 2026-12-23 | Keep stroke practice in a separate `assets/hanzi-practice.js`, attached through an optional hook in `lesson.js`. |
-| 2026-12-23 | Frame the site broadly as "HSK Chinese Lessons" (汉语水平考试); keep "HSK 4" only as the label of the existing level and its chapters. |
-| 2026-12-23 | Move the manifest to `schemaVersion: 2` with `defaultLevel` and a `levels` array; only `hsk4` is listed, with no placeholder levels or chapters. |
-| 2026-12-23 | Store chapter files per level (`data/chapters/hsk4/chapter-01.json`); keep the shared template at `data/chapters/_template.json`. |
-| 2026-12-23 | Canonical URLs `index.html?level=hsk4` and `lesson.html?level=hsk4&chapter=01`; URLs without `?level=` use `defaultLevel`. |
+| 2026-12-23 | Frame the site broadly as a level-neutral Chinese lessons site; keep the level name only as the label of the existing level and its chapters. |
+| 2026-12-23 | Move the manifest to `schemaVersion: 2` with `defaultLevel` and a `levels` array; only level `4` is listed, with no placeholder levels or chapters. |
+| 2026-12-23 | Store chapter files per level (`data/chapters/<level>/chapter-01.json`); keep the shared template at `data/chapters/_template.json`. |
+| 2026-12-23 | Canonical URLs `index.html?level=<id>` and `lesson.html?level=<id>&chapter=01`; URLs without `?level=` use `defaultLevel`. |
 | 2026-12-23 | Level selector as a navigation list of links with `aria-current="page"`, shown even with one level. |
 | 2026-12-23 | Scope back-links, "Latest chapter" and previous/next navigation to the current level. |
 | 2026-12-23 | Store optional `labelZh` on levels without rendering it yet. |
 | 2026-12-23 | Show the stroke-order animation and the writing canvas at the same time, with a compact looping preview (Replay, Loop) beside or above a larger writing canvas (Outline, Try again) that starts in quiz mode. |
+| 2026-12-23 | Rebrand the site as "Chinese Lessons" (header "中文练习 Chinese Practice Lessons"); remove the exam name everywhere except the unavoidable repository name/URL in README.md and DESIGN.md. |
+| 2026-12-23 | Use numeric level IDs (`id: "4"`, `?level=4`) and chapter folders named `level-<id>` (`data/chapters/level-4/`); old level-prefixed `?level=` links are not aliased. Legacy `lesson.html?chapter=NN` and `lessons/chapter-01.html` keep working. |
+| 2026-12-23 | Rename the shared site global to `window.ChineseLessons` and the stroke-practice global to `window.HanziPractice`. |
+| 2026-12-23 | Ask search engines not to index the site: `noindex, nofollow` meta on every HTML page plus a root `robots.txt`. |
