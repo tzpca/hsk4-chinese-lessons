@@ -1,0 +1,834 @@
+{
+  "schemaVersion": 2,
+  "id": "02",
+  "title": "Applications, Standards & Expression",
+  "words": [
+    {
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to sign up, to register, to enter one’s name (for an activity, exam or course)",
+      "shortMeaning": "to sign up",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "报名 + 参加 + activity"
+          },
+          ", e.g. 报名参加比赛 (sign up for a competition), 报名参加考试 (register for an exam)."
+        ],
+        [
+          "报名 is a separable verb–object compound (报 “to report” + 名 “name”): you can say ",
+          {
+            "zh": "报个名"
+          },
+          " (sign up) or ",
+          {
+            "zh": "报了名"
+          },
+          " (signed up), e.g. 我想先报个名。“I’d like to sign up first.”"
+        ],
+        [
+          "Common collocations: ",
+          {
+            "zh": "网上报名"
+          },
+          " (register online), ",
+          {
+            "zh": "报名表"
+          },
+          " (registration form), ",
+          {
+            "zh": "报名时间"
+          },
+          " (registration period)."
+        ],
+        [
+          "Often followed by a deadline phrase: ",
+          {
+            "pattern": "报名 + 到…为止 / 截止"
+          },
+          ", e.g. 报名到星期五为止。“Registration closes on Friday.”"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": [
+            "我想",
+            {
+              "b": "报名"
+            },
+            "参加下个月的汉语比赛。"
+          ],
+          "pinyin": "Wǒ xiǎng bàomíng cānjiā xià ge yuè de Hànyǔ bǐsài.",
+          "en": "I want to sign up for next month’s Chinese competition."
+        },
+        {
+          "zh": [
+            "你可以在网上",
+            {
+              "b": "报名"
+            },
+            "，也可以去办公室报个名。"
+          ],
+          "pinyin": "Nǐ kěyǐ zài wǎngshàng bàomíng, yě kěyǐ qù bàngōngshì bào ge míng.",
+          "en": "You can register online, or go to the office to sign up."
+        },
+        {
+          "zh": [
+            {
+              "b": "报名"
+            },
+            "时间到这个星期五为止，请大家不要错过。"
+          ],
+          "pinyin": "Bàomíng shíjiān dào zhège xīngqīwǔ wéizhǐ, qǐng dàjiā búyào cuòguò.",
+          "en": "Registration closes this Friday, so please don’t miss it."
+        }
+      ]
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sorry, apologetic, regretful",
+      "shortMeaning": "sorry",
+      "usage": [
+        [
+          "Used as a polite apology, often at the start of a sentence: ",
+          {
+            "zh": "抱歉，我来晚了。"
+          },
+          "“Sorry, I’m late.” It is often strengthened: ",
+          {
+            "zh": "很抱歉"
+          },
+          " / ",
+          {
+            "zh": "非常抱歉"
+          },
+          " (very sorry)."
+        ],
+        [
+          "抱歉 vs 对不起: ",
+          {
+            "zh": "对不起"
+          },
+          " (duìbuqǐ) is the everyday spoken apology and can take an object (",
+          {
+            "zh": "对不起，我迟到了"
+          },
+          "). ",
+          {
+            "zh": "抱歉"
+          },
+          " is more formal and polite, common in writing, announcements and customer service, and does not take an object. Use 抱歉 with people you do not know well, and 对不起 with friends or when you have clearly done something wrong."
+        ],
+        [
+          "To say who you feel sorry toward, use ",
+          {
+            "pattern": "对 + person + 感到抱歉"
+          },
+          ": 我对这件事感到很抱歉。“I feel very sorry about this.”"
+        ],
+        "抱歉 describes a feeling, so it can follow degree words (很抱歉, 非常抱歉); 对不起 is a verb phrase and is not normally used this way in formal writing."
+      ],
+      "examples": [
+        {
+          "zh": [
+            "非常",
+            {
+              "b": "抱歉"
+            },
+            "，让您久等了。"
+          ],
+          "pinyin": "Fēicháng bàoqiàn, ràng nín jiǔ děng le.",
+          "en": "I’m very sorry to have kept you waiting."
+        },
+        {
+          "zh": [
+            {
+              "b": "抱歉"
+            },
+            "，我今天有事，不能参加你们的晚会。"
+          ],
+          "pinyin": "Bàoqiàn, wǒ jīntiān yǒu shì, bù néng cānjiā nǐmen de wǎnhuì.",
+          "en": "Sorry, I’m busy today and can’t come to your party."
+        },
+        {
+          "zh": [
+            "因为路上堵车，他迟到了，觉得很",
+            {
+              "b": "抱歉"
+            },
+            "。"
+          ],
+          "pinyin": "Yīnwèi lùshang dǔchē, tā chídào le, juéde hěn bàoqiàn.",
+          "en": "He was late because of a traffic jam and felt very sorry."
+        }
+      ]
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to graduate, to finish school",
+      "shortMeaning": "to graduate",
+      "usage": [
+        [
+          "To say where someone graduated from: ",
+          {
+            "pattern": "从 + school + 毕业"
+          },
+          ", e.g. 他从北京大学毕业。“He graduated from Peking University.”"
+        ],
+        [
+          "A more formal, written form puts the school after the verb: ",
+          {
+            "pattern": "毕业于 + school"
+          },
+          ", e.g. 她毕业于一所很有名的大学。“She graduated from a very famous university.”"
+        ],
+        [
+          "毕业 is a separable verb–object compound: ",
+          {
+            "zh": "毕了业"
+          },
+          " (have graduated), e.g. 他毕了业以后就去上海工作了。“After graduating, he went to work in Shanghai.”"
+        ],
+        [
+          "Common collocations: ",
+          {
+            "zh": "毕业以后"
+          },
+          " (after graduation), ",
+          {
+            "zh": "大学毕业"
+          },
+          " (graduate from university), ",
+          {
+            "zh": "毕业典礼"
+          },
+          " (graduation ceremony)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": [
+            "我哥哥去年从北京大学",
+            {
+              "b": "毕业"
+            },
+            "了。"
+          ],
+          "pinyin": "Wǒ gēge qùnián cóng Běijīng Dàxué bìyè le.",
+          "en": "My older brother graduated from Peking University last year."
+        },
+        {
+          "zh": [
+            "她",
+            {
+              "b": "毕业"
+            },
+            "于上海的一所大学，现在在北京工作。"
+          ],
+          "pinyin": "Tā bìyè yú Shànghǎi de yì suǒ dàxué, xiànzài zài Běijīng gōngzuò.",
+          "en": "She graduated from a university in Shanghai and now works in Beijing."
+        },
+        {
+          "zh": [
+            {
+              "b": "毕业"
+            },
+            "以后，你打算做什么工作？"
+          ],
+          "pinyin": "Bìyè yǐhòu, nǐ dǎsuàn zuò shénme gōngzuò?",
+          "en": "What kind of work do you plan to do after you graduate?"
+        }
+      ]
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "standard, criterion; (as an adjective) standard, up to standard",
+      "shortMeaning": "standard",
+      "usage": [
+        [
+          "As a noun, a level or rule that something must meet: ",
+          {
+            "zh": "达到标准"
+          },
+          " (meet the standard), ",
+          {
+            "zh": "安全标准"
+          },
+          " (safety standard), ",
+          {
+            "zh": "生活标准"
+          },
+          " (standard of living)."
+        ],
+        [
+          "As an adjective, it describes something as correct or typical, often for language: ",
+          {
+            "zh": "他的普通话很标准"
+          },
+          "“His Mandarin is very standard.” Compare the noun use ",
+          {
+            "zh": "这个产品达到了标准"
+          },
+          "“This product met the standard.”"
+        ],
+        [
+          "Before a noun: ",
+          {
+            "pattern": "标准 + 的 + noun"
+          },
+          ", e.g. 标准答案 (standard/model answer), 标准的发音 (standard pronunciation)."
+        ],
+        [
+          "To say something meets or fails a requirement: ",
+          {
+            "pattern": "达到 / 符合 / 不符合 + 标准"
+          },
+          ", e.g. 这件衣服不符合质量标准。“This piece of clothing does not meet the quality standard.”"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": [
+            "他在中国住了五年，普通话说得很",
+            {
+              "b": "标准"
+            },
+            "。"
+          ],
+          "pinyin": "Tā zài Zhōngguó zhù le wǔ nián, pǔtōnghuà shuō de hěn biāozhǔn.",
+          "en": "He lived in China for five years, and his Mandarin is very standard."
+        },
+        {
+          "zh": [
+            "这件产品没有达到安全",
+            {
+              "b": "标准"
+            },
+            "，所以不能卖。"
+          ],
+          "pinyin": "Zhè jiàn chǎnpǐn méiyǒu dádào ānquán biāozhǔn, suǒyǐ bù néng mài.",
+          "en": "This product did not meet the safety standard, so it cannot be sold."
+        },
+        {
+          "zh": [
+            "请按照",
+            {
+              "b": "标准"
+            },
+            "答案检查你的作业。"
+          ],
+          "pinyin": "Qǐng ànzhào biāozhǔn dá’àn jiǎnchá nǐ de zuòyè.",
+          "en": "Please check your homework against the model answers."
+        }
+      ]
+    },
+    {
+      "hanzi": "表达",
+      "pinyin": "biǎodá",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to express, to convey (thoughts, feelings or ideas); expression",
+      "shortMeaning": "to express",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "表达 + thoughts / feelings / ideas"
+          },
+          ", e.g. 表达想法 (express one’s ideas), 表达感情 (express one’s feelings), 表达感谢 (express thanks)."
+        ],
+        [
+          "表达 vs 表示: ",
+          {
+            "zh": "表达"
+          },
+          " stresses putting thoughts or feelings into words or another form so others understand them (表达自己的想法). ",
+          {
+            "zh": "表示"
+          },
+          " (biǎoshì) shows an attitude, opinion or reaction, often briefly or through an action (表示同意 “express agreement”, 表示欢迎 “express welcome”). You express (表达) what is inside you; you indicate (表示) a position."
+        ],
+        [
+          "Often with an ability word: ",
+          {
+            "pattern": "会 / 能 + 表达"
+          },
+          ", e.g. 他很会表达自己。“He is very good at expressing himself.”"
+        ],
+        [
+          "As a noun: ",
+          {
+            "zh": "表达能力"
+          },
+          " (ability to express oneself), e.g. 多练习可以提高表达能力。“More practice can improve one’s ability to express oneself.”"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": [
+            "写作可以帮助我们更好地",
+            {
+              "b": "表达"
+            },
+            "自己的想法。"
+          ],
+          "pinyin": "Xiězuò kěyǐ bāngzhù wǒmen gèng hǎo de biǎodá zìjǐ de xiǎngfǎ.",
+          "en": "Writing can help us express our ideas better."
+        },
+        {
+          "zh": [
+            "他不太会",
+            {
+              "b": "表达"
+            },
+            "自己的感情，所以常常不说话。"
+          ],
+          "pinyin": "Tā bú tài huì biǎodá zìjǐ de gǎnqíng, suǒyǐ chángcháng bù shuōhuà.",
+          "en": "He isn’t very good at expressing his feelings, so he often doesn’t say much."
+        },
+        {
+          "zh": [
+            "这幅画",
+            {
+              "b": "表达"
+            },
+            "了画家对家乡的爱。"
+          ],
+          "pinyin": "Zhè fú huà biǎodá le huàjiā duì jiāxiāng de ài.",
+          "en": "This painting expresses the painter’s love for his hometown."
+        }
+      ]
+    },
+    {
+      "hanzi": "表格",
+      "pinyin": "biǎogé",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "form, table, chart (a document with rows and columns to fill in)",
+      "shortMeaning": "form",
+      "usage": [
+        [
+          "Measure words: ",
+          {
+            "pattern": "一张 / 一份 + 表格"
+          },
+          ". 张 (zhāng) counts flat sheets; 份 (fèn) counts a copy or set of a document. Both are natural: 一张表格, 一份表格."
+        ],
+        [
+          "The usual verb is 填 (tián, “to fill in”): ",
+          {
+            "zh": "填表格"
+          },
+          " or ",
+          {
+            "zh": "填写表格"
+          },
+          ", e.g. 请填写这张表格。“Please fill in this form.”"
+        ],
+        [
+          "Common kinds of forms: ",
+          {
+            "zh": "申请表格"
+          },
+          " (application form), ",
+          {
+            "zh": "报名表格"
+          },
+          " (registration form)."
+        ],
+        "A 表格 can be a form you fill in or a table of information; in offices you will often hear 把表格填好 (fill in the form completely)."
+      ],
+      "examples": [
+        {
+          "zh": [
+            "请用钢笔填写这张",
+            {
+              "b": "表格"
+            },
+            "。"
+          ],
+          "pinyin": "Qǐng yòng gāngbǐ tiánxiě zhè zhāng biǎogé.",
+          "en": "Please fill in this form with a pen."
+        },
+        {
+          "zh": [
+            "报名以前，你需要先填一份",
+            {
+              "b": "表格"
+            },
+            "。"
+          ],
+          "pinyin": "Bàomíng yǐqián, nǐ xūyào xiān tián yí fèn biǎogé.",
+          "en": "Before registering, you need to fill in a form first."
+        },
+        {
+          "zh": [
+            "这张",
+            {
+              "b": "表格"
+            },
+            "上有几个问题，我不太明白。"
+          ],
+          "pinyin": "Zhè zhāng biǎogé shàng yǒu jǐ ge wèntí, wǒ bú tài míngbai.",
+          "en": "There are a few questions on this form that I don’t quite understand."
+        }
+      ]
+    },
+    {
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to praise, to commend (usually openly); praise, commendation",
+      "shortMeaning": "to praise",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "表扬 + person"
+          },
+          ", e.g. 老师表扬了学生。“The teacher praised the student.” Often with a reason: ",
+          {
+            "pattern": "因为…表扬…"
+          },
+          "."
+        ],
+        [
+          "表扬 vs 夸奖: ",
+          {
+            "zh": "表扬"
+          },
+          " is more formal and usually public. It is typically used when a teacher, manager or organization commends someone for good work or behaviour. ",
+          {
+            "zh": "夸奖"
+          },
+          " (kuājiǎng) is more casual and spoken, and anyone can use it, including friends and family, e.g. 妈妈夸奖我做的菜很好吃。“Mum praised the dish I cooked.”"
+        ],
+        [
+          "To say someone received praise: ",
+          {
+            "pattern": "受到 / 得到 + 表扬"
+          },
+          ", e.g. 他因为帮助同学受到了老师的表扬。“He was praised by the teacher for helping his classmates.”"
+        ],
+        [
+          "As a noun: ",
+          {
+            "zh": "老师的表扬"
+          },
+          " (the teacher’s praise)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": [
+            "因为考试成绩很好，老师",
+            {
+              "b": "表扬"
+            },
+            "了他。"
+          ],
+          "pinyin": "Yīnwèi kǎoshì chéngjì hěn hǎo, lǎoshī biǎoyáng le tā.",
+          "en": "The teacher praised him because his exam results were very good."
+        },
+        {
+          "zh": [
+            "经理在会上",
+            {
+              "b": "表扬"
+            },
+            "了认真工作的同事。"
+          ],
+          "pinyin": "Jīnglǐ zài huì shàng biǎoyáng le rènzhēn gōngzuò de tóngshì.",
+          "en": "At the meeting, the manager commended the colleagues who worked conscientiously."
+        },
+        {
+          "zh": [
+            "得到老师的",
+            {
+              "b": "表扬"
+            },
+            "以后，她学习更努力了。"
+          ],
+          "pinyin": "Dédào lǎoshī de biǎoyáng yǐhòu, tā xuéxí gèng nǔlì le.",
+          "en": "After receiving the teacher’s praise, she studied even harder."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "报名 · 抱歉 · 毕业 · 标准 · 表达 · 表格 · 表扬"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下个月的汉语比赛，你想",
+            {
+              "blank": ""
+            },
+            "参加吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "非常",
+            {
+              "blank": ""
+            },
+            "，让您久等了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她去年从这所大学",
+            {
+              "blank": ""
+            },
+            "，现在已经找到工作了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件产品的质量没有达到",
+            {
+              "blank": ""
+            },
+            "，所以不能卖。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学会一门外语，能帮助你更好地",
+            {
+              "blank": ""
+            },
+            "自己的想法。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请先填写这张",
+            {
+              "blank": ""
+            },
+            "，然后交给工作人员。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子这次考试进步很大，老师",
+            {
+              "blank": ""
+            },
+            "了他。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "报名（下个月的汉语比赛，你想报名参加吗？Do you want to sign up for next month’s Chinese competition?）",
+            "抱歉（非常抱歉，让您久等了。I’m very sorry to have kept you waiting.）",
+            "毕业（她去年从这所大学毕业… She graduated from this university last year…）",
+            "标准（…质量没有达到标准… …the quality did not meet the standard…）",
+            "表达（…更好地表达自己的想法。…express your ideas better.）",
+            "表格（请先填写这张表格… Please fill in this form first…）",
+            "表扬（…老师表扬了他。…the teacher praised him.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Sorry, I forgot to sign up for next month’s competition.”",
+        "Translate into Chinese: “After graduating, she filled in a form to apply for the job.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "老师表扬了他，因为他的发音很标准。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请把这张（　）填好，然后交给我。"
+          },
+          " A. 表格　B. 标准　C. 报名"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他在北京住了十年，普通话说得很（　）。"
+          },
+          " A. 抱歉　B. 标准　C. 表格"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "抱歉"
+          },
+          " and ",
+          {
+            "zh": "对不起"
+          },
+          " in one or two sentences."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "抱歉，我忘了报名参加下个月的比赛。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "毕业以后，她填了一张表格来申请这份工作。"
+          },
+          "The teacher praised him because his pronunciation is very standard.",
+          "A. 表格 — “Please fill in this form, then give it to me.”",
+          "B. 标准 — “He lived in Beijing for ten years, and his Mandarin is very standard.”",
+          "对不起 is the common everyday apology in speech. 抱歉 is more formal and polite, and is often used in writing, announcements or with people you do not know well. 抱歉 can follow 很 or 非常 (很抱歉), while 对不起 is not normally used that way."
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "李丽",
+          "text": [
+            "王明，下个月的汉语比赛，你",
+            {
+              "blank": "（1）"
+            },
+            "了吗？"
+          ]
+        },
+        {
+          "speaker": "王明",
+          "text": [
+            "还没有。我去办公室的时候，他们说",
+            {
+              "blank": "（2）"
+            },
+            "已经发完了。"
+          ]
+        },
+        {
+          "speaker": "李丽",
+          "text": [
+            "真",
+            {
+              "blank": "（3）"
+            },
+            "，我忘了告诉你，我这里还有一份。你拿去填吧。"
+          ]
+        },
+        {
+          "speaker": "王明",
+          "text": [
+            "太好了，谢谢你！对了，你",
+            {
+              "blank": "（4）"
+            },
+            "以后打算做什么？"
+          ]
+        },
+        {
+          "speaker": "李丽",
+          "text": [
+            "我想当翻译，因为我喜欢用外语",
+            {
+              "blank": "（5）"
+            },
+            "自己的想法。"
+          ]
+        },
+        {
+          "speaker": "王明",
+          "text": [
+            "你的发音很",
+            {
+              "blank": "（6）"
+            },
+            "，做翻译一定没问题。"
+          ]
+        },
+        {
+          "speaker": "李丽",
+          "text": [
+            "谢谢你的",
+            {
+              "blank": "（7）"
+            },
+            "。不过我还要多练习。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "报名 · 抱歉 · 毕业 · 标准 · 表达 · 表格 · 表扬"
+        },
+        ". Then answer: ",
+        {
+          "zh": "李丽毕业以后想做什么工作？为什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）报名　（2）表格　（3）抱歉　（4）毕业　（5）表达　（6）标准　（7）表扬"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "李丽毕业以后想当翻译，因为她喜欢用外语表达自己的想法。"
+          },
+          "After graduating, Li Li wants to be a translator, because she likes expressing her ideas in a foreign language."
+        ]
+      }
+    }
+  ]
+}
