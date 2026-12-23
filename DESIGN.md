@@ -93,10 +93,12 @@ Each word card on the lesson page ends with a collapsible `<details class="strok
 - **Data**: the characters come from `word.hanzi`, split into code points and filtered to Han characters (`/\p{Script=Han}/u`). No JSON field is added.
 - **Hook**: `lesson.js` calls `window.HSKHanziPractice.createPanel(word.hanzi)` at the end of `renderWord` when that global exists, and appends the returned panel (or nothing if it returns `null`).
 - **Lazy loading**: `lesson.html` does not reference the CDN. The first time any panel is opened, `hanzi-practice.js` injects `https://cdn.jsdelivr.net/npm/hanzi-writer@3.7.3/dist/hanzi-writer.min.js` with `integrity="sha384-xd6VpwMU5AxPFzG/nyhXrW70SSR2usiUNV8RrA0wlOjYlCrZyzZC6JiR/mT51pm2"` and `crossorigin="anonymous"`. Hanzi Writer then loads stroke data per character from `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0.1/<char>.json` (Arphic Public License).
-- **Characters**: words with 2+ Han characters get selector pills; the first is active. Switching cancels any quiz or animation and shows the new character.
-- **Controls**: **Animate** plays the stroke order; **Practice** starts a stroke-by-stroke quiz (outline shown by default, hint after 3 misses, `drawingWidth: 8`, `leniency: 1`); **Outline** toggles the guide outline (`aria-pressed`). A live status line (`role="status"`) reports progress, mistakes and completion with the mistake count.
-- **Touch**: the 240 px square board uses `touch-action: none`, `user-select: none` and `-webkit-touch-callout: none`, so drawing with a finger neither scrolls nor selects. A CSS 田字格 grid sits behind the SVG.
-- **One writer per panel**, reused with `setCharacter()`; tokens discard callbacks from a previous character or mode.
+- **Characters**: words with 2+ Han characters get selector pills; the first is active. Switching stops the preview loop, cancels the quiz, and mounts both writers for the new character, keeping the Loop and Outline settings.
+- **Layout**: two panes inside `.stroke-layout`. From 560 px up they sit side by side: a compact preview column (120 × 120 box, Replay and Loop stacked) and the writing pane (240 × 240 box, Outline and Try again, status line). Below 560 px they stack: a compact strip with the preview box on the left (96 × 96; 88 × 88 below 360 px) and its label plus Replay/Loop on the right, above the writing pane (220 × 220; 200 × 200 below 360 px). On a 390 × 664 phone the open panel is about 607 px tall, so the preview and the whole writing canvas are visible together.
+- **Preview**: its own Hanzi Writer instance (`showOutline: true`, `padding: 6`, `delayBetweenLoops: 1500`, `delayBetweenStrokes: 400`, `strokeAnimationSpeed: 1`). Loop is on by default and starts `loopCharacterAnimation()`; with `prefers-reduced-motion: reduce` Loop starts off and the static character is shown. Replay restarts the loop when Loop is on, or plays once when it is off. Turning Loop off calls `showCharacter()`, which cancels the loop; `pauseAnimation()` is not used because it only pauses and the loop would resume later. The loop is also stopped when the panel closes or the character changes.
+- **Writing canvas**: its own Hanzi Writer instance (`showCharacter: false`, `padding: 6`, `drawingWidth: 26`, `showHintAfterMisses: 3`, `highlightOnComplete: true`). It enters `quiz()` as soon as the character is ready. **Outline** shows or hides the guide without resetting progress. **Try again** runs `cancelQuiz()`, `hideCharacter({ duration: 0 })` and a new `quiz()`, keeping the Outline setting. The status line (`role="status"`) reports the start prompt, stroke progress, mistakes and completion with the mistake count.
+- **Touch**: the writing box uses `touch-action: none`, `user-select: none` and `-webkit-touch-callout: none`; a CSS 田字格 grid sits behind both SVGs. Each writer is sized to its own box and updated with `updateDimensions()` on resize; Hanzi Writer maps pointer positions through the SVG's screen transform, so touch stays accurate when the SVG is scaled.
+- **Two writers per panel**, one per pane, each sized to its own target.
 - **Errors**: if the library cannot load, the panel says "Stroke practice could not be loaded. Check your internet connection and try again." and retries on the next open. If a character's stroke data fails (`onLoadCharDataError`), the panel says so and other characters stay selectable. The lesson itself is unaffected.
 
 ## JSON schema reference
@@ -331,6 +333,8 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 - **Query-string level (`?level=`)**: works on GitHub Pages without per-level HTML files or rewrite rules, and keeps a single `lesson.html`.
 - **Links with `aria-current` for the selector**: shareable URLs and native link behaviour without tab keyboard handling.
 - **Legacy URLs default to `defaultLevel`**: old links and bookmarks keep working.
+- **Preview and writing canvas side by side**: learners can watch the stroke order while writing, instead of switching modes in one box; the preview is small because it is only a reference.
+- **Stop loops with `showCharacter()`, not `pauseAnimation()`**: in Hanzi Writer 3.7.3 pausing leaves the loop chain alive, so a later resume would continue it and closed panels could keep animating.
 
 ## Decision log
 
@@ -351,3 +355,4 @@ Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安�
 | 2026-12-23 | Level selector as a navigation list of links with `aria-current="page"`, shown even with one level. |
 | 2026-12-23 | Scope back-links, "Latest chapter" and previous/next navigation to the current level. |
 | 2026-12-23 | Store optional `labelZh` on levels without rendering it yet. |
+| 2026-12-23 | Show the stroke-order animation and the writing canvas at the same time, with a compact looping preview (Replay, Loop) beside or above a larger writing canvas (Outline, Try again) that starts in quiz mode. |
