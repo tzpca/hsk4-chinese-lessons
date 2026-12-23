@@ -1,4 +1,4 @@
-/* Shared helpers for the HSK lessons site.
+/* Shared helpers for the Chinese lessons site.
    All text that comes from JSON is inserted with DOM APIs / textContent, never as HTML. */
 (function () {
   "use strict";
@@ -128,12 +128,12 @@
     return "Chapter " + chapterNumber(id);
   }
 
-  /* Canonical lesson URL: "lesson.html?level=hsk4&chapter=01". */
+  /* Canonical lesson URL: "lesson.html?level=4&chapter=01". */
   function lessonUrl(levelId, chapterId) {
     return "lesson.html?level=" + encodeURIComponent(levelId) + "&chapter=" + encodeURIComponent(chapterId);
   }
 
-  /* Home page for one level: "index.html?level=hsk4". */
+  /* Home page for one level: "index.html?level=4". */
   function levelUrl(levelId) {
     return "index.html?level=" + encodeURIComponent(levelId);
   }
@@ -178,7 +178,7 @@
     return { present: id !== "", id: id };
   }
 
-  window.HSK = {
+  window.ChineseLessons = {
     el: el,
     append: append,
     isLangWrapper: isLangWrapper,

@@ -1,12 +1,12 @@
 /* Home page: renders the level selector and the active level's chapter list
-   from data/index.json and the chapter files (index.html or index.html?level=hsk4). */
+   from data/index.json and the chapter files (index.html or index.html?level=4). */
 (function () {
   "use strict";
 
-  var H = window.HSK;
+  var H = window.ChineseLessons;
   var el = H.el;
 
-  var SITE_NAME = "HSK Chinese Lessons";
+  var SITE_NAME = "Chinese Lessons";
 
   function setText(id, value) {
     var node = document.getElementById(id);
@@ -93,7 +93,7 @@
     document.title = "Level not found · " + SITE_NAME;
     if (!list) return;
     list.replaceChildren(el("li", { class: "status-message" },
-      el("p", null, "This HSK level is not available."),
+      el("p", null, "This level is not available."),
       el("p", null, el("a", { class: "btn", href: H.levelUrl(String(fallback.id || "")) },
         "Go to " + levelLabel(fallback)))
     ));

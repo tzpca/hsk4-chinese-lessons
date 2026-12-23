@@ -1,23 +1,23 @@
 {
   "schemaVersion": 2,
   "site": {
-    "title": "HSK Chinese Lessons · 汉语水平考试",
-    "description": "Ongoing Mandarin Chinese HSK practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.",
-    "kicker": "Mandarin Chinese · 汉语水平考试",
+    "title": "Chinese Lessons · 中文练习",
+    "description": "Ongoing Mandarin Chinese practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.",
+    "kicker": "Mandarin Chinese · 中文练习",
     "heading": "Practice lessons",
-    "intro": "Each chapter covers a small group of HSK words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.",
-    "footer": "HSK Chinese Lessons · new chapters are added as they are studied"
+    "intro": "Each chapter covers a small group of Chinese words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.",
+    "footer": "Chinese Lessons · new chapters are added as they are studied"
   },
-  "defaultLevel": "hsk4",
+  "defaultLevel": "4",
   "levels": [
     {
-      "id": "hsk4",
-      "label": "HSK 4",
-      "labelZh": "HSK 四级",
-      "kicker": "HSK Level 4",
+      "id": "4",
+      "label": "Level 4",
+      "labelZh": "第四级",
+      "kicker": "Chinese Level 4",
       "chapters": [
-        { "id": "01", "file": "chapters/hsk4/chapter-01.json" },
-        { "id": "02", "file": "chapters/hsk4/chapter-02.json" }
+        { "id": "01", "file": "chapters/level-4/chapter-01.json" },
+        { "id": "02", "file": "chapters/level-4/chapter-02.json" }
       ]
     }
   ]
