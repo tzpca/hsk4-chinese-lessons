@@ -1,4 +1,4 @@
-/* Shared helpers for the HSK 4 lessons site.
+/* Shared helpers for the HSK lessons site.
    All text that comes from JSON is inserted with DOM APIs / textContent, never as HTML. */
 (function () {
   "use strict";
@@ -104,7 +104,9 @@
 
   function loadManifest() {
     return fetchJSON(DATA_BASE + "index.json").then(function (manifest) {
-      if (!manifest || !Array.isArray(manifest.chapters)) throw new Error("Invalid manifest");
+      if (!manifest || !Array.isArray(manifest.levels) || manifest.levels.length === 0) {
+        throw new Error("Invalid manifest");
+      }
       return manifest;
     });
   }
@@ -126,8 +128,54 @@
     return "Chapter " + chapterNumber(id);
   }
 
-  function chapterUrl(id) {
-    return "lesson.html?chapter=" + encodeURIComponent(id);
+  /* Canonical lesson URL: "lesson.html?level=hsk4&chapter=01". */
+  function lessonUrl(levelId, chapterId) {
+    return "lesson.html?level=" + encodeURIComponent(levelId) + "&chapter=" + encodeURIComponent(chapterId);
+  }
+
+  /* Home page for one level: "index.html?level=hsk4". */
+  function levelUrl(levelId) {
+    return "index.html?level=" + encodeURIComponent(levelId);
+  }
+
+  function normLevelId(value) {
+    return typeof value === "string" ? value.trim().toLowerCase() : "";
+  }
+
+  function levelId(level) {
+    return level && typeof level === "object" ? normLevelId(level.id) : "";
+  }
+
+  /* The level used when ?level= is absent: manifest.defaultLevel if it matches a level, else levels[0]. */
+  function defaultLevel(manifest) {
+    var wanted = normLevelId(manifest.defaultLevel);
+    if (wanted) {
+      for (var i = 0; i < manifest.levels.length; i++) {
+        if (levelId(manifest.levels[i]) === wanted) return manifest.levels[i];
+      }
+    }
+    return manifest.levels[0];
+  }
+
+  /* The level whose id equals rawId (trimmed, case-insensitive), or null. */
+  function findLevel(manifest, rawId) {
+    var wanted = normLevelId(rawId);
+    if (!wanted) return null;
+    for (var i = 0; i < manifest.levels.length; i++) {
+      if (levelId(manifest.levels[i]) === wanted) return manifest.levels[i];
+    }
+    return null;
+  }
+
+  function levelChapters(level) {
+    return level && Array.isArray(level.chapters) ? level.chapters : [];
+  }
+
+  /* ?level= from the current URL: { present, id }. An absent or empty value is present: false. */
+  function requestedLevel() {
+    var raw = new URLSearchParams(window.location.search).get("level");
+    var id = normLevelId(raw);
+    return { present: id !== "", id: id };
   }
 
   window.HSK = {
@@ -143,6 +191,11 @@
     loadChapterFile: loadChapterFile,
     chapterNumber: chapterNumber,
     chapterLabel: chapterLabel,
-    chapterUrl: chapterUrl
+    lessonUrl: lessonUrl,
+    levelUrl: levelUrl,
+    defaultLevel: defaultLevel,
+    findLevel: findLevel,
+    levelChapters: levelChapters,
+    requestedLevel: requestedLevel
   };
 })();

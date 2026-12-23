@@ -143,3 +143,15 @@ details.stroke-practice[open] > summary { margin-bottom: 12px; }
 @media (max-width: 600px) {
   details.stroke-practice { padding: 10px 12px; }
 }
+
+/* Multi-level HSK: level selector and level heading */
+.level-nav { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 4px; }
+.level-pill { display: inline-block; padding: 6px 18px; min-height: 44px; line-height: 30px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font-weight: 600; }
+.level-pill:hover { text-decoration: none; border-color: var(--accent); }
+.level-pill[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.level-pill:focus-visible { outline: 3px solid var(--pinyin); outline-offset: 2px; }
+.level-section { margin-top: 24px; }
+.level-head h2 { margin: 0 0 4px; font-size: 1.5rem; }
+.level-summary { color: var(--muted); margin: 0; max-width: 62ch; }
+.level-section + .chapter-list { margin-top: 16px; }
+.level-nav[hidden], .level-section[hidden], .level-summary[hidden] { display: none; }

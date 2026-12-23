@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HSK 4 Chinese Lessons · 汉语水平考试四级</title>
-  <meta name="description" content="Ongoing Mandarin Chinese HSK Level 4 practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.">
+  <title>HSK Chinese Lessons · 汉语水平考试</title>
+  <meta name="description" content="Ongoing Mandarin Chinese HSK practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/common.js" defer></script>
   <script src="assets/index.js" defer></script>
@@ -12,22 +12,29 @@
 <body id="top">
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><span class="zh">汉语四级</span> HSK 4 Practice Lessons</a>
+      <a class="brand" href="index.html"><span class="zh">汉语水平考试</span> HSK Practice Lessons</a>
       <nav><a id="latest-chapter" href="index.html" hidden>Latest chapter</a></nav>
     </div>
   </header>
   <main class="wrap">
     <section class="hero">
-      <span class="kicker" id="site-kicker">Mandarin Chinese · HSK Level 4</span>
+      <span class="kicker" id="site-kicker">Mandarin Chinese · 汉语水平考试</span>
       <h1 id="site-heading">Practice lessons</h1>
-      <p id="site-intro">Each chapter covers a small group of HSK 4 words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.</p>
+      <p id="site-intro">Each chapter covers a small group of HSK words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.</p>
     </section>
 
+    <nav class="level-nav" id="level-nav" aria-label="HSK levels" hidden></nav>
+    <section class="level-section" id="level-section" aria-labelledby="level-heading" hidden>
+      <div class="level-head">
+        <h2 id="level-heading"></h2>
+        <p class="level-summary" id="level-summary" hidden></p>
+      </div>
+    </section>
     <ul class="chapter-list" id="chapter-list"></ul>
     <noscript>
       <p class="status-message">This page needs JavaScript to show the list of chapters.</p>
     </noscript>
   </main>
-  <footer class="site-footer" id="site-footer">HSK 4 Chinese Lessons · new chapters are added as they are studied</footer>
+  <footer class="site-footer" id="site-footer">HSK Chinese Lessons · new chapters are added as they are studied</footer>
 </body>
 </html>

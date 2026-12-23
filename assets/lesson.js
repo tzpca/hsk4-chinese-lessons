@@ -1,4 +1,5 @@
-/* Lesson page: renders one chapter (lesson.html?chapter=01) from data/. */
+/* Lesson page: renders one chapter (lesson.html?level=hsk4&chapter=01; a missing ?level= uses the
+   default level, so legacy lesson.html?chapter=01 keeps working) from data/. */
 (function () {
   "use strict";
 
@@ -6,9 +7,22 @@
   var el = H.el;
 
   var main = document.getElementById("content");
+  var SITE_NAME = "HSK Chinese Lessons";
 
-  function lessonUrl(id, hash) {
-    return H.chapterUrl(id) + (hash || "");
+  function levelLabel(level) {
+    return typeof level.label === "string" && level.label ? level.label : String(level.id || "");
+  }
+
+  function allChaptersText(level) {
+    return "← All " + levelLabel(level) + " chapters";
+  }
+
+  /* Header back-link: level-scoped when the level is known. */
+  function setHeaderBackLink(level) {
+    var link = document.getElementById("all-chapters");
+    if (!link || !level) return;
+    link.textContent = allChaptersText(level);
+    link.setAttribute("href", H.levelUrl(String(level.id || "")));
   }
 
   /* Normalise ?chapter=: "1" -> "01"; must be digits, at least one. */
@@ -21,31 +35,48 @@
     return raw;
   }
 
-  function statusMessage(heading, text) {
+  /* Back link for error pages: "← All <label> chapters" when the level is known, else generic. */
+  function backLink(level) {
+    if (level) {
+      return el("a", { class: "btn", href: H.levelUrl(String(level.id || "")) }, allChaptersText(level));
+    }
+    return el("a", { class: "btn", href: "index.html" }, "← All chapters");
+  }
+
+  function statusMessage(heading, text, level) {
     return el("section", { class: "status-message" },
       el("h1", null, heading),
       el("p", null, text),
-      el("p", null, el("a", { class: "btn", href: "index.html" }, "← All chapters"))
+      el("p", null, backLink(level))
     );
   }
 
-  function showNotFound() {
-    document.title = "Chapter not found · HSK 4 Chinese Lessons";
+  function showNotFound(level) {
+    document.title = "Chapter not found · " + SITE_NAME;
+    setHeaderBackLink(level);
     main.replaceChildren(statusMessage("Chapter not found.",
-      "This chapter does not exist or the link is incomplete."));
+      "This chapter does not exist or the link is incomplete.", level));
   }
 
-  function showLoadError() {
-    document.title = "Could not load chapter · HSK 4 Chinese Lessons";
+  function showLevelNotFound() {
+    document.title = "Level not found · " + SITE_NAME;
+    main.replaceChildren(statusMessage("Level not found.",
+      "This HSK level does not exist.", null));
+  }
+
+  function showLoadError(level) {
+    document.title = "Could not load chapter · " + SITE_NAME;
+    setHeaderBackLink(level);
     main.replaceChildren(statusMessage("Could not load this chapter.",
-      "Something went wrong while loading the lesson data. Please try again later."));
+      "Something went wrong while loading the lesson data. Please try again later.", level));
   }
 
-  function renderHead(chapter, id) {
+  function renderHead(chapter, id, level) {
     var label = H.chapterLabel(id);
     var words = chapter.words.map(function (w) { return String(w.hanzi || ""); });
     return el("div", { class: "lesson-head" },
-      el("span", { class: "kicker" }, label + " · HSK Level 4"),
+      el("span", { class: "kicker" }, label + " · " +
+        (typeof level.kicker === "string" && level.kicker ? level.kicker : levelLabel(level))),
       el("h1", null, label + ": " + String(chapter.title || "")),
       el("p", { class: "subtitle" }, words.join(" · "))
     );
@@ -153,31 +184,34 @@
       chapter.exercises.map(renderExercise));
   }
 
-  function renderNav(entries, index) {
+  /* Previous/next stay inside the current level's chapter list. */
+  function renderNav(level, entries, index) {
+    var levelId = String(level.id || "");
     var nav = el("div", { class: "lesson-nav" });
     if (index > 0) {
-      nav.appendChild(el("a", { href: lessonUrl(entries[index - 1].id) }, "← Previous chapter"));
+      nav.appendChild(el("a", { href: H.lessonUrl(levelId, entries[index - 1].id) }, "← Previous chapter"));
     }
-    nav.appendChild(el("a", { href: "index.html" }, "All chapters"));
+    nav.appendChild(el("a", { href: H.levelUrl(levelId) }, "All " + levelLabel(level) + " chapters"));
     if (index < entries.length - 1) {
-      nav.appendChild(el("a", { href: lessonUrl(entries[index + 1].id) }, "Next chapter →"));
+      nav.appendChild(el("a", { href: H.lessonUrl(levelId, entries[index + 1].id) }, "Next chapter →"));
     }
     nav.appendChild(el("a", { href: "#top" }, "Back to top ↑"));
     return nav;
   }
 
-  function setMeta(chapter, id) {
+  function setMeta(chapter, id, level) {
     var label = H.chapterLabel(id);
     var title = String(chapter.title || "");
-    document.title = label + " · " + title + " · HSK 4 Chinese Lessons";
+    var name = levelLabel(level);
+    document.title = label + " · " + title + " · " + name + " Chinese Lessons";
     var meta = document.querySelector('meta[name="description"]');
     if (meta) {
       var words = chapter.words.map(function (w) { return String(w.hanzi || ""); }).join(", ");
-      meta.setAttribute("content", "HSK 4 " + label + ": " + words +
+      meta.setAttribute("content", name + " " + label + ": " + words +
         " — characters, pinyin, meaning, usage, examples and exercises.");
     }
     var footer = document.getElementById("footer");
-    if (footer) footer.textContent = label + " · " + title + " · HSK 4 Chinese Lessons";
+    if (footer) footer.textContent = label + " · " + title + " · " + name + " Chinese Lessons";
   }
 
   /* Scroll to the element named by the URL hash, once it exists. */
@@ -195,38 +229,48 @@
     }
   }
 
-  function render(chapter, entries, index) {
+  function render(chapter, level, entries, index) {
     var id = entries[index].id;
     var frag = document.createDocumentFragment();
-    frag.appendChild(renderHead(chapter, id));
+    frag.appendChild(renderHead(chapter, id, level));
     frag.appendChild(renderToc(chapter));
     chapter.words.forEach(function (w, i) { frag.appendChild(renderWord(w, i, chapter.words.length)); });
     if (hasExercises(chapter)) frag.appendChild(renderExercises(chapter));
-    frag.appendChild(renderNav(entries, index));
+    frag.appendChild(renderNav(level, entries, index));
     main.replaceChildren(frag);
-    setMeta(chapter, id);
+    setHeaderBackLink(level);
+    setMeta(chapter, id, level);
     scrollToHash();
   }
 
   function init() {
     var id = requestedChapter();
-    if (id === null) { showNotFound(); return; }
+    var requested = H.requestedLevel();
+    var level = null; /* known level, once the manifest has loaded */
 
     H.loadManifest().then(function (manifest) {
-      var entries = manifest.chapters;
+      if (requested.present) {
+        level = H.findLevel(manifest, requested.id);
+        if (!level) return "level-not-found";
+      } else {
+        level = H.defaultLevel(manifest);
+      }
+      if (id === null) return "chapter-not-found";
+      var entries = H.levelChapters(level);
       var index = -1;
       for (var i = 0; i < entries.length; i++) {
         if (String(entries[i].id) === id) { index = i; break; }
       }
-      if (index === -1) return null;
+      if (index === -1) return "chapter-not-found";
       return H.loadChapterFile(entries[index]).then(function (chapter) {
-        render(chapter, entries, index);
-        return true;
+        render(chapter, level, entries, index);
+        return "rendered";
       });
-    }).then(function (rendered) {
-      if (rendered === null) showNotFound();
+    }).then(function (result) {
+      if (result === "level-not-found") showLevelNotFound();
+      else if (result === "chapter-not-found") showNotFound(level);
     }).catch(function () {
-      showLoadError();
+      showLoadError(level);
     });
   }
 
