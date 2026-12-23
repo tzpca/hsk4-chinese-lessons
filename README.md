@@ -1,10 +1,11 @@
-# HSK 4 Chinese Lessons
+# HSK Chinese Lessons
 
-A small static website of ongoing Mandarin Chinese HSK Level 4 practice lessons, hosted on GitHub Pages:
+A small static website of ongoing Mandarin Chinese HSK practice lessons, hosted on GitHub Pages. Lessons are organised by HSK level; HSK 4 is the first level with chapters.
 
 - Site: https://tzpca.github.io/hsk4-chinese-lessons/
-- Chapter 1: https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?chapter=01
-  (the old URL https://tzpca.github.io/hsk4-chinese-lessons/lessons/chapter-01.html still works and redirects there)
+- HSK 4: https://tzpca.github.io/hsk4-chinese-lessons/index.html?level=hsk4
+- HSK 4 Chapter 1: https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?level=hsk4&chapter=01
+  (the older URLs https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?chapter=01 and https://tzpca.github.io/hsk4-chinese-lessons/lessons/chapter-01.html still work and open the same chapter)
 
 Each lesson page gives, for every word: simplified characters, pinyin with tone marks, part of speech, English meaning, usage notes and common patterns, 2–3 example sentences (characters, pinyin, English), followed by practice exercises with collapsible answer keys.
 
@@ -12,8 +13,10 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 
 ## How it works
 
-- All chapter content lives in JSON files under `data/`. `data/index.json` is the chapter manifest (the ordered list of chapters plus the home-page text), and each chapter has its own file, e.g. `data/chapters/chapter-01.json`.
-- `index.html` (home page) and `lesson.html` (the single lesson page, `lesson.html?chapter=NN`) are HTML shells. Plain JavaScript in the browser (`assets/common.js`, `assets/index.js`, `assets/lesson.js`) fetches the JSON and builds the page.
+- All lesson content lives in JSON files under `data/`. `data/index.json` is the manifest: the site text, the default level, and the ordered list of HSK levels, each with its ordered list of chapters. Each chapter has its own file inside its level's folder, e.g. `data/chapters/hsk4/chapter-01.json`.
+- `index.html` (home page) and `lesson.html` (the single lesson page) are HTML shells. Plain JavaScript in the browser (`assets/common.js`, `assets/index.js`, `assets/lesson.js`) fetches the JSON and builds the page.
+- The home page shows a level selector. Choosing a level opens `index.html?level=<level>` and lists that level's chapters. `index.html` without `?level=` shows the default level (`hsk4`).
+- A lesson URL is `lesson.html?level=<level>&chapter=<NN>`. A URL without `?level=` (for example the older `lesson.html?chapter=01`) uses the default level.
 - There is no build step, framework or backend. GitHub Pages serves the files as-is.
 - Stroke practice uses the open-source [Hanzi Writer](https://hanziwriter.org/) library (MIT), loaded from the jsDelivr CDN (pinned version 3.7.3, with an integrity check) only when a practice panel is first opened. Stroke data is loaded per character from jsDelivr as well. If the CDN cannot be reached, the panel shows a message and the rest of the lesson still works.
 - Because the pages load JSON with `fetch()`, opening the HTML files directly from disk (`file://`) will not show the content. To preview locally, start a static server from the repository root and open http://localhost:8000/ :
@@ -28,56 +31,84 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 
 ```
 .
-├── index.html                  # Home shell; rendered by assets/index.js
-├── lesson.html                 # Single reusable lesson page: lesson.html?chapter=01
+├── index.html                  # Home shell with level selector; rendered by assets/index.js
+├── lesson.html                 # Single reusable lesson page: lesson.html?level=hsk4&chapter=01
 ├── assets/
-│   ├── style.css               # Shared stylesheet (reading layout, word cards, examples, answers)
-│   ├── common.js               # Shared helpers: fetch JSON, rich-text rendering, DOM builder
-│   ├── index.js                # Renders the home page from data/
-│   ├── lesson.js               # Renders one chapter from data/chapters/chapter-XX.json
-│   └── hanzi-practice.js           # Stroke order & writing practice (Hanzi Writer, loaded on demand)
+│   ├── style.css               # Shared stylesheet (reading layout, word cards, examples, answers, level selector)
+│   ├── common.js               # Shared helpers: fetch JSON, levels, URLs, rich-text rendering, DOM builder
+│   ├── index.js                # Renders the home page (level selector + active level's chapters) from data/
+│   ├── lesson.js               # Renders one chapter from data/chapters/<level>/chapter-XX.json
+│   └── hanzi-practice.js       # Stroke order & writing practice (Hanzi Writer, loaded on demand)
 ├── data/
-│   ├── index.json              # Chapter manifest (ordered list of chapters + site text)
+│   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
-│       ├── chapter-01.json     # Chapter 1: Planning, Time & Certainty
+│       ├── hsk4/
+│       │   └── chapter-01.json # HSK 4 Chapter 1: Planning, Time & Certainty
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
-│   └── chapter-01.html         # Redirect stub to ../lesson.html?chapter=01 (old links keep working)
+│   └── chapter-01.html         # Redirect stub to ../lesson.html?level=hsk4&chapter=01 (old links keep working)
 ├── .nojekyll                   # Serve files as-is on GitHub Pages (no Jekyll processing)
 ├── DESIGN.md                   # Architecture, JSON schema reference, conventions, rationale
 └── README.md
 ```
 
-## Adding a new chapter
+## Adding a new chapter to an existing level
 
-1. Copy the template: `cp data/chapters/_template.json data/chapters/chapter-02.json`. Set `"id": "02"` and fill in the title, words and exercises (replace every placeholder).
-2. Add the chapter to the `"chapters"` list in `data/index.json`:
+Example: HSK 4 Chapter 2.
+
+1. Copy the template into the level's folder: `cp data/chapters/_template.json data/chapters/hsk4/chapter-02.json`. Set `"id": "02"` and fill in the title, words and exercises (replace every placeholder).
+2. Add the chapter to that level's `"chapters"` list in `data/index.json`:
    ```json
-   { "id": "02", "file": "chapters/chapter-02.json" }
+   { "id": "02", "file": "chapters/hsk4/chapter-02.json" }
    ```
-   The order of this list is the display order on the home page and the previous/next order between lessons. The home-page card, word chips, table of contents, subtitle and previous/next links are all generated from the data.
+   The order of this list is the display order on the home page and the previous/next order between lessons of that level. Previous/next never crosses into another level. The home-page card, word chips, table of contents, subtitle and previous/next links are all generated from the data.
 3. Check that the JSON is valid, e.g.:
    ```bash
-   python3 -m json.tool data/chapters/chapter-02.json
+   python3 -m json.tool data/chapters/hsk4/chapter-02.json
    python3 -m json.tool data/index.json
    ```
 4. Commit and push to `main`:
    ```bash
    git add .
-   git commit -m "Add Chapter 2"
+   git commit -m "Add HSK 4 Chapter 2"
    git push origin main
    ```
-5. GitHub Pages redeploys automatically from `main` (root `/`), usually within a minute. The new chapter is then at `lesson.html?chapter=02`.
+5. GitHub Pages redeploys automatically from `main` (root `/`), usually within a minute. The new chapter is then at `lesson.html?level=hsk4&chapter=02`.
+
+## Adding a new HSK level
+
+Example: adding HSK 5 (only when its first chapter is ready; do not add empty placeholder levels).
+
+1. Create the level folder and its first chapter: `mkdir -p data/chapters/hsk5 && cp data/chapters/_template.json data/chapters/hsk5/chapter-01.json`, then fill it in with `"id": "01"`.
+2. Add the level to `"levels"` in `data/index.json`, in the position where it should appear in the selector:
+   ```json
+   {
+     "id": "hsk5",
+     "label": "HSK 5",
+     "labelZh": "HSK 五级",
+     "kicker": "HSK Level 5",
+     "chapters": [
+       { "id": "01", "file": "chapters/hsk5/chapter-01.json" }
+     ]
+   }
+   ```
+   An optional `"summary"` string is shown under the level heading on the home page.
+3. Validate, commit and push as above. The level selector, level heading and level-scoped navigation update automatically. The new level is at `index.html?level=hsk5`, and its first chapter at `lesson.html?level=hsk5&chapter=01`.
+4. `defaultLevel` decides which level opens from `index.html` and from legacy links without `?level=`. Change it only if the default landing level should change.
 
 ## Editing a chapter
 
-Edit its `data/chapters/chapter-XX.json` file only, then commit and push. The home page, table of contents, subtitle, navigation and footer update automatically.
+Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push. The home page, table of contents, subtitle, navigation and footer update automatically.
 
 ## Conventions
 
-- Chapter IDs are zero-padded strings with at least two digits (`"01"`, `"02"`, … `"10"`). The file is `chapter-<id>.json`, and the URL is `lesson.html?chapter=<id>`. An unpadded `?chapter=1` is treated as `01`.
+- Level IDs are lowercase `hsk` plus the level number (`hsk4`, later `hsk5`, …). They are used in URLs (`?level=hsk4`) and as the chapter folder name (`data/chapters/hsk4/`).
+- Chapter IDs are zero-padded strings with at least two digits (`"01"`, `"02"`, … `"10"`), unique within their level. The file is `chapter-<id>.json` inside the level folder, and the URL is `lesson.html?level=<level>&chapter=<id>`. An unpadded `?chapter=1` is treated as `01`.
 - Displayed labels drop the padding: "Chapter 1 · Title" on cards, "Chapter 1: Title" as the lesson heading, "Chapter 1 · HSK Level 4" as the kicker.
+- Site-wide text (header, titles, landing intro, footer) names the site "HSK Chinese Lessons" without a level. Level names such as "HSK 4" appear only on the level selector, level heading, lesson pages and level back-links.
 - Exercise C is normally titled "C. Short dialogue"; headings are data, so a chapter may use e.g. "C. Short reading".
 - The target word in an example sentence may optionally be bolded with a `{ "b": "…" }` segment. Chapter 1 leaves its examples unbolded.
 - Inline formatting (pattern highlights, blanks, bold, Chinese spans) uses the structured rich-text format described in [DESIGN.md](DESIGN.md); never put HTML in the JSON.
 - Stroke practice uses the characters in each word's `hanzi` field; nothing extra needs to be added to the JSON for new chapters.
+```
+

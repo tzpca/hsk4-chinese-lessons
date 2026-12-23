@@ -1,9 +1,12 @@
-/* Home page: renders the chapter list from data/index.json and the chapter files. */
+/* Home page: renders the level selector and the active level's chapter list
+   from data/index.json and the chapter files (index.html or index.html?level=hsk4). */
 (function () {
   "use strict";
 
   var H = window.HSK;
   var el = H.el;
+
+  var SITE_NAME = "HSK Chinese Lessons";
 
   function setText(id, value) {
     var node = document.getElementById(id);
@@ -23,8 +26,38 @@
     setText("site-footer", site.footer);
   }
 
-  function chapterCard(entry, chapter) {
-    var url = H.chapterUrl(entry.id);
+  function levelLabel(level) {
+    return typeof level.label === "string" && level.label ? level.label : String(level.id || "");
+  }
+
+  /* One pill link per level; the active level is marked with aria-current="page". */
+  function renderSelector(manifest, active) {
+    var nav = document.getElementById("level-nav");
+    if (!nav) return;
+    nav.replaceChildren();
+    manifest.levels.forEach(function (level) {
+      if (!level || typeof level !== "object") return;
+      var link = el("a", { class: "level-pill", href: H.levelUrl(String(level.id || "")) }, levelLabel(level));
+      if (level === active) link.setAttribute("aria-current", "page");
+      nav.appendChild(link);
+    });
+    nav.hidden = false;
+  }
+
+  function renderLevelHead(level) {
+    var section = document.getElementById("level-section");
+    setText("level-heading", levelLabel(level));
+    var summary = document.getElementById("level-summary");
+    if (summary) {
+      var hasSummary = typeof level.summary === "string" && level.summary.trim() !== "";
+      summary.textContent = hasSummary ? level.summary : "";
+      summary.hidden = !hasSummary;
+    }
+    if (section) section.hidden = false;
+  }
+
+  function chapterCard(level, entry, chapter) {
+    var url = H.lessonUrl(String(level.id || ""), entry.id);
     var label = H.chapterLabel(entry.id);
     var words = chapter.words;
     var count = words.length;
@@ -41,7 +74,37 @@
     );
   }
 
+  function setLatest(level, entries) {
+    var latest = document.getElementById("latest-chapter");
+    if (!latest) return;
+    if (level && entries.length) {
+      latest.setAttribute("href", H.lessonUrl(String(level.id || ""), entries[entries.length - 1].id));
+      latest.hidden = false;
+    } else {
+      latest.hidden = true;
+    }
+  }
+
+  function showUnknownLevel(fallback) {
+    var list = document.getElementById("chapter-list");
+    var section = document.getElementById("level-section");
+    if (section) section.hidden = true;
+    setLatest(null, []);
+    document.title = "Level not found · " + SITE_NAME;
+    if (!list) return;
+    list.replaceChildren(el("li", { class: "status-message" },
+      el("p", null, "This HSK level is not available."),
+      el("p", null, el("a", { class: "btn", href: H.levelUrl(String(fallback.id || "")) },
+        "Go to " + levelLabel(fallback)))
+    ));
+  }
+
   function showError() {
+    var nav = document.getElementById("level-nav");
+    var section = document.getElementById("level-section");
+    if (nav) nav.hidden = true;
+    if (section) section.hidden = true;
+    setLatest(null, []);
     var list = document.getElementById("chapter-list");
     if (!list) return;
     list.replaceChildren(el("li", { class: "status-message" },
@@ -50,22 +113,32 @@
 
   function init() {
     var list = document.getElementById("chapter-list");
+    var requested = H.requestedLevel();
+
     H.loadManifest().then(function (manifest) {
       applySite(manifest.site);
-      var entries = manifest.chapters;
+      var fallback = H.defaultLevel(manifest);
+      var active = requested.present ? H.findLevel(manifest, requested.id) : fallback;
+      renderSelector(manifest, active);
+      if (!active) {
+        showUnknownLevel(fallback);
+        return null;
+      }
+      renderLevelHead(active);
+      var entries = H.levelChapters(active);
       return Promise.all(entries.map(function (entry) {
         return H.loadChapterFile(entry).then(function (chapter) {
           return { entry: entry, chapter: chapter };
         });
-      }));
-    }).then(function (chapters) {
-      list.replaceChildren();
-      chapters.forEach(function (c) { list.appendChild(chapterCard(c.entry, c.chapter)); });
-      var latest = document.getElementById("latest-chapter");
-      if (latest && chapters.length) {
-        latest.setAttribute("href", H.chapterUrl(chapters[chapters.length - 1].entry.id));
-        latest.hidden = false;
-      }
+      })).then(function (chapters) {
+        list.replaceChildren();
+        if (!chapters.length) {
+          list.appendChild(el("li", { class: "status-message" },
+            el("p", null, "No chapters in " + levelLabel(active) + " yet.")));
+        }
+        chapters.forEach(function (c) { list.appendChild(chapterCard(active, c.entry, c.chapter)); });
+        setLatest(active, entries);
+      });
     }).catch(function () {
       showError();
     });
