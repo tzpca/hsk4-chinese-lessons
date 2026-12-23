@@ -91,3 +91,13 @@ footer.site-footer { color: var(--muted); font-size: 0.9rem; text-align: center;
   section.word, .exercises { padding: 20px 18px; }
   .hero h1, .lesson-head h1 { font-size: 1.6rem; }
 }
+
+/* Additions for the JSON-rendered pages */
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+.dialogue + .note { margin-top: 10px; }
+.status-message { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; margin: 32px 0; }
+.status-message h1 { margin-top: 0; }
+.lesson-nav { align-items: baseline; }

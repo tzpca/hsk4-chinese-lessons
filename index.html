@@ -6,38 +6,28 @@
   <title>HSK 4 Chinese Lessons · 汉语水平考试四级</title>
   <meta name="description" content="Ongoing Mandarin Chinese HSK Level 4 practice lessons: characters, pinyin with tones, meanings, usage, example sentences and exercises.">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/common.js" defer></script>
+  <script src="assets/index.js" defer></script>
 </head>
-<body>
+<body id="top">
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html"><span class="zh">汉语四级</span> HSK 4 Practice Lessons</a>
-      <nav><a href="lessons/chapter-01.html">Latest chapter</a></nav>
+      <nav><a id="latest-chapter" href="index.html" hidden>Latest chapter</a></nav>
     </div>
   </header>
   <main class="wrap">
     <section class="hero">
-      <span class="kicker">Mandarin Chinese · HSK Level 4</span>
-      <h1>Practice lessons</h1>
-      <p>Each chapter covers a small group of HSK 4 words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.</p>
+      <span class="kicker" id="site-kicker">Mandarin Chinese · HSK Level 4</span>
+      <h1 id="site-heading">Practice lessons</h1>
+      <p id="site-intro">Each chapter covers a small group of HSK 4 words: characters, pinyin with tone marks, meaning, usage notes, natural example sentences, and practice exercises with answer keys.</p>
     </section>
 
-    <ul class="chapter-list">
-      <li class="chapter-card">
-        <h2><a href="lessons/chapter-01.html">Chapter 1 · Planning, Time &amp; Certainty</a></h2>
-        <p class="meta">7 vocabulary words</p>
-        <ul class="word-chips">
-          <li>安排 <small>ānpái</small></li>
-          <li>按时 <small>ànshí</small></li>
-          <li>按照 <small>ànzhào</small></li>
-          <li>保护 <small>bǎohù</small></li>
-          <li>保证 <small>bǎozhèng</small></li>
-          <li>本来 <small>běnlái</small></li>
-          <li>好像 <small>hǎoxiàng</small></li>
-        </ul>
-        <a class="btn" href="lessons/chapter-01.html">Open Chapter 1 →</a>
-      </li>
-    </ul>
+    <ul class="chapter-list" id="chapter-list"></ul>
+    <noscript>
+      <p class="status-message">This page needs JavaScript to show the list of chapters.</p>
+    </noscript>
   </main>
-  <footer class="site-footer">HSK 4 Chinese Lessons · new chapters are added as they are studied</footer>
+  <footer class="site-footer" id="site-footer">HSK 4 Chinese Lessons · new chapters are added as they are studied</footer>
 </body>
 </html>

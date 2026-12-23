@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "NN",
+  "title": "TITLE",
+  "words": [
+    {
+      "hanzi": "WORD",
+      "pinyin": "pīnyīn",
+      "pos": [
+        "part of speech"
+      ],
+      "meaning": "English meaning",
+      "shortMeaning": "short meaning",
+      "usage": [
+        [
+          "Usage note. Use ",
+          {
+            "pattern": "pattern + slots"
+          },
+          " to highlight patterns."
+        ],
+        "Common collocations."
+      ],
+      "examples": [
+        {
+          "zh": "中文例句。",
+          "pinyin": "Pīnyīn with tone marks.",
+          "en": "English translation."
+        },
+        {
+          "zh": [
+            "中文例句，用",
+            {
+              "b": "目标词"
+            },
+            "标出目标词（可选）。"
+          ],
+          "pinyin": "Pīnyīn with tone marks.",
+          "en": "English translation."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "WORD1 · WORD2 · WORD3"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "句子",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": [
+          "Answer"
+        ]
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “…”",
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "句子（　）…"
+          },
+          " A. …　B. …　C. …"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "Answer"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "A",
+          "text": [
+            "…",
+            {
+              "blank": "（1）"
+            },
+            "…"
+          ]
+        },
+        {
+          "speaker": "B",
+          "text": "…"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "WORD1 · WORD2 · WORD3"
+        },
+        ". Then answer: ",
+        {
+          "zh": "问题？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）…"
+          },
+          "English translation."
+        ]
+      }
+    }
+  ]
+}
