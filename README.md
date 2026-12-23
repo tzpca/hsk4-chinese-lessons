@@ -9,7 +9,7 @@ A small static website of ongoing Mandarin Chinese HSK practice lessons, hosted 
 
 Each lesson page gives, for every word: simplified characters, pinyin with tone marks, part of speech, English meaning, usage notes and common patterns, 2–3 example sentences (characters, pinyin, English), followed by practice exercises with collapsible answer keys.
 
-Every word card also has a collapsible **Stroke order & writing practice** panel. When it is open, a small stroke-order preview and a larger writing canvas are shown together, so you can watch the strokes and write along. The preview has **Replay** and a **Loop** toggle (on by default; off by default if your device asks for reduced motion). The writing canvas is ready to draw on straight away with a finger, stylus or mouse; **Outline** turns the guide outline on or off, and **Try again** restarts the character from the first stroke. A hint appears after three misses on the same stroke. Words with more than one character have tabs to choose the character.
+Every word card also has a collapsible **Stroke order & writing practice** panel. When it is open, a small stroke-order preview and a larger writing canvas are shown together, so you can watch the strokes and write along. The preview has **Replay** and a **Loop** toggle (on by default, even if your device asks for reduced motion; you can turn it off anytime with the Loop button). The writing canvas is ready to draw on straight away with a finger, stylus or mouse; **Outline** turns the guide outline on or off, and **Try again** restarts the character from the first stroke. A hint appears after three misses on the same stroke. Words with more than one character have tabs to choose the character.
 
 ## How it works
 

@@ -37,14 +37,6 @@
     return Array.from(String(hanzi || "")).filter(function (ch) { return HAN.test(ch); });
   }
 
-  function prefersReducedMotion() {
-    try {
-      return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    } catch (e) {
-      return false;
-    }
-  }
-
   function ignore(r) {
     if (r && typeof r.catch === "function") r.catch(function () {});
     return r;
@@ -431,7 +423,7 @@
       activeIndex: 0,
       previewWriter: null,
       writeWriter: null,
-      loopOn: !prefersReducedMotion(),
+      loopOn: true,
       outlineOn: true,
       token: 0,
       quizToken: 0,
