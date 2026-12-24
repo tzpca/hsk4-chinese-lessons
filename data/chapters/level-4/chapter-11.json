@@ -1,0 +1,1637 @@
+{
+  "schemaVersion": 2,
+  "id": "11",
+  "title": "读书好，读好书，好读书 (Reading Is Good, Read Good Books, and Love Reading)",
+  "words": [
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "fluent, smooth (of speech or writing)",
+      "shortMeaning": "fluent",
+      "usage": [
+        [
+          "Describes speaking or reading smoothly: ",
+          {
+            "pattern": "说得很流利"
+          },
+          " (speak fluently), ",
+          {
+            "pattern": "流利的中文"
+          },
+          "."
+        ],
+        [
+          "Often with 地 before a verb: 她流利地回答了问题。"
+        ],
+        "流利 is about speaking or reading without pauses; 准确 is about being correct."
+      ],
+      "examples": [
+        {
+          "zh": "他在中国住了三年，现在中文说得很流利。",
+          "pinyin": "Tā zài Zhōngguó zhù le sān nián, xiànzài Zhōngwén shuō de hěn liúlì.",
+          "en": "He lived in China for three years, and now he speaks Chinese very fluently."
+        },
+        {
+          "zh": "多听多说，你的口语就会越来越流利。",
+          "pinyin": "Duō tīng duō shuō, nǐ de kǒuyǔ jiù huì yuèláiyuè liúlì.",
+          "en": "Listen and speak more, and your spoken language will become more and more fluent."
+        }
+      ]
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "impressive, formidable; severe, intense",
+      "shortMeaning": "impressive / severe",
+      "usage": [
+        [
+          "Praise, “impressive, capable”: ",
+          {
+            "pattern": "很厉害"
+          },
+          ", e.g. 他打网球很厉害。"
+        ],
+        [
+          "Severe or intense: 疼得厉害 (terribly painful), 雨下得很厉害。"
+        ],
+        "The second syllable is neutral: lìhai. Whether 厉害 is praise or “severe” depends on context."
+      ],
+      "examples": [
+        {
+          "zh": "她的中文真厉害，说得又流利又准确。",
+          "pinyin": "Tā de Zhōngwén zhēn lìhai, shuō de yòu liúlì yòu zhǔnquè.",
+          "en": "Her Chinese is really impressive; she speaks both fluently and accurately."
+        },
+        {
+          "zh": "今天热得厉害，出门要多喝水。",
+          "pinyin": "Jīntiān rè de lìhai, chūmén yào duō hē shuǐ.",
+          "en": "It is terribly hot today, so drink more water when you go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "语法",
+      "pinyin": "yǔfǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grammar",
+      "shortMeaning": "grammar",
+      "usage": [
+        [
+          "The rules of a language: ",
+          {
+            "pattern": "学习语法"
+          },
+          ", ",
+          {
+            "pattern": "语法错误"
+          },
+          " (grammar mistake)."
+        ],
+        [
+          "A grammar point is ",
+          {
+            "pattern": "一个语法点"
+          },
+          ": 今天我们学习一个新的语法点。 语法 itself is normally not counted."
+        ],
+        "语法 is grammar; 词语 is words and expressions; 发音 is pronunciation."
+      ],
+      "examples": [
+        {
+          "zh": "这本书把语法讲得很清楚，很适合初学者。",
+          "pinyin": "Zhè běn shū bǎ yǔfǎ jiǎng de hěn qīngchu, hěn shìhé chūxuézhě.",
+          "en": "This book explains grammar very clearly and is very suitable for beginners."
+        },
+        {
+          "zh": "我的语法不太好，所以写文章的时候常常出错。",
+          "pinyin": "Wǒ de yǔfǎ bú tài hǎo, suǒyǐ xiě wénzhāng de shíhou chángcháng chūcuò.",
+          "en": "My grammar isn’t very good, so I often make mistakes when writing articles."
+        }
+      ]
+    },
+    {
+      "hanzi": "准确",
+      "pinyin": "zhǔnquè",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "accurate, exact, precise",
+      "shortMeaning": "accurate",
+      "usage": [
+        [
+          "Describes answers, information or expression: ",
+          {
+            "pattern": "准确的答案"
+          },
+          ", ",
+          {
+            "pattern": "发音很准确"
+          },
+          "."
+        ],
+        [
+          "As an adverb with 地: 准确地表达自己的想法。"
+        ],
+        "准确 means accurate; 正确 means correct or right. An answer can be 正确 without being very 准确 in detail."
+      ],
+      "examples": [
+        {
+          "zh": "请用准确的词语表达你的意思。",
+          "pinyin": "Qǐng yòng zhǔnquè de cíyǔ biǎodá nǐ de yìsi.",
+          "en": "Please use accurate words to express your meaning."
+        },
+        {
+          "zh": "这个钟走得很准确，一分也不差。",
+          "pinyin": "Zhège zhōng zǒu de hěn zhǔnquè, yì fēn yě bú chà.",
+          "en": "This clock keeps very accurate time, not a minute off."
+        }
+      ]
+    },
+    {
+      "hanzi": "词语",
+      "pinyin": "cíyǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "words and expressions, vocabulary items",
+      "shortMeaning": "words and expressions",
+      "usage": [
+        [
+          "Words and phrases of a language: ",
+          {
+            "pattern": "学习新词语"
+          },
+          ", 词语的意思。"
+        ],
+        "Often used for vocabulary in study materials.",
+        "词语 covers words and expressions; 词 is a single word; 句子 is a sentence."
+      ],
+      "examples": [
+        {
+          "zh": "每天记住五个新词语，一个月就能记住一百多个。",
+          "pinyin": "Měi tiān jì zhù wǔ ge xīn cíyǔ, yí ge yuè jiù néng jì zhù yìbǎi duō ge.",
+          "en": "If you memorize five new words a day, you can remember more than a hundred in a month."
+        },
+        {
+          "zh": "这篇文章里有一些词语我还不认识。",
+          "pinyin": "Zhè piān wénzhāng lǐ yǒu yìxiē cíyǔ wǒ hái bú rènshi.",
+          "en": "There are some words in this article that I don’t know yet."
+        }
+      ]
+    },
+    {
+      "hanzi": "连",
+      "pinyin": "lián",
+      "pos": [
+        "preposition",
+        "verb",
+        "adverb"
+      ],
+      "meaning": "even (连…都/也…); to connect, to join",
+      "shortMeaning": "even / to connect",
+      "usage": [
+        [
+          "“Even”: ",
+          {
+            "pattern": "连 + noun/clause + 都/也……"
+          },
+          ", e.g. 他连饭都没吃就走了。"
+        ],
+        [
+          "To connect: 连接, 把两根线连在一起。"
+        ],
+        "In 连……都/也……, 连 comes before the emphasized part, and 都 or 也 follows it."
+      ],
+      "examples": [
+        {
+          "zh": "他连自己的名字都写错了，真让人吃惊。",
+          "pinyin": "Tā lián zìjǐ de míngzi dōu xiě cuò le, zhēn ràng rén chījīng.",
+          "en": "He even wrote his own name wrong, which was really surprising."
+        },
+        {
+          "zh": "这道题太难了，连老师都不会做。",
+          "pinyin": "Zhè dào tí tài nán le, lián lǎoshī dōu bú huì zuò.",
+          "en": "This question is too difficult; even the teacher can’t do it."
+        }
+      ]
+    },
+    {
+      "hanzi": "阅读",
+      "pinyin": "yuèdú",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to read (books, articles); reading",
+      "shortMeaning": "to read / reading",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "阅读 + noun"
+          },
+          ", e.g. 阅读文章, 阅读小说。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "阅读能力"
+          },
+          " (reading ability), 课外阅读。"
+        ],
+        "阅读 is more formal than 看书 or 读书, and usually takes an object that is written material."
+      ],
+      "examples": [
+        {
+          "zh": "每天阅读半个小时，对提高中文很有帮助。",
+          "pinyin": "Měi tiān yuèdú bàn ge xiǎoshí, duì tígāo Zhōngwén hěn yǒu bāngzhù.",
+          "en": "Reading for half an hour every day is very helpful for improving Chinese."
+        },
+        {
+          "zh": "这本书语言简单，适合初学者阅读。",
+          "pinyin": "Zhè běn shū yǔyán jiǎndān, shìhé chūxuézhě yuèdú.",
+          "en": "The language of this book is simple, and it is suitable for beginners to read."
+        }
+      ]
+    },
+    {
+      "hanzi": "来得及",
+      "pinyin": "láidejí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to have enough time (to do something), there’s still time",
+      "shortMeaning": "there’s still time",
+      "usage": [
+        [
+          "Often after 还 or before a verb: ",
+          {
+            "pattern": "还来得及"
+          },
+          ", ",
+          {
+            "pattern": "来得及 + verb"
+          },
+          ", e.g. 现在去还来得及。"
+        ],
+        [
+          "Question form: 来得及吗？ or 来得及来不及？"
+        ],
+        "来得及 is the opposite of 来不及 (not enough time, too late)."
+      ],
+      "examples": [
+        {
+          "zh": "别着急，现在出发还来得及。",
+          "pinyin": "Bié zháojí, xiànzài chūfā hái láidejí.",
+          "en": "Don’t worry; if we set out now, there’s still time."
+        },
+        {
+          "zh": "电影八点开始，我们七点半出门还来得及吗？",
+          "pinyin": "Diànyǐng bā diǎn kāishǐ, wǒmen qī diǎn bàn chūmén hái láidejí ma?",
+          "en": "The film starts at eight. If we leave at half past seven, will there still be time?"
+        }
+      ]
+    },
+    {
+      "hanzi": "复杂",
+      "pinyin": "fùzá",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "complicated, complex",
+      "shortMeaning": "complicated",
+      "usage": [
+        [
+          "Describes problems, situations or structures: ",
+          {
+            "pattern": "很复杂"
+          },
+          ", ",
+          {
+            "pattern": "复杂的问题"
+          },
+          "."
+        ],
+        "Opposite: 简单 (simple).",
+        "复杂 means many parts or hard to understand; 麻烦 means troublesome."
+      ],
+      "examples": [
+        {
+          "zh": "这个问题很复杂，我们需要多讨论几次。",
+          "pinyin": "Zhège wèntí hěn fùzá, wǒmen xūyào duō tǎolùn jǐ cì.",
+          "en": "This problem is very complicated; we need to discuss it a few more times."
+        },
+        {
+          "zh": "这篇文章的语法有点儿复杂，我看了两遍才懂。",
+          "pinyin": "Zhè piān wénzhāng de yǔfǎ yǒudiǎnr fùzá, wǒ kàn le liǎng biàn cái dǒng.",
+          "en": "The grammar of this article is a bit complicated; I only understood it after reading it twice."
+        }
+      ]
+    },
+    {
+      "hanzi": "只好",
+      "pinyin": "zhǐhǎo",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "have to, have no choice but to",
+      "shortMeaning": "have to",
+      "usage": [
+        [
+          "Before a verb, because there is no better choice: ",
+          {
+            "pattern": "只好 + verb"
+          },
+          ", e.g. 下雨了，我们只好待在家里。"
+        ],
+        "The subject usually comes before 只好.",
+        "只好 means there is no other choice; 必须 means “must” because of a rule or need. 只 is “only”."
+      ],
+      "examples": [
+        {
+          "zh": "末班车已经走了，我们只好坐出租车回家。",
+          "pinyin": "Mòbānchē yǐjīng zǒu le, wǒmen zhǐhǎo zuò chūzūchē huí jiā.",
+          "en": "The last bus had already left, so we had to take a taxi home."
+        },
+        {
+          "zh": "他病了，只好请假在家休息。",
+          "pinyin": "Tā bìng le, zhǐhǎo qǐngjià zài jiā xiūxi.",
+          "en": "He was ill, so he had no choice but to ask for leave and rest at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "填空",
+      "pinyin": "tiánkòng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to fill in the blanks; a fill-in-the-blank exercise",
+      "shortMeaning": "fill in the blanks",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "填空"
+          },
+          ", 把答案填在空里。"
+        ],
+        [
+          "As a noun, a type of exercise: ",
+          {
+            "pattern": "填空题"
+          },
+          " (fill-in-the-blank question)."
+        ],
+        "填 means to fill; 空 here is kòng, a blank space."
+      ],
+      "examples": [
+        {
+          "zh": "请用合适的词语填空。",
+          "pinyin": "Qǐng yòng héshì de cíyǔ tiánkòng.",
+          "en": "Please fill in the blanks with suitable words."
+        },
+        {
+          "zh": "这道填空题有点儿难，我想了很久。",
+          "pinyin": "Zhè dào tiánkòngtí yǒudiǎnr nán, wǒ xiǎng le hěn jiǔ.",
+          "en": "This fill-in-the-blank question is a bit hard; I thought about it for a long time."
+        }
+      ]
+    },
+    {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to guess",
+      "shortMeaning": "to guess",
+      "usage": [
+        [
+          "To guess: ",
+          {
+            "pattern": "猜 + noun/clause"
+          },
+          ", e.g. 猜答案, 猜猜看 (have a guess)."
+        ],
+        [
+          "Often reduplicated: 你猜猜 (guess), 猜一猜。"
+        ],
+        "猜 is to guess; 想 is to think. 猜 can also mean “to suspect”."
+      ],
+      "examples": [
+        {
+          "zh": "你猜我今天在路上遇到谁了？",
+          "pinyin": "Nǐ cāi wǒ jīntiān zài lùshang yùdào shéi le?",
+          "en": "Guess who I ran into today on my way?"
+        },
+        {
+          "zh": "不认识的词语，可以根据上下文猜一猜意思。",
+          "pinyin": "Bú rènshi de cíyǔ, kěyǐ gēnjù shàngxiàwén cāi yi cāi yìsi.",
+          "en": "For words you don’t know, you can guess the meaning from the context."
+        }
+      ]
+    },
+    {
+      "hanzi": "否则",
+      "pinyin": "fǒuzé",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "otherwise, or else, if not",
+      "shortMeaning": "otherwise",
+      "usage": [
+        [
+          "Connects two clauses; the second gives the bad result if the first is not done: ",
+          {
+            "pattern": "……，否则……"
+          }
+        ],
+        [
+          "Often after a suggestion or warning: 快走吧，否则要迟到了。"
+        ],
+        "否则 is more formal than 要不然. It means “if not”, not simply “or”."
+      ],
+      "examples": [
+        {
+          "zh": "你最好早点儿出发，否则会赶不上火车。",
+          "pinyin": "Nǐ zuìhǎo zǎodiǎnr chūfā, fǒuzé huì gǎn bu shàng huǒchē.",
+          "en": "You’d better set out a bit earlier; otherwise you won’t catch the train."
+        },
+        {
+          "zh": "做练习的时候要仔细，否则容易出错。",
+          "pinyin": "Zuò liànxí de shíhou yào zǐxì, fǒuzé róngyì chūcuò.",
+          "en": "Be careful when doing exercises; otherwise it is easy to make mistakes."
+        }
+      ]
+    },
+    {
+      "hanzi": "客厅",
+      "pinyin": "kètīng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "living room, sitting room",
+      "shortMeaning": "living room",
+      "usage": [
+        "The room where a family sits and receives guests. Measure word 个 or 间.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "在客厅里"
+          },
+          ", 客厅很大。"
+        ],
+        "客厅 is the living room; 餐厅 is the dining room; 卧室 is the bedroom."
+      ],
+      "examples": [
+        {
+          "zh": "客人来了，请他们在客厅里坐一会儿。",
+          "pinyin": "Kèrén lái le, qǐng tāmen zài kètīng lǐ zuò yíhuìr.",
+          "en": "The guests have arrived; please ask them to sit in the living room for a while."
+        },
+        {
+          "zh": "我们家的客厅不大，但是很干净。",
+          "pinyin": "Wǒmen jiā de kètīng bú dà, dànshì hěn gānjìng.",
+          "en": "Our living room isn’t big, but it is very clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "no matter (what, how, who)",
+      "shortMeaning": "no matter",
+      "usage": [
+        [
+          "Introduces a condition that does not change the result, followed by ",
+          {
+            "pattern": "都/也"
+          },
+          ": ",
+          {
+            "pattern": "无论……，都……"
+          }
+        ],
+        [
+          "Often with a question word: 无论多忙, 无论谁, 无论什么。"
+        ],
+        "无论 is similar to 不管. 无论 is more formal and common in writing; 不管 is more common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "无论多忙，他每天都会阅读一会儿。",
+          "pinyin": "Wúlùn duō máng, tā měi tiān dōu huì yuèdú yíhuìr.",
+          "en": "No matter how busy he is, he reads for a while every day."
+        },
+        {
+          "zh": "无论遇到什么困难，都不要放弃。",
+          "pinyin": "Wúlùn yùdào shénme kùnnan, dōu búyào fàngqì.",
+          "en": "No matter what difficulties you meet, don’t give up."
+        }
+      ]
+    },
+    {
+      "hanzi": "杂志",
+      "pinyin": "zázhì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "magazine, periodical",
+      "shortMeaning": "magazine",
+      "usage": [
+        "Measure words: 一本杂志 (a magazine), 一份杂志.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "看杂志"
+          },
+          ", 订阅杂志 (subscribe to a magazine)."
+        ],
+        "杂志 is a magazine; 报纸 is a newspaper; 小说 is a novel."
+      ],
+      "examples": [
+        {
+          "zh": "我每个月都会买一本中文杂志来阅读。",
+          "pinyin": "Wǒ měi ge yuè dōu huì mǎi yì běn Zhōngwén zázhì lái yuèdú.",
+          "en": "Every month I buy a Chinese magazine to read."
+        },
+        {
+          "zh": "这本杂志的内容很有意思，里面有很多漂亮的照片。",
+          "pinyin": "Zhè běn zázhì de nèiróng hěn yǒu yìsi, lǐmiàn yǒu hěn duō piàoliang de zhàopiàn.",
+          "en": "The content of this magazine is very interesting, and there are many beautiful photos in it."
+        }
+      ]
+    },
+    {
+      "hanzi": "著名",
+      "pinyin": "zhùmíng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "famous, well-known",
+      "shortMeaning": "famous",
+      "usage": [
+        [
+          "Usually before a noun with 的: ",
+          {
+            "pattern": "著名的 + noun"
+          },
+          ", e.g. 著名的作家, 著名的大学。"
+        ],
+        "Used for people, places and works that many people know.",
+        "著名 is more formal than 有名, and is common in writing."
+      ],
+      "examples": [
+        {
+          "zh": "他是一位著名的作家，写了很多小说。",
+          "pinyin": "Tā shì yí wèi zhùmíng de zuòjiā, xiě le hěn duō xiǎoshuō.",
+          "en": "He is a famous writer and has written many novels."
+        },
+        {
+          "zh": "北京有很多著名的景点，每年都吸引大量游客。",
+          "pinyin": "Běijīng yǒu hěn duō zhùmíng de jǐngdiǎn, měi nián dōu xīyǐn dàliàng yóukè.",
+          "en": "Beijing has many famous scenic spots, which attract large numbers of tourists every year."
+        }
+      ]
+    },
+    {
+      "hanzi": "页",
+      "pinyin": "yè",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "page; measure word for pages",
+      "shortMeaning": "page",
+      "usage": [
+        [
+          "Measure word for pages: ",
+          {
+            "pattern": "一页"
+          },
+          ", 第三页 (page three), 这本书有两百页。"
+        ],
+        [
+          "As a noun in 页码 (page number)."
+        ],
+        "页 counts pages; 篇 counts articles; 本 counts books."
+      ],
+      "examples": [
+        {
+          "zh": "请大家把书翻到第二十页。",
+          "pinyin": "Qǐng dàjiā bǎ shū fān dào dì-èrshí yè.",
+          "en": "Please all turn to page twenty of the book."
+        },
+        {
+          "zh": "这篇文章一共有五页，我十分钟就读完了。",
+          "pinyin": "Zhè piān wénzhāng yígòng yǒu wǔ yè, wǒ shí fēnzhōng jiù dú wán le.",
+          "en": "This article has five pages in all, and I finished reading it in ten minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to increase, to add, to raise",
+      "shortMeaning": "to increase",
+      "usage": [
+        [
+          "Followed by the thing that grows: ",
+          {
+            "pattern": "增加 + noun"
+          },
+          ", e.g. 增加收入, 增加人数。"
+        ],
+        [
+          "Can take the amount: 增加了一倍 (doubled), 增加了百分之十。"
+        ],
+        "增加 is the opposite of 减少 (decrease). 增加 can be transitive; 增长 is usually intransitive."
+      ],
+      "examples": [
+        {
+          "zh": "多阅读可以增加我们的词汇量。",
+          "pinyin": "Duō yuèdú kěyǐ zēngjiā wǒmen de cíhuìliàng.",
+          "en": "Reading more can increase our vocabulary."
+        },
+        {
+          "zh": "今年报名参加比赛的学生增加了很多。",
+          "pinyin": "Jīnnián bàomíng cānjiā bǐsài de xuéshēng zēngjiā le hěn duō.",
+          "en": "The number of students who signed up for the competition this year has increased a lot."
+        }
+      ]
+    },
+    {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "article, essay, piece of writing",
+      "shortMeaning": "article",
+      "usage": [
+        "Measure word 篇: 一篇文章.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "写文章"
+          },
+          ", ",
+          {
+            "pattern": "读文章"
+          },
+          ", 文章的内容。"
+        ],
+        "文章 is a piece of writing; 小说 is a novel; 课文 is a lesson text."
+      ],
+      "examples": [
+        {
+          "zh": "老师让我们每人写一篇关于旅行的文章。",
+          "pinyin": "Lǎoshī ràng wǒmen měi rén xiě yì piān guānyú lǚxíng de wénzhāng.",
+          "en": "The teacher asked each of us to write an article about travel."
+        },
+        {
+          "zh": "这篇文章虽然不长，但是内容很精彩。",
+          "pinyin": "Zhè piān wénzhāng suīrán bù cháng, dànshì nèiróng hěn jīngcǎi.",
+          "en": "Although this article isn’t long, its content is brilliant."
+        }
+      ]
+    },
+    {
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "(literary) equivalent to 的; used in fixed expressions",
+      "shortMeaning": "(literary) 的",
+      "usage": [
+        [
+          "In written Chinese, 之 links a modifier and a noun like 的: ",
+          {
+            "pattern": "……之一"
+          },
+          " (one of…), 成功之路。"
+        ],
+        [
+          "Common expressions: ",
+          {
+            "pattern": "之一"
+          },
+          ", 之前 (before), 之后 (after), 之间 (between)."
+        ],
+        "之 is literary. In everyday speech 的 is used instead, except in fixed expressions."
+      ],
+      "examples": [
+        {
+          "zh": "北京是中国最著名的城市之一。",
+          "pinyin": "Běijīng shì Zhōngguó zuì zhùmíng de chéngshì zhī yī.",
+          "en": "Beijing is one of the most famous cities in China."
+        },
+        {
+          "zh": "养成每天阅读的习惯，是提高语言能力的方法之一。",
+          "pinyin": "Yǎngchéng měi tiān yuèdú de xíguàn, shì tígāo yǔyán nénglì de fāngfǎ zhī yī.",
+          "en": "Forming the habit of reading every day is one of the ways to improve language ability."
+        }
+      ]
+    },
+    {
+      "hanzi": "内容",
+      "pinyin": "nèiróng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "content, substance",
+      "shortMeaning": "content",
+      "usage": [
+        [
+          "What is inside a book, article, talk or film: ",
+          {
+            "pattern": "文章的内容"
+          },
+          ", ",
+          {
+            "pattern": "内容丰富"
+          },
+          " (rich in content)."
+        ],
+        "Measure word is not usually needed; say 这些内容.",
+        "内容 is what something says or contains; 题目 is the title."
+      ],
+      "examples": [
+        {
+          "zh": "这本书的内容很丰富，值得一读。",
+          "pinyin": "Zhè běn shū de nèiróng hěn fēngfù, zhídé yì dú.",
+          "en": "The content of this book is very rich and worth reading."
+        },
+        {
+          "zh": "请你简单介绍一下这篇文章的内容。",
+          "pinyin": "Qǐng nǐ jiǎndān jièshào yíxià zhè piān wénzhāng de nèiróng.",
+          "en": "Please briefly introduce the content of this article."
+        }
+      ]
+    },
+    {
+      "hanzi": "然而",
+      "pinyin": "rán'ér",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "however, but, yet (formal)",
+      "shortMeaning": "however",
+      "usage": [
+        [
+          "Introduces a contrast, usually at the start of the second clause: ",
+          {
+            "pattern": "……，然而……"
+          }
+        ],
+        "Used in written or formal language.",
+        "然而 is more formal than 但是 or 可是. The apostrophe in rán'ér separates the syllables rán and ér."
+      ],
+      "examples": [
+        {
+          "zh": "他学习很努力，然而成绩一直不太理想。",
+          "pinyin": "Tā xuéxí hěn nǔlì, rán'ér chéngjì yìzhí bú tài lǐxiǎng.",
+          "en": "He studies very hard; however, his grades have never been very satisfactory."
+        },
+        {
+          "zh": "大家都以为这件事很简单，然而结果却出乎意料。",
+          "pinyin": "Dàjiā dōu yǐwéi zhè jiàn shì hěn jiǎndān, rán'ér jiéguǒ què chūhū yìliào.",
+          "en": "Everyone thought this matter was simple; however, the result was unexpected."
+        }
+      ]
+    },
+    {
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "point of view, opinion, view",
+      "shortMeaning": "point of view",
+      "usage": [
+        [
+          "One’s view on something: ",
+          {
+            "pattern": "对……的看法"
+          },
+          ", ",
+          {
+            "pattern": "谈谈看法"
+          },
+          " (talk about one’s view)."
+        ],
+        "Measure word 个 or 种.",
+        "看法 is a personal view; 意见 is an opinion, often a suggestion or complaint."
+      ],
+      "examples": [
+        {
+          "zh": "对于这个问题，每个人的看法都不一样。",
+          "pinyin": "Duìyú zhège wèntí, měi ge rén de kànfǎ dōu bù yíyàng.",
+          "en": "On this question, everyone’s point of view is different."
+        },
+        {
+          "zh": "我想听听你对这篇文章的看法。",
+          "pinyin": "Wǒ xiǎng tīngting nǐ duì zhè piān wénzhāng de kànfǎ.",
+          "en": "I’d like to hear your view on this article."
+        }
+      ]
+    },
+    {
+      "hanzi": "相同",
+      "pinyin": "xiāngtóng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "identical, same",
+      "shortMeaning": "identical / same",
+      "usage": [
+        [
+          "Two things are the same: ",
+          {
+            "pattern": "A 和 B 相同"
+          },
+          ", ",
+          {
+            "pattern": "相同的看法"
+          },
+          "."
+        ],
+        [
+          "Negative: 不相同, 不完全相同。"
+        ],
+        "相同 is more formal than 一样. 一样 is the everyday word."
+      ],
+      "examples": [
+        {
+          "zh": "我们俩的看法相同，都觉得这本书值得读。",
+          "pinyin": "Wǒmen liǎ de kànfǎ xiāngtóng, dōu juéde zhè běn shū zhídé dú.",
+          "en": "The two of us have the same view: we both think this book is worth reading."
+        },
+        {
+          "zh": "这两个词的意思不完全相同，使用的时候要注意。",
+          "pinyin": "Zhè liǎng ge cí de yìsi bù wánquán xiāngtóng, shǐyòng de shíhou yào zhùyì.",
+          "en": "The meanings of these two words are not completely identical, so be careful when using them."
+        }
+      ]
+    },
+    {
+      "hanzi": "顺序",
+      "pinyin": "shùnxù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "order, sequence",
+      "shortMeaning": "order / sequence",
+      "usage": [
+        [
+          "The order in which things are arranged: ",
+          {
+            "pattern": "按照顺序"
+          },
+          " (in order), ",
+          {
+            "pattern": "顺序错了"
+          },
+          "."
+        ],
+        [
+          "Common combinations: 先后顺序, 按顺序排列。"
+        ],
+        "顺序 is the order of items; 次序 is similar but less common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "请按照号码的顺序排队。",
+          "pinyin": "Qǐng ànzhào hàomǎ de shùnxù páiduì.",
+          "en": "Please queue in the order of the numbers."
+        },
+        {
+          "zh": "这些词语的顺序不对，请重新排一下。",
+          "pinyin": "Zhèxiē cíyǔ de shùnxù bú duì, qǐng chóngxīn pái yíxià.",
+          "en": "The order of these words is wrong; please rearrange them."
+        }
+      ]
+    },
+    {
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to express, to show, to indicate; expression",
+      "shortMeaning": "to express",
+      "usage": [
+        [
+          "To express feelings or opinions: ",
+          {
+            "pattern": "表示 + noun/clause"
+          },
+          ", e.g. 表示感谢 (express thanks), 表示同意。"
+        ],
+        [
+          "To indicate a meaning: 这个词表示……"
+        ],
+        "表示 is to express or show; 表现 is to behave or to display ability."
+      ],
+      "examples": [
+        {
+          "zh": "他点了点头，表示同意我的看法。",
+          "pinyin": "Tā diǎn le diǎn tóu, biǎoshì tóngyì wǒ de kànfǎ.",
+          "en": "He nodded to show that he agreed with my view."
+        },
+        {
+          "zh": "收到礼物以后，她写信表示感谢。",
+          "pinyin": "Shōudào lǐwù yǐhòu, tā xiě xìn biǎoshì gǎnxiè.",
+          "en": "After receiving the gift, she wrote a letter to express her thanks."
+        }
+      ]
+    },
+    {
+      "hanzi": "养成",
+      "pinyin": "yǎngchéng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to form, to cultivate, to develop (a habit)",
+      "shortMeaning": "to cultivate (a habit)",
+      "usage": [
+        [
+          "Usually with 习惯: ",
+          {
+            "pattern": "养成……的习惯"
+          },
+          ", e.g. 养成读书的习惯。"
+        ],
+        "The result complement 成 shows that the habit has been formed.",
+        "养成 is used for habits and qualities formed over time; 培养 is to train or foster."
+      ],
+      "examples": [
+        {
+          "zh": "从小养成读书的习惯，对人的一生都有好处。",
+          "pinyin": "Cóngxiǎo yǎngchéng dúshū de xíguàn, duì rén de yìshēng dōu yǒu hǎochu.",
+          "en": "Forming the habit of reading from childhood benefits a person for life."
+        },
+        {
+          "zh": "他养成了每天早上跑步的习惯。",
+          "pinyin": "Tā yǎngchéng le měi tiān zǎoshang pǎobù de xíguàn.",
+          "en": "He has developed the habit of running every morning."
+        }
+      ]
+    },
+    {
+      "hanzi": "同时",
+      "pinyin": "tóngshí",
+      "pos": [
+        "noun",
+        "adverb",
+        "conjunction"
+      ],
+      "meaning": "at the same time; meanwhile; simultaneously",
+      "shortMeaning": "at the same time",
+      "usage": [
+        [
+          "At the same moment: ",
+          {
+            "pattern": "同时 + verb"
+          },
+          ", e.g. 两件事同时发生。"
+        ],
+        [
+          "“Besides, at the same time”, linking two points: 他很聪明，同时也很努力。"
+        ],
+        [
+          "In ",
+          {
+            "pattern": "（在）……的同时"
+          },
+          ", it means “while…”: 学习语言的同时，也可以了解文化。同时 means at the same time; 一起 means together."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这两件事同时发生，真是巧极了。",
+          "pinyin": "Zhè liǎng jiàn shì tóngshí fāshēng, zhēn shì qiǎo jí le.",
+          "en": "These two things happened at the same time, which was a real coincidence."
+        },
+        {
+          "zh": "学习语言的同时，也可以了解那个国家的文化。",
+          "pinyin": "Xuéxí yǔyán de tóngshí, yě kěyǐ liǎojiě nàge guójiā de wénhuà.",
+          "en": "While learning a language, you can also learn about that country’s culture."
+        }
+      ]
+    },
+    {
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "brilliant, splendid, wonderful (of performances, writing, matches)",
+      "shortMeaning": "brilliant",
+      "usage": [
+        [
+          "Describes performances, articles, matches: ",
+          {
+            "pattern": "很精彩"
+          },
+          ", ",
+          {
+            "pattern": "精彩的表演"
+          },
+          "."
+        ],
+        "Often used as praise after watching something.",
+        "精彩 is for performances and works; 漂亮 is for appearance."
+      ],
+      "examples": [
+        {
+          "zh": "昨天的京剧演出非常精彩，观众都拍手叫好。",
+          "pinyin": "Zuótiān de jīngjù yǎnchū fēicháng jīngcǎi, guānzhòng dōu pāishǒu jiàohǎo.",
+          "en": "Yesterday’s Beijing Opera performance was brilliant, and the audience all applauded."
+        },
+        {
+          "zh": "这篇文章写得很精彩，我一口气就读完了。",
+          "pinyin": "Zhè piān wénzhāng xiě de hěn jīngcǎi, wǒ yìkǒuqì jiù dú wán le.",
+          "en": "This article is brilliantly written; I finished reading it in one go."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "流利 · 厉害 · 语法 · 准确 · 词语 · 连 · 阅读 · 来得及 · 复杂 · 只好 · 填空 · 猜 · 否则 · 客厅 · 无论 · 杂志 · 著名 · 页 · 增加 · 文章 · 之 · 内容 · 然而 · 看法 · 相同 · 顺序 · 表示 · 养成 · 同时 · 精彩"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他在中国住了三年，现在中文说得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她学中文才一年，就能看懂中文报纸，真",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本书把",
+            {
+              "blank": ""
+            },
+            "讲得很清楚，很适合初学者。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请用",
+            {
+              "blank": ""
+            },
+            "的词语表达你的意思。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天记住五个新",
+            {
+              "blank": ""
+            },
+            "，一个月就能记住一百多个。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "自己的名字都写错了，真让人吃惊。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天",
+            {
+              "blank": ""
+            },
+            "半个小时，对提高中文很有帮助。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别着急，现在出发还",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个问题很",
+            {
+              "blank": ""
+            },
+            "，我们需要多讨论几次。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "末班车已经走了，我们",
+            {
+              "blank": ""
+            },
+            "坐出租车回家。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请用合适的词语",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "我今天在路上遇到谁了？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你最好早点儿出发，",
+            {
+              "blank": ""
+            },
+            "会赶不上火车。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "客人来了，请他们在",
+            {
+              "blank": ""
+            },
+            "里坐一会儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "多忙，他每天都会阅读一会儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每个月都会买一本中文",
+            {
+              "blank": ""
+            },
+            "来阅读。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他是一位",
+            {
+              "blank": ""
+            },
+            "的作家，写了很多小说。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请大家把书翻到第二十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多阅读可以",
+            {
+              "blank": ""
+            },
+            "我们的词汇量。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师让我们每人写一篇关于旅行的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "北京是中国最著名的城市",
+            {
+              "blank": ""
+            },
+            "一。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本书的",
+            {
+              "blank": ""
+            },
+            "很丰富，值得一读。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他学习很努力，",
+            {
+              "blank": ""
+            },
+            "成绩一直不太理想。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对于这个问题，每个人的",
+            {
+              "blank": ""
+            },
+            "都不一样。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们俩的看法",
+            {
+              "blank": ""
+            },
+            "，都觉得这本书值得读。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请按照号码的",
+            {
+              "blank": ""
+            },
+            "排队。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他点了点头，",
+            {
+              "blank": ""
+            },
+            "同意我的看法。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从小",
+            {
+              "blank": ""
+            },
+            "读书的习惯，对人的一生都有好处。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这两件事",
+            {
+              "blank": ""
+            },
+            "发生，真是巧极了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天的京剧演出非常",
+            {
+              "blank": ""
+            },
+            "，观众都拍手叫好。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "流利（……现在中文说得很流利。 …now he speaks Chinese very fluently.）",
+            "厉害（她学中文才一年，就能看懂中文报纸，真厉害！ She has studied Chinese for only a year, yet she can read Chinese newspapers. That's really impressive!）",
+            "语法（这本书把语法讲得很清楚…… This book explains grammar very clearly…）",
+            "准确（请用准确的词语表达你的意思。 Please use accurate words to express your meaning.）",
+            "词语（每天记住五个新词语…… Memorize five new words every day…）",
+            "连（他连自己的名字都写错了…… He even wrote his own name wrong…）",
+            "阅读（每天阅读半个小时…… Reading for half an hour every day…）",
+            "来得及（……现在出发还来得及。 …if we set out now, there’s still time.）",
+            "复杂（这个问题很复杂…… This problem is very complicated…）",
+            "只好（……我们只好坐出租车回家。 …we had to take a taxi home.）",
+            "填空（请用合适的词语填空。 Please fill in the blanks with suitable words.）",
+            "猜（你猜我今天在路上遇到谁了？ Guess who I ran into today on my way?）",
+            "否则（……否则会赶不上火车。 …otherwise you won’t catch the train.）",
+            "客厅（……请他们在客厅里坐一会儿。 …ask them to sit in the living room for a while.）",
+            "无论（无论多忙…… No matter how busy he is…）",
+            "杂志（……买一本中文杂志来阅读。 …buy a Chinese magazine to read.）",
+            "著名（他是一位著名的作家…… He is a famous writer…）",
+            "页（……翻到第二十页。 …turn to page twenty.）",
+            "增加（多阅读可以增加我们的词汇量。 Reading more can increase our vocabulary.）",
+            "文章（……写一篇关于旅行的文章。 …write an article about travel.）",
+            "之（……最著名的城市之一。 …one of the most famous cities.）",
+            "内容（这本书的内容很丰富…… The content of this book is very rich…）",
+            "然而（他学习很努力，然而成绩…… He studies very hard; however, his grades…）",
+            "看法（……每个人的看法都不一样。 …everyone’s point of view is different.）",
+            "相同（我们俩的看法相同…… The two of us have the same view…）",
+            "顺序（请按照号码的顺序排队。 Please queue in the order of the numbers.）",
+            "表示（……表示同意我的看法。 …to show that he agreed with my view.）",
+            "养成（从小养成读书的习惯…… Forming the habit of reading from childhood…）",
+            "同时（这两件事同时发生…… These two things happened at the same time…）",
+            "精彩（……京剧演出非常精彩…… …the Beijing opera performance was brilliant…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “No matter how busy he is, he reads for a while every day.”",
+        "Translate into Chinese: “Please fill in the blanks with suitable words, otherwise it is easy to make mistakes.”",
+        "Translate into Chinese: “He studies very hard; however, his grades have never been very satisfactory.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "他在中国住了三年，现在中文说得很流利。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这篇文章虽然不长，但是内容很精彩。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "别着急，现在出发还（　）。"
+          },
+          " A. 来得及　B. 只好　C. 否则"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）多忙，他每天都会阅读一会儿。"
+          },
+          " A. 无论　B. 然而　C. 同时"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他（　）自己的名字都写错了。"
+          },
+          " A. 连　B. 猜　C. 页"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请大家把书翻到第二十（　）。"
+          },
+          " A. 页　B. 篇　C. 本"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "从小（　）读书的习惯，对人的一生都有好处。"
+          },
+          " A. 养成　B. 增加　C. 表示"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "无论"
+          },
+          " and ",
+          {
+            "zh": "否则"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "无论多忙，他每天会阅读一会儿都。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "无论多忙，他每天都会阅读一会儿。",
+          "请用合适的词语填空，否则容易出错。",
+          "他学习很努力，然而成绩一直不太理想。",
+          "He lived in China for three years, and now he speaks Chinese very fluently.",
+          "Although this article isn’t long, its content is brilliant.",
+          "A. 来得及 — “Don’t worry; if we set out now, there’s still time.”",
+          "A. 无论 — “No matter how busy he is, he reads for a while every day.”",
+          "A. 连 — “He even wrote his own name wrong.”",
+          "A. 页 — “Please all turn to page twenty of the book.”",
+          "A. 养成 — “Forming the habit of reading from childhood benefits a person for life.”",
+          "无论 means “no matter…” and is followed by 都 or 也 (无论多忙，他都坚持阅读). 否则 means “otherwise, if not” and introduces the bad result if the previous action is not done (早点儿出发，否则会迟到).",
+          {
+            "lang": "zh-Hans",
+            "content": "无论多忙，他每天都会阅读一会儿。（“无论……”后面要用“都”或“也”，“都”要放在动词前面。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": [
+            "你最近中文进步很大，发音越来越",
+            {
+              "blank": "（1）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "谢谢。我每天都",
+            {
+              "blank": "（2）"
+            },
+            "一会儿中文",
+            {
+              "blank": "（3）"
+            },
+            "，还把不认识的",
+            {
+              "blank": "（4）"
+            },
+            "记下来。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "难怪你说得这么好！你真",
+            {
+              "blank": "（5）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "我觉得最好的办法是多读。",
+            {
+              "blank": "（6）"
+            },
+            "多忙，我每天都会读几",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我也想这样，可是我的",
+            {
+              "blank": "（8）"
+            },
+            "不太好，看文章的时候常常看不懂。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "没关系，慢慢来。遇到不懂的地方，可以先",
+            {
+              "blank": "（9）"
+            },
+            "一猜，再查词典。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好。如果我不坚持，就会忘了，",
+            {
+              "blank": "（10）"
+            },
+            "进步就不快了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "对，养成每天阅读的习惯最重要。"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "流利 · 阅读 · 杂志 · 词语 · 厉害 · 无论 · 页 · 语法 · 猜 · 否则"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王觉得提高中文的好办法是什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）流利　（2）阅读　（3）杂志　（4）词语　（5）厉害　（6）无论　（7）页　（8）语法　（9）猜　（10）否则"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王觉得最好的办法是多阅读，无论多忙每天都读几页，并且养成每天阅读的习惯。"
+          },
+          "Xiao Wang thinks a good way is to read more, reading a few pages every day no matter how busy he is, and forming the habit of reading every day."
+        ]
+      }
+    }
+  ]
+}
