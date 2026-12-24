@@ -1,278 +1,1149 @@
 {
   "schemaVersion": 2,
   "id": "01",
-  "title": "Planning, Time & Certainty",
+  "title": "简单的爱情 (Simple Love)",
   "words": [
     {
-      "hanzi": "安排",
-      "pinyin": "ānpái",
+      "hanzi": "俩",
+      "pinyin": "liǎ",
       "pos": [
-        "verb",
-        "noun"
+        "numeral",
+        "measure word"
       ],
-      "meaning": "to arrange, to plan, to schedule; an arrangement, a plan",
-      "shortMeaning": "to arrange",
+      "meaning": "two (people); a spoken fusion of 两个",
+      "shortMeaning": "two (people)",
       "usage": [
         [
-          "As a verb, ",
+          "俩 already contains the meaning of 个, so never add 个 after it: ",
           {
-            "pattern": "安排 + noun"
+            "pattern": "我们俩 / 他们俩 / 你们俩"
           },
-          ": 安排时间 (arrange time), 安排工作 (arrange work), 安排会议 (schedule a meeting)."
+          ", not 我们俩个."
         ],
-        "As a noun: 有安排 (have plans), 旅行安排 (travel arrangements). A common question is 你周末有什么安排？“What are your plans for the weekend?”",
         [
-          {
-            "pattern": "安排 + person + verb"
-          },
-          ": assign someone to do something, e.g. 经理安排我去上海出差。“The manager arranged for me to go to Shanghai on business.”"
+          "Mostly used for people, often right after a pronoun: 我们俩 (the two of us), 哥儿俩 (the two brothers)."
         ],
-        "Often followed by a time or place: 把会议安排在星期五。“Schedule the meeting for Friday.”"
+        [
+          "In writing or formal speech, use ",
+          {
+            "pattern": "两 + 个 + noun"
+          },
+          " instead: 两个朋友 (two friends)."
+        ]
       ],
       "examples": [
         {
-          "zh": "请帮我安排一下明天的会议。",
-          "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān de huìyì.",
-          "en": "Please help me arrange tomorrow’s meeting."
+          "zh": "我们俩是在朋友的生日会上认识的。",
+          "pinyin": "Wǒmen liǎ shì zài péngyou de shēngrìhuì shàng rènshi de.",
+          "en": "The two of us met at a friend’s birthday party."
         },
         {
-          "zh": "这个周末你有什么安排？",
-          "pinyin": "Zhège zhōumò nǐ yǒu shénme ānpái?",
-          "en": "What plans do you have for this weekend?"
-        },
-        {
-          "zh": "公司安排他去北京学习三个月。",
-          "pinyin": "Gōngsī ānpái tā qù Běijīng xuéxí sān ge yuè.",
-          "en": "The company arranged for him to study in Beijing for three months."
+          "zh": "他们俩每天一起坐地铁上班。",
+          "pinyin": "Tāmen liǎ měitiān yìqǐ zuò dìtiě shàngbān.",
+          "en": "The two of them take the subway to work together every day."
         }
       ]
     },
     {
-      "hanzi": "按时",
-      "pinyin": "ànshí",
+      "hanzi": "印象",
+      "pinyin": "yìnxiàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "impression",
+      "shortMeaning": "impression",
+      "usage": [
+        [
+          "Common patterns: ",
+          {
+            "pattern": "对 + person/thing + 的印象"
+          },
+          " and ",
+          {
+            "pattern": "给 + person + 留下…印象"
+          },
+          "."
+        ],
+        [
+          "Describe an impression with 好 / 深 / 不错: 印象很好 (a very good impression), 印象很深 (a deep impression)."
+        ],
+        [
+          "留下印象 means “to leave an impression”; 第一印象 means “first impression”."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "第一次见面，他就给我留下了很好的印象。",
+          "pinyin": "Dì-yī cì jiànmiàn, tā jiù gěi wǒ liúxià le hěn hǎo de yìnxiàng.",
+          "en": "The first time we met, he left me with a very good impression."
+        },
+        {
+          "zh": "你对这家新开的咖啡馆印象怎么样？",
+          "pinyin": "Nǐ duì zhè jiā xīn kāi de kāfēiguǎn yìnxiàng zěnmeyàng?",
+          "en": "What is your impression of this newly opened café?"
+        }
+      ]
+    },
+    {
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "deep; profound; (of feelings or impressions) strong",
+      "shortMeaning": "deep",
+      "usage": [
+        [
+          "Physical depth: 河很深 (the river is deep), 水深三米 (the water is three metres deep). The opposite is 浅 (shallow)."
+        ],
+        [
+          "Used for feelings and impressions: 印象很深 (a deep impression), 感情很深 (a deep bond)."
+        ],
+        [
+          "Also for colours and the night: 深蓝色 (dark blue), 深夜 (late at night)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这条河不深，孩子们可以在这里玩水。",
+          "pinyin": "Zhè tiáo hé bù shēn, háizimen kěyǐ zài zhèlǐ wán shuǐ.",
+          "en": "This river is not deep, so the children can play in the water here."
+        },
+        {
+          "zh": "那次旅行给我留下了很深的印象。",
+          "pinyin": "Nà cì lǚxíng gěi wǒ liúxià le hěn shēn de yìnxiàng.",
+          "en": "That trip left me with a very deep impression."
+        }
+      ]
+    },
+    {
+      "hanzi": "熟悉",
+      "pinyin": "shúxī",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to be familiar with, to know well; familiar",
+      "shortMeaning": "to be familiar with",
+      "usage": [
+        [
+          "As a verb, take the thing or person you know as the object: ",
+          {
+            "pattern": "熟悉 + place/person/work"
+          },
+          ", e.g. 熟悉环境 (know the surroundings well)."
+        ],
+        [
+          "Often used with 对: ",
+          {
+            "pattern": "对 + something + 很熟悉"
+          },
+          ", e.g. 我对这里很熟悉 (I know this place well)."
+        ],
+        [
+          "熟悉 describes knowing something through experience; 认识 means knowing or recognising someone or something."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我刚来这个城市，对这里的路还不熟悉。",
+          "pinyin": "Wǒ gāng lái zhège chéngshì, duì zhèlǐ de lù hái bù shúxī.",
+          "en": "I have just arrived in this city and am not yet familiar with the roads here."
+        },
+        {
+          "zh": "她在这家公司工作了十年，非常熟悉这里的工作。",
+          "pinyin": "Tā zài zhè jiā gōngsī gōngzuò le shí nián, fēicháng shúxī zhèlǐ de gōngzuò.",
+          "en": "She has worked at this company for ten years and knows the work here very well."
+        }
+      ]
+    },
+    {
+      "hanzi": "不仅",
+      "pinyin": "bùjǐn",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "not only",
+      "shortMeaning": "not only",
+      "usage": [
+        [
+          "Used in pairs: ",
+          {
+            "pattern": "不仅…，而且/还/也…"
+          },
+          " (not only…, but also…)."
+        ],
+        [
+          "If both clauses have the same subject, 不仅 usually comes after the subject: 他不仅会唱歌，还会跳舞。"
+        ],
+        [
+          "If the subjects are different, 不仅 can come before the first subject: 不仅学生们喜欢他，老师们也喜欢他。"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她不仅长得漂亮，而且性格也很好。",
+          "pinyin": "Tā bùjǐn zhǎng de piàoliang, érqiě xìnggé yě hěn hǎo.",
+          "en": "She is not only pretty, but also has a very nice personality."
+        },
+        {
+          "zh": "这家饭馆不仅菜好吃，服务也很热情。",
+          "pinyin": "Zhè jiā fànguǎn bùjǐn cài hǎochī, fúwù yě hěn rèqíng.",
+          "en": "This restaurant not only serves tasty food, but the service is also warm."
+        }
+      ]
+    },
+    {
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "personality, character, nature",
+      "shortMeaning": "personality",
+      "usage": [
+        [
+          "Common descriptions: 性格开朗 (cheerful personality), 性格内向 (introverted), 性格很好 (good-natured)."
+        ],
+        [
+          {
+            "pattern": "性格 + adjective"
+          },
+          " describes what someone is like: 他性格很温和 (he has a gentle nature)."
+        ],
+        [
+          "性格 is a person’s general nature; 脾气 is more about temper, especially how easily someone gets angry."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥性格很开朗，喜欢跟别人聊天。",
+          "pinyin": "Wǒ gēge xìnggé hěn kāilǎng, xǐhuan gēn biéren liáotiān.",
+          "en": "My older brother has a cheerful personality and likes chatting with people."
+        },
+        {
+          "zh": "找工作的时候，性格也很重要。",
+          "pinyin": "Zhǎo gōngzuò de shíhou, xìnggé yě hěn zhòngyào.",
+          "en": "When looking for a job, personality is also important."
+        }
+      ]
+    },
+    {
+      "hanzi": "开玩笑",
+      "pinyin": "kāiwánxiào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to joke, to make fun of; to be kidding",
+      "shortMeaning": "to joke",
+      "usage": [
+        [
+          "A separable verb–object phrase: ",
+          {
+            "pattern": "跟/和 + person + 开玩笑"
+          },
+          ", e.g. 别跟我开玩笑 (don’t joke with me)."
+        ],
+        [
+          "You can say 开个玩笑 (make a joke). With 了: 他跟我开了一个玩笑 (he played a joke on me)."
+        ],
+        [
+          "你开玩笑吧？ or 开玩笑！ can mean “You must be kidding!”"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "他很喜欢开玩笑，所以大家都很喜欢他。",
+          "pinyin": "Tā hěn xǐhuan kāiwánxiào, suǒyǐ dàjiā dōu hěn xǐhuan tā.",
+          "en": "He loves joking around, so everyone likes him a lot."
+        },
+        {
+          "zh": "别生气，我只是在跟你开玩笑。",
+          "pinyin": "Bié shēngqì, wǒ zhǐshì zài gēn nǐ kāiwánxiào.",
+          "en": "Don’t be angry; I was only joking with you."
+        }
+      ]
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
       "pos": [
         "adverb"
       ],
-      "meaning": "on time, on schedule, punctually",
-      "shortMeaning": "on time",
+      "meaning": "always; (with a negative) never",
+      "shortMeaning": "always / never",
       "usage": [
         [
-          "Placed before the verb: ",
+          "Most often used with a negative: ",
           {
-            "pattern": "按时 + verb"
+            "pattern": "从来 + 不/没 + verb"
           },
-          ", e.g. 按时上班 (arrive at work on time), 按时交作业 (hand in homework on time)."
+          ", meaning “never”, e.g. 我从来不喝咖啡 (I never drink coffee)."
         ],
-        "按时 means “at the agreed or scheduled time”; 准时 (zhǔnshí) is very close but stresses exact punctuality.",
-        "Common in work, school and health contexts: 按时吃药 (take medicine on schedule), 按时完成任务 (finish a task on time)."
+        [
+          "从来不 is about a habit; 从来没(有) is about something that has never happened: 我从来没去过北京。"
+        ],
+        [
+          "In the positive, 从来 means “always, all along”, often with 都: 他从来都是第一个到。"
+        ]
       ],
       "examples": [
         {
-          "zh": "请按时参加明天上午九点的会议。",
-          "pinyin": "Qǐng ànshí cānjiā míngtiān shàngwǔ jiǔ diǎn de huìyì.",
-          "en": "Please attend tomorrow’s 9 a.m. meeting on time."
+          "zh": "她从来不吃辣的东西。",
+          "pinyin": "Tā cónglái bù chī là de dōngxi.",
+          "en": "She never eats spicy food."
         },
         {
-          "zh": "医生让我按时吃药，每天三次。",
-          "pinyin": "Yīshēng ràng wǒ ànshí chī yào, měitiān sān cì.",
-          "en": "The doctor told me to take my medicine on schedule, three times a day."
-        },
-        {
-          "zh": "只要大家按时完成自己的工作，项目就不会晚。",
-          "pinyin": "Zhǐyào dàjiā ànshí wánchéng zìjǐ de gōngzuò, xiàngmù jiù bú huì wǎn.",
-          "en": "As long as everyone finishes their own work on time, the project won’t be late."
+          "zh": "我从来没见过这么漂亮的星星。",
+          "pinyin": "Wǒ cónglái méi jiàn guo zhème piàoliang de xīngxing.",
+          "en": "I have never seen such beautiful stars."
         }
       ]
     },
     {
-      "hanzi": "按照",
-      "pinyin": "ànzhào",
-      "pos": [
-        "preposition"
-      ],
-      "meaning": "according to, in accordance with, following",
-      "shortMeaning": "according to",
-      "usage": [
-        [
-          {
-            "pattern": "按照 + noun/plan/rule + verb"
-          },
-          ": 按照计划 (according to plan), 按照规定 (according to the rules), 按照要求 (as required)."
-        ],
-        "Similar to 根据 (gēnjù, “based on”), but 按照 stresses following a standard, plan or instruction when doing something.",
-        "Do not confuse with 按时: 按照 needs an object (按照 + something), while 按时 is an adverb used directly before a verb."
-      ],
-      "examples": [
-        {
-          "zh": "请按照说明书使用这台机器。",
-          "pinyin": "Qǐng ànzhào shuōmíngshū shǐyòng zhè tái jīqì.",
-          "en": "Please use this machine according to the instruction manual."
-        },
-        {
-          "zh": "我们按照计划，下个月开始新项目。",
-          "pinyin": "Wǒmen ànzhào jìhuà, xià ge yuè kāishǐ xīn xiàngmù.",
-          "en": "According to the plan, we will start the new project next month."
-        },
-        {
-          "zh": "一切都按照你说的做了。",
-          "pinyin": "Yíqiè dōu ànzhào nǐ shuō de zuò le.",
-          "en": "Everything was done the way you said."
-        }
-      ]
-    },
-    {
-      "hanzi": "保护",
-      "pinyin": "bǎohù",
-      "pos": [
-        "verb",
-        "noun"
-      ],
-      "meaning": "to protect, to safeguard; protection",
-      "shortMeaning": "to protect",
-      "usage": [
-        [
-          {
-            "pattern": "保护 + object"
-          },
-          ": 保护环境 (protect the environment), 保护眼睛 (protect your eyes), 保护自己 (protect yourself)."
-        ],
-        "As a noun: 受到保护 (be protected), 环境保护 (environmental protection).",
-        "Often used with 应该 (should) or 要 (must) to give advice: 我们应该保护环境。"
-      ],
-      "examples": [
-        {
-          "zh": "保护环境是每个人的责任。",
-          "pinyin": "Bǎohù huánjìng shì měi ge rén de zérèn.",
-          "en": "Protecting the environment is everyone’s responsibility."
-        },
-        {
-          "zh": "长时间看电脑，要注意保护眼睛。",
-          "pinyin": "Cháng shíjiān kàn diànnǎo, yào zhùyì bǎohù yǎnjing.",
-          "en": "When looking at a computer for a long time, pay attention to protecting your eyes."
-        },
-        {
-          "zh": "冬天出门要穿厚衣服，保护好身体。",
-          "pinyin": "Dōngtiān chūmén yào chuān hòu yīfu, bǎohù hǎo shēntǐ.",
-          "en": "In winter, wear thick clothes when going out to protect your health."
-        }
-      ]
-    },
-    {
-      "hanzi": "保证",
-      "pinyin": "bǎozhèng",
-      "pos": [
-        "verb",
-        "noun"
-      ],
-      "meaning": "to guarantee, to assure, to promise; a guarantee",
-      "shortMeaning": "to guarantee",
-      "usage": [
-        [
-          {
-            "pattern": "保证 + verb / clause"
-          },
-          ": 保证完成 (guarantee to finish), 我保证不告诉别人 (I promise not to tell anyone)."
-        ],
-        [
-          {
-            "pattern": "保证 + noun"
-          },
-          ": 保证质量 (guarantee quality), 保证安全 (guarantee safety)."
-        ],
-        "As a noun: 质量保证 (quality guarantee). In shops you may see 保证质量.",
-        "保证 is stronger than 答应 (dāying, “agree/promise”): it says you will definitely make something happen."
-      ],
-      "examples": [
-        {
-          "zh": "我保证按时完成这个任务。",
-          "pinyin": "Wǒ bǎozhèng ànshí wánchéng zhège rènwù.",
-          "en": "I guarantee I will finish this task on time."
-        },
-        {
-          "zh": "这家公司保证产品质量。",
-          "pinyin": "Zhè jiā gōngsī bǎozhèng chǎnpǐn zhìliàng.",
-          "en": "This company guarantees the quality of its products."
-        },
-        {
-          "zh": "你能保证明天不迟到吗？",
-          "pinyin": "Nǐ néng bǎozhèng míngtiān bù chídào ma?",
-          "en": "Can you guarantee you won’t be late tomorrow?"
-        }
-      ]
-    },
-    {
-      "hanzi": "本来",
-      "pinyin": "běnlái",
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
       "pos": [
         "adverb",
         "adjective"
       ],
-      "meaning": "originally, at first; (as an adjective) original",
-      "shortMeaning": "originally",
+      "meaning": "had better; best, the best",
+      "shortMeaning": "had better / best",
       "usage": [
-        "Contrasts the original situation with what happened later, often with 后来 (later) or 现在 (now): 我本来想去，后来太累了，就没去。",
-        "Can mean “of course / naturally” when something is expected: 学生本来就应该努力学习。",
-        "As an adjective before a noun: 本来的样子 (the original appearance), 本来的计划 (the original plan)."
+        [
+          "As an adverb before a verb, 最好 gives advice: ",
+          {
+            "pattern": "最好 + verb"
+          },
+          ", e.g. 你最好早点儿睡 (you had better go to bed early)."
+        ],
+        [
+          "Negative advice: ",
+          {
+            "pattern": "最好 + 别/不要 + verb"
+          },
+          ", e.g. 最好别迟到 (you’d better not be late)."
+        ],
+        [
+          "As an adjective, 最好 means “the best”: 这是最好的办法 (this is the best way)."
+        ]
       ],
       "examples": [
         {
-          "zh": "我本来想周末去旅行，可是突然要加班。",
-          "pinyin": "Wǒ běnlái xiǎng zhōumò qù lǚxíng, kěshì tūrán yào jiābān.",
-          "en": "I originally wanted to travel this weekend, but suddenly I had to work overtime."
+          "zh": "明天可能下雨，你最好带把伞。",
+          "pinyin": "Míngtiān kěnéng xià yǔ, nǐ zuìhǎo dài bǎ sǎn.",
+          "en": "It may rain tomorrow, so you had better bring an umbrella."
         },
         {
-          "zh": "他本来不喜欢运动，现在每天都跑步。",
-          "pinyin": "Tā běnlái bù xǐhuan yùndòng, xiànzài měitiān dōu pǎobù.",
-          "en": "He didn’t like exercise originally, but now he runs every day."
-        },
-        {
-          "zh": "会议本来安排在星期一，后来改到了星期三。",
-          "pinyin": "Huìyì běnlái ānpái zài xīngqīyī, hòulái gǎi dào le xīngqīsān.",
-          "en": "The meeting was originally scheduled for Monday, but was later moved to Wednesday."
+          "zh": "对我来说，诚实是最好的优点。",
+          "pinyin": "Duì wǒ lái shuō, chéngshí shì zuìhǎo de yōudiǎn.",
+          "en": "For me, honesty is the best quality."
         }
       ]
     },
     {
-      "hanzi": "好像",
-      "pinyin": "hǎoxiàng",
+      "hanzi": "共同",
+      "pinyin": "gòngtóng",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "common, shared; jointly, together",
+      "shortMeaning": "common / shared",
+      "usage": [
+        [
+          "Before a noun: ",
+          {
+            "pattern": "共同的 + noun"
+          },
+          ", e.g. 共同的爱好 (shared interests), 共同的朋友 (mutual friends)."
+        ],
+        [
+          "Before a verb: do something jointly: 共同努力 (work hard together), 共同生活 (live together)."
+        ],
+        [
+          "共同 emphasises sharing; 一起 simply means “together” in time or place."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我们俩有很多共同的爱好。",
+          "pinyin": "Wǒmen liǎ yǒu hěn duō gòngtóng de àihào.",
+          "en": "The two of us have many interests in common."
+        },
+        {
+          "zh": "这个问题需要大家共同努力才能解决。",
+          "pinyin": "Zhège wèntí xūyào dàjiā gòngtóng nǔlì cáinéng jiějué.",
+          "en": "This problem can only be solved if everyone works hard together."
+        }
+      ]
+    },
+    {
+      "hanzi": "适合",
+      "pinyin": "shìhé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to suit, to fit, to be suitable for",
+      "shortMeaning": "to suit",
+      "usage": [
+        [
+          {
+            "pattern": "适合 + noun/person"
+          },
+          ": 这件衣服很适合你 (this piece of clothing suits you well)."
+        ],
+        [
+          {
+            "pattern": "适合 + verb phrase"
+          },
+          ": 这里适合散步 (this place is good for walking)."
+        ],
+        [
+          "适合 means something matches someone or a purpose; 合适 is an adjective: 这个时间很合适 (this time is suitable)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这双鞋很适合你，穿着也很舒服。",
+          "pinyin": "Zhè shuāng xié hěn shìhé nǐ, chuān zhe yě hěn shūfu.",
+          "en": "This pair of shoes suits you well, and they are comfortable to wear."
+        },
+        {
+          "zh": "我觉得这份工作不太适合我。",
+          "pinyin": "Wǒ juéde zhè fèn gōngzuò bú tài shìhé wǒ.",
+          "en": "I feel this job doesn’t suit me very well."
+        }
+      ]
+    },
+    {
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "happy, blessed; happiness",
+      "shortMeaning": "happy / happiness",
+      "usage": [
+        [
+          "Describes a lasting sense of contentment, often about family or life: 幸福的生活 (a happy life), 幸福的家庭 (a happy family)."
+        ],
+        [
+          "As a noun: 追求幸福 (pursue happiness)."
+        ],
+        [
+          "幸福 is deeper and longer-lasting than 高兴, which is a momentary feeling of being glad."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "祝你们幸福！",
+          "pinyin": "Zhù nǐmen xìngfú!",
+          "en": "Wishing you both happiness!"
+        },
+        {
+          "zh": "能和家人在一起，她觉得很幸福。",
+          "pinyin": "Néng hé jiārén zài yìqǐ, tā juéde hěn xìngfú.",
+          "en": "Being able to be with her family, she feels very happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "life; to live",
+      "shortMeaning": "life / to live",
+      "usage": [
+        [
+          "As a noun, daily life: 日常生活 (daily life), 大学生活 (university life), 生活习惯 (lifestyle habits)."
+        ],
+        [
+          "As a verb, to live somewhere or in some way: ",
+          {
+            "pattern": "在 + place + 生活"
+          },
+          ", e.g. 他在国外生活了五年。"
+        ],
+        [
+          "生活 is everyday life; 生命 is life as opposed to death."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "来到这个城市以后，我的生活变得更丰富了。",
+          "pinyin": "Lái dào zhège chéngshì yǐhòu, wǒ de shēnghuó biàn de gèng fēngfù le.",
+          "en": "After coming to this city, my life has become richer."
+        },
+        {
+          "zh": "奶奶一个人生活，但是每天都很快乐。",
+          "pinyin": "Nǎinai yí ge rén shēnghuó, dànshì měitiān dōu hěn kuàilè.",
+          "en": "Grandma lives alone, but she is happy every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "just, just now (a short time ago)",
+      "shortMeaning": "just (now)",
+      "usage": [
+        [
+          "Put 刚 directly before the verb: ",
+          {
+            "pattern": "刚 + verb"
+          },
+          ", e.g. 他刚走 (he just left)."
+        ],
+        [
+          "Often followed by 就 in the next clause: ",
+          {
+            "pattern": "刚…，就…"
+          },
+          " (no sooner… than…), e.g. 我刚到家，就下雨了。"
+        ],
+        [
+          "刚才 is a time noun (“a moment ago”) and can start a sentence; 刚 is an adverb and must go before a verb."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我刚下班，还没吃晚饭呢。",
+          "pinyin": "Wǒ gāng xiàbān, hái méi chī wǎnfàn ne.",
+          "en": "I just got off work and haven’t had dinner yet."
+        },
+        {
+          "zh": "她刚坐下，电话就响了。",
+          "pinyin": "Tā gāng zuòxia, diànhuà jiù xiǎng le.",
+          "en": "She had just sat down when the phone rang."
+        }
+      ]
+    },
+    {
+      "hanzi": "浪漫",
+      "pinyin": "làngmàn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "romantic",
+      "shortMeaning": "romantic",
+      "usage": [
+        [
+          "Describes people, places or events: 浪漫的人 (a romantic person), 浪漫的地方 (a romantic place), 浪漫的约会 (a romantic date)."
+        ],
+        [
+          "Often used with 很 or 非常: 那家餐厅很浪漫。"
+        ],
+        [
+          "浪漫 is a loanword; it describes a mood or style, not simply “loving”."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "他送了她一束花，真浪漫！",
+          "pinyin": "Tā sòng le tā yí shù huā, zhēn làngmàn!",
+          "en": "He gave her a bunch of flowers; how romantic!"
+        },
+        {
+          "zh": "晚上在海边看星星，是一件很浪漫的事。",
+          "pinyin": "Wǎnshang zài hǎibiān kàn xīngxing, shì yí jiàn hěn làngmàn de shì.",
+          "en": "Watching the stars by the sea at night is a very romantic thing to do."
+        }
+      ]
+    },
+    {
+      "hanzi": "够",
+      "pinyin": "gòu",
       "pos": [
         "verb",
         "adverb"
       ],
-      "meaning": "to seem, to be like; as if, apparently",
-      "shortMeaning": "to seem",
+      "meaning": "to be enough, to be sufficient; quite, rather",
+      "shortMeaning": "enough",
       "usage": [
         [
-          "Expresses an uncertain impression: ",
+          "As a verb: ",
           {
-            "pattern": "好像 + clause"
+            "pattern": "够 + verb"
           },
-          ", e.g. 他好像生病了。“He seems to be sick.”"
+          " or ",
+          {
+            "pattern": "够 + 了"
+          },
+          ", e.g. 这些钱够买票吗？(Is this money enough to buy the tickets?)"
         ],
         [
-          {
-            "pattern": "好像…一样 / 似的"
-          },
-          " makes a comparison: 她好像很累一样。“She looks as if she is very tired.”"
+          "Negative: 不够 (not enough), e.g. 时间不够了 (there isn’t enough time)."
         ],
-        "Often softened with 吧 at the end: 好像要下雨了吧。“It looks like it’s going to rain, doesn’t it?”",
-        "Unlike 像 (xiàng, “to resemble”), 好像 usually expresses a guess rather than a statement of fact."
+        [
+          "Before an adjective, 够 means “quite”: 够好了 (good enough), 够累的 (quite tiring)."
+        ]
       ],
       "examples": [
         {
-          "zh": "外面好像下雨了，你带伞了吗？",
-          "pinyin": "Wàimiàn hǎoxiàng xià yǔ le, nǐ dài sǎn le ma?",
-          "en": "It seems to be raining outside. Did you bring an umbrella?"
+          "zh": "这些菜够五个人吃了。",
+          "pinyin": "Zhèxiē cài gòu wǔ ge rén chī le.",
+          "en": "This food is enough for five people."
         },
         {
-          "zh": "他好像不太高兴，是不是遇到了什么问题？",
-          "pinyin": "Tā hǎoxiàng bú tài gāoxìng, shì bu shì yùdào le shénme wèntí?",
-          "en": "He doesn’t seem very happy. Did he run into some problem?"
+          "zh": "时间不够了，我们快走吧。",
+          "pinyin": "Shíjiān bú gòu le, wǒmen kuài zǒu ba.",
+          "en": "There isn’t enough time; let’s go quickly."
+        }
+      ]
+    },
+    {
+      "hanzi": "缺点",
+      "pinyin": "quēdiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "shortcoming, flaw, weak point",
+      "shortMeaning": "shortcoming",
+      "usage": [
+        [
+          "Measure word 个: 一个缺点. Common verbs: 有缺点 (have shortcomings), 改掉缺点 (correct a shortcoming)."
+        ],
+        [
+          "The opposite is 优点 (strong point, merit)."
+        ],
+        [
+          "缺点 is about a person’s or thing’s flaw; 错误 is a mistake or error."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "每个人都有优点和缺点。",
+          "pinyin": "Měi ge rén dōu yǒu yōudiǎn hé quēdiǎn.",
+          "en": "Everyone has strong points and shortcomings."
         },
         {
-          "zh": "这个菜的味道好像妈妈做的一样。",
-          "pinyin": "Zhège cài de wèidào hǎoxiàng māma zuò de yíyàng.",
-          "en": "This dish tastes just like the ones my mother makes."
+          "zh": "他最大的缺点是做事太慢。",
+          "pinyin": "Tā zuì dà de quēdiǎn shì zuòshì tài màn.",
+          "en": "His biggest shortcoming is that he does things too slowly."
+        }
+      ]
+    },
+    {
+      "hanzi": "接受",
+      "pinyin": "jiēshòu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to accept",
+      "shortMeaning": "to accept",
+      "usage": [
+        [
+          {
+            "pattern": "接受 + noun"
+          },
+          ": 接受建议 (accept a suggestion), 接受邀请 (accept an invitation), 接受礼物 (accept a gift)."
+        ],
+        [
+          "Also for abstract things: 接受别人的缺点 (accept someone’s shortcomings), 接受新的想法 (accept new ideas)."
+        ],
+        [
+          "接受 is to accept willingly; 收到 is simply to receive something."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你的邀请，我很高兴地接受了。",
+          "pinyin": "Xièxie nǐ de yāoqǐng, wǒ hěn gāoxìng de jiēshòu le.",
+          "en": "Thank you for your invitation; I happily accepted it."
+        },
+        {
+          "zh": "真正爱一个人，就要接受他的缺点。",
+          "pinyin": "Zhēnzhèng ài yí ge rén, jiù yào jiēshòu tā de quēdiǎn.",
+          "en": "To truly love someone, you have to accept their shortcomings."
+        }
+      ]
+    },
+    {
+      "hanzi": "羡慕",
+      "pinyin": "xiànmù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to envy, to admire (and wish to have the same)",
+      "shortMeaning": "to envy",
+      "usage": [
+        [
+          {
+            "pattern": "羡慕 + person"
+          },
+          " or ",
+          {
+            "pattern": "羡慕 + person’s + something"
+          },
+          ": 我羡慕她的好工作。"
+        ],
+        [
+          "Often used with 很 or 真: 我真羡慕你！(I really envy you!)"
+        ],
+        [
+          "羡慕 is usually mild and positive; 嫉妒 is stronger jealousy."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她会说四种语言，我很羡慕她。",
+          "pinyin": "Tā huì shuō sì zhǒng yǔyán, wǒ hěn xiànmù tā.",
+          "en": "She can speak four languages; I really envy her."
+        },
+        {
+          "zh": "大家都羡慕他们俩的幸福生活。",
+          "pinyin": "Dàjiā dōu xiànmù tāmen liǎ de xìngfú shēnghuó.",
+          "en": "Everyone envies the happy life the two of them have."
+        }
+      ]
+    },
+    {
+      "hanzi": "爱情",
+      "pinyin": "àiqíng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "romantic love",
+      "shortMeaning": "(romantic) love",
+      "usage": [
+        [
+          "Used for romantic love between partners: 美好的爱情 (beautiful love), 爱情故事 (love story), 爱情电影 (romance film)."
+        ],
+        [
+          "爱情 is a noun; the verb “to love” is 爱."
+        ],
+        [
+          "爱情 is romantic love; 友情 or 友谊 is friendship, and 亲情 is love between family members."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这本小说讲的是一段简单而美好的爱情。",
+          "pinyin": "Zhè běn xiǎoshuō jiǎng de shì yí duàn jiǎndān ér měihǎo de àiqíng.",
+          "en": "This novel tells of a simple and beautiful love."
+        },
+        {
+          "zh": "很多人相信，真正的爱情需要互相理解。",
+          "pinyin": "Hěn duō rén xiāngxìn, zhēnzhèng de àiqíng xūyào hùxiāng lǐjiě.",
+          "en": "Many people believe that true love requires understanding each other."
+        }
+      ]
+    },
+    {
+      "hanzi": "星星",
+      "pinyin": "xīngxing",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "star",
+      "shortMeaning": "star",
+      "usage": [
+        [
+          "Measure word 颗: 一颗星星. The second syllable is neutral: xīngxing."
+        ],
+        [
+          "Common phrases: 天上的星星 (the stars in the sky), 看星星 (look at the stars)."
+        ],
+        [
+          "In everyday speech people say 星星; 星 is used in compounds such as 明星 (celebrity) and 五星 (five-star)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "今天晚上没有云，天上的星星特别亮。",
+          "pinyin": "Jīntiān wǎnshang méiyǒu yún, tiānshàng de xīngxing tèbié liàng.",
+          "en": "There are no clouds tonight, and the stars in the sky are especially bright."
+        },
+        {
+          "zh": "小时候，我喜欢躺在草地上数星星。",
+          "pinyin": "Xiǎoshíhou, wǒ xǐhuan tǎng zài cǎodì shàng shǔ xīngxing.",
+          "en": "When I was little, I liked lying on the grass and counting stars."
+        }
+      ]
+    },
+    {
+      "hanzi": "即使",
+      "pinyin": "jíshǐ",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "even if, even though",
+      "shortMeaning": "even if",
+      "usage": [
+        [
+          "Paired with 也 or 还: ",
+          {
+            "pattern": "即使…，也/还…"
+          },
+          ", e.g. 即使下雨，我们也去。"
+        ],
+        [
+          "即使 talks about a hypothetical situation; 虽然 states a fact (“although”)."
+        ],
+        [
+          "即使 can come before or after the subject of the first clause."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "即使工作很忙，他也每天给妈妈打电话。",
+          "pinyin": "Jíshǐ gōngzuò hěn máng, tā yě měitiān gěi māma dǎ diànhuà.",
+          "en": "Even if work is very busy, he still calls his mum every day."
+        },
+        {
+          "zh": "即使你不同意，也应该听我说完。",
+          "pinyin": "Jíshǐ nǐ bù tóngyì, yě yīnggāi tīng wǒ shuō wán.",
+          "en": "Even if you disagree, you should still hear me out."
+        }
+      ]
+    },
+    {
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to work overtime",
+      "shortMeaning": "to work overtime",
+      "usage": [
+        [
+          "A separable verb–object compound: 加了两个小时班 (worked two extra hours), 加了一晚上班 (worked overtime all evening)."
+        ],
+        [
+          "Common phrases: 经常加班 (often work overtime), 加班费 (overtime pay)."
+        ],
+        [
+          "加班 already means working extra hours, so it is not used with 工作 as an object."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这个星期他每天都加班到很晚。",
+          "pinyin": "Zhège xīngqī tā měitiān dōu jiābān dào hěn wǎn.",
+          "en": "This week he worked overtime until very late every day."
+        },
+        {
+          "zh": "我不喜欢加班，下班后想多陪陪家人。",
+          "pinyin": "Wǒ bù xǐhuan jiābān, xiàbān hòu xiǎng duō péipei jiārén.",
+          "en": "I don’t like working overtime; after work I want to spend more time with my family."
+        }
+      ]
+    },
+    {
+      "hanzi": "亮",
+      "pinyin": "liàng",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "bright, light; to shine, to light up",
+      "shortMeaning": "bright",
+      "usage": [
+        [
+          "As an adjective: 灯很亮 (the light is bright), 天亮了 (it is getting light, dawn)."
+        ],
+        [
+          "As a verb: 灯亮了 (the light came on)."
+        ],
+        "亮 can also describe people: 眼睛很亮 (bright eyes). 明亮 (bright) is a common related word."
+      ],
+      "examples": [
+        {
+          "zh": "房间里的灯太亮了，我有点儿不习惯。",
+          "pinyin": "Fángjiān lǐ de dēng tài liàng le, wǒ yǒudiǎnr bù xíguàn.",
+          "en": "The light in the room is too bright; I’m not quite used to it."
+        },
+        {
+          "zh": "天还没亮，他就起床去跑步了。",
+          "pinyin": "Tiān hái méi liàng, tā jiù qǐchuáng qù pǎobù le.",
+          "en": "Before it was even light, he got up and went for a run."
+        }
+      ]
+    },
+    {
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to move, to touch (emotionally); moved, touched",
+      "shortMeaning": "to be moved",
+      "usage": [
+        [
+          "To move someone: ",
+          {
+            "pattern": "something + 让/使 + person + 感动"
+          },
+          ", e.g. 他的话让我很感动。"
+        ],
+        [
+          "To be moved: 我很感动 (I was very moved), 感动得哭了 (was moved to tears)."
+        ],
+        [
+          "感动 describes being emotionally touched; 激动 means excited or agitated."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "看到这部电影，很多人都感动得哭了。",
+          "pinyin": "Kàndào zhè bù diànyǐng, hěn duō rén dōu gǎndòng de kū le.",
+          "en": "Watching this film, many people were moved to tears."
+        },
+        {
+          "zh": "朋友们为我准备的生日会让我非常感动。",
+          "pinyin": "Péngyoumen wèi wǒ zhǔnbèi de shēngrìhuì ràng wǒ fēicháng gǎndòng.",
+          "en": "The birthday party my friends prepared for me moved me deeply."
+        }
+      ]
+    },
+    {
+      "hanzi": "自然",
+      "pinyin": "zìrán",
+      "pos": [
+        "noun",
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "nature; natural; naturally, of course",
+      "shortMeaning": "nature / natural",
+      "usage": [
+        [
+          "As a noun: 大自然 (nature), 热爱自然 (love nature)."
+        ],
+        [
+          "As an adjective or adverb: 自然风景 (natural scenery), 表现得很自然 (behave naturally)."
+        ],
+        [
+          "As a connector, 自然 means “naturally, of course”: 你努力了，自然会进步。"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "周末我们喜欢去郊外，亲近自然。",
+          "pinyin": "Zhōumò wǒmen xǐhuan qù jiāowài, qīnjìn zìrán.",
+          "en": "At weekends we like going to the countryside to get close to nature."
+        },
+        {
+          "zh": "第一次上台，她有点儿紧张，但是笑得很自然。",
+          "pinyin": "Dì-yī cì shàngtái, tā yǒudiǎnr jǐnzhāng, dànshì xiào de hěn zìrán.",
+          "en": "The first time on stage she was a bit nervous, but she smiled very naturally."
+        }
+      ]
+    },
+    {
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cause, reason",
+      "shortMeaning": "reason / cause",
+      "usage": [
+        [
+          "Ask for a reason: ",
+          {
+            "pattern": "…的原因是什么？"
+          },
+          " Give one: ",
+          {
+            "pattern": "原因是…"
+          },
+          "."
+        ],
+        [
+          "Measure word 个: 有两个原因 (there are two reasons)."
+        ],
+        [
+          "原因 is the cause; 结果 is the result. 因为…所以… is used to link a cause and a result in a sentence."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你不想去的原因是什么？",
+          "pinyin": "Nǐ bù xiǎng qù de yuányīn shì shénme?",
+          "en": "What is the reason you don’t want to go?"
+        },
+        {
+          "zh": "他迟到的原因是路上堵车了。",
+          "pinyin": "Tā chídào de yuányīn shì lùshang dǔchē le.",
+          "en": "The reason he was late is that there was a traffic jam on the way."
+        }
+      ]
+    },
+    {
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "mutually, each other",
+      "shortMeaning": "each other",
+      "usage": [
+        [
+          "Put 互相 before a verb: ",
+          {
+            "pattern": "互相 + verb"
+          },
+          ", e.g. 互相帮助 (help each other), 互相学习 (learn from each other)."
+        ],
+        [
+          "互相 is an adverb, so it does not take 的 and is not used as an object; 彼此 can be used as an object."
+        ],
+        [
+          "Often paired with 应该 or 要: 朋友之间应该互相理解。"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "同学之间应该互相帮助。",
+          "pinyin": "Tóngxué zhījiān yīnggāi hùxiāng bāngzhù.",
+          "en": "Classmates should help each other."
+        },
+        {
+          "zh": "他们俩互相了解，也互相信任。",
+          "pinyin": "Tāmen liǎ hùxiāng liǎojiě, yě hùxiāng xìnrèn.",
+          "en": "The two of them understand each other and trust each other."
+        }
+      ]
+    },
+    {
+      "hanzi": "吸引",
+      "pinyin": "xīyǐn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to attract, to draw",
+      "shortMeaning": "to attract",
+      "usage": [
+        [
+          {
+            "pattern": "吸引 + person"
+          },
+          ": 这个城市吸引了很多游客 (this city has attracted many tourists)."
+        ],
+        [
+          "Often with 被: ",
+          {
+            "pattern": "被 + something + 吸引"
+          },
+          ", e.g. 我被那幅画吸引了。"
+        ],
+        [
+          "吸引人 means “attractive, appealing”: 这个故事很吸引人。"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "他的幽默吸引了很多朋友。",
+          "pinyin": "Tā de yōumò xīyǐn le hěn duō péngyou.",
+          "en": "His humour has attracted many friends."
+        },
+        {
+          "zh": "这家书店安静又舒服，吸引了不少学生。",
+          "pinyin": "Zhè jiā shūdiàn ānjìng yòu shūfu, xīyǐn le bù shǎo xuésheng.",
+          "en": "This bookshop is quiet and comfortable, and it has attracted quite a few students."
+        }
+      ]
+    },
+    {
+      "hanzi": "幽默",
+      "pinyin": "yōumò",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "humorous, funny; humour",
+      "shortMeaning": "humorous",
+      "usage": [
+        [
+          "As an adjective: 他很幽默 (he is very humorous), 幽默的故事 (a humorous story)."
+        ],
+        [
+          "As a noun: 幽默感 (sense of humour), 有幽默感 (have a sense of humour)."
+        ],
+        [
+          "幽默 is a loanword and is usually positive; 好笑 simply means “funny”."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢幽默的人，跟他们在一起很开心。",
+          "pinyin": "Wǒ xǐhuan yōumò de rén, gēn tāmen zài yìqǐ hěn kāixīn.",
+          "en": "I like humorous people; being with them makes me happy."
+        },
+        {
+          "zh": "他很有幽默感，常常把同事们逗笑。",
+          "pinyin": "Tā hěn yǒu yōumògǎn, chángcháng bǎ tóngshìmen dòu xiào.",
+          "en": "He has a great sense of humour and often makes his colleagues laugh."
+        }
+      ]
+    },
+    {
+      "hanzi": "脾气",
+      "pinyin": "píqi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "temper, temperament",
+      "shortMeaning": "temper",
+      "usage": [
+        [
+          "Common descriptions: 脾气好 (good-tempered), 脾气不好 (bad-tempered), 发脾气 (lose one’s temper)."
+        ],
+        [
+          "有脾气 can mean “to have a temper”, i.e. to get angry easily."
+        ],
+        [
+          "脾气 focuses on temper and moods; 性格 is the whole personality."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我爸爸脾气很好，很少生气。",
+          "pinyin": "Wǒ bàba píqi hěn hǎo, hěn shǎo shēngqì.",
+          "en": "My father is very good-tempered and rarely gets angry."
+        },
+        {
+          "zh": "他一着急就发脾气，大家都有点儿怕他。",
+          "pinyin": "Tā yì zháojí jiù fā píqi, dàjiā dōu yǒudiǎnr pà tā.",
+          "en": "As soon as he gets anxious he loses his temper, and everyone is a bit afraid of him."
+        }
+      ]
+    },
+    {
+      "hanzi": "法律",
+      "pinyin": "fǎlǜ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "law",
+      "shortMeaning": "law",
+      "usage": [
+        [
+          "Common phrases: 学习法律 (study law), 遵守法律 (obey the law), 法律问题 (legal issue)."
+        ],
+        "法律 refers to the law in general. For one specific law, people usually say 一条法律 or, more formally, 一部法律.",
+        "法律问题 means “a legal issue”; 法律专业 means “the law major” at university."
+      ],
+      "examples": [
+        {
+          "zh": "我妹妹在大学学习法律。",
+          "pinyin": "Wǒ mèimei zài dàxué xuéxí fǎlǜ.",
+          "en": "My younger sister studies law at university."
+        },
+        {
+          "zh": "每个人都应该遵守法律。",
+          "pinyin": "Měi ge rén dōu yīnggāi zūnshǒu fǎlǜ.",
+          "en": "Everyone should obey the law."
         }
       ]
     }
@@ -284,7 +1155,7 @@
       "intro": [
         "Choose the best word for each blank: ",
         {
-          "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像"
+          "zh": "俩 · 印象 · 深 · 熟悉 · 不仅 · 性格 · 开玩笑 · 从来 · 最好 · 共同 · 适合 · 幸福 · 生活 · 刚 · 浪漫 · 够 · 缺点 · 接受 · 羡慕 · 爱情 · 星星 · 即使 · 加班 · 亮 · 感动 · 自然 · 原因 · 互相 · 吸引 · 幽默 · 脾气 · 法律"
         },
         ". Each word is used once."
       ],
@@ -292,51 +1163,41 @@
         {
           "lang": "zh-Hans",
           "content": [
-            "请",
+            "我们",
             {
               "blank": ""
             },
-            "要求填写这张表。"
+            "是在同一个城市长大的，从小就认识。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "每天早上我都",
+            "那位新老师给我的第一",
             {
               "blank": ""
             },
-            "上班，从来不迟到。"
+            "很好。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "秘书已经把下周的会议",
+            "这个湖很",
             {
               "blank": ""
             },
-            "好了。"
+            "，游泳的时候要小心。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "为了",
+            "我刚搬来，对附近的商店还不",
             {
               "blank": ""
             },
-            "森林，政府禁止在这里砍树。"
-          ]
-        },
-        {
-          "lang": "zh-Hans",
-          "content": [
-            "我",
-            {
-              "blank": ""
-            },
-            "以后再也不迟到了。"
+            "。"
           ]
         },
         {
@@ -346,17 +1207,277 @@
             {
               "blank": ""
             },
-            "是个老师，后来改做生意了。"
+            "会弹钢琴，而且唱歌唱得很好。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "天上有很多黑云，",
+            "她的",
             {
               "blank": ""
             },
-            "要下雨了。"
+            "很开朗，很容易和别人成为朋友。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别当真，他只是在跟你",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "没吃过这么好吃的蛋糕。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你发烧了，",
+            {
+              "blank": ""
+            },
+            "在家休息，别去上班。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我和他有很多",
+            {
+              "blank": ""
+            },
+            "的朋友，所以很快就认识了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件外套的颜色很",
+            {
+              "blank": ""
+            },
+            "你。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "祝你们新婚快乐，生活",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "毕业以后，他一直在上海",
+            {
+              "blank": ""
+            },
+            "和工作。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "回到家，就接到了她的电话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他在烛光下为她弹了一首曲子，真",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这些钱不",
+            {
+              "blank": ""
+            },
+            "买那台电脑。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每个人都有",
+            {
+              "blank": ""
+            },
+            "，重要的是愿意改正。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他想了很久，最后",
+            {
+              "blank": ""
+            },
+            "了我们的建议。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她每年都能去很多国家旅行，我真",
+            {
+              "blank": ""
+            },
+            "她。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这部电影讲的是一对年轻人的",
+            {
+              "blank": ""
+            },
+            "故事。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "夏天的晚上，我们坐在院子里看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "明天下雨，我们也要按时出发。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天事情太多，晚上我可能要",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚上请把灯打开，房间里就",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的故事让在场的每个人都很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "拍照的时候，请笑得",
+            {
+              "blank": ""
+            },
+            "一点儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他没来上课，你知道",
+            {
+              "blank": ""
+            },
+            "吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "好朋友之间应该",
+            {
+              "blank": ""
+            },
+            "帮助。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这座城市的美景",
+            {
+              "blank": ""
+            },
+            "了很多外国游客。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他说话很",
+            {
+              "blank": ""
+            },
+            "，总能让大家笑起来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "不太好，一生气就大声说话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每位公民都应该遵守",
+            {
+              "blank": ""
+            },
+            "。"
           ]
         }
       ],
@@ -364,13 +1485,38 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "按照（请按照要求填写这张表。Please fill in this form as required.）",
-            "按时（每天早上我都按时上班。I arrive at work on time every morning.）",
-            "安排（秘书已经把下周的会议安排好了。The secretary has already arranged next week’s meetings.）",
-            "保护（为了保护森林… In order to protect the forest…）",
-            "保证（我保证以后再也不迟到了。I promise I will never be late again.）",
-            "本来（他本来是个老师… He was originally a teacher…）",
-            "好像（…好像要下雨了。…it looks like it’s going to rain.）"
+            "俩（我们俩是在同一个城市长大的。The two of us grew up in the same city.）",
+            "印象（那位新老师给我的第一印象很好。The new teacher gave me a very good first impression.）",
+            "深（这个湖很深。This lake is very deep.）",
+            "熟悉（…对附近的商店还不熟悉。…not yet familiar with the nearby shops.）",
+            "不仅（他不仅会弹钢琴… He can not only play the piano…）",
+            "性格（她的性格很开朗。She has a cheerful personality.）",
+            "开玩笑（…他只是在跟你开玩笑。…he is only joking with you.）",
+            "从来（我从来没吃过这么好吃的蛋糕。I have never eaten such a delicious cake.）",
+            "最好（…最好在家休息… …you had better rest at home…）",
+            "共同（…有很多共同的朋友… …have many friends in common…）",
+            "适合（这件外套的颜色很适合你。The colour of this coat suits you well.）",
+            "幸福（祝你们新婚快乐，生活幸福！Wishing you a happy marriage and a happy life!）",
+            "生活（…他一直在上海生活和工作。…he has been living and working in Shanghai.）",
+            "刚（我刚回到家，就接到了她的电话。I had just got home when I received her call.）",
+            "浪漫（…真浪漫！…how romantic!）",
+            "够（这些钱不够买那台电脑。This money is not enough to buy that computer.）",
+            "缺点（每个人都有缺点。Everyone has shortcomings.）",
+            "接受（…最后接受了我们的建议。…finally accepted our suggestion.）",
+            "羡慕（…我真羡慕她。…I really envy her.）",
+            "爱情（…一对年轻人的爱情故事。…a love story about two young people.）",
+            "星星（…我们坐在院子里看星星。…we sit in the yard and look at the stars.）",
+            "即使（即使明天下雨，我们也要按时出发。Even if it rains tomorrow, we will still set off on time.）",
+            "加班（…晚上我可能要加班。…I may have to work overtime tonight.）",
+            "亮（晚上请把灯打开，房间里就亮了。Turn on the light in the evening and the room will be bright.）",
+            "感动（他的故事让在场的每个人都很感动。His story moved everyone present.）",
+            "自然（…请笑得自然一点儿。…please smile a bit more naturally.）",
+            "原因（…你知道原因吗？…do you know the reason?）",
+            "互相（好朋友之间应该互相帮助。Good friends should help each other.）",
+            "吸引（这座城市的美景吸引了很多外国游客。The city’s beautiful scenery has attracted many foreign tourists.）",
+            "幽默（他说话很幽默。He is very humorous when he talks.）",
+            "脾气（他脾气不太好。He is rather bad-tempered.）",
+            "法律（每位公民都应该遵守法律。Every citizen should obey the law.）"
           ]
         }
       }
@@ -379,54 +1525,101 @@
       "id": "B",
       "title": "B. Translation & usage choice",
       "items": [
-        "Translate into Chinese: “I originally planned to go to the library this afternoon, but it seems to be raining.”",
-        "Translate into Chinese: “Please finish the work on time according to the manager’s arrangement.”",
+        "Translate into Chinese: “The two of us have many interests in common.”",
+        "Translate into Chinese: “Even if you are busy, you had better call your parents.”",
+        "Translate into Chinese: “She is not only humorous, but also has a good temper.”",
         [
           "Translate into English: ",
           {
-            "zh": "这家商店保证它的产品质量很好。"
+            "zh": "我刚到家，就下起雨来了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "真正的爱情需要互相理解和接受对方的缺点。"
           }
         ],
         [
           "Choose the correct word: ",
           {
-            "zh": "我们应该（　）环境，不要乱扔垃圾。"
+            "zh": "我（　）没去过那个地方。"
           },
-          " A. 保证　B. 保护　C. 按照"
+          " A. 刚　B. 从来　C. 最好"
         ],
         [
           "Choose the correct word: ",
           {
-            "zh": "你（　）很累，先休息一下吧。"
+            "zh": "这条河很（　），小孩子不要下去游泳。"
           },
-          " A. 好像　B. 按时　C. 安排"
+          " A. 深　B. 亮　C. 够"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他们俩第一次见面时，彼此留下了很好的（　）。"
+          },
+          " A. 性格　B. 印象　C. 原因"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他迟到的（　）是路上堵车。"
+          },
+          " A. 缺点　B. 脾气　C. 原因"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这份工作很（　）你，你应该试一试。"
+          },
+          " A. 适合　B. 接受　C. 吸引"
         ],
         [
           "Explain the difference between ",
           {
-            "zh": "按时"
+            "zh": "性格"
           },
           " and ",
           {
-            "zh": "按照"
+            "zh": "脾气"
           },
           " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我们俩个明天一起去看电影。"
+          },
+          " Write the correct sentence."
         ]
       ],
       "answers": {
         "list": [
           {
             "lang": "zh-Hans",
-            "content": "我本来打算今天下午去图书馆，可是好像要下雨了。"
+            "content": "我们俩有很多共同的爱好。"
           },
           {
             "lang": "zh-Hans",
-            "content": "请按照经理的安排按时完成工作。"
+            "content": "即使你很忙，也最好给父母打个电话。"
           },
-          "This store guarantees that the quality of its products is very good.",
-          "B. 保护 — “We should protect the environment and not litter.”",
-          "A. 好像 — “You seem very tired; rest a bit first.”",
-          "按时 is an adverb meaning “on time” and goes directly before a verb (按时完成). 按照 is a preposition meaning “according to” and must be followed by a noun such as a plan, rule or request (按照计划完成)."
+          {
+            "lang": "zh-Hans",
+            "content": "她不仅很幽默，而且脾气也很好。"
+          },
+          "I had just got home when it started to rain.",
+          "True love requires understanding each other and accepting each other’s shortcomings.",
+          "B. 从来 — “I have never been to that place.”",
+          "A. 深 — “This river is very deep; small children shouldn’t go in to swim.”",
+          "B. 印象 — “When the two of them first met, they left each other with a very good impression.”",
+          "C. 原因 — “The reason he was late is that there was a traffic jam on the way.”",
+          "A. 适合 — “This job suits you well; you should give it a try.”",
+          "性格 is a person’s overall personality or nature (性格开朗, 性格内向). 脾气 is about temper, especially how easily someone gets angry (脾气好, 发脾气).",
+          {
+            "lang": "zh-Hans",
+            "content": "我们俩明天一起去看电影。（“俩”已经包含“个”的意思，后面不能再加“个”。）"
+          }
         ]
       }
     },
@@ -435,91 +1628,125 @@
       "title": "C. Short dialogue",
       "dialogue": [
         {
-          "speaker": "小李",
+          "speaker": "小美",
           "text": [
-            "经理，下个月的出差你",
+            "听说你",
             {
               "blank": "（1）"
             },
-            "好了吗？"
+            "交了一个男朋友？他怎么样？"
           ]
         },
         {
-          "speaker": "经理",
+          "speaker": "小丽",
           "text": [
-            "我",
+            "他叫王阳。第一次见面，他就给我留下了很",
             {
               "blank": "（2）"
             },
-            "打算星期一出发，可是客户说那天没有时间。"
+            "的印象。"
           ]
         },
         {
-          "speaker": "小李",
+          "speaker": "小美",
           "text": [
-            "客户",
+            "为什么？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "他",
             {
               "blank": "（3）"
             },
-            "希望星期三见面，我们改到星期三吧。"
-          ]
-        },
-        {
-          "speaker": "经理",
-          "text": [
-            "好，请你",
+            "很幽默，而且对人很热情。我们有很多",
             {
               "blank": "（4）"
             },
-            "客户的时间来安排。"
+            "的爱好，比如看电影、爬山。"
           ]
         },
         {
-          "speaker": "小李",
+          "speaker": "小美",
           "text": [
-            "没问题，我",
+            "听起来你们在一起很",
             {
               "blank": "（5）"
             },
-            "在星期五以前把所有事情都准备好，而且会",
-            {
-              "blank": "（6）"
-            },
-            "把计划发给您。"
+            "！你们经常一起出去吗？"
           ]
         },
         {
-          "speaker": "经理",
+          "speaker": "小丽",
           "text": [
-            "谢谢。那边冬天很冷，记得带厚衣服，",
+            "他工作很忙，经常",
+            {
+              "blank": "（6）"
+            },
+            "，但是",
             {
               "blank": "（7）"
             },
-            "好身体。"
+            "这样，他也每周都来找我。"
           ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "真好！他有什么",
+            {
+              "blank": "（8）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "他的",
+            {
+              "blank": "（9）"
+            },
+            "有点儿急，不过他已经在努力改了。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "每个人都有缺点。能",
+            {
+              "blank": "（10）"
+            },
+            "对方的缺点，才是真正的爱情。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": "是啊，我也很珍惜我们俩的感情。"
         }
       ],
       "note": [
         "Word bank: ",
         {
-          "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像"
+          "zh": "刚 · 深 · 不仅 · 共同 · 幸福 · 加班 · 即使 · 缺点 · 脾气 · 接受"
         },
         ". Then answer: ",
         {
-          "zh": "他们原来打算哪天出发？为什么改了？"
+          "zh": "王阳有什么缺点？他现在怎么做？"
         }
       ],
       "answers": {
         "paragraphs": [
           {
             "lang": "zh-Hans",
-            "content": "（1）安排　（2）本来　（3）好像　（4）按照　（5）保证　（6）按时　（7）保护"
+            "content": "（1）刚　（2）深　（3）不仅　（4）共同　（5）幸福　（6）加班　（7）即使　（8）缺点　（9）脾气　（10）接受"
           },
           {
             "lang": "zh-Hans",
-            "content": "他们原来打算星期一出发，因为客户说那天没有时间，所以改到了星期三。"
+            "content": "王阳的脾气有点儿急，不过他已经在努力改了。"
           },
-          "They originally planned to leave on Monday, but the client said they had no time that day, so it was moved to Wednesday."
+          "Wang Yang is a bit quick-tempered, but he is already trying hard to change."
         ]
       }
     }

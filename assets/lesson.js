@@ -83,19 +83,29 @@
   }
 
   function renderToc(chapter) {
-    var items = chapter.words.map(function (w, i) {
+    var words = chapter.words;
+    var items = words.map(function (w, i) {
+      var hanzi = String(w.hanzi || "");
+      var pinyin = String(w.pinyin || "");
+      var gloss = w.shortMeaning ? String(w.shortMeaning) : "";
+      var label = (i + 1) + ". " + hanzi + " " + pinyin + (gloss ? " \u2014 " + gloss : "");
       return el("li", null,
-        el("a", { href: "#w" + (i + 1) },
-          el("span", { lang: "zh-Hans" }, String(w.hanzi || "")),
-          " " + String(w.pinyin || "")),
-        w.shortMeaning ? " — " + String(w.shortMeaning) : null);
+        el("a", { href: "#w" + (i + 1), "aria-label": label },
+          el("span", { class: "toc-num", "aria-hidden": "true" }, String(i + 1)),
+          el("span", { class: "toc-word" },
+            el("span", { class: "toc-hanzi", lang: "zh-Hans" }, hanzi),
+            el("span", { class: "toc-py" }, pinyin))));
     });
-    if (hasExercises(chapter)) {
-      items.push(el("li", null, el("a", { href: "#exercises" }, "Practice exercises")));
-    }
-    return el("nav", { class: "toc", "aria-label": "Words in this chapter" },
-      el("strong", null, "In this chapter"),
-      el("ol", null, items));
+    var foot = hasExercises(chapter)
+      ? el("p", { class: "toc-foot" }, el("a", { href: "#exercises" }, "Practice exercises \u2193"))
+      : null;
+    return el("details", { class: "toc", open: true },
+      el("summary", null,
+        el("strong", null, "In this chapter"),
+        el("span", { class: "toc-count" }, words.length + (words.length === 1 ? " word" : " words"))),
+      el("nav", { "aria-label": "Words in this chapter" },
+        el("ol", { class: "toc-grid" }, items),
+        foot));
   }
 
   function renderWord(word, index, total) {
