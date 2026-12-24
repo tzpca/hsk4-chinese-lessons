@@ -1,173 +1,362 @@
 {
   "schemaVersion": 2,
   "id": "02",
-  "title": "Applications, Standards & Expression",
+  "title": "真正的朋友 (True Friends)",
   "words": [
     {
-      "hanzi": "报名",
-      "pinyin": "bàomíng",
+      "hanzi": "适应",
+      "pinyin": "shìyìng",
       "pos": [
         "verb"
       ],
-      "meaning": "to sign up, to register, to enter one’s name (for an activity, exam or course)",
-      "shortMeaning": "to sign up",
+      "meaning": "to adapt to, to get used to",
+      "shortMeaning": "to adapt to",
       "usage": [
         [
-          "As a verb: ",
           {
-            "pattern": "报名 + 参加 + activity"
+            "pattern": "适应 + noun"
           },
-          ", e.g. 报名参加比赛 (sign up for a competition), 报名参加考试 (register for an exam)."
+          ": 适应新环境 (adapt to a new environment), 适应新生活 (get used to a new life)."
         ],
         [
-          "报名 is a separable verb–object compound (报 “to report” + 名 “name”): you can say ",
-          {
-            "zh": "报个名"
-          },
-          " (sign up) or ",
-          {
-            "zh": "报了名"
-          },
-          " (signed up), e.g. 我想先报个名。“I’d like to sign up first.”"
+          "Often with 慢慢 or 很快: 他很快就适应了这里的天气。"
         ],
         [
-          "Common collocations: ",
-          {
-            "zh": "网上报名"
-          },
-          " (register online), ",
-          {
-            "zh": "报名表"
-          },
-          " (registration form), ",
-          {
-            "zh": "报名时间"
-          },
-          " (registration period)."
-        ],
-        [
-          "Often followed by a deadline phrase: ",
-          {
-            "pattern": "报名 + 到…为止 / 截止"
-          },
-          ", e.g. 报名到星期五为止。“Registration closes on Friday.”"
+          "适应 is about adjusting to a change; 习惯 as a verb means being used to something already."
         ]
       ],
       "examples": [
         {
-          "zh": [
-            "我想",
-            {
-              "b": "报名"
-            },
-            "参加下个月的汉语比赛。"
-          ],
-          "pinyin": "Wǒ xiǎng bàomíng cānjiā xià ge yuè de Hànyǔ bǐsài.",
-          "en": "I want to sign up for next month’s Chinese competition."
+          "zh": "刚到国外的时候，我花了一个月才适应那里的生活。",
+          "pinyin": "Gāng dào guówài de shíhou, wǒ huā le yí ge yuè cái shìyìng nàlǐ de shēnghuó.",
+          "en": "When I first went abroad, it took me a month to adapt to life there."
         },
         {
-          "zh": [
-            "你可以在网上",
-            {
-              "b": "报名"
-            },
-            "，也可以去办公室报个名。"
-          ],
-          "pinyin": "Nǐ kěyǐ zài wǎngshàng bàomíng, yě kěyǐ qù bàngōngshì bào ge míng.",
-          "en": "You can register online, or go to the office to sign up."
-        },
-        {
-          "zh": [
-            {
-              "b": "报名"
-            },
-            "时间到这个星期五为止，请大家不要错过。"
-          ],
-          "pinyin": "Bàomíng shíjiān dào zhège xīngqīwǔ wéizhǐ, qǐng dàjiā búyào cuòguò.",
-          "en": "Registration closes this Friday, so please don’t miss it."
+          "zh": "新工作很忙，不过她已经慢慢适应了。",
+          "pinyin": "Xīn gōngzuò hěn máng, búguò tā yǐjīng mànmàn shìyìng le.",
+          "en": "The new job is very busy, but she has gradually adapted to it."
         }
       ]
     },
     {
-      "hanzi": "抱歉",
-      "pinyin": "bàoqiàn",
+      "hanzi": "交",
+      "pinyin": "jiāo",
       "pos": [
-        "adjective"
+        "verb"
       ],
-      "meaning": "sorry, apologetic, regretful",
-      "shortMeaning": "sorry",
+      "meaning": "to hand in, to pay; to make (friends)",
+      "shortMeaning": "to hand in / make friends",
       "usage": [
         [
-          "Used as a polite apology, often at the start of a sentence: ",
+          "Hand something in: ",
           {
-            "zh": "抱歉，我来晚了。"
+            "pattern": "交 + 作业/报告/表格"
           },
-          "“Sorry, I’m late.” It is often strengthened: ",
-          {
-            "zh": "很抱歉"
-          },
-          " / ",
-          {
-            "zh": "非常抱歉"
-          },
-          " (very sorry)."
+          ", e.g. 请明天把作业交上来。"
         ],
         [
-          "抱歉 vs 对不起: ",
-          {
-            "zh": "对不起"
-          },
-          " (duìbuqǐ) is the everyday spoken apology and can take an object (",
-          {
-            "zh": "对不起，我迟到了"
-          },
-          "). ",
-          {
-            "zh": "抱歉"
-          },
-          " is more formal and polite, common in writing, announcements and customer service, and does not take an object. Use 抱歉 with people you do not know well, and 对不起 with friends or when you have clearly done something wrong."
+          "Pay money: 交钱 (pay), 交房租 (pay the rent), 交学费 (pay tuition)."
         ],
         [
-          "To say who you feel sorry toward, use ",
+          "Make friends: ",
           {
-            "pattern": "对 + person + 感到抱歉"
+            "pattern": "交朋友"
           },
-          ": 我对这件事感到很抱歉。“I feel very sorry about this.”"
-        ],
-        "抱歉 describes a feeling, so it can follow degree words (很抱歉, 非常抱歉); 对不起 is a verb phrase and is not normally used this way in formal writing."
+          ", e.g. 他很容易交到朋友。"
+        ]
       ],
       "examples": [
         {
-          "zh": [
-            "非常",
-            {
-              "b": "抱歉"
-            },
-            "，让您久等了。"
-          ],
-          "pinyin": "Fēicháng bàoqiàn, ràng nín jiǔ děng le.",
-          "en": "I’m very sorry to have kept you waiting."
+          "zh": "请在星期五以前把报告交给老师。",
+          "pinyin": "Qǐng zài xīngqīwǔ yǐqián bǎ bàogào jiāo gěi lǎoshī.",
+          "en": "Please hand the report in to the teacher before Friday."
         },
         {
-          "zh": [
-            {
-              "b": "抱歉"
-            },
-            "，我今天有事，不能参加你们的晚会。"
-          ],
-          "pinyin": "Bàoqiàn, wǒ jīntiān yǒu shì, bù néng cānjiā nǐmen de wǎnhuì.",
-          "en": "Sorry, I’m busy today and can’t come to your party."
+          "zh": "在新学校，我交了很多好朋友。",
+          "pinyin": "Zài xīn xuéxiào, wǒ jiāo le hěn duō hǎo péngyou.",
+          "en": "At the new school, I made many good friends."
+        }
+      ]
+    },
+    {
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ordinary times, usually, normally",
+      "shortMeaning": "usually / normally",
+      "usage": [
+        [
+          "A time noun, often at the start of a sentence or before the verb: ",
+          {
+            "pattern": "平时 + subject + verb"
+          },
+          ", e.g. 我平时七点起床。"
+        ],
+        [
+          "Can be followed by 的 and a noun: 平时的生活 (everyday life)."
+        ],
+        [
+          "平时 describes what usually happens; 平常 is similar, while 常常 means “often”."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我平时很少看电视，周末才看一会儿。",
+          "pinyin": "Wǒ píngshí hěn shǎo kàn diànshì, zhōumò cái kàn yíhuìr.",
+          "en": "I rarely watch TV normally; I only watch for a while at the weekend."
         },
         {
-          "zh": [
-            "因为路上堵车，他迟到了，觉得很",
-            {
-              "b": "抱歉"
-            },
-            "。"
-          ],
-          "pinyin": "Yīnwèi lùshang dǔchē, tā chídào le, juéde hěn bàoqiàn.",
-          "en": "He was late because of a traffic jam and felt very sorry."
+          "zh": "他平时很安静，可是和朋友在一起时话很多。",
+          "pinyin": "Tā píngshí hěn ānjìng, kěshì hé péngyou zài yìqǐ shí huà hěn duō.",
+          "en": "He is usually very quiet, but he talks a lot when he is with friends."
+        }
+      ]
+    },
+    {
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to stroll, to wander around, to browse (shops)",
+      "shortMeaning": "to stroll / browse",
+      "usage": [
+        [
+          {
+            "pattern": "逛 + place"
+          },
+          ": 逛街 (go shopping, stroll around the streets), 逛公园 (stroll in the park), 逛商店 (browse shops)."
+        ],
+        [
+          "Often reduplicated: 出去逛逛 (go out for a stroll), 随便逛逛 (wander around casually)."
+        ],
+        [
+          "逛 is relaxed and without a fixed goal; 参观 is to visit a place to look at it properly."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "周末我喜欢和朋友一起去逛街。",
+          "pinyin": "Zhōumò wǒ xǐhuan hé péngyou yìqǐ qù guàngjiē.",
+          "en": "At weekends I like going shopping with friends."
+        },
+        {
+          "zh": "吃完晚饭，我们在河边逛了逛。",
+          "pinyin": "Chī wán wǎnfàn, wǒmen zài hé biān guàng le guàng.",
+          "en": "After dinner, we took a stroll by the river."
+        }
+      ]
+    },
+    {
+      "hanzi": "短信",
+      "pinyin": "duǎnxìn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "text message, SMS",
+      "shortMeaning": "text message",
+      "usage": [
+        [
+          "Measure word 条: 一条短信. Common verbs: 发短信 (send a text), 收到短信 (receive a text), 回短信 (reply to a text)."
+        ],
+        [
+          {
+            "pattern": "给 + person + 发短信"
+          },
+          ": 我给她发了一条短信。"
+        ],
+        [
+          "短信 is a text message; 信 alone is a letter, and 邮件 is email."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我给他发了一条短信，问他晚上有没有时间。",
+          "pinyin": "Wǒ gěi tā fā le yì tiáo duǎnxìn, wèn tā wǎnshang yǒu méiyǒu shíjiān.",
+          "en": "I sent him a text message asking whether he was free in the evening."
+        },
+        {
+          "zh": "收到朋友的短信，她高兴地笑了。",
+          "pinyin": "Shōudào péngyou de duǎnxìn, tā gāoxìng de xiào le.",
+          "en": "When she received her friend’s text message, she smiled happily."
+        }
+      ]
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "just, exactly; by coincidence, just in time; just right",
+      "shortMeaning": "just / exactly",
+      "usage": [
+        [
+          "As an adverb, by coincidence or at just the right moment: 我正好要去找你 (I was just about to come and see you)."
+        ],
+        [
+          "As an adjective, just right in size, time or amount: 这双鞋大小正好 (these shoes are just the right size)."
+        ],
+        [
+          "正好 is often interchangeable with 刚好 in spoken Chinese."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我正想给你打电话，你正好来了。",
+          "pinyin": "Wǒ zhèng xiǎng gěi nǐ dǎ diànhuà, nǐ zhènghǎo lái le.",
+          "en": "I was just about to call you, and you happened to arrive."
+        },
+        {
+          "zh": "这件衣服不大也不小，正好合适。",
+          "pinyin": "Zhè jiàn yīfu bú dà yě bù xiǎo, zhènghǎo héshì.",
+          "en": "This piece of clothing is neither too big nor too small; it fits just right."
+        }
+      ]
+    },
+    {
+      "hanzi": "聚会",
+      "pinyin": "jùhuì",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "gathering, party; to get together",
+      "shortMeaning": "gathering / party",
+      "usage": [
+        [
+          "As a noun: 朋友聚会 (a gathering of friends), 生日聚会 (birthday party). Measure word 个 or 次."
+        ],
+        [
+          "Common verbs: 参加聚会 (attend a gathering), 举行聚会 (hold a gathering)."
+        ],
+        [
+          "As a verb: 周末我们经常聚会 (we often get together at weekends)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "星期六晚上我们有一个同学聚会，你来吗？",
+          "pinyin": "Xīngqīliù wǎnshang wǒmen yǒu yí ge tóngxué jùhuì, nǐ lái ma?",
+          "en": "We have a classmates’ gathering on Saturday evening; are you coming?"
+        },
+        {
+          "zh": "好久没见了，找个时间聚聚会吧。",
+          "pinyin": "Hǎojiǔ méi jiàn le, zhǎo ge shíjiān jùjù huì ba.",
+          "en": "We haven’t seen each other for a long time; let’s find a time to get together."
+        }
+      ]
+    },
+    {
+      "hanzi": "联系",
+      "pinyin": "liánxì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to contact, to keep in touch; contact, connection",
+      "shortMeaning": "to contact",
+      "usage": [
+        [
+          {
+            "pattern": "联系 + person"
+          },
+          " or ",
+          {
+            "pattern": "跟/和 + person + 联系"
+          },
+          ": 我明天跟你联系 (I’ll contact you tomorrow)."
+        ],
+        [
+          "Keep in touch: 保持联系 (stay in contact), 失去联系 (lose touch)."
+        ],
+        [
+          "As a noun: 有联系 (have a connection), 联系方式 (contact details)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "毕业以后，我们还经常联系。",
+          "pinyin": "Bìyè yǐhòu, wǒmen hái jīngcháng liánxì.",
+          "en": "After graduating, we still keep in touch often."
+        },
+        {
+          "zh": "如果你有问题，可以随时联系我。",
+          "pinyin": "Rúguǒ nǐ yǒu wèntí, kěyǐ suíshí liánxì wǒ.",
+          "en": "If you have any questions, you can contact me at any time."
+        }
+      ]
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "almost, about; similar, nearly the same",
+      "shortMeaning": "almost / about",
+      "usage": [
+        [
+          "Before a number or quantity: 差不多三十个人 (about thirty people), 差不多一个小时 (about an hour)."
+        ],
+        [
+          "Before a verb, “almost”: 作业差不多写完了 (the homework is almost finished)."
+        ],
+        [
+          "As a predicate, “similar”: 这两个包差不多 (these two bags are about the same). The middle syllable is neutral: chàbuduō."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "从我家到学校差不多要二十分钟。",
+          "pinyin": "Cóng wǒ jiā dào xuéxiào chàbuduō yào èrshí fēnzhōng.",
+          "en": "It takes about twenty minutes to get from my home to school."
+        },
+        {
+          "zh": "我们俩的想法差不多，所以很容易沟通。",
+          "pinyin": "Wǒmen liǎ de xiǎngfǎ chàbuduō, suǒyǐ hěn róngyì gōutōng.",
+          "en": "The two of us think in much the same way, so it is easy to communicate."
+        }
+      ]
+    },
+    {
+      "hanzi": "专门",
+      "pinyin": "zhuānmén",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "specially, on purpose; specialised",
+      "shortMeaning": "specially",
+      "usage": [
+        [
+          "As an adverb, doing something for a particular person or purpose: ",
+          {
+            "pattern": "专门 + verb"
+          },
+          ", e.g. 我专门来看你 (I came specially to see you)."
+        ],
+        [
+          "As an adjective, specialised: 专门的知识 (specialised knowledge), 专门人才 (specialist)."
+        ],
+        [
+          "专门 emphasises a special purpose; 特意 also means “specially” and is very close in meaning."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "他专门从外地赶来参加我的生日会。",
+          "pinyin": "Tā zhuānmén cóng wàidì gǎnlái cānjiā wǒ de shēngrìhuì.",
+          "en": "He came specially from out of town to attend my birthday party."
+        },
+        {
+          "zh": "这家店专门卖中国茶。",
+          "pinyin": "Zhè jiā diàn zhuānmén mài Zhōngguó chá.",
+          "en": "This shop specialises in selling Chinese tea."
         }
       ]
     },
@@ -177,403 +366,718 @@
       "pos": [
         "verb"
       ],
-      "meaning": "to graduate, to finish school",
+      "meaning": "to graduate",
       "shortMeaning": "to graduate",
       "usage": [
         [
-          "To say where someone graduated from: ",
           {
             "pattern": "从 + school + 毕业"
           },
-          ", e.g. 他从北京大学毕业。“He graduated from Peking University.”"
+          ": 她从北京大学毕业 (she graduated from Peking University)."
         ],
         [
-          "A more formal, written form puts the school after the verb: ",
-          {
-            "pattern": "毕业于 + school"
-          },
-          ", e.g. 她毕业于一所很有名的大学。“She graduated from a very famous university.”"
+          "A separable verb–object compound: 毕了业 (graduated). Time phrases: 毕业以后 (after graduation), 毕业三年了 (graduated three years ago)."
         ],
         [
-          "毕业 is a separable verb–object compound: ",
-          {
-            "zh": "毕了业"
-          },
-          " (have graduated), e.g. 他毕了业以后就去上海工作了。“After graduating, he went to work in Shanghai.”"
-        ],
-        [
-          "Common collocations: ",
-          {
-            "zh": "毕业以后"
-          },
-          " (after graduation), ",
-          {
-            "zh": "大学毕业"
-          },
-          " (graduate from university), ",
-          {
-            "zh": "毕业典礼"
-          },
-          " (graduation ceremony)."
+          "毕业证书 is a graduation certificate or diploma."
         ]
       ],
       "examples": [
         {
-          "zh": [
-            "我哥哥去年从北京大学",
-            {
-              "b": "毕业"
-            },
-            "了。"
-          ],
-          "pinyin": "Wǒ gēge qùnián cóng Běijīng Dàxué bìyè le.",
-          "en": "My older brother graduated from Peking University last year."
+          "zh": "我哥哥明年夏天大学毕业。",
+          "pinyin": "Wǒ gēge míngnián xiàtiān dàxué bìyè.",
+          "en": "My older brother will graduate from university next summer."
         },
         {
-          "zh": [
-            "她",
-            {
-              "b": "毕业"
-            },
-            "于上海的一所大学，现在在北京工作。"
-          ],
-          "pinyin": "Tā bìyè yú Shànghǎi de yì suǒ dàxué, xiànzài zài Běijīng gōngzuò.",
-          "en": "She graduated from a university in Shanghai and now works in Beijing."
-        },
-        {
-          "zh": [
-            {
-              "b": "毕业"
-            },
-            "以后，你打算做什么工作？"
-          ],
-          "pinyin": "Bìyè yǐhòu, nǐ dǎsuàn zuò shénme gōngzuò?",
-          "en": "What kind of work do you plan to do after you graduate?"
+          "zh": "毕业以后，他们还常常一起吃饭。",
+          "pinyin": "Bìyè yǐhòu, tāmen hái chángcháng yìqǐ chīfàn.",
+          "en": "After graduating, they still often have meals together."
         }
       ]
     },
     {
-      "hanzi": "标准",
-      "pinyin": "biāozhǔn",
-      "pos": [
-        "noun",
-        "adjective"
-      ],
-      "meaning": "standard, criterion; (as an adjective) standard, up to standard",
-      "shortMeaning": "standard",
-      "usage": [
-        [
-          "As a noun, a level or rule that something must meet: ",
-          {
-            "zh": "达到标准"
-          },
-          " (meet the standard), ",
-          {
-            "zh": "安全标准"
-          },
-          " (safety standard), ",
-          {
-            "zh": "生活标准"
-          },
-          " (standard of living)."
-        ],
-        [
-          "As an adjective, it describes something as correct or typical, often for language: ",
-          {
-            "zh": "他的普通话很标准"
-          },
-          "“His Mandarin is very standard.” Compare the noun use ",
-          {
-            "zh": "这个产品达到了标准"
-          },
-          "“This product met the standard.”"
-        ],
-        [
-          "Before a noun: ",
-          {
-            "pattern": "标准 + 的 + noun"
-          },
-          ", e.g. 标准答案 (standard/model answer), 标准的发音 (standard pronunciation)."
-        ],
-        [
-          "To say something meets or fails a requirement: ",
-          {
-            "pattern": "达到 / 符合 / 不符合 + 标准"
-          },
-          ", e.g. 这件衣服不符合质量标准。“This piece of clothing does not meet the quality standard.”"
-        ]
-      ],
-      "examples": [
-        {
-          "zh": [
-            "他在中国住了五年，普通话说得很",
-            {
-              "b": "标准"
-            },
-            "。"
-          ],
-          "pinyin": "Tā zài Zhōngguó zhù le wǔ nián, pǔtōnghuà shuō de hěn biāozhǔn.",
-          "en": "He lived in China for five years, and his Mandarin is very standard."
-        },
-        {
-          "zh": [
-            "这件产品没有达到安全",
-            {
-              "b": "标准"
-            },
-            "，所以不能卖。"
-          ],
-          "pinyin": "Zhè jiàn chǎnpǐn méiyǒu dádào ānquán biāozhǔn, suǒyǐ bù néng mài.",
-          "en": "This product did not meet the safety standard, so it cannot be sold."
-        },
-        {
-          "zh": [
-            "请按照",
-            {
-              "b": "标准"
-            },
-            "答案检查你的作业。"
-          ],
-          "pinyin": "Qǐng ànzhào biāozhǔn dá’àn jiǎnchá nǐ de zuòyè.",
-          "en": "Please check your homework against the model answers."
-        }
-      ]
-    },
-    {
-      "hanzi": "表达",
-      "pinyin": "biǎodá",
+      "hanzi": "麻烦",
+      "pinyin": "máfan",
       "pos": [
         "verb",
+        "adjective",
         "noun"
       ],
-      "meaning": "to express, to convey (thoughts, feelings or ideas); expression",
-      "shortMeaning": "to express",
+      "meaning": "to trouble (someone); troublesome; trouble",
+      "shortMeaning": "trouble",
       "usage": [
         [
-          "As a verb: ",
+          "Politely ask someone to do something: ",
           {
-            "pattern": "表达 + thoughts / feelings / ideas"
+            "pattern": "麻烦 + person + verb"
           },
-          ", e.g. 表达想法 (express one’s ideas), 表达感情 (express one’s feelings), 表达感谢 (express thanks)."
+          ", e.g. 麻烦你帮我看一下 (could I trouble you to take a look for me?)."
         ],
         [
-          "表达 vs 表示: ",
-          {
-            "zh": "表达"
-          },
-          " stresses putting thoughts or feelings into words or another form so others understand them (表达自己的想法). ",
-          {
-            "zh": "表示"
-          },
-          " (biǎoshì) shows an attitude, opinion or reaction, often briefly or through an action (表示同意 “express agreement”, 表示欢迎 “express welcome”). You express (表达) what is inside you; you indicate (表示) a position."
+          "As an adjective: 这件事很麻烦 (this matter is troublesome)."
         ],
         [
-          "Often with an ability word: ",
-          {
-            "pattern": "会 / 能 + 表达"
-          },
-          ", e.g. 他很会表达自己。“He is very good at expressing himself.”"
-        ],
-        [
-          "As a noun: ",
-          {
-            "zh": "表达能力"
-          },
-          " (ability to express oneself), e.g. 多练习可以提高表达能力。“More practice can improve one’s ability to express oneself.”"
+          "As a noun: 添麻烦 (cause trouble), 遇到麻烦 (run into trouble). The second syllable is neutral: máfan."
         ]
       ],
       "examples": [
         {
-          "zh": [
-            "写作可以帮助我们更好地",
-            {
-              "b": "表达"
-            },
-            "自己的想法。"
-          ],
-          "pinyin": "Xiězuò kěyǐ bāngzhù wǒmen gèng hǎo de biǎodá zìjǐ de xiǎngfǎ.",
-          "en": "Writing can help us express our ideas better."
+          "zh": "麻烦你把这封信交给王老师，好吗？",
+          "pinyin": "Máfan nǐ bǎ zhè fēng xìn jiāo gěi Wáng lǎoshī, hǎo ma?",
+          "en": "Could I trouble you to give this letter to Teacher Wang?"
         },
         {
-          "zh": [
-            "他不太会",
-            {
-              "b": "表达"
-            },
-            "自己的感情，所以常常不说话。"
-          ],
-          "pinyin": "Tā bú tài huì biǎodá zìjǐ de gǎnqíng, suǒyǐ chángcháng bù shuōhuà.",
-          "en": "He isn’t very good at expressing his feelings, so he often doesn’t say much."
-        },
-        {
-          "zh": [
-            "这幅画",
-            {
-              "b": "表达"
-            },
-            "了画家对家乡的爱。"
-          ],
-          "pinyin": "Zhè fú huà biǎodá le huàjiā duì jiāxiāng de ài.",
-          "en": "This painting expresses the painter’s love for his hometown."
+          "zh": "不好意思，给你添麻烦了。",
+          "pinyin": "Bù hǎoyìsi, gěi nǐ tiān máfan le.",
+          "en": "Sorry to have caused you trouble."
         }
       ]
     },
     {
-      "hanzi": "表格",
-      "pinyin": "biǎogé",
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
       "pos": [
-        "noun"
+        "verb",
+        "adverb"
       ],
-      "meaning": "form, table, chart (a document with rows and columns to fill in)",
-      "shortMeaning": "form",
+      "meaning": "to seem, to be like; apparently",
+      "shortMeaning": "to seem",
       "usage": [
         [
-          "Measure words: ",
-          {
-            "pattern": "一张 / 一份 + 表格"
-          },
-          ". 张 (zhāng) counts flat sheets; 份 (fèn) counts a copy or set of a document. Both are natural: 一张表格, 一份表格."
+          "Before a verb or clause, “seem, look as if”: 天好像要下雨了 (it looks as if it is going to rain)."
         ],
         [
-          "The usual verb is 填 (tián, “to fill in”): ",
           {
-            "zh": "填表格"
+            "pattern": "好像…一样"
           },
-          " or ",
-          {
-            "zh": "填写表格"
-          },
-          ", e.g. 请填写这张表格。“Please fill in this form.”"
+          " (as if…): 他跑得好像风一样快 (he runs as fast as the wind)."
         ],
         [
-          "Common kinds of forms: ",
-          {
-            "zh": "申请表格"
-          },
-          " (application form), ",
-          {
-            "zh": "报名表格"
-          },
-          " (registration form)."
-        ],
-        "A 表格 can be a form you fill in or a table of information; in offices you will often hear 把表格填好 (fill in the form completely)."
+          "好像 shows the speaker is not completely sure."
+        ]
       ],
       "examples": [
         {
-          "zh": [
-            "请用钢笔填写这张",
-            {
-              "b": "表格"
-            },
-            "。"
-          ],
-          "pinyin": "Qǐng yòng gāngbǐ tiánxiě zhè zhāng biǎogé.",
-          "en": "Please fill in this form with a pen."
+          "zh": "他今天好像不太高兴，是不是遇到什么事了？",
+          "pinyin": "Tā jīntiān hǎoxiàng bú tài gāoxìng, shì bu shì yùdào shénme shì le?",
+          "en": "He seems not very happy today; has something happened?"
         },
         {
-          "zh": [
-            "报名以前，你需要先填一份",
-            {
-              "b": "表格"
-            },
-            "。"
-          ],
-          "pinyin": "Bàomíng yǐqián, nǐ xūyào xiān tián yí fèn biǎogé.",
-          "en": "Before registering, you need to fill in a form first."
-        },
-        {
-          "zh": [
-            "这张",
-            {
-              "b": "表格"
-            },
-            "上有几个问题，我不太明白。"
-          ],
-          "pinyin": "Zhè zhāng biǎogé shàng yǒu jǐ ge wèntí, wǒ bú tài míngbai.",
-          "en": "There are a few questions on this form that I don’t quite understand."
+          "zh": "外面好像有人在叫你。",
+          "pinyin": "Wàimiàn hǎoxiàng yǒu rén zài jiào nǐ.",
+          "en": "It seems someone outside is calling you."
         }
       ]
     },
     {
-      "hanzi": "表扬",
-      "pinyin": "biǎoyáng",
+      "hanzi": "重新",
+      "pinyin": "chóngxīn",
       "pos": [
-        "verb",
-        "noun"
+        "adverb"
       ],
-      "meaning": "to praise, to commend (usually openly); praise, commendation",
-      "shortMeaning": "to praise",
+      "meaning": "again, anew, afresh",
+      "shortMeaning": "again / anew",
       "usage": [
         [
-          "As a verb: ",
+          "Put 重新 before a verb: ",
           {
-            "pattern": "表扬 + person"
+            "pattern": "重新 + verb"
           },
-          ", e.g. 老师表扬了学生。“The teacher praised the student.” Often with a reason: ",
+          ", e.g. 重新开始 (start over), 重新做一遍 (do it again)."
+        ],
+        [
+          "重新 often means doing something again in a new or better way, not just repeating it."
+        ],
+        [
+          "再 also means “again”, but usually for a future repetition: 请再说一遍 (please say it again)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这张画我不太满意，想重新画一张。",
+          "pinyin": "Zhè zhāng huà wǒ bú tài mǎnyì, xiǎng chóngxīn huà yì zhāng.",
+          "en": "I’m not very satisfied with this painting and want to paint a new one."
+        },
+        {
+          "zh": "失败了没关系，我们可以重新开始。",
+          "pinyin": "Shībài le méi guānxi, wǒmen kěyǐ chóngxīn kāishǐ.",
+          "en": "It doesn’t matter if we failed; we can start over."
+        }
+      ]
+    },
+    {
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "pos": [
+        "conjunction",
+        "adverb"
+      ],
+      "meaning": "although, even though; feel free to",
+      "shortMeaning": "although",
+      "usage": [
+        [
+          "As a conjunction, paired with 但是/可是/还是: ",
           {
-            "pattern": "因为…表扬…"
+            "pattern": "尽管…，但是/可是/还是…"
           },
           "."
         ],
         [
-          "表扬 vs 夸奖: ",
-          {
-            "zh": "表扬"
-          },
-          " is more formal and usually public. It is typically used when a teacher, manager or organization commends someone for good work or behaviour. ",
-          {
-            "zh": "夸奖"
-          },
-          " (kuājiǎng) is more casual and spoken, and anyone can use it, including friends and family, e.g. 妈妈夸奖我做的菜很好吃。“Mum praised the dish I cooked.”"
+          "尽管 states a fact, like 虽然; 即使 is for a hypothetical “even if”."
         ],
         [
-          "To say someone received praise: ",
-          {
-            "pattern": "受到 / 得到 + 表扬"
-          },
-          ", e.g. 他因为帮助同学受到了老师的表扬。“He was praised by the teacher for helping his classmates.”"
-        ],
-        [
-          "As a noun: ",
-          {
-            "zh": "老师的表扬"
-          },
-          " (the teacher’s praise)."
+          "As an adverb, “feel free to”: 有问题尽管问我 (feel free to ask me if you have questions)."
         ]
       ],
       "examples": [
         {
-          "zh": [
-            "因为考试成绩很好，老师",
-            {
-              "b": "表扬"
-            },
-            "了他。"
-          ],
-          "pinyin": "Yīnwèi kǎoshì chéngjì hěn hǎo, lǎoshī biǎoyáng le tā.",
-          "en": "The teacher praised him because his exam results were very good."
+          "zh": "尽管下着大雨，他还是来参加聚会了。",
+          "pinyin": "Jǐnguǎn xià zhe dà yǔ, tā háishi lái cānjiā jùhuì le.",
+          "en": "Although it was raining heavily, he still came to the gathering."
         },
         {
-          "zh": [
-            "经理在会上",
-            {
-              "b": "表扬"
-            },
-            "了认真工作的同事。"
-          ],
-          "pinyin": "Jīnglǐ zài huì shàng biǎoyáng le rènzhēn gōngzuò de tóngshì.",
-          "en": "At the meeting, the manager commended the colleagues who worked conscientiously."
+          "zh": "有什么需要帮忙的，尽管告诉我。",
+          "pinyin": "Yǒu shénme xūyào bāngmáng de, jǐnguǎn gàosu wǒ.",
+          "en": "If there is anything you need help with, feel free to tell me."
+        }
+      ]
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "true, real, genuine",
+      "shortMeaning": "true / genuine",
+      "usage": [
+        [
+          "Before a noun, usually with 的: ",
+          {
+            "pattern": "真正的 + noun"
+          },
+          ", e.g. 真正的朋友 (a true friend), 真正的原因 (the real reason)."
+        ],
+        [
+          "Before a verb, “really, truly”: 我真正明白了 (I truly understood)."
+        ],
+        [
+          "真正 emphasises that something is real rather than only appearing so; 真 is more general (“really, true”)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "真正的朋友会在你遇到困难时帮助你。",
+          "pinyin": "Zhēnzhèng de péngyou huì zài nǐ yùdào kùnnan shí bāngzhù nǐ.",
+          "en": "A true friend will help you when you run into difficulties."
         },
         {
-          "zh": [
-            "得到老师的",
-            {
-              "b": "表扬"
-            },
-            "以后，她学习更努力了。"
-          ],
-          "pinyin": "Dédào lǎoshī de biǎoyáng yǐhòu, tā xuéxí gèng nǔlì le.",
-          "en": "After receiving the teacher’s praise, she studied even harder."
+          "zh": "直到那一刻，我才真正理解他的意思。",
+          "pinyin": "Zhídào nà yí kè, wǒ cái zhēnzhèng lǐjiě tā de yìsi.",
+          "en": "Only at that moment did I truly understand what he meant."
+        }
+      ]
+    },
+    {
+      "hanzi": "友谊",
+      "pinyin": "yǒuyì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "friendship",
+      "shortMeaning": "friendship",
+      "usage": [
+        [
+          "Common phrases: 深厚的友谊 (deep friendship), 友谊长存 (may friendship last forever)."
+        ],
+        [
+          "Verbs: 建立友谊 (build a friendship), 珍惜友谊 (cherish a friendship)."
+        ],
+        [
+          "友谊 is a somewhat formal noun; in everyday speech people also say 友情."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我们之间的友谊已经有二十年了。",
+          "pinyin": "Wǒmen zhījiān de yǒuyì yǐjīng yǒu èrshí nián le.",
+          "en": "The friendship between us has lasted twenty years."
+        },
+        {
+          "zh": "真正的友谊不会因为距离而改变。",
+          "pinyin": "Zhēnzhèng de yǒuyì bú huì yīnwèi jùlí ér gǎibiàn.",
+          "en": "True friendship will not change because of distance."
+        }
+      ]
+    },
+    {
+      "hanzi": "丰富",
+      "pinyin": "fēngfù",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "rich, abundant, plentiful; to enrich",
+      "shortMeaning": "rich / abundant",
+      "usage": [
+        [
+          "Describes variety or quantity: 丰富的经验 (rich experience), 丰富的内容 (rich content), 丰富多彩 (rich and colourful)."
+        ],
+        [
+          "As a verb, “to enrich”: 丰富生活 (enrich one’s life), 丰富知识 (enrich one’s knowledge)."
+        ],
+        [
+          "丰富 is about variety or abundance; 有钱 means rich in money."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这家图书馆的书很丰富，什么种类都有。",
+          "pinyin": "Zhè jiā túshūguǎn de shū hěn fēngfù, shénme zhǒnglèi dōu yǒu.",
+          "en": "This library has a rich collection of books, with every kind available."
+        },
+        {
+          "zh": "参加社团活动可以丰富大学生活。",
+          "pinyin": "Cānjiā shètuán huódòng kěyǐ fēngfù dàxué shēnghuó.",
+          "en": "Taking part in club activities can enrich university life."
+        }
+      ]
+    },
+    {
+      "hanzi": "无聊",
+      "pinyin": "wúliáo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "bored; boring",
+      "shortMeaning": "bored / boring",
+      "usage": [
+        [
+          "About a person feeling bored: 我很无聊 (I’m bored)."
+        ],
+        [
+          "About something being boring: 这个电影很无聊 (this film is boring)."
+        ],
+        [
+          "无聊 describes a lack of interest; 没意思 is a more casual way to say “uninteresting”."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "周末一个人在家，我觉得很无聊。",
+          "pinyin": "Zhōumò yí ge rén zài jiā, wǒ juéde hěn wúliáo.",
+          "en": "Being at home alone at the weekend, I feel very bored."
+        },
+        {
+          "zh": "这个节目太无聊了，我们换一个吧。",
+          "pinyin": "Zhège jiémù tài wúliáo le, wǒmen huàn yí ge ba.",
+          "en": "This programme is too boring; let’s switch to another one."
+        }
+      ]
+    },
+    {
+      "hanzi": "讨厌",
+      "pinyin": "tǎoyàn",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to dislike, to hate; annoying, disgusting",
+      "shortMeaning": "to dislike",
+      "usage": [
+        [
+          {
+            "pattern": "讨厌 + noun/verb"
+          },
+          ": 我讨厌下雨 (I dislike rain), 他讨厌等人 (he hates waiting for people)."
+        ],
+        [
+          "As an adjective, “annoying”: 这个人真讨厌 (this person is really annoying)."
+        ],
+        [
+          "讨厌 is milder than 恨 (to hate deeply) and is common in everyday speech."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我最讨厌别人说话不算话。",
+          "pinyin": "Wǒ zuì tǎoyàn biéren shuōhuà bú suàn huà.",
+          "en": "What I dislike most is people not keeping their word."
+        },
+        {
+          "zh": "夏天的蚊子真讨厌！",
+          "pinyin": "Xiàtiān de wénzi zhēn tǎoyàn!",
+          "en": "Summer mosquitoes are really annoying!"
+        }
+      ]
+    },
+    {
+      "hanzi": "却",
+      "pinyin": "què",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "but, yet, however",
+      "shortMeaning": "but / yet",
+      "usage": [
+        [
+          "却 is an adverb, so it goes after the subject and before the verb: ",
+          {
+            "pattern": "subject + 却 + verb"
+          },
+          ", e.g. 他很累，却不想休息。"
+        ],
+        [
+          "It often follows 虽然 or 尽管 in the first clause: 虽然下雨，他却没带伞。"
+        ],
+        [
+          "但是 is a conjunction and usually comes before the subject; 却 cannot come before the subject."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "他说要来，却一直没有出现。",
+          "pinyin": "Tā shuō yào lái, què yìzhí méiyǒu chūxiàn.",
+          "en": "He said he would come, but he never showed up."
+        },
+        {
+          "zh": "这道题看起来很难，却很容易解决。",
+          "pinyin": "Zhè dào tí kànqilai hěn nán, què hěn róngyì jiějué.",
+          "en": "This question looks difficult, yet it is easy to solve."
+        }
+      ]
+    },
+    {
+      "hanzi": "周围",
+      "pinyin": "zhōuwéi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "surroundings, around",
+      "shortMeaning": "surroundings",
+      "usage": [
+        [
+          {
+            "pattern": "…的周围"
+          },
+          " or ",
+          {
+            "pattern": "周围的 + noun"
+          },
+          ": 学校周围 (around the school), 周围的人 (the people around)."
+        ],
+        [
+          "Often with 在: 在我周围 (around me)."
+        ],
+        [
+          "周围 means the area around something; 附近 means nearby."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我们学校周围有很多小饭馆。",
+          "pinyin": "Wǒmen xuéxiào zhōuwéi yǒu hěn duō xiǎo fànguǎn.",
+          "en": "There are many small restaurants around our school."
+        },
+        {
+          "zh": "她很关心周围的人，大家都喜欢她。",
+          "pinyin": "Tā hěn guānxīn zhōuwéi de rén, dàjiā dōu xǐhuan tā.",
+          "en": "She cares a lot about the people around her, and everyone likes her."
+        }
+      ]
+    },
+    {
+      "hanzi": "交流",
+      "pinyin": "jiāoliú",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to exchange, to communicate; exchange, communication",
+      "shortMeaning": "to communicate",
+      "usage": [
+        [
+          {
+            "pattern": "跟/和 + person + 交流"
+          },
+          ": 多跟同学交流 (communicate more with classmates)."
+        ],
+        [
+          "Exchange something: ",
+          {
+            "pattern": "交流 + noun"
+          },
+          ", e.g. 交流经验 (exchange experience), 交流文化 (cultural exchange)."
+        ],
+        [
+          "交流 is two-way sharing of ideas or information; 沟通 stresses reaching mutual understanding."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "学习外语最好的方法之一是多和别人交流。",
+          "pinyin": "Xuéxí wàiyǔ zuì hǎo de fāngfǎ zhī yī shì duō hé biéren jiāoliú.",
+          "en": "One of the best ways to learn a foreign language is to communicate more with others."
+        },
+        {
+          "zh": "这次会议上，大家交流了工作经验。",
+          "pinyin": "Zhè cì huìyì shàng, dàjiā jiāoliú le gōngzuò jīngyàn.",
+          "en": "At this meeting, everyone exchanged work experience."
+        }
+      ]
+    },
+    {
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to understand, to comprehend; understanding",
+      "shortMeaning": "to understand",
+      "usage": [
+        [
+          {
+            "pattern": "理解 + person/idea"
+          },
+          ": 理解你的意思 (understand what you mean), 互相理解 (understand each other)."
+        ],
+        [
+          "理解 includes understanding someone’s feelings or reasons; 明白 and 懂 are more about knowing the meaning."
+        ],
+        [
+          "As a noun: 加深理解 (deepen understanding)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你的理解，这对我很重要。",
+          "pinyin": "Xièxie nǐ de lǐjiě, zhè duì wǒ hěn zhòngyào.",
+          "en": "Thank you for your understanding; this means a lot to me."
+        },
+        {
+          "zh": "好朋友之间应该互相理解。",
+          "pinyin": "Hǎo péngyou zhījiān yīnggāi hùxiāng lǐjiě.",
+          "en": "Good friends should understand each other."
+        }
+      ]
+    },
+    {
+      "hanzi": "镜子",
+      "pinyin": "jìngzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mirror",
+      "shortMeaning": "mirror",
+      "usage": [
+        [
+          "Measure word 面: 一面镜子. The second syllable is neutral: jìngzi."
+        ],
+        [
+          "Common phrases: 照镜子 (look in the mirror), 镜子里 (in the mirror)."
+        ],
+        [
+          "眼镜 means glasses, not a mirror; don’t confuse 镜子 with 眼镜."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "出门以前，她站在镜子前看了看自己的衣服。",
+          "pinyin": "Chūmén yǐqián, tā zhàn zài jìngzi qián kàn le kàn zìjǐ de yīfu.",
+          "en": "Before going out, she stood in front of the mirror and checked her clothes."
+        },
+        {
+          "zh": "浴室里的镜子有点儿脏，我擦了一下。",
+          "pinyin": "Yùshì lǐ de jìngzi yǒudiǎnr zāng, wǒ cā le yíxià.",
+          "en": "The mirror in the bathroom was a bit dirty, so I wiped it."
+        }
+      ]
+    },
+    {
+      "hanzi": "而",
+      "pinyin": "ér",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "and, but; (linking two clauses or qualities)",
+      "shortMeaning": "and / but",
+      "usage": [
+        [
+          "Connects two contrasting parts: ",
+          {
+            "pattern": "…，而…"
+          },
+          ", e.g. 他喜欢安静，而我喜欢热闹。"
+        ],
+        [
+          "In ",
+          {
+            "pattern": "不是…，而是…"
+          },
+          " (not…, but…): 他不是老师，而是医生。"
+        ],
+        [
+          "而 is used in written or formal Chinese more than in casual speech."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "哥哥喜欢运动，而弟弟喜欢看书。",
+          "pinyin": "Gēge xǐhuan yùndòng, ér dìdi xǐhuan kàn shū.",
+          "en": "The older brother likes sports, while the younger brother likes reading."
+        },
+        {
+          "zh": "这件事不是他的错，而是我的错。",
+          "pinyin": "Zhè jiàn shì bú shì tā de cuò, ér shì wǒ de cuò.",
+          "en": "This was not his fault, but mine."
+        }
+      ]
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "pos": [
+        "verb",
+        "preposition"
+      ],
+      "meaning": "to work as, to serve as; when (in 当…的时候)",
+      "shortMeaning": "to work as / when",
+      "usage": [
+        [
+          "“Work as”: ",
+          {
+            "pattern": "当 + job"
+          },
+          ", e.g. 当老师 (be a teacher), 当医生 (be a doctor)."
+        ],
+        [
+          "“When”: ",
+          {
+            "pattern": "当…的时候"
+          },
+          ", e.g. 当我遇到困难的时候 (when I run into difficulties)."
+        ],
+        [
+          "The reading dàng means “to treat as” or “to pawn”, as in 当作; in this lesson 当 is read dāng."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她从小就想当一名医生。",
+          "pinyin": "Tā cóngxiǎo jiù xiǎng dāng yì míng yīshēng.",
+          "en": "Ever since she was little, she has wanted to be a doctor."
+        },
+        {
+          "zh": "当我遇到困难的时候，朋友总会来帮助我。",
+          "pinyin": "Dāng wǒ yùdào kùnnan de shíhou, péngyou zǒng huì lái bāngzhù wǒ.",
+          "en": "When I run into difficulties, my friends always come to help me."
+        }
+      ]
+    },
+    {
+      "hanzi": "困难",
+      "pinyin": "kùnnan",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "difficulty, hardship; difficult",
+      "shortMeaning": "difficulty",
+      "usage": [
+        [
+          "As a noun: 遇到困难 (run into difficulties), 克服困难 (overcome difficulties). Measure word 个."
+        ],
+        [
+          "As an adjective: 这个问题很困难 (this problem is difficult)."
+        ],
+        [
+          "困难 as an adjective is close to 难, but 困难 more often suggests hardship. The second syllable is often neutral: kùnnan."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "遇到困难的时候，不要轻易放弃。",
+          "pinyin": "Yùdào kùnnan de shíhou, búyào qīngyì fàngqì.",
+          "en": "When you run into difficulties, don’t give up easily."
+        },
+        {
+          "zh": "只要大家一起努力，再困难的事情也能做好。",
+          "pinyin": "Zhǐyào dàjiā yìqǐ nǔlì, zài kùnnan de shìqing yě néng zuò hǎo.",
+          "en": "As long as everyone works hard together, even the most difficult things can be done well."
+        }
+      ]
+    },
+    {
+      "hanzi": "及时",
+      "pinyin": "jíshí",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "in time, promptly, timely",
+      "shortMeaning": "in time / promptly",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "及时 + verb"
+          },
+          ", e.g. 及时告诉我 (tell me in time), 及时解决 (solve promptly)."
+        ],
+        [
+          "As an adjective with 的: 及时的帮助 (timely help)."
+        ],
+        [
+          "及时 means before it is too late; 按时 means at the scheduled time."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "发现问题要及时告诉老师。",
+          "pinyin": "Fāxiàn wèntí yào jíshí gàosu lǎoshī.",
+          "en": "If you find a problem, tell the teacher promptly."
+        },
+        {
+          "zh": "幸亏医生及时赶到，病人很快就好了。",
+          "pinyin": "Xìngkuī yīshēng jíshí gǎndào, bìngrén hěn kuài jiù hǎo le.",
+          "en": "Luckily the doctor arrived in time, and the patient soon recovered."
+        }
+      ]
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to accompany, to keep (someone) company",
+      "shortMeaning": "to accompany",
+      "usage": [
+        [
+          {
+            "pattern": "陪 + person + verb"
+          },
+          ": 陪朋友逛街 (go shopping with a friend), 陪妈妈去医院 (go to the hospital with mum)."
+        ],
+        [
+          "Often reduplicated: 陪陪我 (keep me company for a while)."
+        ],
+        [
+          "陪 means being with someone, often to keep them company; 跟…一起 simply means doing something together."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "周末我常常陪爷爷去公园散步。",
+          "pinyin": "Zhōumò wǒ chángcháng péi yéye qù gōngyuán sànbù.",
+          "en": "At weekends I often go for walks in the park with Grandpa."
+        },
+        {
+          "zh": "她生病了，我想去医院陪她。",
+          "pinyin": "Tā shēngbìng le, wǒ xiǎng qù yīyuàn péi tā.",
+          "en": "She is ill, and I want to go to the hospital to keep her company."
         }
       ]
     }
@@ -585,7 +1089,7 @@
       "intro": [
         "Choose the best word for each blank: ",
         {
-          "zh": "报名 · 抱歉 · 毕业 · 标准 · 表达 · 表格 · 表扬"
+          "zh": "适应 · 交 · 平时 · 逛 · 短信 · 正好 · 聚会 · 联系 · 差不多 · 专门 · 毕业 · 麻烦 · 好像 · 重新 · 尽管 · 真正 · 友谊 · 丰富 · 无聊 · 讨厌 · 却 · 周围 · 交流 · 理解 · 镜子 · 而 · 当 · 困难 · 及时 · 陪"
         },
         ". Each word is used once."
       ],
@@ -593,71 +1097,301 @@
         {
           "lang": "zh-Hans",
           "content": [
-            "下个月的汉语比赛，你想",
+            "刚搬到北方，我还不太",
             {
               "blank": ""
             },
-            "参加吗？"
+            "这里寒冷的天气。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "非常",
+            "请把写好的表格",
             {
               "blank": ""
             },
-            "，让您久等了。"
+            "给办公室的老师。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "她去年从这所大学",
+            "我",
             {
               "blank": ""
             },
-            "，现在已经找到工作了。"
+            "七点起床，周末才睡懒觉。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "这件产品的质量没有达到",
+            "下午没事，我们去商场",
             {
               "blank": ""
             },
-            "，所以不能卖。"
+            "逛吧。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "学会一门外语，能帮助你更好地",
+            "我给你发了一条",
             {
               "blank": ""
             },
-            "自己的想法。"
+            "，你收到了吗？"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "请先填写这张",
+            "我正要出门，你",
             {
               "blank": ""
             },
-            "，然后交给工作人员。"
+            "来了。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "孩子这次考试进步很大，老师",
+            "星期六晚上有一个朋友",
             {
               "blank": ""
             },
-            "了他。"
+            "，你参加吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "换了电话号码以后，我和很多老同学失去了",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从这里走到火车站",
+            {
+              "blank": ""
+            },
+            "要十五分钟。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "从北京飞过来，就是为了参加你的婚礼。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "大学",
+            {
+              "blank": ""
+            },
+            "以后，她找到了一份不错的工作。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "你帮我拿一下那个包，好吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天上都是黑云，",
+            {
+              "blank": ""
+            },
+            "要下雨了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这篇文章写得不好，请你",
+            {
+              "blank": ""
+            },
+            "写一遍。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "工作很累，她每天晚上还坚持学习。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只有在困难的时候，才能看出谁是",
+            {
+              "blank": ""
+            },
+            "的朋友。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他们俩从小一起长大，",
+            {
+              "blank": ""
+            },
+            "非常深厚。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多读书可以让我们的知识更加",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一个人在家的时候，我常常觉得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我最",
+            {
+              "blank": ""
+            },
+            "别人迟到，让大家等很久。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他说要来，",
+            {
+              "blank": ""
+            },
+            "到现在还没来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我家",
+            {
+              "blank": ""
+            },
+            "很安静，晚上很少有车经过。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "留学生应该多和中国同学",
+            {
+              "blank": ""
+            },
+            "，这样进步更快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "谢谢你的",
+            {
+              "blank": ""
+            },
+            "，我知道你也有自己的难处。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "出门前，她对着",
+            {
+              "blank": ""
+            },
+            "整理了一下头发。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "姐姐喜欢安静，",
+            {
+              "blank": ""
+            },
+            "妹妹喜欢热闹。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "我难过的时候，朋友总是陪着我。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "生活中遇到",
+            {
+              "blank": ""
+            },
+            "，可以找朋友聊聊。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "发现问题要",
+            {
+              "blank": ""
+            },
+            "解决，不要等到以后。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末我想",
+            {
+              "blank": ""
+            },
+            "妈妈去医院检查身体。"
           ]
         }
       ],
@@ -665,13 +1399,36 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "报名（下个月的汉语比赛，你想报名参加吗？Do you want to sign up for next month’s Chinese competition?）",
-            "抱歉（非常抱歉，让您久等了。I’m very sorry to have kept you waiting.）",
-            "毕业（她去年从这所大学毕业… She graduated from this university last year…）",
-            "标准（…质量没有达到标准… …the quality did not meet the standard…）",
-            "表达（…更好地表达自己的想法。…express your ideas better.）",
-            "表格（请先填写这张表格… Please fill in this form first…）",
-            "表扬（…老师表扬了他。…the teacher praised him.）"
+            "适应（…我还不太适应这里寒冷的天气。…I haven’t quite adapted to the cold weather here.）",
+            "交（请把写好的表格交给办公室的老师。Please hand the completed form to the teacher in the office.）",
+            "平时（我平时七点起床… I usually get up at seven…）",
+            "逛（…我们去商场逛逛吧。…let’s go and browse around the mall.）",
+            "短信（我给你发了一条短信… I sent you a text message…）",
+            "正好（我正要出门，你正好来了。I was just about to go out when you happened to arrive.）",
+            "聚会（星期六晚上有一个朋友聚会… There is a gathering of friends on Saturday evening…）",
+            "联系（…我和很多老同学失去了联系。…I lost touch with many old classmates.）",
+            "差不多（…差不多要十五分钟。…takes about fifteen minutes.）",
+            "专门（他专门从北京飞过来… He flew over from Beijing specially…）",
+            "毕业（大学毕业以后… After graduating from university…）",
+            "麻烦（麻烦你帮我拿一下那个包… Could I trouble you to get that bag for me…）",
+            "好像（…好像要下雨了。…it looks like it’s going to rain.）",
+            "重新（…请你重新写一遍。…please write it again.）",
+            "尽管（尽管工作很累… Although work is tiring…）",
+            "真正（…谁是真正的朋友。…who is a true friend.）",
+            "友谊（…友谊非常深厚。…their friendship is very deep.）",
+            "丰富（…让我们的知识更加丰富。…make our knowledge richer.）",
+            "无聊（…我常常觉得很无聊。…I often feel very bored.）",
+            "讨厌（我最讨厌别人迟到… What I dislike most is other people being late…）",
+            "却（他说要来，却到现在还没来。He said he would come, but he still hasn’t come.）",
+            "周围（我家周围很安静… It is very quiet around my home…）",
+            "交流（…多和中国同学交流… …communicate more with Chinese classmates…）",
+            "理解（谢谢你的理解… Thank you for your understanding…）",
+            "镜子（…她对着镜子整理了一下头发。…she tidied her hair in front of the mirror.）",
+            "而（姐姐喜欢安静，而妹妹喜欢热闹。The older sister likes quiet, while the younger sister likes bustle.）",
+            "当（当我难过的时候… When I am sad…）",
+            "困难（生活中遇到困难… When you run into difficulties in life…）",
+            "及时（发现问题要及时解决… Problems should be solved promptly…）",
+            "陪（…我想陪妈妈去医院检查身体。…I want to go with Mum to the hospital for a check-up.）"
           ]
         }
       }
@@ -680,54 +1437,101 @@
       "id": "B",
       "title": "B. Translation & usage choice",
       "items": [
-        "Translate into Chinese: “Sorry, I forgot to sign up for next month’s competition.”",
-        "Translate into Chinese: “After graduating, she filled in a form to apply for the job.”",
+        "Translate into Chinese: “After graduating, we still keep in touch often.”",
+        "Translate into Chinese: “A true friend will help you when you run into difficulties.”",
+        "Translate into Chinese: “Although it was raining, he still came to the party.”",
         [
           "Translate into English: ",
           {
-            "zh": "老师表扬了他，因为他的发音很标准。"
+            "zh": "周末我喜欢陪朋友去逛街。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "他专门来看我，却没有告诉我。"
           }
         ],
         [
           "Choose the correct word: ",
           {
-            "zh": "请把这张（　）填好，然后交给我。"
+            "zh": "我给你发了一条（　），你看到了吗？"
           },
-          " A. 表格　B. 标准　C. 报名"
+          " A. 镜子　B. 短信　C. 友谊"
         ],
         [
           "Choose the correct word: ",
           {
-            "zh": "他在北京住了十年，普通话说得很（　）。"
+            "zh": "这个问题很（　），我们需要大家一起想办法。"
           },
-          " A. 抱歉　B. 标准　C. 表格"
+          " A. 困难　B. 无聊　C. 丰富"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他很努力，（　）成绩一直不好。"
+          },
+          " A. 而　B. 却　C. 当"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请在周五以前把作业（　）给老师。"
+          },
+          " A. 交　B. 陪　C. 逛"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件事请你（　）告诉我，别等到明天。"
+          },
+          " A. 平时　B. 及时　C. 正好"
         ],
         [
           "Explain the difference between ",
           {
-            "zh": "抱歉"
+            "zh": "及时"
           },
           " and ",
           {
-            "zh": "对不起"
+            "zh": "按时"
           },
           " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他很忙，却他每天都给我打电话。"
+          },
+          " Write the correct sentence."
         ]
       ],
       "answers": {
         "list": [
           {
             "lang": "zh-Hans",
-            "content": "抱歉，我忘了报名参加下个月的比赛。"
+            "content": "毕业以后，我们还经常联系。"
           },
           {
             "lang": "zh-Hans",
-            "content": "毕业以后，她填了一张表格来申请这份工作。"
+            "content": "真正的朋友会在你遇到困难的时候帮助你。"
           },
-          "The teacher praised him because his pronunciation is very standard.",
-          "A. 表格 — “Please fill in this form, then give it to me.”",
-          "B. 标准 — “He lived in Beijing for ten years, and his Mandarin is very standard.”",
-          "对不起 is the common everyday apology in speech. 抱歉 is more formal and polite, and is often used in writing, announcements or with people you do not know well. 抱歉 can follow 很 or 非常 (很抱歉), while 对不起 is not normally used that way."
+          {
+            "lang": "zh-Hans",
+            "content": "尽管下雨，他还是来参加聚会了。"
+          },
+          "At weekends I like going shopping with my friends.",
+          "He came specially to see me, but he didn’t tell me.",
+          "B. 短信 — “I sent you a text message; did you see it?”",
+          "A. 困难 — “This problem is very difficult; we need everyone to think of a solution together.”",
+          "B. 却 — “He works hard, yet his grades have never been good.”",
+          "A. 交 — “Please hand the homework in to the teacher before Friday.”",
+          "B. 及时 — “Please tell me about this promptly; don’t wait until tomorrow.”",
+          "及时 means “in time” or “promptly”, before it is too late (及时解决). 按时 means “on time”, at the time that was agreed or scheduled (按时完成).",
+          {
+            "lang": "zh-Hans",
+            "content": "他很忙，却每天都给我打电话。（“却”是副词，要放在主语后面。）"
+          }
         ]
       }
     },
@@ -736,97 +1540,119 @@
       "title": "C. Short dialogue",
       "dialogue": [
         {
-          "speaker": "李丽",
+          "speaker": "李明",
           "text": [
-            "王明，下个月的汉语比赛，你",
+            "王芳，好久不见！你",
             {
               "blank": "（1）"
             },
-            "了吗？"
+            "以后还好吗？"
           ]
         },
         {
-          "speaker": "王明",
+          "speaker": "王芳",
           "text": [
-            "还没有。我去办公室的时候，他们说",
+            "挺好的。我刚换了工作，现在已经慢慢",
             {
               "blank": "（2）"
             },
-            "已经发完了。"
+            "了新环境。"
           ]
         },
         {
-          "speaker": "李丽",
+          "speaker": "李明",
           "text": [
-            "真",
+            "那就好。我今天",
             {
               "blank": "（3）"
             },
-            "，我忘了告诉你，我这里还有一份。你拿去填吧。"
-          ]
-        },
-        {
-          "speaker": "王明",
-          "text": [
-            "太好了，谢谢你！对了，你",
+            "来找你，想请你参加星期六的同学",
             {
               "blank": "（4）"
             },
-            "以后打算做什么？"
+            "。"
           ]
         },
         {
-          "speaker": "李丽",
+          "speaker": "王芳",
           "text": [
-            "我想当翻译，因为我喜欢用外语",
+            "太好了！我",
             {
               "blank": "（5）"
             },
-            "自己的想法。"
-          ]
-        },
-        {
-          "speaker": "王明",
-          "text": [
-            "你的发音很",
+            "也很想大家。对了，你能把时间和地点用",
             {
               "blank": "（6）"
             },
-            "，做翻译一定没问题。"
+            "发给我吗？"
           ]
         },
         {
-          "speaker": "李丽",
+          "speaker": "李明",
           "text": [
-            "谢谢你的",
+            "没问题。",
             {
               "blank": "（7）"
             },
-            "。不过我还要多练习。"
+            "最近大家都很忙，可是大家都说一定来。"
           ]
+        },
+        {
+          "speaker": "王芳",
+          "text": [
+            "能再见面真好。我觉得同学之间的",
+            {
+              "blank": "（8）"
+            },
+            "特别珍贵。"
+          ]
+        },
+        {
+          "speaker": "李明",
+          "text": [
+            "是啊。如果那天你有事，请",
+            {
+              "blank": "（9）"
+            },
+            "告诉我。"
+          ]
+        },
+        {
+          "speaker": "王芳",
+          "text": [
+            "好的。到时候我还可以",
+            {
+              "blank": "（10）"
+            },
+            "我妹妹一起去吗？"
+          ]
+        },
+        {
+          "speaker": "李明",
+          "text": "当然可以，人越多越热闹！"
         }
       ],
       "note": [
         "Word bank: ",
         {
-          "zh": "报名 · 抱歉 · 毕业 · 标准 · 表达 · 表格 · 表扬"
+          "zh": "毕业 · 适应 · 专门 · 聚会 · 平时 · 短信 · 尽管 · 友谊 · 及时 · 陪"
         },
         ". Then answer: ",
         {
-          "zh": "李丽毕业以后想做什么工作？为什么？"
+          "zh": "李明为什么来找王芳？王芳请他做什么？"
         }
       ],
       "answers": {
         "paragraphs": [
           {
             "lang": "zh-Hans",
-            "content": "（1）报名　（2）表格　（3）抱歉　（4）毕业　（5）表达　（6）标准　（7）表扬"
+            "content": "（1）毕业　（2）适应　（3）专门　（4）聚会　（5）平时　（6）短信　（7）尽管　（8）友谊　（9）及时　（10）陪"
           },
           {
             "lang": "zh-Hans",
-            "content": "李丽毕业以后想当翻译，因为她喜欢用外语表达自己的想法。"
+            "content": "李明专门来找王芳，想请她参加星期六的同学聚会。王芳请他把时间和地点用短信发给她。"
           },
-          "After graduating, Li Li wants to be a translator, because she likes expressing her ideas in a foreign language."
+          "Li Ming came specially to see Wang Fang to invite her to the classmates’ gathering on Saturday. Wang Fang asked him to send her the time and place by text message."
         ]
       }
     }

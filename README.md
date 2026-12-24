@@ -20,6 +20,7 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 - There is no build step, framework or backend. GitHub Pages serves the files as-is.
 - Search engines are asked not to index the site: every HTML page has `<meta name="robots" content="noindex, nofollow">`, and `robots.txt` at the repository root disallows all crawling. See [DESIGN.md](DESIGN.md) for why the meta tag is the primary mechanism on a GitHub Pages project site.
 - Stroke practice uses the open-source [Hanzi Writer](https://hanziwriter.org/) library (MIT), loaded from the jsDelivr CDN (pinned version 3.7.3, with an integrity check) only when a practice panel is first opened. Stroke data is loaded per character from jsDelivr as well. If the CDN cannot be reached, the panel shows a message and the rest of the lesson still works.
+- Each lesson starts with an 'In this chapter' word menu. It is a compact grid of numbered word chips (with pinyin on wider screens) inside a collapsible panel that is open by default, so chapters with 30 or more words stay easy to scan on a phone.
 - Because the pages load JSON with `fetch()`, opening the HTML files directly from disk (`file://`) will not show the content. To preview locally, start a static server from the repository root and open http://localhost:8000/ :
 
   ```bash
@@ -44,8 +45,8 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
 │       ├── level-4/
-│       │   ├── chapter-01.json # Level 4 Chapter 1: Planning, Time & Certainty
-│       │   └── chapter-02.json # Level 4 Chapter 2: Applications, Standards & Expression
+│       │   ├── chapter-01.json # Level 4 Chapter 1: 简单的爱情 (Simple Love)
+│       │   └── chapter-02.json # Level 4 Chapter 2: 真正的朋友 (True Friends)
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01 (old links keep working)
@@ -113,5 +114,4 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 - The target word in an example sentence may optionally be bolded with a `{ "b": "…" }` segment. Chapter 1 leaves its examples unbolded.
 - Inline formatting (pattern highlights, blanks, bold, Chinese spans) uses the structured rich-text format described in [DESIGN.md](DESIGN.md); never put HTML in the JSON.
 - Stroke practice uses the characters in each word's `hanzi` field; nothing extra needs to be added to the JSON for new chapters.
-```
-
+- Level 4 Chapters 1 and 2 follow textbook Lessons 1 and 2 and list every vocabulary item of those lessons. For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.

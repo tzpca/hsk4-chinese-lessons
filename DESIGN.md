@@ -76,7 +76,7 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 - "Next chapter →" (only if a next chapter exists in the same level) → `lesson.html?level=<levelId>&chapter=<nextId>`
 - "Back to top ↑" at the end, linking to `#top`
 
-On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 2 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The TOC lists "Practice exercises" only when the chapter has exercises.
+On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 2 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The word menu offers a "Practice exercises ↓" link only when the chapter has exercises.
 
 ## Levels and URLs
 
@@ -102,6 +102,20 @@ Each word card on the lesson page ends with a collapsible `<details class="strok
 - **Touch**: the writing box uses `touch-action: none`, `user-select: none` and `-webkit-touch-callout: none`; a CSS 田字格 grid sits behind both SVGs. Each writer is sized to its own box and updated with `updateDimensions()` on resize; Hanzi Writer maps pointer positions through the SVG's screen transform, so touch stays accurate when the SVG is scaled.
 - **Two writers per panel**, one per pane, each sized to its own target.
 - **Errors**: if the library cannot load, the panel says "Stroke practice could not be loaded. Check your internet connection and try again." and retries on the next open. If a character's stroke data fails (`onLoadCharDataError`), the panel says so and other characters stay selectable. The lesson itself is unaffected.
+
+## Word menu for large chapters
+
+Each lesson page starts with an "In this chapter" word menu, rendered by `renderToc()` in `assets/lesson.js`. Level 4 Chapters 1 and 2 follow textbook Lessons 1 and 2 and hold 32 and 30 words, so the earlier two-column numbered list (one column on phones) grew too tall to scan, especially on phones. The menu is now a compact chip grid inside a collapsible panel.
+
+- **Structure**: `<details class="toc" open>` with a `<summary>` holding `<strong>In this chapter</strong>` and a right-aligned count `<span class="toc-count">32 words</span>`. It is open by default; readers can collapse it to jump straight to the word cards. Native `<details>` needs no JavaScript.
+- Inside, `<nav aria-label="Words in this chapter">` holds `<ol class="toc-grid">` with one chip per word, then `<p class="toc-foot"><a href="#exercises">Practice exercises ↓</a></p>` (only when the chapter has exercises).
+- **Chip**: one link to `#wN` containing `<span class="toc-num" aria-hidden="true">` (the number) and `<span class="toc-word">` with `<span class="toc-hanzi" lang="zh-Hans">` and `<span class="toc-py">` (the pinyin, underneath on wider screens). The link's `aria-label` is "<n>. <hanzi> <pinyin> — <shortMeaning>", so screen readers still get the pinyin and gloss. The gloss is no longer shown as visible text in the menu; it stays on the word card.
+- **Targets**: every chip and the summary are at least 44 px tall, matching the touch-target size of the stroke buttons and level pills.
+- **Breakpoints**:
+  - Wider than 600 px (desktop/tablet): `grid-template-columns: repeat(auto-fill, minmax(150px, 1fr))`; each chip shows number, hanzi and pinyin. This gives 5 columns at 1280 px.
+  - `max-width: 600px` (phones): 4 columns; chips show number and hanzi only. The pinyin is hidden visually (`display: none`) but stays in the accessible name, which avoids pinyin breaking mid-word.
+  - `max-width: 359px` (small phones): 3 columns.
+- **Content scale for textbook-sized chapters**: each word keeps the same `schemaVersion 2` fields and key order, with 3 usage notes and 2 original example sentences. The three exercise sections keep their structure: Exercise A has one blank per word with each word used once (32 / 30 items), Exercise B has 12 items, and Exercise C is a short dialogue with 10 numbered blanks. All explanations, examples and exercises are original; no textbook passages are copied.
 
 ## JSON schema reference
 
@@ -146,7 +160,7 @@ Notation: required unless marked optional. "RichText" is defined below.
 {
   "schemaVersion": 2,
   "id": "01",                        // must equal the manifest id within its level and the filename number
-  "title": "Planning, Time & Certainty",
+  "title": "简单的爱情 (Simple Love)",
   "words": [ Word, ... ],            // 1+
   "exercises": [ Exercise, ... ]     // optional; omit or [] = no exercises section and no TOC "Practice exercises" entry
 }
@@ -160,9 +174,9 @@ Notation: required unless marked optional. "RichText" is defined below.
   "pinyin": "ānpái",
   "pos": ["verb", "noun"],           // 1+ strings, one badge each, in order
   "meaning": "to arrange, to plan, to schedule; an arrangement, a plan",
-  "shortMeaning": "to arrange",      // TOC gloss after " — "
+  "shortMeaning": "to arrange",      // included in the word-menu chip's accessible name
   "usage": [ RichText, ... ],        // one entry per bullet under "Usage & patterns"
-  "examples": [                      // normally 3 (README says 2–3; the renderer accepts any count)
+  "examples": [                      // normally 2–3 (the renderer accepts any count)
     { "zh": RichText, "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān de huìyì.", "en": "Please help me arrange tomorrow’s meeting." }
   ]
 }
@@ -221,7 +235,7 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
 | Level selector / level heading | `levels[].id`, `levels[].label`, optional `summary` |
 | Lesson title/meta description | derived from `id`, `title`, `words[].hanzi` |
 | Kicker, h1, subtitle | derived |
-| TOC entry: hanzi, pinyin, short gloss | `words[].hanzi`, `pinyin`, `shortMeaning` |
+| Word-menu chip: number, hanzi, pinyin (pinyin hidden visually on phones); accessible name includes hanzi, pinyin and shortMeaning | `words[].hanzi`, `pinyin`, `shortMeaning` |
 | "n / 7" | derived from position and `words.length` |
 | pos badges | `words[].pos[]` |
 | Meaning | `words[].meaning` |
@@ -244,20 +258,47 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
 {
   "schemaVersion": 2,
   "id": "01",
-  "title": "Planning, Time & Certainty",
+  "title": "简单的爱情 (Simple Love)",
   "words": [
     {
-      "hanzi": "安排",
-      "pinyin": "ānpái",
-      "pos": ["verb", "noun"],
-      "meaning": "to arrange, to plan, to schedule; an arrangement, a plan",
-      "shortMeaning": "to arrange",
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "pos": [
+        "numeral",
+        "measure word"
+      ],
+      "meaning": "two (people); a spoken fusion of 两个",
+      "shortMeaning": "two (people)",
       "usage": [
-        ["As a verb, ", { "pattern": "安排 + noun" }, ": 安排时间 (arrange time), 安排工作 (arrange work), 安排会议 (schedule a meeting)."],
-        "As a noun: 有安排 (have plans), 旅行安排 (travel arrangements). A common question is 你周末有什么安排？“What are your plans for the weekend?”"
+        [
+          "俩 already contains the meaning of 个, so never add 个 after it: ",
+          {
+            "pattern": "我们俩 / 他们俩 / 你们俩"
+          },
+          ", not 我们俩个."
+        ],
+        [
+          "Mostly used for people, often right after a pronoun: 我们俩 (the two of us), 哥儿俩 (the two brothers)."
+        ],
+        [
+          "In writing or formal speech, use ",
+          {
+            "pattern": "两 + 个 + noun"
+          },
+          " instead: 两个朋友 (two friends)."
+        ]
       ],
       "examples": [
-        { "zh": "请帮我安排一下明天的会议。", "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān de huìyì.", "en": "Please help me arrange tomorrow’s meeting." }
+        {
+          "zh": "我们俩是在朋友的生日会上认识的。",
+          "pinyin": "Wǒmen liǎ shì zài péngyou de shēngrìhuì shàng rènshi de.",
+          "en": "The two of us met at a friend’s birthday party."
+        },
+        {
+          "zh": "他们俩每天一起坐地铁上班。",
+          "pinyin": "Tāmen liǎ měitiān yìqǐ zuò dìtiě shàngbān.",
+          "en": "The two of them take the subway to work together every day."
+        }
       ]
     }
   ],
@@ -265,14 +306,31 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
     {
       "id": "A",
       "title": "A. Fill in the blank",
-      "intro": ["Choose the best word for each blank: ", { "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像" }, ". Each word is used once."],
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "俩 · 印象 · 深 · 熟悉 · 不仅 · 性格 · 开玩笑 · 从来 · 最好 · 共同 · 适合 · 幸福 · 生活 · 刚 · 浪漫 · 够 · 缺点 · 接受 · 羡慕 · 爱情 · 星星 · 即使 · 加班 · 亮 · 感动 · 自然 · 原因 · 互相 · 吸引 · 幽默 · 脾气 · 法律"
+        },
+        ". Each word is used once."
+      ],
       "items": [
-        { "lang": "zh-Hans", "content": ["请", { "blank": "" }, "要求填写这张表。"] }
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们",
+            {
+              "blank": ""
+            },
+            "是在同一个城市长大的，从小就认识。"
+          ]
+        }
       ],
       "answers": {
         "list": {
           "lang": "zh-Hans",
-          "content": ["按照（请按照要求填写这张表。Please fill in this form as required.）"]
+          "content": [
+            "俩（我们俩是在同一个城市长大的。The two of us grew up in the same city.）"
+          ]
         }
       }
     },
@@ -280,13 +338,38 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
       "id": "C",
       "title": "C. Short dialogue",
       "dialogue": [
-        { "speaker": "小李", "text": ["经理，下个月的出差你", { "blank": "（1）" }, "好了吗？"] }
+        {
+          "speaker": "小美",
+          "text": [
+            "听说你",
+            {
+              "blank": "（1）"
+            },
+            "交了一个男朋友？他怎么样？"
+          ]
+        }
       ],
-      "note": ["Word bank: ", { "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像" }, ". Then answer: ", { "zh": "他们原来打算哪天出发？为什么改了？" }],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "刚 · 深 · 不仅 · 共同 · 幸福 · 加班 · 即使 · 缺点 · 脾气 · 接受"
+        },
+        ". Then answer: ",
+        {
+          "zh": "王阳有什么缺点？他现在怎么做？"
+        }
+      ],
       "answers": {
         "paragraphs": [
-          { "lang": "zh-Hans", "content": "（1）安排　（2）本来　（3）好像　（4）按照　（5）保证　（6）按时　（7）保护" },
-          "They originally planned to leave on Monday, but the client said they had no time that day, so it was moved to Wednesday."
+          {
+            "lang": "zh-Hans",
+            "content": "（1）刚　（2）深　（3）不仅　（4）共同　（5）幸福　（6）加班　（7）即使　（8）缺点　（9）脾气　（10）接受"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "王阳的脾气有点儿急，不过他已经在努力改了。"
+          },
+          "Wang Yang is a bit quick-tempered, but he is already trying hard to change."
         ]
       }
     }
@@ -375,3 +458,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-23 | Use numeric level IDs (`id: "4"`, `?level=4`) and chapter folders named `level-<id>` (`data/chapters/level-4/`); old level-prefixed `?level=` links are not aliased. Legacy `lesson.html?chapter=NN` and `lessons/chapter-01.html` keep working. |
 | 2026-12-23 | Rename the shared site global to `window.ChineseLessons` and the stroke-practice global to `window.HanziPractice`. |
 | 2026-12-23 | Ask search engines not to index the site: `noindex, nofollow` meta on every HTML page plus a root `robots.txt`. |
+| 2026-12-24 | Regenerate Level 4 Chapters 1 and 2 from textbook Lessons 1 and 2 (32 and 30 words); replace the numbered word list with a compact, collapsible chip grid that stays scannable on phones. |
