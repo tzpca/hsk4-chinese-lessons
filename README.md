@@ -115,5 +115,3 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 - Inline formatting (pattern highlights, blanks, bold, Chinese spans) uses the structured rich-text format described in [DESIGN.md](DESIGN.md); never put HTML in the JSON.
 - Stroke practice uses the characters in each word's `hanzi` field; nothing extra needs to be added to the JSON for new chapters.
 - Level 4 Chapters 1 and 2 follow textbook Lessons 1 and 2 and list every vocabulary item of those lessons. For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
-```
-

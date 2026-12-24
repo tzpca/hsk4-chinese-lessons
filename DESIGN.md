@@ -160,7 +160,7 @@ Notation: required unless marked optional. "RichText" is defined below.
 {
   "schemaVersion": 2,
   "id": "01",                        // must equal the manifest id within its level and the filename number
-  "title": "Planning, Time & Certainty",
+  "title": "简单的爱情 (Simple Love)",
   "words": [ Word, ... ],            // 1+
   "exercises": [ Exercise, ... ]     // optional; omit or [] = no exercises section and no TOC "Practice exercises" entry
 }
@@ -258,20 +258,47 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
 {
   "schemaVersion": 2,
   "id": "01",
-  "title": "Planning, Time & Certainty",
+  "title": "简单的爱情 (Simple Love)",
   "words": [
     {
-      "hanzi": "安排",
-      "pinyin": "ānpái",
-      "pos": ["verb", "noun"],
-      "meaning": "to arrange, to plan, to schedule; an arrangement, a plan",
-      "shortMeaning": "to arrange",
+      "hanzi": "俩",
+      "pinyin": "liǎ",
+      "pos": [
+        "numeral",
+        "measure word"
+      ],
+      "meaning": "two (people); a spoken fusion of 两个",
+      "shortMeaning": "two (people)",
       "usage": [
-        ["As a verb, ", { "pattern": "安排 + noun" }, ": 安排时间 (arrange time), 安排工作 (arrange work), 安排会议 (schedule a meeting)."],
-        "As a noun: 有安排 (have plans), 旅行安排 (travel arrangements). A common question is 你周末有什么安排？“What are your plans for the weekend?”"
+        [
+          "俩 already contains the meaning of 个, so never add 个 after it: ",
+          {
+            "pattern": "我们俩 / 他们俩 / 你们俩"
+          },
+          ", not 我们俩个."
+        ],
+        [
+          "Mostly used for people, often right after a pronoun: 我们俩 (the two of us), 哥儿俩 (the two brothers)."
+        ],
+        [
+          "In writing or formal speech, use ",
+          {
+            "pattern": "两 + 个 + noun"
+          },
+          " instead: 两个朋友 (two friends)."
+        ]
       ],
       "examples": [
-        { "zh": "请帮我安排一下明天的会议。", "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān de huìyì.", "en": "Please help me arrange tomorrow’s meeting." }
+        {
+          "zh": "我们俩是在朋友的生日会上认识的。",
+          "pinyin": "Wǒmen liǎ shì zài péngyou de shēngrìhuì shàng rènshi de.",
+          "en": "The two of us met at a friend’s birthday party."
+        },
+        {
+          "zh": "他们俩每天一起坐地铁上班。",
+          "pinyin": "Tāmen liǎ měitiān yìqǐ zuò dìtiě shàngbān.",
+          "en": "The two of them take the subway to work together every day."
+        }
       ]
     }
   ],
@@ -279,14 +306,31 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
     {
       "id": "A",
       "title": "A. Fill in the blank",
-      "intro": ["Choose the best word for each blank: ", { "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像" }, ". Each word is used once."],
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "俩 · 印象 · 深 · 熟悉 · 不仅 · 性格 · 开玩笑 · 从来 · 最好 · 共同 · 适合 · 幸福 · 生活 · 刚 · 浪漫 · 够 · 缺点 · 接受 · 羡慕 · 爱情 · 星星 · 即使 · 加班 · 亮 · 感动 · 自然 · 原因 · 互相 · 吸引 · 幽默 · 脾气 · 法律"
+        },
+        ". Each word is used once."
+      ],
       "items": [
-        { "lang": "zh-Hans", "content": ["请", { "blank": "" }, "要求填写这张表。"] }
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们",
+            {
+              "blank": ""
+            },
+            "是在同一个城市长大的，从小就认识。"
+          ]
+        }
       ],
       "answers": {
         "list": {
           "lang": "zh-Hans",
-          "content": ["按照（请按照要求填写这张表。Please fill in this form as required.）"]
+          "content": [
+            "俩（我们俩是在同一个城市长大的。The two of us grew up in the same city.）"
+          ]
         }
       }
     },
@@ -294,13 +338,38 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
       "id": "C",
       "title": "C. Short dialogue",
       "dialogue": [
-        { "speaker": "小李", "text": ["经理，下个月的出差你", { "blank": "（1）" }, "好了吗？"] }
+        {
+          "speaker": "小美",
+          "text": [
+            "听说你",
+            {
+              "blank": "（1）"
+            },
+            "交了一个男朋友？他怎么样？"
+          ]
+        }
       ],
-      "note": ["Word bank: ", { "zh": "安排 · 按时 · 按照 · 保护 · 保证 · 本来 · 好像" }, ". Then answer: ", { "zh": "他们原来打算哪天出发？为什么改了？" }],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "刚 · 深 · 不仅 · 共同 · 幸福 · 加班 · 即使 · 缺点 · 脾气 · 接受"
+        },
+        ". Then answer: ",
+        {
+          "zh": "王阳有什么缺点？他现在怎么做？"
+        }
+      ],
       "answers": {
         "paragraphs": [
-          { "lang": "zh-Hans", "content": "（1）安排　（2）本来　（3）好像　（4）按照　（5）保证　（6）按时　（7）保护" },
-          "They originally planned to leave on Monday, but the client said they had no time that day, so it was moved to Wednesday."
+          {
+            "lang": "zh-Hans",
+            "content": "（1）刚　（2）深　（3）不仅　（4）共同　（5）幸福　（6）加班　（7）即使　（8）缺点　（9）脾气　（10）接受"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "王阳的脾气有点儿急，不过他已经在努力改了。"
+          },
+          "Wang Yang is a bit quick-tempered, but he is already trying hard to change."
         ]
       }
     }
