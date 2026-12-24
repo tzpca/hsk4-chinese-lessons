@@ -28,7 +28,8 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │   ├── lesson.js               # Renders one chapter from data/chapters/<level>/chapter-XX.json
 │   ├── hanzi-practice.js       # Stroke order & writing practice panels (loads Hanzi Writer lazily)
 │   ├── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
-│   └── flashcards.js           # Renders the flash card page (chapter, flagged and level review decks)
+│   ├── flashcards.js           # Renders the flash card page (chapter, flagged and level review decks)
+│   └── word-popover.js         # Word popovers on lesson pages
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
@@ -439,6 +440,29 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - **Pinyin**: `flashcards.html` loads `pinyin-toggle.js` in `<head>` without `defer` and has the same header button in the sticky header. The back reuses `.word-head .pinyin` and `.example .py`, so the existing `html.pinyin-off` rule hides them; the front never shows pinyin.
 - **Header and links**: the brand links to `index.html`; the header link reads "← All <level label> chapters" (generic "← All chapters" when the level is unknown). When a chapter deck is active, "Back to Chapter N" under the controls links to `lesson.html?level=<levelId>&chapter=<id>`. The title is "Flash cards · <deck name> · <level label> · Chinese Lessons". Without JavaScript the page shows "This page needs JavaScript to show flash cards." with a link to the chapters.
 
+## Word popovers
+
+`assets/word-popover.js` (classic script, `defer`, loaded after `assets/lesson.js` on `lesson.html` only) turns occurrences of the current level's published learning words in lesson text into buttons that open a small popover. The home page and flash card page are unchanged.
+
+**Loading and degradation.** After `lesson.js` has rendered the chapter and called `scrollToHash()`, it calls `window.WordPopover.linkLesson(...)` inside a `try`/`catch`. The module uses the current chapter's data already in memory and loads every other chapter of the current level from the manifest (`H.levelChapters`) in parallel, each with its own failure handler, so a missing or invalid sibling chapter only removes that chapter's words. The dictionary holds every word of every published chapter of the level, in manifest order; if a hanzi appeared in two chapters, the earliest wins. Each entry is `{ hanzi, pinyin, pos, meaning, usage, chapterId, anchor: "w" + (i + 1) }`. If `word-popover.js` fails to load or throws, the lesson works as before. Nothing under `data/` changes.
+
+**Matching.** Text is matched with `Intl.Segmenter("zh-Hans", { granularity: "word" })`:
+- *Whole-segment longest match*: consecutive segments that together equal a learning word (longest first).
+- *Boundary-prefix rule*: a multi-character learning word that starts at a segment boundary and ends inside the next segment, for example 一切都 (一切), 从来没 (从来), 最好的 (最好), 百分之十 (百分之).
+- *Audited split table*: a fixed list of whole segment strings in which a fused learning word keeps its meaning, for example 一份 → 份, 不够 → 够, 交给 → 交, 留下 → 留, 一台 → 台, 并不 → 并, 做生意 → 生意, 好消息 → 消息.
+- *Separable 开玩笑*: when a segment `开` or `开个` and a later segment `玩笑` occur in the same text, the 开 and 玩笑 are linked to 开玩笑.
+- *Fallback*: without `Intl.Segmenter`, plain left-to-right longest match over learning words of two or more characters; no single-character word is linked. This can add a few cross-boundary matches (可以为 → 以为, 聚聚会 → 聚会, 苹果汁 → 果汁).
+
+**Audit summary.** Across the 1,835 linkable text units of Level 4 Chapters 1 to 7 the chosen algorithm gives 3,313 matches, 557 of them single-character words, plus 6 separable parts. Compounds with their own meaning stay unlinked, for example 漂亮, 明亮, 身份证, 刚才, 年轻, 内容, 阳台, 而且, 而是, 满意, 手指 and 提高, as do the cross-boundary substrings 以为 in 可以为, 聚会 in 聚聚会 and 果汁 in 苹果汁.
+
+**DOM scope.** Linked: Chapter 1 dialogue titles and Chinese lines (including text inside `mark.study-word`), usage notes, example `.zh` sentences, exercise titles, notes, items, Exercise C dialogue lines, and answer keys. Not linked: word-card heads and meanings, the lesson head and subtitle, the word menu, stroke practice, pinyin, English lines, blanks, speaker labels (Exercise C `<b>` prefixes and dialogue text up to the first `：` or `:`), navigation, header and footer.
+
+**Trigger.** Each match becomes a `<button type="button" class="word-ref" data-word="…">` with a subtle dotted underline. Because Chrome lays out a normal inline `<button>` as an atomic inline-block that cannot break between characters, the button uses `display: contents`, so a linked word wraps like plain text. Chrome does not focus a `display: contents` button, so the text sits in an inner `<span class="word-ref-text" tabindex="0">`, which is the tab stop, draws the underline and focus outline, and opens the popover on Enter or Space. For separable parts `data-word` is 开玩笑 and the span has an `aria-label` such as "开 (开玩笑)". One small difference remains: Chrome adds 1/64 px at each text-node boundary, so at 390 px one Chapter 6 exercise item that ends exactly at the right edge wraps one character earlier and becomes one line taller.
+
+**Popover.** One shared non-modal `div.word-popover[role="dialog"]` is created on first use. It shows, in order: characters, pinyin (hidden by `html.pinyin-off`), part-of-speech chips, meaning, the first usage note as plain text (shortened past 140 characters), "Chapter N", the flash card style flag button, and "Jump to word card →". At widths of 640 px and above it is a fixed floating card below the word (above it if needed), clamped 8 px inside the viewport; it repositions on scroll and resize and closes if the word scrolls out of view. Below 640 px it is a bottom sheet with a light backdrop; the backdrop sits below the sticky header so the Pinyin button stays usable. Only one popover exists. It closes on the close button, Escape, a pointer press outside it, or a tap on the backdrop. Pressing the Pinyin button does not close it. Opening another word replaces the content; activating the open word again closes it. Escape and the close button return focus to the word.
+
+**Flags and jump links.** The flag button uses `H.isFlagged` / `H.setFlag` and `localStorage["chinese-lessons.flags"]` with key `"<levelId>:<hanzi>"`, the same as the flash cards, and refreshes on `storage` events. The jump link uses the existing word-card anchors: `#wN` in the current chapter (closes the popover, smooth-scrolls to the card below the sticky header, updates the hash with `history.replaceState`), or `lesson.html?level=<level>&chapter=NN#wN` for a word from another chapter.
+
 ## Conventions
 
 - **Level IDs**: the level number as a string (`"4"`); URL `?level=4`; folder `data/chapters/level-4/`.
@@ -524,3 +548,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add a sitewide Pinyin on/off toggle in a sticky site header, on by default, hiding all pinyin displays with `display: none` and remembering the choice in `localStorage` (`chinese-lessons.pinyin`). |
 | 2026-12-24 | Add a level-aware flash card page with chapter, flagged and level review decks; flags stored in localStorage (`chinese-lessons.flags`) keyed by level and hanzi. |
 | 2026-12-24 | Add a top Previous / Next bar above the flash card, add single-finger left/right swipe navigation on touch screens, and make every card change start on the front. |
+| 2026-12-24 | Add word popovers on lesson pages for all learning words of the current level, using Intl.Segmenter word boundaries with longest match, a boundary-prefix rule and an audited split table for accuracy; anchored card on desktop, bottom sheet on phones; flags shared with flash cards; jump links use the existing #wN word-card anchors. |

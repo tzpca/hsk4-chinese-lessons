@@ -430,6 +430,14 @@
     setHeaderBackLink(level);
     setMeta(chapter, id, level);
     scrollToHash();
+    /* Word popovers: load the level dictionary and link learning words (never blocks the lesson). */
+    if (window.WordPopover && typeof window.WordPopover.linkLesson === "function") {
+      try {
+        window.WordPopover.linkLesson({ level: level, chapter: chapter, chapterId: id, entries: entries, main: main });
+      } catch (e) {
+        /* Leave the lesson as rendered. */
+      }
+    }
   }
 
   function init() {

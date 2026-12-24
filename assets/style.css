@@ -312,3 +312,35 @@ section.word, section.exercises, section.dialogues, details.toc, #top { scroll-m
   .flash-controls .flash-btn { flex: 1 1 auto; padding: 6px 10px; }
   .flash-panel { padding: 16px 18px; }
 }
+
+/* Word popovers on lesson pages */
+button.word-ref { display: contents; font: inherit; color: inherit; line-height: inherit; letter-spacing: inherit; background: none; border: 0; padding: 0; margin: 0; text-align: inherit; cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: #9aa0aa; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); -webkit-tap-highlight-color: transparent; }
+/* The button is display: contents so a linked word can wrap between characters exactly like plain
+   text; the inner span draws the dotted underline and the focus outline. */
+.word-ref-text { cursor: pointer; text-decoration: underline dotted; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: #9aa0aa; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); }
+button.word-ref:hover .word-ref-text, .word-ref-text:focus-visible { text-decoration-color: currentColor; }
+.word-ref-text:focus-visible { outline: 2px solid var(--pinyin); outline-offset: 1px; border-radius: 2px; }
+button.word-ref[aria-expanded="true"] .word-ref-text { text-decoration-color: var(--accent); text-decoration-thickness: 2px; }
+mark.study-word > button.word-ref { font-weight: inherit; }
+
+.word-popover { position: fixed; z-index: 40; width: 330px; max-width: calc(100vw - 16px); max-height: calc(100vh - 16px); overflow: auto; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 8px 28px rgba(0,0,0,0.16); padding: 16px 18px 16px; }
+.word-popover[hidden], .word-popover-backdrop[hidden] { display: none; }
+.word-popover:focus { outline: none; }
+.word-popover:focus-visible { outline: 3px solid var(--pinyin); outline-offset: 2px; }
+.word-popover-close { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; font: inherit; font-size: 1.5rem; line-height: 1; color: var(--muted); background: none; border: 0; border-radius: 10px; cursor: pointer; }
+.word-popover-close:hover { background: var(--accent-soft); color: var(--ink); }
+.word-popover-close:focus-visible, .word-popover-jump:focus-visible { outline: 2px solid var(--pinyin); outline-offset: 1px; }
+.word-popover-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 12px; padding-right: 40px; }
+.word-popover-hanzi { font-size: 2rem; font-weight: 600; line-height: 1.2; }
+.word-popover-pinyin { color: var(--pinyin); font-size: 1.1rem; font-weight: 500; }
+.word-popover-meaning { margin: 8px 0 6px; font-size: 1.05rem; }
+.word-popover-usage { margin: 0 0 6px; color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+.word-popover-source { margin: 0 0 10px; color: var(--muted); font-size: 0.85rem; }
+.word-popover-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px; }
+.word-popover-actions .flag-btn { min-height: 44px; }
+.word-popover-jump { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+html.pinyin-off .word-popover-pinyin { display: none; }
+
+/* Below the sticky header (z-index 20) so the Pinyin toggle stays usable while a sheet is open. */
+.word-popover-backdrop { position: fixed; inset: 0; z-index: 19; background: rgba(0,0,0,0.25); }
+.word-popover.is-sheet { left: 0; right: 0; bottom: 0; top: auto; width: auto; max-width: none; max-height: 70vh; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 0; padding: 18px 20px; padding-bottom: max(16px, env(safe-area-inset-bottom)); box-shadow: 0 -6px 24px rgba(0,0,0,0.16); }
