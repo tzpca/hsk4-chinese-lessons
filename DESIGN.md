@@ -467,7 +467,7 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 |---|---|---|
 | 得 dé "to get" (Chapter 9) | 66 | the structural particle de (写得不好, 感动得哭了, also after an exercise blank) and the modal děi "must" (我得走了) |
 | 干 gàn "to do" (Chapter 17) | 6 | gān "dry": 皮肤干, 有点儿干, 太干, 比较干 |
-| 刚 gāng "just" (Chapter 1) | 5 | the name 小刚 |
+| 刚 gāng "just" (Chapter 1) | 5 (+1 later) | the name 小刚; later also 刚好 (see below) |
 | 云 yún "cloud" (Chapter 17) | 5 | the name 小云 |
 | 擦 cā "to wipe" (Chapter 7) | 3 | 橡皮擦 "eraser" |
 | 火 huǒ "fire" (Chapter 18) | 3 | 火车 "train" |
@@ -476,10 +476,10 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - **得**: a single 得 is kept only when it is cited alone (no Chinese character directly before or after it, as in a usage note or an answer label) or when the next character is 到, 了, 第 or 奖 (得到, 得了, 得第一名, 得奖). Every other 得 that touches a Chinese character is dropped. If a later chapter uses 得 dé before another noun, add that character to `DE_GET_NEXT`.
 - **Names**: 刚 and 云 are dropped when the character before them is 小. Add other names whose second character is a single-character word to `NAME_FORMS`.
 - **干 / 擦**: dropped when the character before them is 肤, 儿, 太 or 较 (干) or 皮 (擦). A future 很干 would need 很 added to `SKIP_LEFT` for 干.
-- **火**: dropped when the next character is 车.
+- **火 / 刚**: 火 is dropped when the next character is 车 (火车). 刚 is dropped when the next character is 好 (刚好, a synonym of 正好), found in the Chapter 2 usage note of 正好 during the live review.
 - **空**: dropped inside the forms 两空 and 在空里.
 - **Kept**: the valid links 接着干, 空座位, 是空的, 用火, 很火, 擦干净, 我刚, 的云, and 之 inside 百分之 (百分之 is its own dictionary word, so it is matched whole). Standalone citations of another reading in usage notes, such as 干 gān in the 干杯 note, stay linked because the card explains the other reading.
-- **Result**: across all 20 chapters the guards remove exactly these 90 links (9,636 links before, 9,546 after) and add none. The Playwright suite checks the false-positive contexts and the surviving valid links.
+- **Result**: across all 20 chapters the audit guards remove exactly these 90 links (9,636 links before, 9,546 after) and add none. The later 刚好 guard removes one more link (9,545 remain), and the other 35 links to 刚, including 我刚, stay. The Playwright suite checks the false-positive contexts and the surviving valid links.
 
 **DOM scope.** Linked: Chapter 1 dialogue titles and Chinese lines (including text inside `mark.study-word`), usage notes, example `.zh` sentences, exercise titles, notes, items, Exercise C dialogue lines, and answer keys. Not linked: word-card heads and meanings, the lesson head and subtitle, the word menu, stroke practice, pinyin, English lines, blanks, speaker labels (Exercise C `<b>` prefixes and dialogue text up to the first `：` or `:`), navigation, header and footer.
 
@@ -595,3 +595,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add Level 4 Chapters 11 to 13 from textbook Lessons 11 to 13 (30, 33 and 33 words; 405 words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 13) and previous/next update from the manifest, with no code or test changes. |
 | 2026-12-24 | Add Level 4 Chapters 14 to 16 from textbook Lessons 14 to 16 (32, 31 and 31 words; 499 entries and 498 distinct words in Level 4, because 省 is listed in both Chapter 13 and Chapter 14) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 16) and previous/next update from the manifest, with no code or test changes. Both 省 entries are kept as listed; the level-wide flash card decks and the landing panel count show 省 once, and the popover dictionary uses the Chapter 13 entry. |
 | 2026-12-24 | Add Level 4 Chapters 17 to 20 from textbook Lessons 17 to 20 (30, 32, 32 and 30 words; 623 entries and 622 distinct words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 20) and previous/next update from the manifest. Add context guards to word-popover.js that remove 90 false single-character links across 得, 干, 刚, 云, 擦, 火 and 空 found by the Chapters 1 to 20 audit, and add Playwright checks for those contexts, the surviving valid links and all 20 chapters. |
+| 2026-12-25 | Stop linking 刚 inside 刚好 (Chapter 2, 正好 usage note) by adding `"刚": "好"` to the popover context guards; 我刚 and the other valid 刚 links are unchanged. |
