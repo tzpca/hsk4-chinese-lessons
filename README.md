@@ -22,6 +22,7 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 - Stroke practice uses the open-source [Hanzi Writer](https://hanziwriter.org/) library (MIT), loaded from the jsDelivr CDN (pinned version 3.7.3, with an integrity check) only when a practice panel is first opened. Stroke data is loaded per character from jsDelivr as well. If the CDN cannot be reached, the panel shows a message and the rest of the lesson still works.
 - A chapter can include an optional **Dialogues** section, shown after the word cards and before Practice Exercises. Each dialogue line is shown in Chinese characters, pinyin and English, and the chapter's study words are highlighted in the Chinese and pinyin (not in the English or the speaker names). Only Level 4 Chapter 1 currently has dialogues.
 - The site header has a small **Pinyin** button ("Pinyin on" / "Pinyin off") on the home page and on lesson pages. Pinyin is on by default. Turning it off hides pinyin completely on the home-page word chips, the chapter word menu, word cards, example sentences and dialogues. The header stays at the top of the window while you scroll, so the button is always within reach. Your choice is remembered in the browser (`localStorage`) across chapters and later visits.
+- **Flash cards**: each lesson page has a "Flash cards for this chapter" link under the word menu and in the bottom navigation, and the home page has a "Flash cards · <level>" panel with "Flagged words (N)" and "Review all <level> words (M)". The flash card page (`flashcards.html`) has three decks: the words of one chapter, the words you flagged for review, and all words of the level (review). The front of a card shows only the characters; tap the card or press **Show answer** to see the back with pinyin, part of speech, meaning, usage notes and example sentences, and use **← Previous** / **Next →** to move through the deck. Use **☆ Flag for review** on a card to add it to the flagged deck; flags are remembered in the browser (`localStorage`). The Pinyin button in the header also hides and shows pinyin on the back of the cards. New chapters and levels appear in the flash cards automatically, because the decks are built from the manifest and the chapter files.
 - Each lesson starts with an 'In this chapter' word menu. It is a compact grid of numbered word chips (with pinyin on wider screens) inside a collapsible panel that is open by default, so chapters with 30 or more words stay easy to scan on a phone.
 - Because the pages load JSON with `fetch()`, opening the HTML files directly from disk (`file://`) will not show the content. To preview locally, start a static server from the repository root and open http://localhost:8000/ :
 
@@ -37,13 +38,15 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 .
 ├── index.html                  # Home shell with level selector; rendered by assets/index.js
 ├── lesson.html                 # Single reusable lesson page: lesson.html?level=4&chapter=01
+├── flashcards.html             # Flash card page: flashcards.html?level=4&deck=chapter&chapter=01 (deck=flagged, deck=all)
 ├── assets/
 │   ├── style.css               # Shared stylesheet (reading layout, word cards, examples, answers, level selector)
 │   ├── common.js               # Shared helpers: fetch JSON, levels, URLs, rich-text rendering, DOM builder
 │   ├── index.js                # Renders the home page (level selector + active level's chapters) from data/
 │   ├── lesson.js               # Renders one chapter from data/chapters/<level>/chapter-XX.json
 │   ├── hanzi-practice.js       # Stroke order & writing practice (Hanzi Writer, loaded on demand)
-│   └── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
+│   ├── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
+│   └── flashcards.js           # Renders the flash card page (chapter, flagged and level review decks)
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/

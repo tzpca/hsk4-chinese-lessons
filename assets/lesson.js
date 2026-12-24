@@ -363,6 +363,12 @@
       chapter.exercises.map(renderExercise));
   }
 
+  /* "Flash cards for this chapter" link, styled as a secondary button. */
+  function flashcardsLink(levelId, chapterId, extraClass) {
+    return el("a", { class: "btn btn-secondary" + (extraClass ? " " + extraClass : ""),
+      href: H.flashcardsUrl(levelId, "chapter", chapterId) }, "Flash cards for this chapter");
+  }
+
   /* Previous/next stay inside the current level's chapter list. */
   function renderNav(level, entries, index) {
     var levelId = String(level.id || "");
@@ -374,6 +380,7 @@
     if (index < entries.length - 1) {
       nav.appendChild(el("a", { href: H.lessonUrl(levelId, entries[index + 1].id) }, "Next chapter →"));
     }
+    nav.appendChild(flashcardsLink(levelId, entries[index].id, "lesson-nav-flash"));
     nav.appendChild(el("a", { href: "#top" }, "Back to top ↑"));
     return nav;
   }
@@ -413,6 +420,8 @@
     var frag = document.createDocumentFragment();
     frag.appendChild(renderHead(chapter, id, level));
     frag.appendChild(renderToc(chapter));
+    frag.appendChild(el("p", { class: "toc-flash" },
+      flashcardsLink(String(level.id || ""), id)));
     chapter.words.forEach(function (w, i) { frag.appendChild(renderWord(w, i, chapter.words.length)); });
     if (hasDialogues(chapter)) frag.appendChild(renderDialogues(chapter));
     if (hasExercises(chapter)) frag.appendChild(renderExercises(chapter));

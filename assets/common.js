@@ -138,6 +138,64 @@
     return "index.html?level=" + encodeURIComponent(levelId);
   }
 
+  /* Flash card deck URL: "flashcards.html?level=4&deck=chapter&chapter=01".
+     chapterId is only added for the chapter deck. */
+  function flashcardsUrl(levelId, deck, chapterId) {
+    var url = "flashcards.html?level=" + encodeURIComponent(levelId) + "&deck=" + encodeURIComponent(deck);
+    if (deck === "chapter" && chapterId) url += "&chapter=" + encodeURIComponent(chapterId);
+    return url;
+  }
+
+  /* Flags ("Flag for review"), shared by the home page and the flash card page.
+     Stored in localStorage["chinese-lessons.flags"] as { "<levelId>:<hanzi>": true }.
+     If storage is unavailable, flags live in memory for the current page visit. */
+  var FLAGS_KEY = "chinese-lessons.flags";
+  var memoryFlags = null;
+
+  function flagKey(levelId, hanzi) {
+    return String(levelId) + ":" + String(hanzi || "").trim();
+  }
+
+  function readFlags() {
+    if (memoryFlags) return memoryFlags;
+    var flags = {};
+    try {
+      var raw = window.localStorage.getItem(FLAGS_KEY);
+      var parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        Object.keys(parsed).forEach(function (k) {
+          if (parsed[k] === true) flags[k] = true;
+        });
+      }
+    } catch (e) {
+      flags = {};
+    }
+    return flags;
+  }
+
+  function writeFlags(flags) {
+    try {
+      window.localStorage.setItem(FLAGS_KEY, JSON.stringify(flags));
+      memoryFlags = null;
+    } catch (e) {
+      memoryFlags = flags; /* storage unavailable: keep for this visit */
+    }
+  }
+
+  function isFlagged(levelId, hanzi) {
+    return readFlags()[flagKey(levelId, hanzi)] === true;
+  }
+
+  /* Sets the flag and returns the new state. */
+  function setFlag(levelId, hanzi, on) {
+    var flags = readFlags();
+    var key = flagKey(levelId, hanzi);
+    if (on) flags[key] = true;
+    else delete flags[key];
+    writeFlags(flags);
+    return !!on;
+  }
+
   function normLevelId(value) {
     return typeof value === "string" ? value.trim().toLowerCase() : "";
   }
@@ -192,6 +250,12 @@
     chapterNumber: chapterNumber,
     chapterLabel: chapterLabel,
     lessonUrl: lessonUrl,
+    flashcardsUrl: flashcardsUrl,
+    flagsKey: FLAGS_KEY,
+    flagKey: flagKey,
+    readFlags: readFlags,
+    isFlagged: isFlagged,
+    setFlag: setFlag,
     levelUrl: levelUrl,
     defaultLevel: defaultLevel,
     findLevel: findLevel,
