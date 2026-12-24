@@ -176,7 +176,7 @@
   var DE_GET_NEXT = "到了第奖";                 // 得 dé: 得到, 得了, 得第一名, 得奖
   var NAME_FORMS = ["小刚", "小云"];           // character names used in Exercise C
   var SKIP_LEFT = { "干": "肤儿太较", "擦": "皮" }; // 皮肤干/有点儿干/太干/比较干 (gān); 橡皮擦
-  var SKIP_RIGHT = { "火": "车" };             // 火车
+  var SKIP_RIGHT = { "火": "车", "刚": "好" };    // 火车; 刚好
   var SKIP_FORMS = { "空": ["两空", "在空里"] }; // kòng "blank"
 
   function isBlockedSingle(text, m) {
