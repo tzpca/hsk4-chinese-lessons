@@ -33,6 +33,48 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 
 See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 
+## Testing
+
+The repository has a small [Playwright](https://playwright.dev/) test suite (`tests/`) that drives the real pages in a browser. It is only used for development; the website itself still has no build step and no dependencies.
+
+The suite covers:
+
+1. **Landing and navigation**: the level selector, the chapter list, "Latest chapter", the bottom lesson navigation between chapters, and links to the flash cards.
+2. **Pinyin toggle**: hiding and showing pinyin on the home page, lesson pages and flash cards, and remembering the choice.
+3. **Stroke practice**: opening a practice panel, the animation preview and writing controls.
+4. **Flash cards**: chapter, flagged and level review decks, flipping, Previous / Next, swiping on touch screens, flags, and starting each card on the front.
+5. **Word popovers**: opening and closing the word card, keyboard use, flagging, jump links, and the bottom sheet on phones.
+6. **Site rules** on every page: no console or network errors, no horizontal overflow at 1280 px, 390 px and 320 px widths, `noindex, nofollow`, no old branding, and `robots.txt`.
+
+### Running the tests
+
+```bash
+npm ci          # installs `@playwright/test` (no browser download)
+npm test        # starts a local static server under /hsk4-chinese-lessons/ and runs the suite
+
+# the same suite against the live site:
+BASE_URL=https://tzpca.github.io/hsk4-chinese-lessons npm test
+```
+
+The tests use the installed Google Chrome. If Google Chrome is not installed, run `npx playwright install chromium` once and the suite uses Playwright's Chromium instead (`PW_CHANNEL` or `PW_EXECUTABLE_PATH` can select another browser).
+
+### Useful commands
+
+```bash
+npx playwright test tests/flashcards.spec.js    # one file
+npx playwright test -g "front"                  # tests whose title matches
+npx playwright test --project=mobile-390        # one viewport (desktop-1280, mobile-390, mobile-320)
+npm run test:report                             # open the last HTML report
+```
+
+When a test fails, a screenshot and a trace are kept in `test-results/`; open a trace with `npx playwright show-trace <path>`.
+
+### Adding tests
+
+For a new pull request, add cases to the matching `tests/*.spec.js` file, or add a new spec file for a new feature. Reuse the helpers in `tests/helpers.js` (page loading with error checks, overflow, `noindex`, branding, pinyin, touch swipes). Tag layout checks that only apply to phones with `@mobile` (and `@small` for the 320 px width), and derive content counts and words from `tests/data.js` instead of hard-coding them, so the tests keep working when chapters are added. Run `npm test` locally before opening a pull request, and against the live site after the change is deployed. From now on, pull request verification uses and extends this suite instead of one-off scripts.
+
+The test files are committed and can be reached by URL on GitHub Pages, but nothing on the site links to them. `node_modules/` and the report folders are listed in `.gitignore`.
+
 ## Structure
 
 ```
@@ -63,6 +105,15 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01 (old links keep working)
+├── package.json                # Development only: test scripts and `@playwright/test` (pinned)
+├── package-lock.json           # Development only: locked test dependency versions
+├── playwright.config.mjs       # Development only: Playwright projects, browser choice, local server
+├── tests/                      # Development only: Playwright test suite (see Testing)
+│   ├── serve.mjs               # Static server for local test runs
+│   ├── helpers.js              # Shared test helpers and fixtures
+│   ├── data.js                 # Reads data/ to derive counts and words for tests
+│   └── *.spec.js               # Test cases (landing, pinyin, stroke practice, flash cards, word popovers, site rules)
+├── .gitignore                  # Ignores node_modules/ and test report folders
 ├── robots.txt                  # Disallow all crawling (see Search engines note)
 ├── .nojekyll                   # Serve files as-is on GitHub Pages (no Jekyll processing)
 ├── DESIGN.md                   # Architecture, JSON schema reference, conventions, rationale

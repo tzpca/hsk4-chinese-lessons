@@ -40,6 +40,11 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01
+├── package.json                # Development only: test scripts and `@playwright/test` (pinned)
+├── package-lock.json           # Development only: locked test dependency versions
+├── playwright.config.mjs       # Development only: Playwright config (projects, viewports, browser, BASE_URL)
+├── tests/                      # Development only: Playwright suite, helpers, data reader, local static server
+├── .gitignore                  # Ignores node_modules/ and test report folders
 ├── robots.txt                  # Disallow all crawling
 ├── .nojekyll
 ├── README.md
@@ -463,6 +468,21 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 
 **Flags and jump links.** The flag button uses `H.isFlagged` / `H.setFlag` and `localStorage["chinese-lessons.flags"]` with key `"<levelId>:<hanzi>"`, the same as the flash cards, and refreshes on `storage` events. The jump link uses the existing word-card anchors: `#wN` in the current chapter (closes the popover, smooth-scrolls to the card below the sticky header, updates the hash with `history.replaceState`), or `lesson.html?level=<level>&chapter=NN#wN` for a word from another chapter.
 
+## Testing
+
+The development test suite lives in `tests/` and is run with `npm test` (`@playwright/test`, plain ESM JavaScript, no TypeScript). It is development-only: the site itself stays build-free, and the dev dependencies and test files are never loaded by any page.
+
+- **Configuration** (`playwright.config.mjs`): one retry, a 30 s test timeout and a 7 s assertion timeout, the list reporter plus an HTML report that is never opened automatically, and a trace and screenshot kept on failure.
+- **Projects and viewports**: `desktop-1280` (1280×800) runs every test; `mobile-390` (390×844, touch, mobile emulation, device pixel ratio 2) runs tests tagged `@mobile` and the site-rule checks; `mobile-320` (320×640) runs the site-rule overflow and branding checks and tests tagged `@small`. Touch-only tests (swipe, bottom sheet) skip themselves when they run on a project without touch.
+- **Browser resolution**: `PW_CHANNEL` if set, otherwise the system Google Chrome when it is found, otherwise `PW_EXECUTABLE_PATH`, otherwise Playwright's bundled Chromium. On this box the system Chrome runs the suite headless with no browser download.
+- **Local server and `BASE_URL`**: when `BASE_URL` is not set, the config starts `tests/serve.mjs`, a small Node static server that serves the repository root under `/hsk4-chinese-lessons/` (like GitHub Pages), on `127.0.0.1` and port `PORT` (default 4173), and never writes files. When `BASE_URL` is set, no server is started and the suite runs against that URL (a trailing slash is added so relative paths keep the project path).
+- **Fixtures and helpers** (`tests/helpers.js`): every test records console errors, uncaught page errors, failed requests and HTTP errors of 400 or more, and fails if any occur, except the known `favicon.ico` 404 and failures a test explicitly allows. Helpers cover opening a page and waiting for it to render, checking for horizontal overflow (1 px tolerance), checking the `noindex, nofollow` robots meta tag and the absence of old branding in visible text, setting the Pinyin choice, seeding `localStorage`, and touch swipes through the Chrome DevTools protocol.
+- **Data-driven counts** (`tests/data.js`): reads `data/index.json` and the chapter files from disk (read-only) to derive chapter lists, word counts and words, so tests stay correct when content is added.
+- **CDN handling**: stroke practice depends on Hanzi Writer from jsDelivr. One test blocks `cdn.jsdelivr.net` on purpose and checks the fallback message; the blocked requests are allowed for that test only.
+- **Deliberately not tested**: subpixel layout (such as the known 1/64 px wrap difference in Chapter 6 at 390 px) and screenshot comparisons. Tests check user-facing behaviour instead.
+
+There are no GitHub Actions or other CI workflows; the suite is run manually, locally and against the live site.
+
 ## Conventions
 
 - **Level IDs**: the level number as a string (`"4"`); URL `?level=4`; folder `data/chapters/level-4/`.
@@ -549,3 +569,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add a level-aware flash card page with chapter, flagged and level review decks; flags stored in localStorage (`chinese-lessons.flags`) keyed by level and hanzi. |
 | 2026-12-24 | Add a top Previous / Next bar above the flash card, add single-finger left/right swipe navigation on touch screens, and make every card change start on the front. |
 | 2026-12-24 | Add word popovers on lesson pages for all learning words of the current level, using Intl.Segmenter word boundaries with longest match, a boundary-prefix rule and an audited split table for accuracy; anchored card on desktop, bottom sheet on phones; flags shared with flash cards; jump links use the existing #wN word-card anchors. |
+| 2026-12-24 | Add a local Playwright test suite (`npm test`, optional `BASE_URL` for the live site) with shared helpers for errors, overflow, noindex and branding, covering landing/navigation, Pinyin toggle, stroke practice, flash cards and word popovers; runs on the system Google Chrome without a browser download; no GitHub Actions. |
