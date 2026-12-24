@@ -1,0 +1,1670 @@
+{
+  "schemaVersion": 2,
+  "id": "15",
+  "title": "教育孩子的艺术 (The Art of Educating Children)",
+  "words": [
+    {
+      "hanzi": "弹钢琴",
+      "pinyin": "tángāngqín",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to play the piano",
+      "shortMeaning": "play the piano",
+      "usage": [
+        [
+          "弹 is to play a stringed or keyboard instrument: ",
+          {
+            "pattern": "弹钢琴"
+          },
+          ", 弹吉他。"
+        ],
+        [
+          "Can take 了, 过, 着: 她弹了一首曲子。"
+        ],
+        "弹 is used for piano and guitar; 拉 is used for violin; 吹 is used for flute."
+      ],
+      "examples": [
+        {
+          "zh": "我女儿每个周末都去学弹钢琴。",
+          "pinyin": "Wǒ nǚ'ér měi ge zhōumò dōu qù xué tán gāngqín.",
+          "en": "My daughter goes to learn to play the piano every weekend."
+        },
+        {
+          "zh": "她弹钢琴弹得很好，大家都喜欢听。",
+          "pinyin": "Tā tán gāngqín tán de hěn hǎo, dàjiā dōu xǐhuan tīng.",
+          "en": "She plays the piano very well, and everyone likes listening."
+        }
+      ]
+    },
+    {
+      "hanzi": "棒",
+      "pinyin": "bàng",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "stick, club, rod; great, excellent, strong",
+      "shortMeaning": "stick / great",
+      "usage": [
+        [
+          "A stick: ",
+          {
+            "pattern": "一根棒子"
+          },
+          ", 木棒。"
+        ],
+        [
+          "Great, excellent: ",
+          {
+            "pattern": "真棒"
+          },
+          "！, 你真棒！"
+        ],
+        "棒 as praise is informal and common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "你这次考试考得真棒！",
+          "pinyin": "Nǐ zhè cì kǎoshì kǎo de zhēn bàng!",
+          "en": "You did really well in this exam!"
+        },
+        {
+          "zh": "孩子们用木棒在地上画图。",
+          "pinyin": "Háizimen yòng mùbàng zài dìshang huà tú.",
+          "en": "The children drew pictures on the ground with wooden sticks."
+        }
+      ]
+    },
+    {
+      "hanzi": "孙子",
+      "pinyin": "sūnzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grandson",
+      "shortMeaning": "grandson",
+      "usage": [
+        [
+          "A son’s son. Measure word 个."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "小孙子"
+          },
+          ", 孙子和孙女。"
+        ],
+        "The second syllable is neutral: sūnzi. 孙女 is a granddaughter."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷每天送孙子去学校。",
+          "pinyin": "Yéye měi tiān sòng sūnzi qù xuéxiào.",
+          "en": "Grandpa takes his grandson to school every day."
+        },
+        {
+          "zh": "奶奶的孙子今年八岁，正在学弹钢琴。",
+          "pinyin": "Nǎinai de sūnzi jīnnián bā suì, zhèngzài xué tán gāngqín.",
+          "en": "Grandma’s grandson is eight this year and is learning to play the piano."
+        }
+      ]
+    },
+    {
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "winter vacation, winter holiday",
+      "shortMeaning": "winter vacation",
+      "usage": [
+        [
+          "The school holiday in winter: ",
+          {
+            "pattern": "放寒假"
+          },
+          ", 寒假作业。"
+        ],
+        [
+          "Measure word 个. Often with 在: 在寒假里。"
+        ],
+        "寒 is cold. 暑假 is the summer vacation. 假 here is jià, holiday."
+      ],
+      "examples": [
+        {
+          "zh": "寒假的时候，孩子们可以多休息一会儿。",
+          "pinyin": "Hánjià de shíhou, háizimen kěyǐ duō xiūxi yíhuìr.",
+          "en": "During the winter vacation, children can rest a bit more."
+        },
+        {
+          "zh": "这个寒假，我打算带孙子去旅行。",
+          "pinyin": "Zhège hánjià, wǒ dǎsuàn dài sūnzi qù lǚxíng.",
+          "en": "This winter vacation, I plan to take my grandson travelling."
+        }
+      ]
+    },
+    {
+      "hanzi": "父亲",
+      "pinyin": "fùqīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "father (formal)",
+      "shortMeaning": "father",
+      "usage": [
+        [
+          "A formal word for father: ",
+          {
+            "pattern": "我的父亲"
+          },
+          "。"
+        ],
+        [
+          "In speech 爸爸 is more common."
+        ],
+        "父亲 is formal; 爸爸 is everyday. 母亲 is the formal word for mother."
+      ],
+      "examples": [
+        {
+          "zh": "我的父亲是一位老师，对学生非常耐心。",
+          "pinyin": "Wǒ de fùqīn shì yí wèi lǎoshī, duì xuésheng fēicháng nàixīn.",
+          "en": "My father is a teacher and is very patient with students."
+        },
+        {
+          "zh": "父亲常常鼓励我，让我不要害怕困难。",
+          "pinyin": "Fùqīn chángcháng gǔlì wǒ, ràng wǒ búyào hàipà kùnnan.",
+          "en": "My father often encourages me and tells me not to be afraid of difficulties."
+        }
+      ]
+    },
+    {
+      "hanzi": "闹钟",
+      "pinyin": "nàozhōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "alarm clock",
+      "shortMeaning": "alarm clock",
+      "usage": [
+        [
+          "A clock that rings to wake people. Measure word 个."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "定闹钟"
+          },
+          " (set an alarm), 闹钟响了。"
+        ],
+        "闹 means to make noise and 钟 is a clock."
+      ],
+      "examples": [
+        {
+          "zh": "我每天把闹钟定在早上六点。",
+          "pinyin": "Wǒ měi tiān bǎ nàozhōng dìng zài zǎoshang liù diǎn.",
+          "en": "Every day I set my alarm clock for six in the morning."
+        },
+        {
+          "zh": "闹钟坏了，所以我今天起晚了。",
+          "pinyin": "Nàozhōng huài le, suǒyǐ wǒ jīntiān qǐ wǎn le.",
+          "en": "The alarm clock was broken, so I got up late today."
+        }
+      ]
+    },
+    {
+      "hanzi": "响",
+      "pinyin": "xiǎng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to make a sound, to ring; loud",
+      "shortMeaning": "to ring / loud",
+      "usage": [
+        [
+          "To sound or ring: ",
+          {
+            "pattern": "闹钟响了"
+          },
+          ", 电话响了。"
+        ],
+        [
+          "Loud: ",
+          {
+            "pattern": "声音很响"
+          },
+          "。"
+        ],
+        "响 is to make a sound; 声音 is the sound itself."
+      ],
+      "examples": [
+        {
+          "zh": "闹钟响了，可是他还在睡觉。",
+          "pinyin": "Nàozhōng xiǎng le, kěshì tā hái zài shuìjiào.",
+          "en": "The alarm clock rang, but he was still sleeping."
+        },
+        {
+          "zh": "音乐声太响了，孩子会听不清老师说话。",
+          "pinyin": "Yīnyuè shēng tài xiǎng le, háizi huì tīng bu qīng lǎoshī shuōhuà.",
+          "en": "The music is too loud, and the child won’t be able to hear the teacher clearly."
+        }
+      ]
+    },
+    {
+      "hanzi": "醒",
+      "pinyin": "xǐng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wake up, to be awake",
+      "shortMeaning": "to wake up",
+      "usage": [
+        [
+          "To wake up: ",
+          {
+            "pattern": "醒了"
+          },
+          ", 睡醒。"
+        ],
+        [
+          "Result complement: 叫醒 (wake someone up)."
+        ],
+        "醒 is to wake up; 睡 is to sleep. Not the same as 省 xǐng."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上六点就醒了。",
+          "pinyin": "Wǒ měi tiān zǎoshang liù diǎn jiù xǐng le.",
+          "en": "I wake up at six every morning."
+        },
+        {
+          "zh": "孩子醒了以后，先去刷牙洗脸。",
+          "pinyin": "Háizi xǐng le yǐhòu, xiān qù shuā yá xǐ liǎn.",
+          "en": "After the child wakes up, he first brushes his teeth and washes his face."
+        }
+      ]
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to catch (a bus, train); to hurry; to drive away",
+      "shortMeaning": "to catch / hurry",
+      "usage": [
+        [
+          "To catch transport: ",
+          {
+            "pattern": "赶火车"
+          },
+          ", 赶公共汽车。"
+        ],
+        [
+          "To hurry: ",
+          {
+            "pattern": "赶紧"
+          },
+          ", 赶快。 Also 赶上 (catch up with)."
+        ],
+        "赶 can mean hurry or catch up. 追 is to chase."
+      ],
+      "examples": [
+        {
+          "zh": "快点，不然就赶不上公共汽车了。",
+          "pinyin": "Kuài diǎn, bùrán jiù gǎn bu shàng gōnggòng qìchē le.",
+          "en": "Hurry up, or we won’t catch the bus."
+        },
+        {
+          "zh": "他起晚了，只好赶紧出门去赶地铁。",
+          "pinyin": "Tā qǐ wǎn le, zhǐhǎo gǎnjǐn chūmén qù gǎn dìtiě.",
+          "en": "He got up late, so he had to leave quickly to catch the subway."
+        }
+      ]
+    },
+    {
+      "hanzi": "厕所",
+      "pinyin": "cèsuǒ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "toilet, lavatory",
+      "shortMeaning": "toilet",
+      "usage": [
+        [
+          "A toilet. Measure word 个 or 间."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "去厕所"
+          },
+          ", 公共厕所。"
+        ],
+        "厕所 is direct; 卫生间 and 洗手间 are more polite."
+      ],
+      "examples": [
+        {
+          "zh": "请问，厕所在哪里？",
+          "pinyin": "Qǐngwèn, cèsuǒ zài nǎli?",
+          "en": "Excuse me, where is the toilet?"
+        },
+        {
+          "zh": "孩子上课前想去厕所，老师同意了。",
+          "pinyin": "Háizi shàngkè qián xiǎng qù cèsuǒ, lǎoshī tóngyì le.",
+          "en": "The child wanted to go to the toilet before class, and the teacher agreed."
+        }
+      ]
+    },
+    {
+      "hanzi": "批评",
+      "pinyin": "pīpíng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to criticize; criticism",
+      "shortMeaning": "to criticize",
+      "usage": [
+        [
+          "To criticize: ",
+          {
+            "pattern": "批评 + person"
+          },
+          ", e.g. 老师批评了他。"
+        ],
+        [
+          "As a noun: 受到批评 (be criticized)."
+        ],
+        "批评 points out mistakes; 表扬 is to praise."
+      ],
+      "examples": [
+        {
+          "zh": "孩子做错了事，父母不应该只批评他。",
+          "pinyin": "Háizi zuò cuò le shì, fùmǔ bù yīnggāi zhǐ pīpíng tā.",
+          "en": "When a child does something wrong, parents should not only criticize him."
+        },
+        {
+          "zh": "老师批评了他，因为他上课不认真。",
+          "pinyin": "Lǎoshī pīpíng le tā, yīnwèi tā shàngkè bú rènzhēn.",
+          "en": "The teacher criticized him because he was not attentive in class."
+        }
+      ]
+    },
+    {
+      "hanzi": "弄",
+      "pinyin": "nòng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to do, to make, to handle; to get (something into a state)",
+      "shortMeaning": "to do / make",
+      "usage": [
+        [
+          "To do or handle: ",
+          {
+            "pattern": "弄 + complement"
+          },
+          ", e.g. 弄坏, 弄脏, 弄清楚。"
+        ],
+        [
+          "Informal. Often means causing a result."
+        ],
+        "The reading lòng is rare, as in 弄堂 (a lane). This card teaches nòng."
+      ],
+      "examples": [
+        {
+          "zh": "小心，别把杯子弄坏了。",
+          "pinyin": "Xiǎoxīn, bié bǎ bēizi nòng huài le.",
+          "en": "Be careful, don’t break the cup."
+        },
+        {
+          "zh": "孩子把衣服弄脏了，妈妈帮他洗干净。",
+          "pinyin": "Háizi bǎ yīfu nòng zāng le, māma bāng tā xǐ gānjìng.",
+          "en": "The child got his clothes dirty, and his mother helped him wash them clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "管理",
+      "pinyin": "guǎnlǐ",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to manage, to supervise, to administer; management",
+      "shortMeaning": "to manage",
+      "usage": [
+        [
+          "To manage people or things: ",
+          {
+            "pattern": "管理 + noun"
+          },
+          ", e.g. 管理公司, 管理时间。"
+        ],
+        [
+          "As a noun: 管理方法 (management method)."
+        ],
+        "管理 is to manage or supervise; 教育 is to educate."
+      ],
+      "examples": [
+        {
+          "zh": "父母要学会管理孩子的时间，但不能管得太严。",
+          "pinyin": "Fùmǔ yào xuéhuì guǎnlǐ háizi de shíjiān, dàn bù néng guǎn de tài yán.",
+          "en": "Parents should learn to manage their children’s time, but they should not be too strict."
+        },
+        {
+          "zh": "他负责管理这个图书馆。",
+          "pinyin": "Tā fùzé guǎnlǐ zhège túshūguǎn.",
+          "en": "He is responsible for managing this library."
+        }
+      ]
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎzhēn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to give or get an injection",
+      "shortMeaning": "get an injection",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "打针"
+          },
+          ", 给孩子打针。"
+        ],
+        [
+          "Often feared by children: 怕打针。"
+        ],
+        "打 here means to give an injection, and 针 is a needle."
+      ],
+      "examples": [
+        {
+          "zh": "孩子生病了，医生说要打针。",
+          "pinyin": "Háizi shēngbìng le, yīshēng shuō yào dǎzhēn.",
+          "en": "The child is ill, and the doctor said he needs an injection."
+        },
+        {
+          "zh": "很多孩子都害怕打针。",
+          "pinyin": "Hěn duō háizi dōu hàipà dǎzhēn.",
+          "en": "Many children are afraid of injections."
+        }
+      ]
+    },
+    {
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "nurse",
+      "shortMeaning": "nurse",
+      "usage": [
+        [
+          "A person who cares for patients. Measure word 个 or 位."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "护士"
+          },
+          ", 当护士 (work as a nurse)."
+        ],
+        "The second syllable is neutral: hùshi. 医生 is a doctor."
+      ],
+      "examples": [
+        {
+          "zh": "护士给孩子打针的时候很温柔。",
+          "pinyin": "Hùshi gěi háizi dǎzhēn de shíhou hěn wēnróu.",
+          "en": "The nurse was very gentle when giving the child an injection."
+        },
+        {
+          "zh": "她长大以后想当一名护士。",
+          "pinyin": "Tā zhǎng dà yǐhòu xiǎng dāng yì míng hùshi.",
+          "en": "She wants to be a nurse when she grows up."
+        }
+      ]
+    },
+    {
+      "hanzi": "表扬",
+      "pinyin": "biǎoyáng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to praise, to commend; praise",
+      "shortMeaning": "to praise",
+      "usage": [
+        [
+          "To praise someone: ",
+          {
+            "pattern": "表扬 + person"
+          },
+          ", e.g. 老师表扬了他。"
+        ],
+        [
+          "As a noun: 得到表扬 (receive praise)."
+        ],
+        "表扬 is to praise; 批评 is to criticize."
+      ],
+      "examples": [
+        {
+          "zh": "孩子做得好的时候，要及时表扬他。",
+          "pinyin": "Háizi zuò de hǎo de shíhou, yào jíshí biǎoyáng tā.",
+          "en": "When a child does well, praise him promptly."
+        },
+        {
+          "zh": "老师表扬了认真完成作业的学生。",
+          "pinyin": "Lǎoshī biǎoyáng le rènzhēn wánchéng zuòyè de xuésheng.",
+          "en": "The teacher praised the students who finished their homework carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "千万",
+      "pinyin": "qiānwàn",
+      "pos": [
+        "numeral",
+        "adverb"
+      ],
+      "meaning": "ten million; (in negative commands) must, by all means",
+      "shortMeaning": "ten million / must",
+      "usage": [
+        [
+          "Ten million: ",
+          {
+            "pattern": "一千万"
+          },
+          "。"
+        ],
+        [
+          "In warnings or advice, usually negative: ",
+          {
+            "pattern": "千万别……"
+          },
+          ", 千万不要…… (be sure not to…)."
+        ],
+        "千万 as “must” is stronger than 一定 and is common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "千万别忘了明天把作业带来。",
+          "pinyin": "Qiānwàn bié wàng le míngtiān bǎ zuòyè dài lái.",
+          "en": "Be sure not to forget to bring your homework tomorrow."
+        },
+        {
+          "zh": "这件事千万别告诉别人。",
+          "pinyin": "Zhè jiàn shì qiānwàn bié gàosu biérén.",
+          "en": "Be sure not to tell anyone about this."
+        }
+      ]
+    },
+    {
+      "hanzi": "怀疑",
+      "pinyin": "huáiyí",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to doubt, to suspect; doubt, suspicion",
+      "shortMeaning": "to doubt / suspect",
+      "usage": [
+        [
+          "To doubt: ",
+          {
+            "pattern": "怀疑 + clause"
+          },
+          ", e.g. 我怀疑他说的不是真的。"
+        ],
+        [
+          "As a noun: 产生怀疑。"
+        ],
+        "怀疑 is to doubt or suspect; 相信 is to believe."
+      ],
+      "examples": [
+        {
+          "zh": "我怀疑他没有认真做作业。",
+          "pinyin": "Wǒ huáiyí tā méiyǒu rènzhēn zuò zuòyè.",
+          "en": "I suspect that he didn’t do his homework carefully."
+        },
+        {
+          "zh": "不要随便怀疑别人。",
+          "pinyin": "Búyào suíbiàn huáiyí biérén.",
+          "en": "Don’t suspect others casually."
+        }
+      ]
+    },
+    {
+      "hanzi": "故意",
+      "pinyin": "gùyì",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "deliberately, on purpose, intentionally",
+      "shortMeaning": "on purpose",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "故意 + verb"
+          },
+          ", e.g. 故意迟到。"
+        ],
+        [
+          "Not by accident."
+        ],
+        "故意 means on purpose; 小心 means carefully."
+      ],
+      "examples": [
+        {
+          "zh": "他不是故意把杯子打破的。",
+          "pinyin": "Tā bú shì gùyì bǎ bēizi dǎ pò de.",
+          "en": "He didn’t break the cup on purpose."
+        },
+        {
+          "zh": "孩子故意不写作业，妈妈很生气。",
+          "pinyin": "Háizi gùyì bù xiě zuòyè, māma hěn shēngqì.",
+          "en": "The child deliberately didn’t do his homework, and his mother was angry."
+        }
+      ]
+    },
+    {
+      "hanzi": "敲",
+      "pinyin": "qiāo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to knock, to tap, to strike",
+      "shortMeaning": "to knock",
+      "usage": [
+        [
+          "To knock: ",
+          {
+            "pattern": "敲门"
+          },
+          ", 敲桌子。"
+        ],
+        [
+          "Often reduplicated: 敲敲门。"
+        ],
+        "敲 is to knock; 打 is to hit more generally."
+      ],
+      "examples": [
+        {
+          "zh": "进别人的房间以前，要先敲门。",
+          "pinyin": "Jìn biérén de fángjiān yǐqián, yào xiān qiāo mén.",
+          "en": "Before entering someone else’s room, knock on the door first."
+        },
+        {
+          "zh": "有人在敲门，你去看看是谁。",
+          "pinyin": "Yǒu rén zài qiāo mén, nǐ qù kànkan shì shéi.",
+          "en": "Someone is knocking at the door; go and see who it is."
+        }
+      ]
+    },
+    {
+      "hanzi": "整理",
+      "pinyin": "zhěnglǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to put in order, to tidy up, to arrange",
+      "shortMeaning": "to tidy up",
+      "usage": [
+        [
+          "To tidy: ",
+          {
+            "pattern": "整理 + noun"
+          },
+          ", e.g. 整理房间, 整理书包。"
+        ],
+        [
+          "Often 整理一下。"
+        ],
+        "整理 is to put things in order; 管理 is to manage."
+      ],
+      "examples": [
+        {
+          "zh": "每天晚上，孩子都要自己整理书包。",
+          "pinyin": "Měi tiān wǎnshang, háizi dōu yào zìjǐ zhěnglǐ shūbāo.",
+          "en": "Every evening, the child has to pack his schoolbag himself."
+        },
+        {
+          "zh": "周末我们一起整理了房间。",
+          "pinyin": "Zhōumò wǒmen yìqǐ zhěnglǐ le fángjiān.",
+          "en": "At the weekend we tidied the room together."
+        }
+      ]
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "suitable, appropriate, fitting",
+      "shortMeaning": "suitable",
+      "usage": [
+        [
+          "Suitable: ",
+          {
+            "pattern": "很合适"
+          },
+          ", ",
+          {
+            "pattern": "合适的 + noun"
+          },
+          "。"
+        ],
+        [
+          "Often 对……合适。"
+        ],
+        "合适 is suitable; 适合 is a verb, “to suit”."
+      ],
+      "examples": [
+        {
+          "zh": "这件衣服你穿很合适。",
+          "pinyin": "Zhè jiàn yīfu nǐ chuān hěn héshì.",
+          "en": "This piece of clothing suits you well."
+        },
+        {
+          "zh": "给孩子选一本合适的书很重要。",
+          "pinyin": "Gěi háizi xuǎn yì běn héshì de shū hěn zhòngyào.",
+          "en": "Choosing a suitable book for a child is very important."
+        }
+      ]
+    },
+    {
+      "hanzi": "骗",
+      "pinyin": "piàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to cheat, to deceive, to fool",
+      "shortMeaning": "to cheat / deceive",
+      "usage": [
+        [
+          "To deceive: ",
+          {
+            "pattern": "骗 + person"
+          },
+          ", e.g. 你骗我。"
+        ],
+        [
+          "Often 骗人 (to lie, to deceive people)."
+        ],
+        "骗 is to deceive; 怀疑 is to doubt."
+      ],
+      "examples": [
+        {
+          "zh": "小孩子不应该骗人。",
+          "pinyin": "Xiǎo háizi bù yīnggāi piàn rén.",
+          "en": "Little children should not deceive people."
+        },
+        {
+          "zh": "他骗我说作业已经做完了。",
+          "pinyin": "Tā piàn wǒ shuō zuòyè yǐjīng zuò wán le.",
+          "en": "He lied to me, saying that he had already finished his homework."
+        }
+      ]
+    },
+    {
+      "hanzi": "儿童",
+      "pinyin": "értóng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "child, children",
+      "shortMeaning": "child / children",
+      "usage": [
+        [
+          "Children, often in formal or written language: ",
+          {
+            "pattern": "儿童节"
+          },
+          ", 儿童读物。"
+        ],
+        [
+          "Measure word 个 or 名."
+        ],
+        "儿童 is more formal than 孩子. 儿童节 is Children’s Day."
+      ],
+      "examples": [
+        {
+          "zh": "六月一日是儿童节。",
+          "pinyin": "Liù yuè yī rì shì Értóngjié.",
+          "en": "June 1st is Children’s Day."
+        },
+        {
+          "zh": "这家书店有很多适合儿童阅读的书。",
+          "pinyin": "Zhè jiā shūdiàn yǒu hěn duō shìhé értóng yuèdú de shū.",
+          "en": "This bookshop has many books suitable for children to read."
+        }
+      ]
+    },
+    {
+      "hanzi": "假",
+      "pinyin": "jiǎ",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "fake, false, artificial",
+      "shortMeaning": "fake",
+      "usage": [
+        [
+          "Not real: ",
+          {
+            "pattern": "假的"
+          },
+          ", 假话 (a lie)."
+        ],
+        [
+          "Opposite of 真 (real)."
+        ],
+        "The reading jià means “holiday”, as in 放假, 请假 and 寒假. This card teaches jiǎ, fake."
+      ],
+      "examples": [
+        {
+          "zh": "这张票是假的，不能用。",
+          "pinyin": "Zhè zhāng piào shì jiǎ de, bù néng yòng.",
+          "en": "This ticket is fake and cannot be used."
+        },
+        {
+          "zh": "不要说假话，要做一个诚实的孩子。",
+          "pinyin": "Búyào shuō jiǎhuà, yào zuò yí ge chéngshí de háizi.",
+          "en": "Don’t tell lies; be an honest child."
+        }
+      ]
+    },
+    {
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "about, around (approximately); left and right",
+      "shortMeaning": "about / left and right",
+      "usage": [
+        [
+          "After a number, “about”: ",
+          {
+            "pattern": "number + 左右"
+          },
+          ", e.g. 八点左右。"
+        ],
+        [
+          "Left and right: 左右两边。"
+        ],
+        "左右 after a quantity means approximately; 大概 can come before the number."
+      ],
+      "examples": [
+        {
+          "zh": "我们八点左右在学校门口见面。",
+          "pinyin": "Wǒmen bā diǎn zuǒyòu zài xuéxiào ménkǒu jiànmiàn.",
+          "en": "We will meet at the school gate at about eight o’clock."
+        },
+        {
+          "zh": "这个孩子十岁左右，很喜欢弹钢琴。",
+          "pinyin": "Zhège háizi shí suì zuǒyòu, hěn xǐhuan tán gāngqín.",
+          "en": "This child is about ten years old and likes playing the piano very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "懒",
+      "pinyin": "lǎn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "lazy",
+      "shortMeaning": "lazy",
+      "usage": [
+        [
+          "Lazy: ",
+          {
+            "pattern": "很懒"
+          },
+          ", 懒得 + verb (not feel like doing)."
+        ],
+        [
+          "Common combination: 懒惰。"
+        ],
+        "懒 is lazy; 勤快 is diligent."
+      ],
+      "examples": [
+        {
+          "zh": "他很懒，早上总是不愿意起床。",
+          "pinyin": "Tā hěn lǎn, zǎoshang zǒngshì bú yuànyì qǐchuáng.",
+          "en": "He is very lazy and is always unwilling to get up in the morning."
+        },
+        {
+          "zh": "天气太冷了，我懒得出门。",
+          "pinyin": "Tiānqì tài lěng le, wǒ lǎn de chūmén.",
+          "en": "The weather is too cold, and I don’t feel like going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "笨",
+      "pinyin": "bèn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "stupid, foolish, clumsy",
+      "shortMeaning": "stupid",
+      "usage": [
+        [
+          "Not clever: ",
+          {
+            "pattern": "很笨"
+          },
+          "。"
+        ],
+        [
+          "Can sound unkind when said to a child."
+        ],
+        "笨 is stupid or clumsy; 聪明 is clever."
+      ],
+      "examples": [
+        {
+          "zh": "不要说孩子笨，要多鼓励他。",
+          "pinyin": "Búyào shuō háizi bèn, yào duō gǔlì tā.",
+          "en": "Don’t say a child is stupid; encourage him more."
+        },
+        {
+          "zh": "我学钢琴学得很慢，是不是有点儿笨？",
+          "pinyin": "Wǒ xué gāngqín xué de hěn màn, shì bu shì yǒudiǎnr bèn?",
+          "en": "I learn the piano very slowly. Am I a bit stupid?"
+        }
+      ]
+    },
+    {
+      "hanzi": "粗心",
+      "pinyin": "cūxīn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "careless, thoughtless",
+      "shortMeaning": "careless",
+      "usage": [
+        [
+          "Not careful: ",
+          {
+            "pattern": "很粗心"
+          },
+          ", 粗心大意。"
+        ],
+        [
+          "Often causes mistakes."
+        ],
+        "粗心 is careless; 仔细 is careful."
+      ],
+      "examples": [
+        {
+          "zh": "他太粗心了，作业上有很多错误。",
+          "pinyin": "Tā tài cūxīn le, zuòyè shàng yǒu hěn duō cuòwù.",
+          "en": "He is too careless, and there are many mistakes in his homework."
+        },
+        {
+          "zh": "考试的时候不要粗心，要仔细检查。",
+          "pinyin": "Kǎoshì de shíhou búyào cūxīn, yào zǐxì jiǎnchá.",
+          "en": "Don’t be careless in the exam; check carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "骄傲",
+      "pinyin": "jiāo'ào",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "proud; arrogant; pride",
+      "shortMeaning": "proud",
+      "usage": [
+        [
+          "Proud in a good sense: ",
+          {
+            "pattern": "为……骄傲"
+          },
+          ", 我为你骄傲。"
+        ],
+        [
+          "Too proud, arrogant: 他太骄傲了。"
+        ],
+        "The apostrophe in jiāo'ào separates jiāo and ào. 骄傲 can be positive or negative."
+      ],
+      "examples": [
+        {
+          "zh": "孩子考了第一名，父母为他感到骄傲。",
+          "pinyin": "Háizi kǎo le dì-yī míng, fùmǔ wèi tā gǎndào jiāo'ào.",
+          "en": "The child came first in the exam, and his parents felt proud of him."
+        },
+        {
+          "zh": "他太骄傲了，不愿意接受别人的意见。",
+          "pinyin": "Tā tài jiāo'ào le, bú yuànyì jiēshòu biérén de yìjiàn.",
+          "en": "He is too arrogant and unwilling to accept other people’s opinions."
+        }
+      ]
+    },
+    {
+      "hanzi": "害羞",
+      "pinyin": "hàixiū",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "shy, bashful; to blush, to be embarrassed",
+      "shortMeaning": "shy",
+      "usage": [
+        [
+          "Shy: ",
+          {
+            "pattern": "很害羞"
+          },
+          ", 害羞的孩子。"
+        ],
+        [
+          "To feel embarrassed: 她害羞地低下了头。"
+        ],
+        "害羞 is shy; 不好意思 is embarrassed or shy in a social situation."
+      ],
+      "examples": [
+        {
+          "zh": "这个小女孩很害羞，不太敢和别人说话。",
+          "pinyin": "Zhège xiǎo nǚhái hěn hàixiū, bú tài gǎn hé biérén shuōhuà.",
+          "en": "This little girl is very shy and doesn’t quite dare to talk to others."
+        },
+        {
+          "zh": "被老师表扬以后，她害羞地笑了。",
+          "pinyin": "Bèi lǎoshī biǎoyáng yǐhòu, tā hàixiū de xiào le.",
+          "en": "After being praised by the teacher, she smiled shyly."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "弹钢琴 · 棒 · 孙子 · 寒假 · 父亲 · 闹钟 · 响 · 醒 · 赶 · 厕所 · 批评 · 弄 · 管理 · 打针 · 护士 · 表扬 · 千万 · 怀疑 · 故意 · 敲 · 整理 · 合适 · 骗 · 儿童 · 假 · 左右 · 懒 · 笨 · 粗心 · 骄傲 · 害羞"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我女儿每个周末都去学",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你这次考试考得真",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爷爷每天送",
+            {
+              "blank": ""
+            },
+            "去学校。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个",
+            {
+              "blank": ""
+            },
+            "，我打算带孙子去旅行。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "和母亲都是老师，对学生非常耐心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天把",
+            {
+              "blank": ""
+            },
+            "定在早上六点。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "闹钟",
+            {
+              "blank": ""
+            },
+            "了，可是他还在睡觉。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上六点就",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "快点，不然就",
+            {
+              "blank": ""
+            },
+            "不上公共汽车了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，",
+            {
+              "blank": ""
+            },
+            "在哪里？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子做错了事，父母不应该只",
+            {
+              "blank": ""
+            },
+            "他。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小心，别把杯子",
+            {
+              "blank": ""
+            },
+            "坏了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他负责",
+            {
+              "blank": ""
+            },
+            "这个图书馆。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子生病了，医生说要",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "给孩子打针的时候很温柔。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子做得好的时候，要及时",
+            {
+              "blank": ""
+            },
+            "他。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件事",
+            {
+              "blank": ""
+            },
+            "别告诉别人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "他没有认真做作业。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他不是",
+            {
+              "blank": ""
+            },
+            "把杯子打破的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "进别人的房间以前，要先",
+            {
+              "blank": ""
+            },
+            "门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天晚上，孩子都要自己",
+            {
+              "blank": ""
+            },
+            "书包。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服你穿很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小孩子不应该",
+            {
+              "blank": ""
+            },
+            "人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "六月一日是",
+            {
+              "blank": ""
+            },
+            "节。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这张票是",
+            {
+              "blank": ""
+            },
+            "的，不能用。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们八点",
+            {
+              "blank": ""
+            },
+            "在学校门口见面。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他很",
+            {
+              "blank": ""
+            },
+            "，早上总是不愿意起床。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不要说孩子",
+            {
+              "blank": ""
+            },
+            "，其实他很聪明，只是还没学会。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他太",
+            {
+              "blank": ""
+            },
+            "了，作业上有很多错误。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子考了第一名，父母为他感到",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个小女孩很",
+            {
+              "blank": ""
+            },
+            "，不太敢和别人说话。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "弹钢琴（……去学弹钢琴。 …learn to play the piano.）",
+            "棒（……考得真棒！ …did really well!）",
+            "孙子（爷爷每天送孙子去学校。 Grandpa takes his grandson to school every day.）",
+            "寒假（这个寒假…… This winter vacation…）",
+            "父亲（我的父亲和母亲都是老师…… My father and mother are both teachers…）",
+            "闹钟（我每天把闹钟定在早上六点。 Every day I set my alarm clock for six in the morning.）",
+            "响（闹钟响了…… The alarm clock rang…）",
+            "醒（……六点就醒了。 …wake up at six.）",
+            "赶（……就赶不上公共汽车了。 …won’t catch the bus.）",
+            "厕所（请问，厕所在哪里？ Excuse me, where is the toilet?）",
+            "批评（……不应该只批评他。 …should not only criticize him.）",
+            "弄（……别把杯子弄坏了。 …don’t break the cup.）",
+            "管理（他负责管理这个图书馆。 He is responsible for managing this library.）",
+            "打针（……医生说要打针。 …the doctor said he needs an injection.）",
+            "护士（护士给孩子打针的时候很温柔。 The nurse was very gentle…）",
+            "表扬（……要及时表扬他。 …praise him promptly.）",
+            "千万（这件事千万别告诉别人。 Be sure not to tell anyone about this.）",
+            "怀疑（我怀疑他没有认真做作业。 I suspect that he didn’t do his homework carefully.）",
+            "故意（他不是故意把杯子打破的。 He didn’t break the cup on purpose.）",
+            "敲（……要先敲门。 …knock on the door first.）",
+            "整理（……自己整理书包。 …pack his schoolbag himself.）",
+            "合适（这件衣服你穿很合适。 This piece of clothing suits you well.）",
+            "骗（小孩子不应该骗人。 Little children should not deceive people.）",
+            "儿童（六月一日是儿童节。 June 1st is Children’s Day.）",
+            "假（这张票是假的…… This ticket is fake…）",
+            "左右（我们八点左右…… …at about eight o’clock.）",
+            "懒（他很懒…… He is very lazy…）",
+            "笨（不要说孩子笨，其实他很聪明…… Don’t say a child is stupid; actually he is very clever…）",
+            "粗心（他太粗心了…… He is too careless…）",
+            "骄傲（……父母为他感到骄傲。 …his parents felt proud of him.）",
+            "害羞（这个小女孩很害羞…… This little girl is very shy…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “My daughter goes to learn to play the piano every weekend.”",
+        "Translate into Chinese: “When a child does well, praise him promptly.”",
+        "Translate into Chinese: “Don’t say a child is stupid; encourage him more.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "闹钟响了，可是他还在睡觉。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "他不是故意把杯子打破的。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "孩子做得好的时候，要及时（　）他。"
+          },
+          " A. 表扬　B. 批评　C. 怀疑"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件事（　）别告诉别人。"
+          },
+          " A. 千万　B. 故意　C. 左右"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这张票是（　）的，不能用。"
+          },
+          " A. 假　B. 懒　C. 笨"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他太（　）了，作业上有很多错误。"
+          },
+          " A. 粗心　B. 合适　C. 害羞"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "进别人的房间以前，要先（　）门。"
+          },
+          " A. 敲　B. 弄　C. 赶"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "表扬"
+          },
+          " and ",
+          {
+            "zh": "批评"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他故意不是把杯子打破的。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我女儿每个周末都去学弹钢琴。",
+          "孩子做得好的时候，要及时表扬他。",
+          "不要说孩子笨，要多鼓励他。",
+          "The alarm clock rang, but he was still sleeping.",
+          "He didn’t break the cup on purpose.",
+          "A. 表扬 — “When a child does well, praise him promptly.”",
+          "A. 千万 — “Be sure not to tell anyone about this.”",
+          "A. 假 — “This ticket is fake and cannot be used.”",
+          "A. 粗心 — “He is too careless, and there are many mistakes in his homework.”",
+          "A. 敲 — “Before entering someone else’s room, knock on the door first.”",
+          "表扬 means to praise someone for doing well (老师表扬了认真完成作业的学生). 批评 means to criticize someone for a mistake (老师批评了他上课不认真). They are opposites in attitude.",
+          {
+            "lang": "zh-Hans",
+            "content": "他不是故意把杯子打破的。（“不是故意”表示不是有意的，“不是”要放在“故意”前面。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "妈妈",
+          "text": [
+            "小明，你的房间怎么这么乱？书包也不",
+            {
+              "blank": "（1）"
+            },
+            "一下。"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "我昨天晚上写作业写到很晚，今天早上闹钟",
+            {
+              "blank": "（2）"
+            },
+            "的时候，我还没",
+            {
+              "blank": "（3）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "妈妈",
+          "text": "那你也不能把衣服乱扔啊。"
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "对不起，我不是",
+            {
+              "blank": "（4）"
+            },
+            "的。"
+          ]
+        },
+        {
+          "speaker": "妈妈",
+          "text": [
+            "我知道。不过你做事有时候太",
+            {
+              "blank": "（5）"
+            },
+            "了，东西找不到就说别人拿了。"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "我没有",
+            {
+              "blank": "（6）"
+            },
+            "别人。"
+          ]
+        },
+        {
+          "speaker": "妈妈",
+          "text": [
+            "好，妈妈相信你。下次进我的房间以前，记得先",
+            {
+              "blank": "（7）"
+            },
+            "门。"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": "好的。妈妈，我今天钢琴弹得怎么样？"
+        },
+        {
+          "speaker": "妈妈",
+          "text": [
+            "弹得真",
+            {
+              "blank": "（8）"
+            },
+            "！老师也",
+            {
+              "blank": "（9）"
+            },
+            "你了。"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "真的吗？我有点儿",
+            {
+              "blank": "（10）"
+            },
+            "，不过很高兴。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "整理 · 响 · 醒 · 故意 · 粗心 · 怀疑 · 敲 · 棒 · 表扬 · 害羞"
+        },
+        ". Then answer: ",
+        {
+          "zh": "妈妈为什么说小明的房间乱？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）整理　（2）响　（3）醒　（4）故意　（5）粗心　（6）怀疑　（7）敲　（8）棒　（9）表扬　（10）害羞"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为小明没有整理书包，还把衣服乱扔。"
+          },
+          "Because Xiaoming didn’t tidy his schoolbag and threw his clothes around."
+        ]
+      }
+    }
+  ]
+}
