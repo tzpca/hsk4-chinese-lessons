@@ -1,0 +1,574 @@
+/* Flash card page: flashcards.html?level=4&deck=chapter&chapter=01 (also deck=flagged, deck=all).
+   Uses only the words already published in the chapter files. Flags are stored in
+   localStorage["chinese-lessons.flags"] through the helpers in assets/common.js. */
+(function () {
+  "use strict";
+
+  var H = window.ChineseLessons;
+  var el = H.el;
+  var SITE_NAME = "Chinese Lessons";
+
+  var main = document.getElementById("content");
+
+  /* Page state */
+  var level = null;          /* active level object */
+  var levelId = "";
+  var chapters = [];         /* [{ entry, chapter }] in manifest order */
+  var deck = "all";          /* "chapter" | "flagged" | "all" */
+  var chapterId = null;      /* chapter shown in the select / chapter deck */
+  var chapterInContext = false;
+  var chapterMissing = false; /* deck=chapter with a missing/invalid/unknown chapter */
+  var cards = [];
+  var index = 0;
+  var flipped = false;
+
+  function levelLabel(lv) {
+    return lv && typeof lv.label === "string" && lv.label ? lv.label : String((lv && lv.id) || "");
+  }
+
+  function allChaptersText(lv) {
+    return "← All " + levelLabel(lv) + " chapters";
+  }
+
+  function setHeaderBackLink(lv) {
+    var link = document.getElementById("all-chapters");
+    if (!link) return;
+    if (lv) {
+      link.textContent = allChaptersText(lv);
+      link.setAttribute("href", H.levelUrl(String(lv.id || "")));
+    } else {
+      link.textContent = "← All chapters";
+      link.setAttribute("href", "index.html");
+    }
+  }
+
+  function params() {
+    return new URLSearchParams(window.location.search);
+  }
+
+  /* Normalise ?chapter=: "1" -> "01"; must be digits. */
+  function requestedChapter() {
+    var raw = params().get("chapter");
+    if (raw === null) return null;
+    raw = raw.trim();
+    if (!/^[0-9]+$/.test(raw)) return null;
+    if (raw.length < 2) raw = ("0" + raw).slice(-2);
+    return raw;
+  }
+
+  function requestedDeck() {
+    var raw = params().get("deck");
+    return raw === null ? "" : raw.trim().toLowerCase();
+  }
+
+  function findChapter(id) {
+    for (var i = 0; i < chapters.length; i++) {
+      if (chapters[i].entry.id === id) return chapters[i];
+    }
+    return null;
+  }
+
+  function chapterTitle(id) {
+    var c = findChapter(id);
+    return c ? String(c.chapter.title || "") : "";
+  }
+
+  /* ---------- deck contents ---------- */
+
+  function hanziOf(word) {
+    return String((word && word.hanzi) || "").trim();
+  }
+
+  function chapterCards(id) {
+    var c = findChapter(id);
+    if (!c) return [];
+    return c.chapter.words.map(function (w) {
+      return { word: w, chapterId: id, hanzi: hanziOf(w) };
+    });
+  }
+
+  /* Every word of the level, chapters in manifest order; a repeated hanzi appears once (first occurrence). */
+  function levelCards() {
+    var seen = {};
+    var out = [];
+    chapters.forEach(function (c) {
+      c.chapter.words.forEach(function (w) {
+        var hz = hanziOf(w);
+        if (!hz || seen[hz]) return;
+        seen[hz] = true;
+        out.push({ word: w, chapterId: c.entry.id, hanzi: hz });
+      });
+    });
+    return out;
+  }
+
+  function flaggedCards() {
+    return levelCards().filter(function (c) { return H.isFlagged(levelId, c.hanzi); });
+  }
+
+  function flaggedCount() {
+    return flaggedCards().length;
+  }
+
+  function buildDeck() {
+    if (deck === "chapter") return chapterMissing ? [] : chapterCards(chapterId);
+    if (deck === "flagged") return flaggedCards();
+    return levelCards();
+  }
+
+  function deckName() {
+    if (deck === "chapter") {
+      return chapterMissing ? "Chapter words" : H.chapterLabel(chapterId) + " words";
+    }
+    if (deck === "flagged") return "Flagged words in " + levelLabel(level);
+    return "All " + levelLabel(level) + " words (review)";
+  }
+
+  /* ---------- URL ---------- */
+
+  function deckUrl() {
+    if (deck === "chapter" && !chapterMissing) return H.flashcardsUrl(levelId, "chapter", chapterId);
+    if (deck === "chapter") return H.flashcardsUrl(levelId, "chapter");
+    return H.flashcardsUrl(levelId, deck);
+  }
+
+  function updateUrl() {
+    if (!window.history || typeof window.history.replaceState !== "function") return;
+    try {
+      window.history.replaceState(null, "", deckUrl());
+    } catch (e) {
+      /* Ignore: the page still works without URL updates. */
+    }
+  }
+
+  /* ---------- rendering ---------- */
+
+  function statusMessage(heading, paragraphs, links) {
+    return el("section", { class: "status-message" },
+      el("h1", null, heading),
+      paragraphs.map(function (p) { return el("p", null, p); }),
+      links && links.length ? el("p", { class: "flash-links" }, links) : null
+    );
+  }
+
+  function showLevelNotFound() {
+    document.title = "Level not found · " + SITE_NAME;
+    setHeaderBackLink(null);
+    main.replaceChildren(statusMessage("Level not found.", ["This level does not exist."],
+      [el("a", { class: "btn", href: "index.html" }, "← All chapters")]));
+  }
+
+  function showLoadError(lv) {
+    document.title = "Could not load the flash cards · " + SITE_NAME;
+    setHeaderBackLink(lv);
+    /* If the manifest failed, the level label is unknown; still link to the requested level's chapters. */
+    var requested = H.requestedLevel();
+    var href = lv ? H.levelUrl(String(lv.id || "")) : (requested.present ? H.levelUrl(requested.id) : "index.html");
+    var text = lv ? allChaptersText(lv) : "← All chapters";
+    main.replaceChildren(statusMessage("Could not load the flash cards.",
+      ["Something went wrong while loading the lesson data. Please try again later."],
+      [el("a", { class: "btn", href: href }, text)]));
+  }
+
+  function renderHead() {
+    return el("div", { class: "lesson-head flash-head" },
+      el("span", { class: "kicker" }, levelLabel(level)),
+      el("h1", null, "Flash cards"),
+      el("p", { class: "subtitle", id: "flash-subtitle" }, chapterMissing ? "Chapter not found." : deckName())
+    );
+  }
+
+  function deckButton(kind, label) {
+    return el("button", { type: "button", class: "deck-btn", "data-deck": kind,
+      "aria-pressed": deck === kind && !(kind === "chapter" && chapterMissing) ? "true" : "false" }, label);
+  }
+
+  function renderChooser() {
+    var chapterLabelText = chapterInContext && chapterId ? H.chapterLabel(chapterId) + " words" : "Chapter words";
+    var select = el("select", { id: "flash-chapter", class: "flash-select" },
+      chapters.map(function (c) {
+        return el("option", { value: c.entry.id },
+          H.chapterLabel(c.entry.id) + " · " + String(c.chapter.title || ""));
+      }));
+    select.value = chapterId || (chapters[0] && chapters[0].entry.id) || "";
+    return el("div", { class: "deck-chooser" },
+      el("div", { class: "deck-options", role: "group", "aria-label": "Deck" },
+        el("span", { class: "deck-label", "aria-hidden": "true" }, "Deck"),
+        deckButton("chapter", chapterLabelText),
+        deckButton("flagged", "Flagged words (" + flaggedCount() + ")"),
+        deckButton("all", "All " + levelLabel(level) + " words (" + levelCards().length + ")")
+      ),
+      el("div", { class: "deck-chapter" },
+        el("label", { class: "deck-label", for: "flash-chapter" }, "Chapter"),
+        select
+      )
+    );
+  }
+
+  function renderFront(card) {
+    return el("div", { class: "flash-front" },
+      el("span", { class: "flash-hanzi", lang: "zh-Hans" }, String(card.word.hanzi || "")),
+      el("span", { class: "flash-hint" }, "Tap to show the answer")
+    );
+  }
+
+  /* Back: same content and classes as the lesson word card (without numbering and stroke practice). */
+  function renderBack(card) {
+    var word = card.word;
+    var pos = Array.isArray(word.pos) ? word.pos : (word.pos ? [word.pos] : []);
+    var usage = Array.isArray(word.usage) ? word.usage : [];
+    var examples = Array.isArray(word.examples) ? word.examples : [];
+    return el("div", { class: "flash-back" },
+      el("div", { class: "word-head" },
+        el("span", { class: "hanzi", lang: "zh-Hans" }, String(word.hanzi || "")),
+        el("span", { class: "pinyin" }, String(word.pinyin || "")),
+        pos.map(function (p) { return el("span", { class: "pos" }, String(p)); })
+      ),
+      el("p", { class: "meaning" }, el("strong", null, "Meaning:"), " " + String(word.meaning || "")),
+      el("div", { class: "usage" },
+        el("h3", null, "Usage & patterns"),
+        el("ul", null, usage.map(function (u) { return H.richEl("li", null, u); }))
+      ),
+      el("h3", null, "Example sentences"),
+      el("div", { class: "examples" }, examples.map(function (ex) {
+        return el("div", { class: "example" },
+          H.richEl("div", { class: "zh", lang: "zh-Hans" }, ex.zh),
+          el("div", { class: "py" }, String(ex.pinyin || "")),
+          el("div", { class: "en" }, String(ex.en || ""))
+        );
+      })),
+      el("p", { class: "flash-source" }, H.chapterLabel(card.chapterId))
+    );
+  }
+
+  function flagButton(card) {
+    var on = H.isFlagged(levelId, card.hanzi);
+    return el("button", { type: "button", class: "flag-btn", "aria-pressed": on ? "true" : "false" },
+      on ? "★ Flagged for review" : "☆ Flag for review");
+  }
+
+  /* The flip control is a div with role="button": the back contains block content
+     (headings, lists, paragraphs), which is not valid inside a <button>. */
+  function renderCardArea(card) {
+    var hanzi = String(card.word.hanzi || "");
+    var flip = el("div", {
+      class: "flash-card" + (flipped ? " is-back" : " is-front"),
+      role: "button",
+      tabindex: "0",
+      "aria-label": hanzi + (flipped ? " — Show front" : " — Show answer")
+    }, flipped ? renderBack(card) : renderFront(card));
+    return el("div", { class: "flash-card-area" },
+      el("div", { class: "flash-card-top" }, flagButton(card)),
+      flip
+    );
+  }
+
+  function renderControls() {
+    var n = cards.length;
+    var last = index >= n - 1;
+    return el("div", { class: "flash-controls" },
+      el("button", { type: "button", class: "flash-btn", "data-action": "prev", disabled: index <= 0 }, "← Previous"),
+      el("p", { class: "flash-position", "aria-live": "polite" }, "Card " + (index + 1) + " of " + n),
+      el("button", { type: "button", class: "flash-btn flash-flip", "data-action": "flip" }, flipped ? "Show front" : "Show answer"),
+      el("button", { type: "button", class: "flash-btn", "data-action": "next", disabled: last }, "Next →"),
+      last ? el("p", { class: "flash-end" }, "End of deck") : null
+    );
+  }
+
+  function renderEmptyFlagged() {
+    return statusMessage("No flagged words in " + levelLabel(level) + " yet.",
+      ["Use “Flag for review” on any card to add it here."],
+      [
+        el("a", { class: "btn", href: H.flashcardsUrl(levelId, "all"), "data-deck-link": "all" },
+          "Review all " + levelLabel(level) + " words"),
+        el("a", { class: "btn", href: H.levelUrl(levelId) }, allChaptersText(level))
+      ]);
+  }
+
+  function renderChapterMissing() {
+    return statusMessage("Chapter not found.",
+      ["This chapter does not exist or the link is incomplete. Choose a deck above."],
+      [el("a", { class: "btn", href: H.levelUrl(levelId) }, allChaptersText(level))]);
+  }
+
+  function renderStage() {
+    var stage = el("div", { class: "flash-stage", id: "flash-stage" });
+    if (deck === "chapter" && chapterMissing) {
+      stage.appendChild(renderChapterMissing());
+      return stage;
+    }
+    if (!cards.length) {
+      if (deck === "flagged") stage.appendChild(renderEmptyFlagged());
+      else stage.appendChild(statusMessage("No flash cards in this deck.", [], []));
+      return stage;
+    }
+    if (index > cards.length - 1) index = cards.length - 1;
+    if (index < 0) index = 0;
+    stage.appendChild(renderCardArea(cards[index]));
+    stage.appendChild(renderControls());
+    if (deck === "chapter" && chapterId) {
+      stage.appendChild(el("p", { class: "flash-back-link" },
+        el("a", { href: H.lessonUrl(levelId, chapterId) }, "Back to " + H.chapterLabel(chapterId))));
+    }
+    return stage;
+  }
+
+  function renderLive() {
+    return el("p", { class: "visually-hidden", id: "flash-live", "aria-live": "polite" });
+  }
+
+  function announce(text) {
+    var live = document.getElementById("flash-live");
+    if (live) live.textContent = text;
+  }
+
+  function setMeta() {
+    var name = chapterMissing ? "Chapter not found" : deckName();
+    document.title = "Flash cards · " + name + " · " + levelLabel(level) + " · " + SITE_NAME;
+    var footer = document.getElementById("footer");
+    if (footer) footer.textContent = "Flash cards · " + levelLabel(level) + " · " + SITE_NAME;
+  }
+
+  /* Full render of chooser + stage (initial load). */
+  function renderPage() {
+    cards = buildDeck();
+    var frag = document.createDocumentFragment();
+    frag.appendChild(renderHead());
+    frag.appendChild(renderChooser());
+    frag.appendChild(renderStage());
+    frag.appendChild(renderLive());
+    main.replaceChildren(frag);
+    setHeaderBackLink(level);
+    setMeta();
+  }
+
+  /* Re-render the chooser and stage in place, keeping focus when possible. */
+  function rerender(focusSelector) {
+    cards = buildDeck();
+    var chooser = main.querySelector(".deck-chooser");
+    var stage = document.getElementById("flash-stage");
+    var subtitle = document.getElementById("flash-subtitle");
+    if (subtitle) subtitle.textContent = chapterMissing ? "Chapter not found." : deckName();
+    if (chooser) chooser.replaceWith(renderChooser());
+    if (stage) stage.replaceWith(renderStage());
+    setMeta();
+    if (focusSelector) {
+      var target = main.querySelector(focusSelector);
+      if (target && !target.disabled) target.focus();
+    }
+  }
+
+  /* ---------- actions ---------- */
+
+  function openDeck(kind, newChapterId) {
+    deck = kind;
+    chapterMissing = false;
+    if (kind === "chapter") {
+      if (newChapterId && findChapter(newChapterId)) {
+        chapterId = newChapterId;
+        chapterInContext = true;
+      } else if (!chapterId && chapters[0]) {
+        chapterId = chapters[0].entry.id;
+      }
+    }
+    index = 0;
+    flipped = false;
+    updateUrl();
+    rerender(null);
+  }
+
+  function flip(focusCard) {
+    if (!cards.length) return;
+    flipped = !flipped;
+    rerender(focusCard ? ".flash-card" : null);
+  }
+
+  /* Selector of the control that has focus, so it can be refocused after a re-render. */
+  function focusedSelector() {
+    var a = document.activeElement;
+    if (!(a instanceof Element) || !main.contains(a)) return null;
+    if (a.classList.contains("flash-card")) return ".flash-card";
+    if (a.hasAttribute("data-action")) return "[data-action='" + a.getAttribute("data-action") + "']";
+    return null;
+  }
+
+  function move(delta, focusSelector) {
+    var next = index + delta;
+    if (next < 0 || next > cards.length - 1) return;
+    index = next;
+    flipped = false;
+    rerender(focusSelector || null);
+    /* If the focused control became disabled at the end of the deck, move focus to the card. */
+    if (focusSelector) {
+      var target = main.querySelector(focusSelector);
+      if (!target || target.disabled) {
+        var card = main.querySelector(".flash-card");
+        if (card) card.focus();
+      }
+    }
+  }
+
+  function toggleFlag() {
+    if (!cards.length) return;
+    var card = cards[index];
+    var wasFlagged = H.isFlagged(levelId, card.hanzi);
+    H.setFlag(levelId, card.hanzi, !wasFlagged);
+    if (deck === "flagged" && wasFlagged) {
+      /* The card leaves the deck; the following card (or the new last card) takes its place, front up. */
+      flipped = false;
+      var remaining = flaggedCards();
+      if (index > remaining.length - 1) index = Math.max(0, remaining.length - 1);
+      rerender(remaining.length ? ".flag-btn" : ".deck-btn[data-deck='flagged']");
+      announce("Removed from flagged words.");
+      return;
+    }
+    rerender(".flag-btn");
+  }
+
+  function hasSelectionInside(node) {
+    var sel = window.getSelection && window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return false;
+    return node.contains(sel.anchorNode) || node.contains(sel.focusNode);
+  }
+
+  function onClick(e) {
+    var t = e.target;
+    if (!(t instanceof Element)) return;
+
+    var deckBtn = t.closest(".deck-btn");
+    if (deckBtn && main.contains(deckBtn)) {
+      var kind = deckBtn.getAttribute("data-deck");
+      openDeck(kind, kind === "chapter" ? (chapterId || null) : null);
+      var again = main.querySelector(".deck-btn[data-deck='" + kind + "']");
+      if (again) again.focus();
+      return;
+    }
+
+    var deckLink = t.closest("a[data-deck-link]");
+    if (deckLink && main.contains(deckLink) && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
+      e.preventDefault();
+      openDeck(deckLink.getAttribute("data-deck-link"));
+      return;
+    }
+
+    if (t.closest(".flag-btn")) {
+      toggleFlag();
+      return;
+    }
+
+    var action = t.closest("[data-action]");
+    if (action && main.contains(action)) {
+      var a = action.getAttribute("data-action");
+      if (a === "flip") flip(false);
+      else if (a === "prev") move(-1, action.disabled ? null : "[data-action='prev']");
+      else if (a === "next") move(1, action.disabled ? null : "[data-action='next']");
+      return;
+    }
+
+    var cardEl = t.closest(".flash-card");
+    if (cardEl && main.contains(cardEl)) {
+      if (flipped && hasSelectionInside(cardEl)) return; /* selecting text on the back does not flip */
+      flip(false);
+    }
+  }
+
+  function onChange(e) {
+    var t = e.target;
+    if (t instanceof Element && t.id === "flash-chapter") {
+      openDeck("chapter", t.value);
+      var sel = document.getElementById("flash-chapter");
+      if (sel) sel.focus();
+    }
+  }
+
+  function onKeydown(e) {
+    var t = e.target;
+    if (!(t instanceof Element) || !main.contains(t)) return;
+    var cardEl = t.closest(".flash-card");
+    if (cardEl && (e.key === "Enter" || e.key === " " || e.key === "Spacebar")) {
+      e.preventDefault();
+      flip(true);
+      return;
+    }
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    if (t.closest("select, input, textarea")) return;
+    if (!t.closest(".flash-stage")) return;
+    e.preventDefault();
+    var keep = focusedSelector();
+    if (e.key === "ArrowLeft") move(-1, keep);
+    else move(1, keep);
+  }
+
+  function onStorage(e) {
+    if (!level) return;
+    if (e.key !== H.flagsKey && e.key !== null) return;
+    var current = cards[index] ? cards[index].hanzi : null;
+    if (deck === "flagged" && current && !H.isFlagged(levelId, current)) flipped = false;
+    rerender(null);
+  }
+
+  /* ---------- start ---------- */
+
+  function resolveDeck() {
+    var d = requestedDeck();
+    var ch = requestedChapter();
+    var validChapter = ch && findChapter(ch) ? ch : null;
+    chapterId = chapters[0] ? chapters[0].entry.id : null;
+    chapterInContext = false;
+    chapterMissing = false;
+    if (d === "chapter") {
+      deck = "chapter";
+      if (validChapter) {
+        chapterId = validChapter;
+        chapterInContext = true;
+      } else {
+        chapterMissing = true;
+      }
+    } else if (d === "flagged" || d === "all") {
+      deck = d;
+    } else if (validChapter) {
+      deck = "chapter";
+      chapterId = validChapter;
+      chapterInContext = true;
+    } else {
+      deck = "all";
+    }
+  }
+
+  function init() {
+    var requested = H.requestedLevel();
+    H.loadManifest().then(function (manifest) {
+      var fallback = H.defaultLevel(manifest);
+      level = requested.present ? H.findLevel(manifest, requested.id) : fallback;
+      if (!level) {
+        showLevelNotFound();
+        return null;
+      }
+      levelId = String(level.id || "");
+      var entries = H.levelChapters(level);
+      return Promise.all(entries.map(function (entry) {
+        return H.loadChapterFile(entry).then(function (chapter) {
+          return { entry: entry, chapter: chapter };
+        });
+      })).then(function (loaded) {
+        chapters = loaded;
+        resolveDeck();
+        index = 0;
+        flipped = false;
+        renderPage();
+        main.addEventListener("click", onClick);
+        main.addEventListener("change", onChange);
+        main.addEventListener("keydown", onKeydown);
+        window.addEventListener("storage", onStorage);
+      });
+    }).catch(function () {
+      showLoadError(level);
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();

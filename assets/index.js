@@ -85,10 +85,45 @@
     }
   }
 
+  /* "Flash cards · <level label>" panel between the level heading and the chapter list. */
+  function removeFlashPanel() {
+    var panel = document.getElementById("flash-panel");
+    if (panel) panel.remove();
+  }
+
+  function renderFlashPanel(level, chapters) {
+    removeFlashPanel();
+    var list = document.getElementById("chapter-list");
+    if (!list || !chapters.length) return;
+    var id = String(level.id || "");
+    var seen = {};
+    var total = 0;
+    var flagged = 0;
+    chapters.forEach(function (c) {
+      c.chapter.words.forEach(function (w) {
+        var hz = String(w.hanzi || "").trim();
+        if (!hz || seen[hz]) return;
+        seen[hz] = true;
+        total++;
+        if (H.isFlagged(id, hz)) flagged++;
+      });
+    });
+    var name = levelLabel(level);
+    var panel = el("section", { class: "flash-panel", id: "flash-panel", "aria-labelledby": "flash-panel-heading" },
+      el("h3", { id: "flash-panel-heading" }, "Flash cards · " + name),
+      el("div", { class: "flash-panel-links" },
+        el("a", { class: "btn", href: H.flashcardsUrl(id, "flagged") }, "Flagged words (" + flagged + ")"),
+        el("a", { class: "btn", href: H.flashcardsUrl(id, "all") }, "Review all " + name + " words (" + total + ")")
+      )
+    );
+    list.parentNode.insertBefore(panel, list);
+  }
+
   function showUnknownLevel(fallback) {
     var list = document.getElementById("chapter-list");
     var section = document.getElementById("level-section");
     if (section) section.hidden = true;
+    removeFlashPanel();
     setLatest(null, []);
     document.title = "Level not found · " + SITE_NAME;
     if (!list) return;
@@ -104,6 +139,7 @@
     var section = document.getElementById("level-section");
     if (nav) nav.hidden = true;
     if (section) section.hidden = true;
+    removeFlashPanel();
     setLatest(null, []);
     var list = document.getElementById("chapter-list");
     if (!list) return;
@@ -137,6 +173,7 @@
             el("p", null, "No chapters in " + levelLabel(active) + " yet.")));
         }
         chapters.forEach(function (c) { list.appendChild(chapterCard(active, c.entry, c.chapter)); });
+        renderFlashPanel(active, chapters);
         setLatest(active, entries);
       });
     }).catch(function () {
