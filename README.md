@@ -21,6 +21,7 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 - Search engines are asked not to index the site: every HTML page has `<meta name="robots" content="noindex, nofollow">`, and `robots.txt` at the repository root disallows all crawling. See [DESIGN.md](DESIGN.md) for why the meta tag is the primary mechanism on a GitHub Pages project site.
 - Stroke practice uses the open-source [Hanzi Writer](https://hanziwriter.org/) library (MIT), loaded from the jsDelivr CDN (pinned version 3.7.3, with an integrity check) only when a practice panel is first opened. Stroke data is loaded per character from jsDelivr as well. If the CDN cannot be reached, the panel shows a message and the rest of the lesson still works.
 - A chapter can include an optional **Dialogues** section, shown after the word cards and before Practice Exercises. Each dialogue line is shown in Chinese characters, pinyin and English, and the chapter's study words are highlighted in the Chinese and pinyin (not in the English or the speaker names). Only Level 4 Chapter 1 currently has dialogues.
+- The site header has a small **Pinyin** button ("Pinyin on" / "Pinyin off") on the home page and on lesson pages. Pinyin is on by default. Turning it off hides pinyin completely on the home-page word chips, the chapter word menu, word cards, example sentences and dialogues. The header stays at the top of the window while you scroll, so the button is always within reach. Your choice is remembered in the browser (`localStorage`) across chapters and later visits.
 - Each lesson starts with an 'In this chapter' word menu. It is a compact grid of numbered word chips (with pinyin on wider screens) inside a collapsible panel that is open by default, so chapters with 30 or more words stay easy to scan on a phone.
 - Because the pages load JSON with `fetch()`, opening the HTML files directly from disk (`file://`) will not show the content. To preview locally, start a static server from the repository root and open http://localhost:8000/ :
 
@@ -41,7 +42,8 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 │   ├── common.js               # Shared helpers: fetch JSON, levels, URLs, rich-text rendering, DOM builder
 │   ├── index.js                # Renders the home page (level selector + active level's chapters) from data/
 │   ├── lesson.js               # Renders one chapter from data/chapters/<level>/chapter-XX.json
-│   └── hanzi-practice.js       # Stroke order & writing practice (Hanzi Writer, loaded on demand)
+│   ├── hanzi-practice.js       # Stroke order & writing practice (Hanzi Writer, loaded on demand)
+│   └── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
