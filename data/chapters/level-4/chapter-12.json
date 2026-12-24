@@ -1,0 +1,1783 @@
+{
+  "schemaVersion": 2,
+  "id": "12",
+  "title": "用心发现世界 (Discovering the World with Care)",
+  "words": [
+    {
+      "hanzi": "规定",
+      "pinyin": "guīdìng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to stipulate, to prescribe, to set (rules); rule, regulation",
+      "shortMeaning": "rule / to stipulate",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "规定 + clause"
+          },
+          ", e.g. 学校规定学生不能迟到。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "按照规定"
+          },
+          " (according to the rules), 遵守规定 (follow the rules). Measure word 条."
+        ],
+        "规定 is a rule that has been set; 要求 is a requirement or demand."
+      ],
+      "examples": [
+        {
+          "zh": "图书馆规定，借书不能超过一个月。",
+          "pinyin": "Túshūguǎn guīdìng, jiè shū bù néng chāoguò yí ge yuè.",
+          "en": "The library rules that books cannot be borrowed for more than a month."
+        },
+        {
+          "zh": "按照学校的规定，考试的时候不能带手机。",
+          "pinyin": "Ànzhào xuéxiào de guīdìng, kǎoshì de shíhou bù néng dài shǒujī.",
+          "en": "According to the school rules, you cannot bring a mobile phone into the exam."
+        }
+      ]
+    },
+    {
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to die; dead; (after an adjective) extremely",
+      "shortMeaning": "to die / dead",
+      "usage": [
+        [
+          "To die: ",
+          {
+            "pattern": "死了"
+          },
+          ". As an adjective, dead: 死鱼 (a dead fish)."
+        ],
+        [
+          "After an adjective, “extremely”: 累死了 (dead tired), 热死了。"
+        ],
+        "死 is direct and can sound blunt when talking about people; a more polite expression is 去世."
+      ],
+      "examples": [
+        {
+          "zh": "这盆花几天没浇水，已经死了。",
+          "pinyin": "Zhè pén huā jǐ tiān méi jiāo shuǐ, yǐjīng sǐ le.",
+          "en": "This pot of flowers hasn’t been watered for several days and has already died."
+        },
+        {
+          "zh": "今天忙了一整天，我累死了。",
+          "pinyin": "Jīntiān máng le yì zhěng tiān, wǒ lèi sǐ le.",
+          "en": "I was busy all day today and I’m dead tired."
+        }
+      ]
+    },
+    {
+      "hanzi": "可惜",
+      "pinyin": "kěxī",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "it’s a pity, unfortunate, regrettable",
+      "shortMeaning": "it’s a pity",
+      "usage": [
+        [
+          "Often at the start of a comment: ",
+          {
+            "pattern": "可惜……"
+          },
+          ", e.g. 可惜我没有时间去。"
+        ],
+        [
+          "As a predicate: 真可惜 (what a pity), 太可惜了。"
+        ],
+        "可惜 expresses regret about something; 后悔 is to regret one’s own action."
+      ],
+      "examples": [
+        {
+          "zh": "可惜今天天气不好，我们不能去爬山了。",
+          "pinyin": "Kěxī jīntiān tiānqì bù hǎo, wǒmen bù néng qù páshān le.",
+          "en": "It’s a pity the weather is bad today, so we can’t go hiking."
+        },
+        {
+          "zh": "这么好的机会错过了，真可惜。",
+          "pinyin": "Zhème hǎo de jīhuì cuòguò le, zhēn kěxī.",
+          "en": "It’s really a pity to have missed such a good opportunity."
+        }
+      ]
+    },
+    {
+      "hanzi": "全部",
+      "pinyin": "quánbù",
+      "pos": [
+        "noun",
+        "adverb"
+      ],
+      "meaning": "whole, all, entire; all of it",
+      "shortMeaning": "whole / all",
+      "usage": [
+        [
+          "Before a noun, often with 的: ",
+          {
+            "pattern": "全部 + (的) + noun"
+          },
+          ", e.g. 全部学生, 全部的钱。"
+        ],
+        [
+          "Before a verb: ",
+          {
+            "pattern": "全部 + verb"
+          },
+          ", e.g. 作业全部做完了。"
+        ],
+        "全部 means the whole of something; 所有 means all, every. They are often interchangeable."
+      ],
+      "examples": [
+        {
+          "zh": "他把全部的时间都用在了学习上。",
+          "pinyin": "Tā bǎ quánbù de shíjiān dōu yòng zài le xuéxí shàng.",
+          "en": "He spent all of his time on studying."
+        },
+        {
+          "zh": "老师布置的作业我已经全部做完了。",
+          "pinyin": "Lǎoshī bùzhì de zuòyè wǒ yǐjīng quánbù zuò wán le.",
+          "en": "I have already finished all the homework the teacher assigned."
+        }
+      ]
+    },
+    {
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "perhaps, maybe",
+      "shortMeaning": "perhaps",
+      "usage": [
+        [
+          "Before a verb or at the start of a clause: ",
+          {
+            "pattern": "也许 + clause"
+          },
+          ", e.g. 也许明天会下雨。"
+        ],
+        "Shows uncertainty.",
+        "也许 is similar to 可能. 也许 is often used for a guess; 可能 can also be an adjective."
+      ],
+      "examples": [
+        {
+          "zh": "他今天没来上课，也许是生病了。",
+          "pinyin": "Tā jīntiān méi lái shàngkè, yěxǔ shì shēngbìng le.",
+          "en": "He didn’t come to class today; perhaps he is ill."
+        },
+        {
+          "zh": "也许你说得对，我再仔细想想。",
+          "pinyin": "Yěxǔ nǐ shuō de duì, wǒ zài zǐxì xiǎngxiang.",
+          "en": "Perhaps you are right; let me think about it carefully again."
+        }
+      ]
+    },
+    {
+      "hanzi": "商量",
+      "pinyin": "shāngliang",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to consult, to discuss, to talk over",
+      "shortMeaning": "to consult / discuss",
+      "usage": [
+        [
+          "To discuss something in order to decide: ",
+          {
+            "pattern": "和/跟 + person + 商量"
+          },
+          ", ",
+          {
+            "pattern": "商量 + noun"
+          },
+          "."
+        ],
+        [
+          "Often reduplicated: 商量商量。"
+        ],
+        "The second syllable is neutral: shāngliang. 商量 is to talk something over to reach agreement; 讨论 is to discuss a topic, often more formally."
+      ],
+      "examples": [
+        {
+          "zh": "这件事很重要，我想先和父母商量一下。",
+          "pinyin": "Zhè jiàn shì hěn zhòngyào, wǒ xiǎng xiān hé fùmǔ shāngliang yíxià.",
+          "en": "This matter is very important; I’d like to talk it over with my parents first."
+        },
+        {
+          "zh": "我们商量了半天，最后决定坐火车去。",
+          "pinyin": "Wǒmen shāngliang le bàntiān, zuìhòu juédìng zuò huǒchē qù.",
+          "en": "We discussed it for a long time and finally decided to go by train."
+        }
+      ]
+    },
+    {
+      "hanzi": "并且",
+      "pinyin": "bìngqiě",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "furthermore, moreover, and also",
+      "shortMeaning": "furthermore",
+      "usage": [
+        [
+          "Connects two verbs or clauses, adding a further point: ",
+          {
+            "pattern": "……，并且……"
+          }
+        ],
+        [
+          "Often with 不但: ",
+          {
+            "pattern": "不但……，并且……"
+          },
+          " (not only…, but also…)."
+        ],
+        "并且 links actions or clauses, not single nouns. It is more formal than 还 or 也."
+      ],
+      "examples": [
+        {
+          "zh": "他认真地听了大家的意见，并且做了详细的记录。",
+          "pinyin": "Tā rènzhēn de tīng le dàjiā de yìjiàn, bìngqiě zuò le xiángxì de jìlù.",
+          "en": "He listened carefully to everyone’s opinions and also made detailed notes."
+        },
+        {
+          "zh": "她不但完成了任务，并且做得非常仔细。",
+          "pinyin": "Tā búdàn wánchéng le rènwu, bìngqiě zuò de fēicháng zǐxì.",
+          "en": "She not only finished the task, but also did it very carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "盐",
+      "pinyin": "yán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "salt",
+      "shortMeaning": "salt",
+      "usage": [
+        [
+          "Common combinations: ",
+          {
+            "pattern": "放盐"
+          },
+          " (add salt), 盐放多了 (too much salt)."
+        ],
+        "No measure word is usually needed; say 一点儿盐.",
+        "盐 is salt; 糖 is sugar. 咸 means salty."
+      ],
+      "examples": [
+        {
+          "zh": "这个汤味道不错，就是盐放得有点儿多。",
+          "pinyin": "Zhège tāng wèidao búcuò, jiùshì yán fàng de yǒudiǎnr duō.",
+          "en": "This soup tastes good; it’s just that a bit too much salt was added."
+        },
+        {
+          "zh": "医生建议他少吃盐，多吃蔬菜和水果。",
+          "pinyin": "Yīshēng jiànyì tā shǎo chī yán, duō chī shūcài hé shuǐguǒ.",
+          "en": "The doctor suggested that he eat less salt and more vegetables and fruit."
+        }
+      ]
+    },
+    {
+      "hanzi": "勺",
+      "pinyin": "sháo",
+      "pos": [
+        "noun",
+        "measure word"
+      ],
+      "meaning": "spoon, ladle; spoonful",
+      "shortMeaning": "spoon",
+      "usage": [
+        [
+          "A spoon: ",
+          {
+            "pattern": "一把勺子"
+          },
+          ". 勺子 is the common everyday form."
+        ],
+        [
+          "As a measure word, a spoonful: ",
+          {
+            "pattern": "一勺糖"
+          },
+          " (a spoonful of sugar)."
+        ],
+        "勺 alone is often used as a measure word or in compounds; for the object, 勺子 is more common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "请给我一把小勺，我想喝汤。",
+          "pinyin": "Qǐng gěi wǒ yì bǎ xiǎo sháo, wǒ xiǎng hē tāng.",
+          "en": "Please give me a small spoon; I’d like to have some soup."
+        },
+        {
+          "zh": "咖啡里放一勺糖就够了。",
+          "pinyin": "Kāfēi lǐ fàng yì sháo táng jiù gòu le.",
+          "en": "One spoonful of sugar in the coffee is enough."
+        }
+      ]
+    },
+    {
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to protect, to safeguard; protection",
+      "shortMeaning": "to protect",
+      "usage": [
+        [
+          "Followed by the thing protected: ",
+          {
+            "pattern": "保护 + noun"
+          },
+          ", e.g. 保护环境 (protect the environment), 保护眼睛。"
+        ],
+        [
+          "As a noun: 受到保护 (be protected)."
+        ],
+        "保护 is to keep something safe from harm; 保证 is to guarantee."
+      ],
+      "examples": [
+        {
+          "zh": "我们应该保护环境，不要乱扔垃圾。",
+          "pinyin": "Wǒmen yīnggāi bǎohù huánjìng, búyào luàn rēng lājī.",
+          "en": "We should protect the environment and not litter."
+        },
+        {
+          "zh": "看书的时候要注意保护眼睛，不要看得太久。",
+          "pinyin": "Kàn shū de shíhou yào zhùyì bǎohù yǎnjing, búyào kàn de tài jiǔ.",
+          "en": "When reading, pay attention to protecting your eyes and don’t read for too long."
+        }
+      ]
+    },
+    {
+      "hanzi": "作用",
+      "pinyin": "zuòyòng",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "effect, function, role; to act on",
+      "shortMeaning": "effect / function",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "起作用"
+          },
+          " (have an effect), ",
+          {
+            "pattern": "有作用"
+          },
+          ", 作用很大。"
+        ],
+        [
+          "Common combinations: 副作用 (side effect), 重要作用。"
+        ],
+        "作用 is the effect or function of something; 效果 is the result or effectiveness."
+      ],
+      "examples": [
+        {
+          "zh": "多听录音对提高听力有很好的作用。",
+          "pinyin": "Duō tīng lùyīn duì tígāo tīnglì yǒu hěn hǎo de zuòyòng.",
+          "en": "Listening to recordings a lot is very effective for improving listening."
+        },
+        {
+          "zh": "父母的教育对孩子的成长起着重要的作用。",
+          "pinyin": "Fùmǔ de jiàoyù duì háizi de chéngzhǎng qǐ zhe zhòngyào de zuòyòng.",
+          "en": "Parents’ education plays an important role in a child’s growth."
+        }
+      ]
+    },
+    {
+      "hanzi": "无法",
+      "pinyin": "wúfǎ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "unable, cannot, to have no way (to do something)",
+      "shortMeaning": "unable",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "无法 + verb"
+          },
+          ", e.g. 无法回答, 无法解决。"
+        ],
+        "More formal than 不能 or 没办法.",
+        "无法 means there is no way to do something; 不能 can also mean “not allowed”."
+      ],
+      "examples": [
+        {
+          "zh": "这个问题太复杂了，我一个人无法解决。",
+          "pinyin": "Zhège wèntí tài fùzá le, wǒ yí ge rén wúfǎ jiějué.",
+          "en": "This problem is too complicated; I can’t solve it alone."
+        },
+        {
+          "zh": "电话一直占线，我无法联系到他。",
+          "pinyin": "Diànhuà yìzhí zhànxiàn, wǒ wúfǎ liánxì dào tā.",
+          "en": "The line was busy the whole time, and I couldn’t get in touch with him."
+        }
+      ]
+    },
+    {
+      "hanzi": "无",
+      "pinyin": "wú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "(formal) to have not, without, there is no",
+      "shortMeaning": "without / have not",
+      "usage": [
+        [
+          "Formal or written “without”: ",
+          {
+            "pattern": "无 + noun"
+          },
+          ", e.g. 无人 (nobody), 无法 (unable)."
+        ],
+        [
+          "In fixed expressions: 无事, 无论如何 (in any case)."
+        ],
+        "无 is the written equivalent of 没有. In everyday speech 没有 is more common."
+      ],
+      "examples": [
+        {
+          "zh": "这个问题与我无关，你不用问我。",
+          "pinyin": "Zhège wèntí yǔ wǒ wúguān, nǐ búyòng wèn wǒ.",
+          "en": "This matter has nothing to do with me, so you don’t need to ask me."
+        },
+        {
+          "zh": "无论如何，我们都要按时完成任务。",
+          "pinyin": "Wúlùn rúhé, wǒmen dōu yào ànshí wánchéng rènwu.",
+          "en": "In any case, we must finish the task on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "pos": [
+        "noun",
+        "measure word"
+      ],
+      "meaning": "festival, holiday; measure word for lessons and sections",
+      "shortMeaning": "festival / measure word",
+      "usage": [
+        [
+          "Festival: ",
+          {
+            "pattern": "过节"
+          },
+          " (celebrate a festival), 春节, 中秋节. Measure word 个."
+        ],
+        [
+          "Measure word for class periods: ",
+          {
+            "pattern": "一节课"
+          },
+          " (one class period)."
+        ],
+        "节 also appears in 节约 (to save). The festival sense and the measure-word sense are different uses."
+      ],
+      "examples": [
+        {
+          "zh": "春节是中国最重要的节日之一。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì zhī yī.",
+          "en": "The Spring Festival is one of the most important festivals in China."
+        },
+        {
+          "zh": "今天上午我有三节课，下午没有课。",
+          "pinyin": "Jīntiān shàngwǔ wǒ yǒu sān jié kè, xiàwǔ méiyǒu kè.",
+          "en": "I have three classes this morning and no classes in the afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "详细",
+      "pinyin": "xiángxì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "detailed, in detail",
+      "shortMeaning": "detailed",
+      "usage": [
+        [
+          "Describes explanations, reports or questions: ",
+          {
+            "pattern": "很详细"
+          },
+          ", ",
+          {
+            "pattern": "详细的说明"
+          },
+          "."
+        ],
+        [
+          "As an adverb with 地: ",
+          {
+            "pattern": "详细地 + verb"
+          },
+          ", e.g. 详细地介绍。"
+        ],
+        "详细 means giving many details; 仔细 means careful and attentive."
+      ],
+      "examples": [
+        {
+          "zh": "老师把这道题详细地讲了一遍，大家都听懂了。",
+          "pinyin": "Lǎoshī bǎ zhè dào tí xiángxì de jiǎng le yí biàn, dàjiā dōu tīng dǒng le.",
+          "en": "The teacher explained this question in detail, and everyone understood."
+        },
+        {
+          "zh": "请你详细介绍一下这次旅行的安排。",
+          "pinyin": "Qǐng nǐ xiángxì jièshào yíxià zhè cì lǚxíng de ānpái.",
+          "en": "Please introduce the arrangements for this trip in detail."
+        }
+      ]
+    },
+    {
+      "hanzi": "解释",
+      "pinyin": "jiěshì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to explain; explanation",
+      "shortMeaning": "to explain",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "解释 + noun/clause"
+          },
+          ", e.g. 解释原因, 解释这个词的意思。"
+        ],
+        [
+          "As a noun: 他的解释 (his explanation)."
+        ],
+        "解释 is to explain meaning or reasons; 说明 is to explain or make clear, often in instructions."
+      ],
+      "examples": [
+        {
+          "zh": "这个词的意思我不太明白，请你解释一下。",
+          "pinyin": "Zhège cí de yìsi wǒ bú tài míngbai, qǐng nǐ jiěshì yíxià.",
+          "en": "I don’t quite understand the meaning of this word; please explain it."
+        },
+        {
+          "zh": "他向老师解释了迟到的原因。",
+          "pinyin": "Tā xiàng lǎoshī jiěshì le chídào de yuányīn.",
+          "en": "He explained to the teacher why he was late."
+        }
+      ]
+    },
+    {
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "regarding, as for, towards, with regard to",
+      "shortMeaning": "regarding",
+      "usage": [
+        [
+          "Introduces the person or thing concerned: ",
+          {
+            "pattern": "对于 + noun，……"
+          },
+          ", e.g. 对于这个问题，我有不同的看法。"
+        ],
+        [
+          "Also ",
+          {
+            "pattern": "对于……来说"
+          },
+          " (as far as … is concerned)."
+        ],
+        "对于 is more formal than 对. 对于 usually introduces a topic; 对 can also mean “to” a person."
+      ],
+      "examples": [
+        {
+          "zh": "对于他的意见，大家都表示同意。",
+          "pinyin": "Duìyú tā de yìjiàn, dàjiā dōu biǎoshì tóngyì.",
+          "en": "Regarding his opinion, everyone expressed agreement."
+        },
+        {
+          "zh": "对于初学者来说，语法是学习中文的一个难点。",
+          "pinyin": "Duìyú chūxuézhě lái shuō, yǔfǎ shì xuéxí Zhōngwén de yí ge nándiǎn.",
+          "en": "For beginners, grammar is a difficult point in learning Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "叶子",
+      "pinyin": "yèzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "leaf, leaves",
+      "shortMeaning": "leaf",
+      "usage": [
+        "Measure word 片: 一片叶子.",
+        [
+          "Common combinations: 树叶, ",
+          {
+            "pattern": "叶子掉了"
+          },
+          " (the leaves have fallen)."
+        ],
+        "The second syllable is neutral: yèzi. 叶子 is a leaf; 页 is a page."
+      ],
+      "examples": [
+        {
+          "zh": "秋天到了，树上的叶子变黄了。",
+          "pinyin": "Qiūtiān dào le, shù shàng de yèzi biàn huáng le.",
+          "en": "Autumn has come, and the leaves on the trees have turned yellow."
+        },
+        {
+          "zh": "这种植物的叶子很大，像一把扇子。",
+          "pinyin": "Zhè zhǒng zhíwù de yèzi hěn dà, xiàng yì bǎ shànzi.",
+          "en": "The leaves of this plant are very big, like a fan."
+        }
+      ]
+    },
+    {
+      "hanzi": "教育",
+      "pinyin": "jiàoyù",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "education; to educate, to teach",
+      "shortMeaning": "education",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "家庭教育"
+          },
+          " (family education), 学校教育 (school education)."
+        ],
+        [
+          "As a verb: 父母教育孩子要诚实。"
+        ],
+        "教育 is education or educating; 教学 is teaching as instruction."
+      ],
+      "examples": [
+        {
+          "zh": "父母的教育对孩子影响很大。",
+          "pinyin": "Fùmǔ de jiàoyù duì háizi yǐngxiǎng hěn dà.",
+          "en": "Parents’ education has a great influence on children."
+        },
+        {
+          "zh": "老师教育我们要尊重别人。",
+          "pinyin": "Lǎoshī jiàoyù wǒmen yào zūnzhòng biérén.",
+          "en": "The teacher teaches us to respect others."
+        }
+      ]
+    },
+    {
+      "hanzi": "使用",
+      "pinyin": "shǐyòng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to use, to make use of",
+      "shortMeaning": "to use",
+      "usage": [
+        [
+          "Followed by the thing used: ",
+          {
+            "pattern": "使用 + noun"
+          },
+          ", e.g. 使用词典, 使用电脑。"
+        ],
+        [
+          "Common on instructions: 请按照说明使用。"
+        ],
+        "使用 is more formal than 用. In conversation 用 is more common."
+      ],
+      "examples": [
+        {
+          "zh": "使用词典可以帮助我们理解生词。",
+          "pinyin": "Shǐyòng cídiǎn kěyǐ bāngzhù wǒmen lǐjiě shēngcí.",
+          "en": "Using a dictionary can help us understand new words."
+        },
+        {
+          "zh": "请仔细阅读说明，再使用这台机器。",
+          "pinyin": "Qǐng zǐxì yuèdú shuōmíng, zài shǐyòng zhè tái jīqì.",
+          "en": "Please read the instructions carefully before using this machine."
+        }
+      ]
+    },
+    {
+      "hanzi": "语言",
+      "pinyin": "yǔyán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "language",
+      "shortMeaning": "language",
+      "usage": [
+        [
+          "A language: ",
+          {
+            "pattern": "学习语言"
+          },
+          ", 外语 (foreign language). Measure words 种 or 门: 一种语言, 一门语言."
+        ],
+        "Also the way something is expressed: 语言简单.",
+        "语言 is language in general; 汉语, 英语 name particular languages."
+      ],
+      "examples": [
+        {
+          "zh": "学习一门新的语言需要时间和耐心。",
+          "pinyin": "Xuéxí yì mén xīn de yǔyán xūyào shíjiān hé nàixīn.",
+          "en": "Learning a new language takes time and patience."
+        },
+        {
+          "zh": "这篇文章的语言很简单，适合初学者阅读。",
+          "pinyin": "Zhè piān wénzhāng de yǔyán hěn jiǎndān, shìhé chūxuézhě yuèdú.",
+          "en": "The language of this article is very simple and suitable for beginners to read."
+        }
+      ]
+    },
+    {
+      "hanzi": "直接",
+      "pinyin": "zhíjiē",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "direct; directly",
+      "shortMeaning": "direct / directly",
+      "usage": [
+        [
+          "As an adverb before a verb: ",
+          {
+            "pattern": "直接 + verb"
+          },
+          ", e.g. 直接告诉我, 直接回家。"
+        ],
+        [
+          "As an adjective: 直接的原因 (the direct cause)."
+        ],
+        "直接 means without anything in between; the opposite is 间接 (indirect)."
+      ],
+      "examples": [
+        {
+          "zh": "有问题可以直接问老师，不用不好意思。",
+          "pinyin": "Yǒu wèntí kěyǐ zhíjiē wèn lǎoshī, búyòng bù hǎoyìsi.",
+          "en": "If you have a question, you can ask the teacher directly; there’s no need to feel embarrassed."
+        },
+        {
+          "zh": "下了飞机以后，我们直接去了酒店。",
+          "pinyin": "Xià le fēijī yǐhòu, wǒmen zhíjiē qù le jiǔdiàn.",
+          "en": "After getting off the plane, we went straight to the hotel."
+        }
+      ]
+    },
+    {
+      "hanzi": "引起",
+      "pinyin": "yǐnqǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to give rise to, to cause, to lead to",
+      "shortMeaning": "to cause / give rise to",
+      "usage": [
+        [
+          "Followed by a result, often a problem or reaction: ",
+          {
+            "pattern": "引起 + noun"
+          },
+          ", e.g. 引起误会, 引起注意, 引起兴趣。"
+        ],
+        "The subject is usually the cause.",
+        "引起 is to cause something to arise; 发生 is for an event to happen."
+      ],
+      "examples": [
+        {
+          "zh": "他的话引起了大家的误会。",
+          "pinyin": "Tā de huà yǐnqǐ le dàjiā de wùhuì.",
+          "en": "His words caused everyone to misunderstand."
+        },
+        {
+          "zh": "这篇文章引起了很多读者的兴趣。",
+          "pinyin": "Zhè piān wénzhāng yǐnqǐ le hěn duō dúzhě de xìngqù.",
+          "en": "This article aroused the interest of many readers."
+        }
+      ]
+    },
+    {
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to misunderstand; misunderstanding",
+      "shortMeaning": "misunderstand",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "误会 + person"
+          },
+          ", e.g. 你误会我了 (you misunderstood me)."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "产生误会"
+          },
+          ", 消除误会 (clear up a misunderstanding)."
+        ],
+        "误会 is a misunderstanding between people; 错误 is a mistake or error."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我误会你的意思了。",
+          "pinyin": "Duìbuqǐ, wǒ wùhuì nǐ de yìsi le.",
+          "en": "Sorry, I misunderstood what you meant."
+        },
+        {
+          "zh": "有了误会要及时解释，否则会影响友谊。",
+          "pinyin": "Yǒu le wùhuì yào jíshí jiěshì, fǒuzé huì yǐngxiǎng yǒuyì.",
+          "en": "If there is a misunderstanding, explain it promptly; otherwise it will affect the friendship."
+        }
+      ]
+    },
+    {
+      "hanzi": "友好",
+      "pinyin": "yǒuhǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "friendly, amicable",
+      "shortMeaning": "friendly",
+      "usage": [
+        [
+          "Describes people, attitudes or relations: ",
+          {
+            "pattern": "很友好"
+          },
+          ", ",
+          {
+            "pattern": "友好的态度"
+          },
+          ", 友好关系。"
+        ],
+        "Often used for relations between people or countries.",
+        "友好 is friendly; 朋友 is a friend (noun)."
+      ],
+      "examples": [
+        {
+          "zh": "这里的人都很友好，常常主动帮助游客。",
+          "pinyin": "Zhèlǐ de rén dōu hěn yǒuhǎo, chángcháng zhǔdòng bāngzhù yóukè.",
+          "en": "The people here are all very friendly and often offer to help tourists."
+        },
+        {
+          "zh": "两国之间一直保持着友好的关系。",
+          "pinyin": "Liǎng guó zhījiān yìzhí bǎochí zhe yǒuhǎo de guānxi.",
+          "en": "The two countries have always maintained friendly relations."
+        }
+      ]
+    },
+    {
+      "hanzi": "事半功倍",
+      "pinyin": "shìbàngōngbèi",
+      "pos": [
+        "idiom"
+      ],
+      "meaning": "to yield twice the result with half the effort",
+      "shortMeaning": "twice the result with half the effort",
+      "usage": [
+        [
+          "A four-character idiom: ",
+          {
+            "pattern": "事半功倍"
+          },
+          ", often used as a predicate: 这样做可以事半功倍。"
+        ],
+        "事 is work, 半 is half, 功 is result, 倍 is double.",
+        "The opposite idea is 事倍功半 (twice the effort for half the result)."
+      ],
+      "examples": [
+        {
+          "zh": "找到合适的学习方法，就能事半功倍。",
+          "pinyin": "Zhǎodào héshì de xuéxí fāngfǎ, jiù néng shìbàngōngbèi.",
+          "en": "If you find a suitable study method, you can get twice the result with half the effort."
+        },
+        {
+          "zh": "先做好计划再开始，往往能事半功倍。",
+          "pinyin": "Xiān zuò hǎo jìhuà zài kāishǐ, wǎngwǎng néng shìbàngōngbèi.",
+          "en": "Making a good plan before starting can often achieve twice the result with half the effort."
+        }
+      ]
+    },
+    {
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to economize, to save, to use sparingly",
+      "shortMeaning": "to save / economize",
+      "usage": [
+        [
+          "Followed by what is saved: ",
+          {
+            "pattern": "节约 + noun"
+          },
+          ", e.g. 节约用水 (save water), 节约时间, 节约用钱。"
+        ],
+        "Often used as advice or a public notice.",
+        "节约 is to avoid waste; 省 is a shorter, more colloquial word for “to save”."
+      ],
+      "examples": [
+        {
+          "zh": "我们要节约用水，不要让水白白流掉。",
+          "pinyin": "Wǒmen yào jiéyuē yòng shuǐ, búyào ràng shuǐ báibái liú diào.",
+          "en": "We should save water and not let it run to waste."
+        },
+        {
+          "zh": "坐地铁既节约时间，又节约钱。",
+          "pinyin": "Zuò dìtiě jì jiéyuē shíjiān, yòu jiéyuē qián.",
+          "en": "Taking the subway saves both time and money."
+        }
+      ]
+    },
+    {
+      "hanzi": "力气",
+      "pinyin": "lìqi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "physical strength, effort",
+      "shortMeaning": "physical strength",
+      "usage": [
+        [
+          "Physical strength: ",
+          {
+            "pattern": "有力气"
+          },
+          ", ",
+          {
+            "pattern": "没力气"
+          },
+          ", 花力气 (spend effort)."
+        ],
+        "Also effort put into something: 力气活儿 (heavy manual work).",
+        "The second syllable is neutral: lìqi. 力气 is bodily strength; 力量 can also mean power or force in a broader sense."
+      ],
+      "examples": [
+        {
+          "zh": "这个箱子太重了，我没有力气搬动它。",
+          "pinyin": "Zhège xiāngzi tài zhòng le, wǒ méiyǒu lìqi bāndòng tā.",
+          "en": "This box is too heavy; I don’t have the strength to move it."
+        },
+        {
+          "zh": "他力气很大，一个人就把桌子搬上楼了。",
+          "pinyin": "Tā lìqi hěn dà, yí ge rén jiù bǎ zhuōzi bān shàng lóu le.",
+          "en": "He is very strong and carried the table upstairs by himself."
+        }
+      ]
+    },
+    {
+      "hanzi": "相反",
+      "pinyin": "xiāngfǎn",
+      "pos": [
+        "adjective",
+        "conjunction"
+      ],
+      "meaning": "opposite, contrary; on the contrary",
+      "shortMeaning": "opposite",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "相反的方向"
+          },
+          " (the opposite direction), 意见相反。"
+        ],
+        [
+          "As a conjunction, “on the contrary”: ",
+          {
+            "pattern": "……，相反，……"
+          },
+          ". Also ",
+          {
+            "pattern": "与……相反"
+          },
+          " (contrary to…)."
+        ],
+        "相反 means opposite; 相同 means the same."
+      ],
+      "examples": [
+        {
+          "zh": "他们俩的看法正好相反，所以争论了很久。",
+          "pinyin": "Tāmen liǎ de kànfǎ zhènghǎo xiāngfǎn, suǒyǐ zhēnglùn le hěn jiǔ.",
+          "en": "The two of them had exactly opposite views, so they argued for a long time."
+        },
+        {
+          "zh": "我以为他会生气，相反，他笑了笑，原谅了我。",
+          "pinyin": "Wǒ yǐwéi tā huì shēngqì, xiāngfǎn, tā xiào le xiào, yuánliàng le wǒ.",
+          "en": "I thought he would be angry; on the contrary, he smiled and forgave me."
+        }
+      ]
+    },
+    {
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "task, mission, assignment",
+      "shortMeaning": "task / mission",
+      "usage": [
+        [
+          "A piece of work to be done: ",
+          {
+            "pattern": "完成任务"
+          },
+          " (complete a task), 交给任务。"
+        ],
+        "Measure word 个 or 项.",
+        "The second syllable is neutral: rènwu. 任务 is an assigned task; 工作 is work in general."
+      ],
+      "examples": [
+        {
+          "zh": "老师给我们布置了一个小组任务。",
+          "pinyin": "Lǎoshī gěi wǒmen bùzhì le yí ge xiǎozǔ rènwu.",
+          "en": "The teacher assigned us a group task."
+        },
+        {
+          "zh": "只要大家一起努力，这个任务一定能按时完成。",
+          "pinyin": "Zhǐyào dàjiā yìqǐ nǔlì, zhège rènwu yídìng néng ànshí wánchéng.",
+          "en": "As long as everyone works hard together, this task can surely be finished on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "意见",
+      "pinyin": "yìjiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "opinion, view; objection, complaint",
+      "shortMeaning": "opinion",
+      "usage": [
+        [
+          "An opinion: ",
+          {
+            "pattern": "提意见"
+          },
+          " (give an opinion), ",
+          {
+            "pattern": "听取意见"
+          },
+          "."
+        ],
+        [
+          "Can also mean dissatisfaction: 对他有意见 (have a complaint about him)."
+        ],
+        "意见 can be neutral or negative; 看法 is a point of view and is usually neutral."
+      ],
+      "examples": [
+        {
+          "zh": "对于这个计划，大家有什么意见？",
+          "pinyin": "Duìyú zhège jìhuà, dàjiā yǒu shénme yìjiàn?",
+          "en": "Does anyone have any opinions about this plan?"
+        },
+        {
+          "zh": "谢谢你的意见，我会认真考虑的。",
+          "pinyin": "Xièxie nǐ de yìjiàn, wǒ huì rènzhēn kǎolǜ de.",
+          "en": "Thank you for your opinion; I’ll consider it carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "仔细",
+      "pinyin": "zǐxì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "careful, attentive, thorough",
+      "shortMeaning": "careful",
+      "usage": [
+        [
+          "Doing something with attention to detail: ",
+          {
+            "pattern": "仔细检查"
+          },
+          ", ",
+          {
+            "pattern": "仔细地 + verb"
+          },
+          "."
+        ],
+        [
+          "Often reduplicated: 仔细看看。"
+        ],
+        "仔细 is careful and thorough; 小心 is careful to avoid danger or mistakes."
+      ],
+      "examples": [
+        {
+          "zh": "交作业以前，请仔细检查一遍。",
+          "pinyin": "Jiāo zuòyè yǐqián, qǐng zǐxì jiǎnchá yí biàn.",
+          "en": "Before handing in your homework, please check it carefully."
+        },
+        {
+          "zh": "他做事很仔细，很少出错。",
+          "pinyin": "Tā zuòshì hěn zǐxì, hěn shǎo chūcuò.",
+          "en": "He does things very carefully and rarely makes mistakes."
+        }
+      ]
+    },
+    {
+      "hanzi": "达到",
+      "pinyin": "dádào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to achieve, to reach, to attain",
+      "shortMeaning": "to achieve / reach",
+      "usage": [
+        [
+          "Reach a level, goal or standard: ",
+          {
+            "pattern": "达到 + noun"
+          },
+          ", e.g. 达到目标 (reach a goal), 达到标准。"
+        ],
+        "The object is usually abstract: a level, requirement or aim.",
+        "达到 is to reach a level or goal; 到 alone is to arrive at a place."
+      ],
+      "examples": [
+        {
+          "zh": "经过努力，他的中文水平达到了很高的程度。",
+          "pinyin": "Jīngguò nǔlì, tā de Zhōngwén shuǐpíng dádào le hěn gāo de chéngdù.",
+          "en": "Through hard work, his Chinese reached a very high level."
+        },
+        {
+          "zh": "只要坚持练习，就能达到自己的目标。",
+          "pinyin": "Zhǐyào jiānchí liànxí, jiù néng dádào zìjǐ de mùbiāo.",
+          "en": "As long as you keep practising, you can reach your goal."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "规定 · 死 · 可惜 · 全部 · 也许 · 商量 · 并且 · 盐 · 勺 · 保护 · 作用 · 无法 · 无 · 节 · 详细 · 解释 · 对于 · 叶子 · 教育 · 使用 · 语言 · 直接 · 引起 · 误会 · 友好 · 事半功倍 · 节约 · 力气 · 相反 · 任务 · 意见 · 仔细 · 达到"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "图书馆",
+            {
+              "blank": ""
+            },
+            "，借书不能超过一个月。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这盆花几天没浇水，已经",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "今天天气不好，我们不能去爬山了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他把",
+            {
+              "blank": ""
+            },
+            "的时间都用在了学习上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他今天没来上课，",
+            {
+              "blank": ""
+            },
+            "是生病了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件事很重要，我想先和父母",
+            {
+              "blank": ""
+            },
+            "一下。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他认真地听了大家的意见，",
+            {
+              "blank": ""
+            },
+            "做了详细的记录。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个汤味道不错，就是",
+            {
+              "blank": ""
+            },
+            "放得有点儿多。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "咖啡里放一",
+            {
+              "blank": ""
+            },
+            "糖就够了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们应该",
+            {
+              "blank": ""
+            },
+            "环境，不要乱扔垃圾。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多听录音对提高听力有很好的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个问题太复杂了，我一个人",
+            {
+              "blank": ""
+            },
+            "解决。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "论如何，我们都要按时完成任务。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天上午我有三",
+            {
+              "blank": ""
+            },
+            "课，下午没有课。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师把这道题",
+            {
+              "blank": ""
+            },
+            "地讲了一遍，大家都听懂了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个词的意思我不太明白，请你",
+            {
+              "blank": ""
+            },
+            "一下。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "他的意见，大家都表示同意。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "秋天到了，树上的",
+            {
+              "blank": ""
+            },
+            "变黄了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "父母的",
+            {
+              "blank": ""
+            },
+            "对孩子影响很大。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "词典可以帮助我们理解生词。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学习一门新的",
+            {
+              "blank": ""
+            },
+            "需要时间和耐心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "有问题可以",
+            {
+              "blank": ""
+            },
+            "问老师，不用不好意思。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的话",
+            {
+              "blank": ""
+            },
+            "了大家的误会。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对不起，我",
+            {
+              "blank": ""
+            },
+            "你的意思了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这里的人都很",
+            {
+              "blank": ""
+            },
+            "，常常主动帮助游客。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "找到合适的学习方法，就能",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们要",
+            {
+              "blank": ""
+            },
+            "用水，不要让水白白流掉。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个箱子太重了，我没有",
+            {
+              "blank": ""
+            },
+            "搬动它。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他们俩的看法正好",
+            {
+              "blank": ""
+            },
+            "，所以争论了很久。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师给我们布置了一个小组",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对于这个计划，大家有什么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "交作业以前，请",
+            {
+              "blank": ""
+            },
+            "检查一遍。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只要坚持练习，就能",
+            {
+              "blank": ""
+            },
+            "自己的目标。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "规定（图书馆规定…… The library rules…）",
+            "死（……已经死了。 …has already died.）",
+            "可惜（可惜今天天气不好…… It’s a pity the weather is bad today…）",
+            "全部（他把全部的时间都用在了学习上。 He spent all of his time on studying.）",
+            "也许（……也许是生病了。 …perhaps he is ill.）",
+            "商量（……我想先和父母商量一下。 …I’d like to talk it over with my parents first.）",
+            "并且（……并且做了详细的记录。 …and also made detailed notes.）",
+            "盐（……就是盐放得有点儿多。 …it’s just that a bit too much salt was added.）",
+            "勺（咖啡里放一勺糖就够了。 One spoonful of sugar in the coffee is enough.）",
+            "保护（我们应该保护环境…… We should protect the environment…）",
+            "作用（多听录音对提高听力有很好的作用。 Listening to recordings a lot is very effective for improving listening.）",
+            "无法（……我一个人无法解决。 …I can’t solve it alone.）",
+            "无（无论如何…… In any case…）",
+            "节（今天上午我有三节课…… I have three classes this morning…）",
+            "详细（老师把这道题详细地讲了一遍…… The teacher explained this question in detail…）",
+            "解释（……请你解释一下。 …please explain it.）",
+            "对于（对于他的意见…… Regarding his opinion…）",
+            "叶子（……树上的叶子变黄了。 …the leaves on the trees have turned yellow.）",
+            "教育（父母的教育对孩子影响很大。 Parents’ education has a great influence on children.）",
+            "使用（使用词典可以帮助我们理解生词。 Using a dictionary can help us understand new words.）",
+            "语言（学习一门新的语言…… Learning a new language…）",
+            "直接（有问题可以直接问老师…… If you have a question, you can ask the teacher directly…）",
+            "引起（他的话引起了大家的误会。 His words caused everyone to misunderstand.）",
+            "误会（……我误会你的意思了。 …I misunderstood what you meant.）",
+            "友好（这里的人都很友好…… The people here are all very friendly…）",
+            "事半功倍（……就能事半功倍。 …you can get twice the result with half the effort.）",
+            "节约（我们要节约用水…… We should save water…）",
+            "力气（……我没有力气搬动它。 …I don’t have the strength to move it.）",
+            "相反（他们俩的看法正好相反…… The two of them had exactly opposite views…）",
+            "任务（……一个小组任务。 …a group task.）",
+            "意见（……大家有什么意见？ …any opinions?）",
+            "仔细（……请仔细检查一遍。 …please check it carefully.）",
+            "达到（……就能达到自己的目标。 …you can reach your goal.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “According to the school rules, you cannot bring a mobile phone into the exam.”",
+        "Translate into Chinese: “It’s a pity the weather is bad today, so we can’t go hiking.”",
+        "Translate into Chinese: “If you find a suitable study method, you can get twice the result with half the effort.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们应该保护环境，不要乱扔垃圾。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "对于初学者来说，语法是学习中文的一个难点。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个问题太复杂了，我一个人（　）解决。"
+          },
+          " A. 无法　B. 也许　C. 全部"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "老师把这道题（　）地讲了一遍，大家都听懂了。"
+          },
+          " A. 详细　B. 友好　C. 相反"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）他的意见，大家都表示同意。"
+          },
+          " A. 对于　B. 并且　C. 直接"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们要（　）用水，不要让水白白流掉。"
+          },
+          " A. 节约　B. 保护　C. 使用"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "交作业以前，请（　）检查一遍。"
+          },
+          " A. 仔细　B. 可惜　C. 详细"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "仔细"
+          },
+          " and ",
+          {
+            "zh": "详细"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他不但完成了任务并且，而且做得非常仔细。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "按照学校的规定，考试的时候不能带手机。",
+          "可惜今天天气不好，我们不能去爬山了。",
+          "找到合适的学习方法，就能事半功倍。",
+          "We should protect the environment and not litter.",
+          "For beginners, grammar is a difficult point in learning Chinese.",
+          "A. 无法 — “This problem is too complicated; I can’t solve it alone.”",
+          "A. 详细 — “The teacher explained this question in detail, and everyone understood.”",
+          "A. 对于 — “Regarding his opinion, everyone expressed agreement.”",
+          "A. 节约 — “We should save water and not let it run to waste.”",
+          "A. 仔细 — “Before handing in your homework, please check it carefully.”",
+          "仔细 means careful and attentive, paying attention to detail while doing something (仔细检查). 详细 means detailed, giving many details in an explanation or description (详细地介绍).",
+          {
+            "lang": "zh-Hans",
+            "content": "他不但完成了任务，并且做得非常仔细。（“并且”放在后一分句的开头，不要和“而且”连用，也不要放在逗号前面。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小云",
+          "text": [
+            "老师给我们布置了一个小组",
+            {
+              "blank": "（1）"
+            },
+            "，要介绍一个节日。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "好啊。我们先",
+            {
+              "blank": "（2）"
+            },
+            "一下，看看介绍哪个节日。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "我想介绍春节。",
+            {
+              "blank": "（3）"
+            },
+            "春节，你有什么",
+            {
+              "blank": "（4）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "我觉得很好。",
+            {
+              "blank": "（5）"
+            },
+            "我们可以查一些",
+            {
+              "blank": "（6）"
+            },
+            "的资料，再一起讨论。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "对。找到合适的方法，就能",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": "那我们怎么分工？"
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "我负责查资料，你负责写介绍，最后我们一起",
+            {
+              "blank": "（8）"
+            },
+            "检查。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "好。我们遇到不懂的地方，可以",
+            {
+              "blank": "（9）"
+            },
+            "去问老师。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "嗯。希望我们能按时完成，并且",
+            {
+              "blank": "（10）"
+            },
+            "老师的要求。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": "一定可以的！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "任务 · 商量 · 对于 · 意见 · 并且 · 详细 · 事半功倍 · 仔细 · 直接 · 达到"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小云和小林打算怎么分工？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）任务　（2）商量　（3）对于　（4）意见　（5）并且　（6）详细　（7）事半功倍　（8）仔细　（9）直接　（10）达到"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小云负责查资料，小林负责写介绍，最后他们一起仔细检查。"
+          },
+          "Xiaoyun is responsible for looking up materials, Xiaolin is responsible for writing the introduction, and finally they will check it carefully together."
+        ]
+      }
+    }
+  ]
+}

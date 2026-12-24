@@ -1,0 +1,1756 @@
+{
+  "schemaVersion": 2,
+  "id": "13",
+  "title": "喝着茶看京剧 (Drinking Tea and Watching Beijing Opera)",
+  "words": [
+    {
+      "hanzi": "京剧",
+      "pinyin": "jīngjù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Beijing opera, Peking opera",
+      "shortMeaning": "Beijing opera",
+      "usage": [
+        [
+          "A traditional Chinese opera: ",
+          {
+            "pattern": "看京剧"
+          },
+          ", ",
+          {
+            "pattern": "唱京剧"
+          },
+          " (sing Beijing opera)."
+        ],
+        "Measure word 出 or 场 for a performance: 一场京剧.",
+        "京剧 is Beijing opera specifically; 戏剧 is drama or theatre in general."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷喜欢一边喝茶一边看京剧。",
+          "pinyin": "Yéye xǐhuan yìbiān hē chá yìbiān kàn jīngjù.",
+          "en": "Grandpa likes drinking tea while watching Beijing opera."
+        },
+        {
+          "zh": "很多外国朋友对中国的京剧很感兴趣。",
+          "pinyin": "Hěn duō wàiguó péngyou duì Zhōngguó de jīngjù hěn gǎn xìngqù.",
+          "en": "Many foreign friends are very interested in Chinese Beijing opera."
+        }
+      ]
+    },
+    {
+      "hanzi": "演员",
+      "pinyin": "yǎnyuán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "actor, actress, performer",
+      "shortMeaning": "actor / performer",
+      "usage": [
+        "A person who performs in plays, films or operas. Measure word 个 or 位.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "京剧演员"
+          },
+          ", 电影演员 (film actor)."
+        ],
+        "演员 is a performer; 观众 is the audience."
+      ],
+      "examples": [
+        {
+          "zh": "这位京剧演员表演得非常精彩。",
+          "pinyin": "Zhè wèi jīngjù yǎnyuán biǎoyǎn de fēicháng jīngcǎi.",
+          "en": "This Beijing opera performer gave a brilliant performance."
+        },
+        {
+          "zh": "演出结束以后，演员们出来向观众表示感谢。",
+          "pinyin": "Yǎnchū jiéshù yǐhòu, yǎnyuánmen chūlái xiàng guānzhòng biǎoshì gǎnxiè.",
+          "en": "After the performance, the actors came out to thank the audience."
+        }
+      ]
+    },
+    {
+      "hanzi": "观众",
+      "pinyin": "guānzhòng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "audience, spectators",
+      "shortMeaning": "audience",
+      "usage": [
+        "The people watching a performance, film or match.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "观众很多"
+          },
+          ", 受到观众的欢迎。"
+        ],
+        "观众 watches; 听众 listens. 演员 performs."
+      ],
+      "examples": [
+        {
+          "zh": "今天的演出非常精彩，观众们不停地鼓掌。",
+          "pinyin": "Jīntiān de yǎnchū fēicháng jīngcǎi, guānzhòngmen bù tíng de gǔzhǎng.",
+          "en": "Today’s performance was brilliant, and the audience kept applauding."
+        },
+        {
+          "zh": "比赛开始以前，观众就已经坐满了。",
+          "pinyin": "Bǐsài kāishǐ yǐqián, guānzhòng jiù yǐjīng zuò mǎn le.",
+          "en": "Before the match started, the spectators had already filled the seats."
+        }
+      ]
+    },
+    {
+      "hanzi": "厚",
+      "pinyin": "hòu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "thick (of flat things); deep, generous",
+      "shortMeaning": "thick",
+      "usage": [
+        [
+          "Thick, of flat things such as books, clothes or walls: ",
+          {
+            "pattern": "很厚"
+          },
+          ", ",
+          {
+            "pattern": "一本厚书"
+          },
+          "."
+        ],
+        [
+          "Also deep or strong: 厚厚的雪 (thick snow)."
+        ],
+        "厚 is the opposite of 薄 (thin). It is not used for thick liquids (use 稠)."
+      ],
+      "examples": [
+        {
+          "zh": "这本词典很厚，有一千多页。",
+          "pinyin": "Zhè běn cídiǎn hěn hòu, yǒu yìqiān duō yè.",
+          "en": "This dictionary is very thick and has more than a thousand pages."
+        },
+        {
+          "zh": "冬天很冷，出门要穿厚一点儿的衣服。",
+          "pinyin": "Dōngtiān hěn lěng, chūmén yào chuān hòu yìdiǎnr de yīfu.",
+          "en": "Winter is very cold, so wear slightly thicker clothes when you go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎnchū",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to perform, to put on a show; performance, show",
+      "shortMeaning": "performance / to perform",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "演出京剧"
+          },
+          ", 在剧院演出。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "看演出"
+          },
+          ", 一场演出. Measure word 场."
+        ],
+        "演出 is a public performance; 表演 is to perform, and can be smaller or informal."
+      ],
+      "examples": [
+        {
+          "zh": "星期六晚上有一场京剧演出，你想去看吗？",
+          "pinyin": "Xīngqīliù wǎnshang yǒu yì chǎng jīngjù yǎnchū, nǐ xiǎng qù kàn ma?",
+          "en": "There is a Beijing opera performance on Saturday evening. Would you like to go?"
+        },
+        {
+          "zh": "他们明天要去学校演出，今天正在练习。",
+          "pinyin": "Tāmen míngtiān yào qù xuéxiào yǎnchū, jīntiān zhèngzài liànxí.",
+          "en": "They are going to perform at the school tomorrow and are practising today."
+        }
+      ]
+    },
+    {
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "probably, approximately; general, rough",
+      "shortMeaning": "probably / approximately",
+      "usage": [
+        [
+          "Probably: ",
+          {
+            "pattern": "大概 + clause"
+          },
+          ", e.g. 他大概已经到了。"
+        ],
+        [
+          "Approximately: 大概二十分钟。 As an adjective: 大概的情况 (the general situation)."
+        ],
+        "大概 expresses an estimate or likelihood; 大约 is mainly “approximately” for numbers."
+      ],
+      "examples": [
+        {
+          "zh": "他大概还不知道这件事，我去告诉他吧。",
+          "pinyin": "Tā dàgài hái bù zhīdào zhè jiàn shì, wǒ qù gàosu tā ba.",
+          "en": "He probably doesn’t know about this yet; I’ll go and tell him."
+        },
+        {
+          "zh": "从这里到剧院大概要半个小时。",
+          "pinyin": "Cóng zhèlǐ dào jùyuàn dàgài yào bàn ge xiǎoshí.",
+          "en": "It takes about half an hour to get from here to the theatre."
+        }
+      ]
+    },
+    {
+      "hanzi": "来自",
+      "pinyin": "láizì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to come from",
+      "shortMeaning": "to come from",
+      "usage": [
+        [
+          "Followed by a place or source: ",
+          {
+            "pattern": "来自 + place"
+          },
+          ", e.g. 来自中国, 来自不同的国家。"
+        ],
+        "Often used in introductions.",
+        "来自 is more formal than 从……来."
+      ],
+      "examples": [
+        {
+          "zh": "这些观众来自不同的国家，都喜欢京剧。",
+          "pinyin": "Zhèxiē guānzhòng láizì bùtóng de guójiā, dōu xǐhuan jīngjù.",
+          "en": "These spectators come from different countries, and they all like Beijing opera."
+        },
+        {
+          "zh": "我来自加拿大，来中国学习中文。",
+          "pinyin": "Wǒ láizì Jiānádà, lái Zhōngguó xuéxí Zhōngwén.",
+          "en": "I come from Canada and came to China to study Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "pos": [
+        "measure word",
+        "verb"
+      ],
+      "meaning": "measure word for actions from beginning to end; all over",
+      "shortMeaning": "time (whole action) / all over",
+      "usage": [
+        [
+          "Measure word for doing something from start to finish: ",
+          {
+            "pattern": "看一遍"
+          },
+          ", 读了两遍, 再说一遍。"
+        ],
+        [
+          "“All over”: ",
+          {
+            "pattern": "遍 + place"
+          },
+          ", e.g. 走遍全国. Also 遍地 (everywhere)."
+        ],
+        "遍 counts complete repetitions of an action; 次 counts occurrences. 看一遍 means read or watch it through once."
+      ],
+      "examples": [
+        {
+          "zh": "这篇文章很有意思，我读了三遍。",
+          "pinyin": "Zhè piān wénzhāng hěn yǒu yìsi, wǒ dú le sān biàn.",
+          "en": "This article is very interesting; I read it three times."
+        },
+        {
+          "zh": "为了找到那本书，他找遍了整个房间。",
+          "pinyin": "Wèile zhǎodào nà běn shū, tā zhǎo biàn le zhěnggè fángjiān.",
+          "en": "In order to find that book, he searched the whole room."
+        }
+      ]
+    },
+    {
+      "hanzi": "偶尔",
+      "pinyin": "ǒu'ěr",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "occasionally, once in a while",
+      "shortMeaning": "occasionally",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "偶尔 + verb"
+          },
+          ", e.g. 偶尔去看京剧。"
+        ],
+        "Means not often.",
+        "偶尔 is the opposite of 经常. The apostrophe in ǒu'ěr separates the syllables ǒu and ěr."
+      ],
+      "examples": [
+        {
+          "zh": "我平时很少喝茶，偶尔喝一杯。",
+          "pinyin": "Wǒ píngshí hěn shǎo hē chá, ǒu'ěr hē yì bēi.",
+          "en": "I rarely drink tea normally; occasionally I have a cup."
+        },
+        {
+          "zh": "他偶尔去看京剧，对京剧了解得不多。",
+          "pinyin": "Tā ǒu'ěr qù kàn jīngjù, duì jīngjù liǎojiě de bù duō.",
+          "en": "He occasionally goes to see Beijing opera and doesn’t know much about it."
+        }
+      ]
+    },
+    {
+      "hanzi": "吃惊",
+      "pinyin": "chījīng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to be startled, to be surprised, to be amazed",
+      "shortMeaning": "to be surprised",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "很吃惊"
+          },
+          ", ",
+          {
+            "pattern": "大吃一惊"
+          },
+          " (be greatly surprised)."
+        ],
+        [
+          "Often with 让 or 使: 这个消息让我很吃惊。"
+        ],
+        "吃惊 is to be surprised; 奇怪 is strange or to find something odd."
+      ],
+      "examples": [
+        {
+          "zh": "听到这个消息，大家都非常吃惊。",
+          "pinyin": "Tīngdào zhège xiāoxi, dàjiā dōu fēicháng chījīng.",
+          "en": "Everyone was very surprised to hear this news."
+        },
+        {
+          "zh": "让我吃惊的是，他第一次看京剧就看得懂。",
+          "pinyin": "Ràng wǒ chījīng de shì, tā dì-yī cì kàn jīngjù jiù kàn de dǒng.",
+          "en": "What surprised me was that he could understand Beijing opera the first time he watched it."
+        }
+      ]
+    },
+    {
+      "hanzi": "基础",
+      "pinyin": "jīchǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "base, foundation, basis",
+      "shortMeaning": "foundation / basis",
+      "usage": [
+        [
+          "A foundation of knowledge or a basis: ",
+          {
+            "pattern": "基础很好"
+          },
+          ", ",
+          {
+            "pattern": "打好基础"
+          },
+          " (lay a good foundation)."
+        ],
+        "Also 在……的基础上 (on the basis of…).",
+        "基础 is a foundation; 基本 means basic or fundamental."
+      ],
+      "examples": [
+        {
+          "zh": "学好语法，才能为以后的学习打好基础。",
+          "pinyin": "Xué hǎo yǔfǎ, cái néng wèi yǐhòu de xuéxí dǎ hǎo jīchǔ.",
+          "en": "Only by learning grammar well can you lay a good foundation for later study."
+        },
+        {
+          "zh": "他的中文基础不错，所以进步很快。",
+          "pinyin": "Tā de Zhōngwén jīchǔ búcuò, suǒyǐ jìnbù hěn kuài.",
+          "en": "His foundation in Chinese is good, so he makes rapid progress."
+        }
+      ]
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to perform, to act; performance",
+      "shortMeaning": "to perform / performance",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "表演 + noun"
+          },
+          ", e.g. 表演京剧, 表演节目。"
+        ],
+        [
+          "As a noun: 精彩的表演 (a brilliant performance). Measure word 场 or 个."
+        ],
+        "表演 can be a performance of any size; 演出 is usually a public show."
+      ],
+      "examples": [
+        {
+          "zh": "孩子们在台上表演节目，家长们在下面看。",
+          "pinyin": "Háizimen zài tái shàng biǎoyǎn jiémù, jiāzhǎngmen zài xiàmiàn kàn.",
+          "en": "The children performed items on the stage, and the parents watched from below."
+        },
+        {
+          "zh": "她的表演非常精彩，观众都站起来鼓掌。",
+          "pinyin": "Tā de biǎoyǎn fēicháng jīngcǎi, guānzhòng dōu zhàn qǐlái gǔzhǎng.",
+          "en": "Her performance was brilliant, and the audience all stood up to applaud."
+        }
+      ]
+    },
+    {
+      "hanzi": "正常",
+      "pinyin": "zhèngcháng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "normal, regular",
+      "shortMeaning": "normal",
+      "usage": [
+        [
+          "As expected or usual: ",
+          {
+            "pattern": "很正常"
+          },
+          ", ",
+          {
+            "pattern": "正常工作"
+          },
+          ", 恢复正常。"
+        ],
+        "Opposite: 不正常 (abnormal).",
+        "正常 means as it should be; 平常 means ordinary or usual times."
+      ],
+      "examples": [
+        {
+          "zh": "机器一切正常，可以放心使用。",
+          "pinyin": "Jīqì yíqiè zhèngcháng, kěyǐ fàngxīn shǐyòng.",
+          "en": "The machine is completely normal and can be used with confidence."
+        },
+        {
+          "zh": "感冒以后多休息，身体很快就会恢复正常。",
+          "pinyin": "Gǎnmào yǐhòu duō xiūxi, shēntǐ hěn kuài jiù huì huīfù zhèngcháng.",
+          "en": "After a cold, rest more, and your body will soon return to normal."
+        }
+      ]
+    },
+    {
+      "hanzi": "申请",
+      "pinyin": "shēnqǐng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to apply for; application",
+      "shortMeaning": "to apply for",
+      "usage": [
+        [
+          "Followed by what is applied for: ",
+          {
+            "pattern": "申请 + noun"
+          },
+          ", e.g. 申请签证, 申请工作, 申请学校。"
+        ],
+        [
+          "As a noun: 提交申请 (submit an application)."
+        ],
+        "申请 is to apply formally; 请求 is to request or beg."
+      ],
+      "examples": [
+        {
+          "zh": "他打算明年申请去国外读硕士。",
+          "pinyin": "Tā dǎsuàn míngnián shēnqǐng qù guówài dú shuòshì.",
+          "en": "He plans to apply to study for a master’s degree abroad next year."
+        },
+        {
+          "zh": "申请签证需要准备很多材料。",
+          "pinyin": "Shēnqǐng qiānzhèng xūyào zhǔnbèi hěn duō cáiliào.",
+          "en": "Applying for a visa requires preparing a lot of documents."
+        }
+      ]
+    },
+    {
+      "hanzi": "有趣",
+      "pinyin": "yǒuqù",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "interesting, amusing",
+      "shortMeaning": "interesting",
+      "usage": [
+        [
+          "Describes things, stories or people: ",
+          {
+            "pattern": "很有趣"
+          },
+          ", ",
+          {
+            "pattern": "有趣的故事"
+          },
+          "."
+        ],
+        "Opposite: 无聊 (boring).",
+        "有趣 is interesting; 有意思 is very similar and more colloquial."
+      ],
+      "examples": [
+        {
+          "zh": "这本杂志里有很多有趣的故事。",
+          "pinyin": "Zhè běn zázhì lǐ yǒu hěn duō yǒuqù de gùshi.",
+          "en": "There are many interesting stories in this magazine."
+        },
+        {
+          "zh": "京剧里有很多有趣的人物，孩子们也很喜欢。",
+          "pinyin": "Jīngjù lǐ yǒu hěn duō yǒuqù de rénwù, háizimen yě hěn xǐhuan.",
+          "en": "There are many interesting characters in Beijing opera, and children like it too."
+        }
+      ]
+    },
+    {
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "happy, joyful, glad",
+      "shortMeaning": "happy",
+      "usage": [
+        [
+          "Feeling happy: ",
+          {
+            "pattern": "很开心"
+          },
+          ", ",
+          {
+            "pattern": "开心地笑了"
+          },
+          "."
+        ],
+        "Often used in speech.",
+        "开心 is close to 高兴. 开心 often suggests a light, cheerful feeling."
+      ],
+      "examples": [
+        {
+          "zh": "和朋友一起看演出，大家都很开心。",
+          "pinyin": "Hé péngyou yìqǐ kàn yǎnchū, dàjiā dōu hěn kāixīn.",
+          "en": "Watching the performance with friends, everyone was very happy."
+        },
+        {
+          "zh": "收到你的信，我非常开心。",
+          "pinyin": "Shōudào nǐ de xìn, wǒ fēicháng kāixīn.",
+          "en": "I was very happy to receive your letter."
+        }
+      ]
+    },
+    {
+      "hanzi": "继续",
+      "pinyin": "jìxù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to continue, to go on",
+      "shortMeaning": "to continue",
+      "usage": [
+        [
+          "Followed by a verb or noun: ",
+          {
+            "pattern": "继续 + verb"
+          },
+          ", e.g. 继续学习, 继续努力。"
+        ],
+        [
+          "Can stand alone: 请继续。"
+        ],
+        "继续 means to go on with something; 坚持 means to keep on despite difficulty."
+      ],
+      "examples": [
+        {
+          "zh": "休息十分钟以后，我们继续上课。",
+          "pinyin": "Xiūxi shí fēnzhōng yǐhòu, wǒmen jìxù shàngkè.",
+          "en": "After a ten-minute break, we continued the class."
+        },
+        {
+          "zh": "虽然遇到了困难，但是她还是继续努力。",
+          "pinyin": "Suīrán yùdào le kùnnan, dànshì tā háishi jìxù nǔlì.",
+          "en": "Although she met difficulties, she still continued to work hard."
+        }
+      ]
+    },
+    {
+      "hanzi": "由",
+      "pinyin": "yóu",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "by (someone), through; from",
+      "shortMeaning": "by / from",
+      "usage": [
+        [
+          "Introduces the person who does something: ",
+          {
+            "pattern": "由 + person + verb"
+          },
+          ", e.g. 这件事由我负责。"
+        ],
+        [
+          "“From”: 由……组成 (be made up of…), 由南向北。"
+        ],
+        "由 is more formal than 让. 由于 means “due to” and is a different word."
+      ],
+      "examples": [
+        {
+          "zh": "这次活动由王老师负责安排。",
+          "pinyin": "Zhè cì huódòng yóu Wáng lǎoshī fùzé ānpái.",
+          "en": "This activity will be arranged by Teacher Wang."
+        },
+        {
+          "zh": "这个问题由我们小组来讨论。",
+          "pinyin": "Zhège wèntí yóu wǒmen xiǎozǔ lái tǎolùn.",
+          "en": "This question will be discussed by our group."
+        }
+      ]
+    },
+    {
+      "hanzi": "讨论",
+      "pinyin": "tǎolùn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to discuss; discussion",
+      "shortMeaning": "to discuss",
+      "usage": [
+        [
+          "Followed by the topic: ",
+          {
+            "pattern": "讨论 + noun"
+          },
+          ", e.g. 讨论问题, 讨论计划。"
+        ],
+        [
+          "As a noun: 进行讨论 (hold a discussion)."
+        ],
+        "讨论 is to discuss a topic; 商量 is to talk something over in order to decide."
+      ],
+      "examples": [
+        {
+          "zh": "下课以后，同学们一起讨论了这篇文章的内容。",
+          "pinyin": "Xiàkè yǐhòu, tóngxuémen yìqǐ tǎolùn le zhè piān wénzhāng de nèiróng.",
+          "en": "After class, the classmates discussed the content of this article together."
+        },
+        {
+          "zh": "这个问题很重要，我们明天再讨论吧。",
+          "pinyin": "Zhège wèntí hěn zhòngyào, wǒmen míngtiān zài tǎolùn ba.",
+          "en": "This question is very important; let’s discuss it again tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "approximately, about, roughly",
+      "shortMeaning": "approximately",
+      "usage": [
+        [
+          "Before a number or quantity: ",
+          {
+            "pattern": "大约 + number"
+          },
+          ", e.g. 大约十个人, 大约三点。"
+        ],
+        "Used for estimates.",
+        "大约 is mainly for approximate numbers; 大概 can also mean “probably”."
+      ],
+      "examples": [
+        {
+          "zh": "从学校到剧院大约有五公里。",
+          "pinyin": "Cóng xuéxiào dào jùyuàn dàyuē yǒu wǔ gōnglǐ.",
+          "en": "It is about five kilometres from the school to the theatre."
+        },
+        {
+          "zh": "这场演出大约两个小时，九点左右结束。",
+          "pinyin": "Zhè chǎng yǎnchū dàyuē liǎng ge xiǎoshí, jiǔ diǎn zuǒyòu jiéshù.",
+          "en": "This performance lasts about two hours and ends around nine."
+        }
+      ]
+    },
+    {
+      "hanzi": "餐厅",
+      "pinyin": "cāntīng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dining hall, restaurant, canteen",
+      "shortMeaning": "restaurant / dining hall",
+      "usage": [
+        "A place where meals are served, including a restaurant or a school canteen. Measure word 家 or 个.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "在餐厅吃饭"
+          },
+          ", 学校餐厅。"
+        ],
+        "餐厅 is a dining place; 客厅 is the living room. 饭馆 is a small restaurant."
+      ],
+      "examples": [
+        {
+          "zh": "中午我们在学校餐厅吃饭。",
+          "pinyin": "Zhōngwǔ wǒmen zài xuéxiào cāntīng chīfàn.",
+          "en": "At noon we eat in the school canteen."
+        },
+        {
+          "zh": "这家餐厅的菜很好吃，而且价格不贵。",
+          "pinyin": "Zhè jiā cāntīng de cài hěn hǎochī, érqiě jiàgé bú guì.",
+          "en": "The food at this restaurant is delicious, and the prices aren’t expensive."
+        }
+      ]
+    },
+    {
+      "hanzi": "纸袋",
+      "pinyin": "zhǐdài",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "paper bag",
+      "shortMeaning": "paper bag",
+      "usage": [
+        "A bag made of paper. Measure word 个.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "一个纸袋"
+          },
+          ", 用纸袋装东西。"
+        ],
+        "纸袋 is a paper bag; 塑料袋 is a plastic bag; 袋子 is a bag in general."
+      ],
+      "examples": [
+        {
+          "zh": "商店给了我一个纸袋，让我装买好的东西。",
+          "pinyin": "Shāngdiàn gěi le wǒ yí ge zhǐdài, ràng wǒ zhuāng mǎi hǎo de dōngxi.",
+          "en": "The shop gave me a paper bag to put the things I had bought in."
+        },
+        {
+          "zh": "纸袋比塑料袋更环保。",
+          "pinyin": "Zhǐdài bǐ sùliàodài gèng huánbǎo.",
+          "en": "Paper bags are more environmentally friendly than plastic bags."
+        }
+      ]
+    },
+    {
+      "hanzi": "袋子",
+      "pinyin": "dàizi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bag, sack",
+      "shortMeaning": "bag",
+      "usage": [
+        "A bag in general. Measure word 个.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "一个袋子"
+          },
+          ", 塑料袋, 纸袋。"
+        ],
+        "The second syllable is neutral: dàizi. 袋子 is more general than 包, which can also mean a handbag."
+      ],
+      "examples": [
+        {
+          "zh": "请把这些水果放进袋子里。",
+          "pinyin": "Qǐng bǎ zhèxiē shuǐguǒ fàng jìn dàizi lǐ.",
+          "en": "Please put these fruits into the bag."
+        },
+        {
+          "zh": "这个袋子破了，里面的东西掉出来了。",
+          "pinyin": "Zhège dàizi pò le, lǐmiàn de dōngxi diào chūlái le.",
+          "en": "This bag is torn, and the things inside fell out."
+        }
+      ]
+    },
+    {
+      "hanzi": "互联网",
+      "pinyin": "hùliánwǎng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "the Internet",
+      "shortMeaning": "Internet",
+      "usage": [
+        [
+          "The Internet: to go online, say ",
+          {
+            "pattern": "上网"
+          },
+          ", not 上互联网. 通过互联网 (via the Internet), 互联网公司 (Internet company)."
+        ],
+        "Often shortened to 网络 or 网上.",
+        "互联网 is the Internet; 网站 is a website."
+      ],
+      "examples": [
+        {
+          "zh": "现在很多人通过互联网买东西。",
+          "pinyin": "Xiànzài hěn duō rén tōngguò hùliánwǎng mǎi dōngxi.",
+          "en": "Nowadays many people buy things through the Internet."
+        },
+        {
+          "zh": "有了互联网，我们了解世界方便多了。",
+          "pinyin": "Yǒu le hùliánwǎng, wǒmen liǎojiě shìjiè fāngbiàn duō le.",
+          "en": "With the Internet, it is much more convenient for us to learn about the world."
+        }
+      ]
+    },
+    {
+      "hanzi": "进行",
+      "pinyin": "jìnxíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to carry out, to conduct, to be in progress",
+      "shortMeaning": "to carry out",
+      "usage": [
+        [
+          {
+            "pattern": "进行 + two-syllable verb"
+          },
+          " naming a formal activity (the verb functions as a noun here): 进行讨论, 进行调查, 进行比赛。"
+        ],
+        [
+          "Also “be underway”: 会议正在进行。"
+        ],
+        "进行 is formal. It is followed by a noun that names an action, such as 讨论 or 调查, not by a simple verb like 吃饭."
+      ],
+      "examples": [
+        {
+          "zh": "会议正在进行，请不要大声说话。",
+          "pinyin": "Huìyì zhèngzài jìnxíng, qǐng búyào dàshēng shuōhuà.",
+          "en": "The meeting is in progress; please don’t talk loudly."
+        },
+        {
+          "zh": "我们对这个问题进行了详细的讨论。",
+          "pinyin": "Wǒmen duì zhège wèntí jìnxíng le xiángxì de tǎolùn.",
+          "en": "We held a detailed discussion of this question."
+        }
+      ]
+    },
+    {
+      "hanzi": "错误",
+      "pinyin": "cuòwù",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "error, mistake; wrong, mistaken",
+      "shortMeaning": "error / mistake",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "犯错误"
+          },
+          " (make a mistake), 改正错误. Measure word 个."
+        ],
+        [
+          "As an adjective: 错误的答案 (a wrong answer)."
+        ],
+        "错误 is more formal than 错. 误会 is a misunderstanding."
+      ],
+      "examples": [
+        {
+          "zh": "这篇作文里有几个语法错误。",
+          "pinyin": "Zhè piān zuòwén lǐ yǒu jǐ ge yǔfǎ cuòwù.",
+          "en": "There are a few grammar mistakes in this composition."
+        },
+        {
+          "zh": "发现错误以后，要及时改正。",
+          "pinyin": "Fāxiàn cuòwù yǐhòu, yào jíshí gǎizhèng.",
+          "en": "After finding a mistake, correct it promptly."
+        }
+      ]
+    },
+    {
+      "hanzi": "随着",
+      "pinyin": "suízhe",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "along with, following, as",
+      "shortMeaning": "along with",
+      "usage": [
+        [
+          "Introduces a change that accompanies another: ",
+          {
+            "pattern": "随着 + noun，……"
+          },
+          ", e.g. 随着经济的发展……"
+        ],
+        "Often used in written language.",
+        "随着 shows that one thing changes as another changes; 跟 is “with” in everyday speech."
+      ],
+      "examples": [
+        {
+          "zh": "随着科技的发展，人们的生活越来越方便。",
+          "pinyin": "Suízhe kējì de fāzhǎn, rénmen de shēnghuó yuèláiyuè fāngbiàn.",
+          "en": "As technology develops, people’s lives are becoming more and more convenient."
+        },
+        {
+          "zh": "随着年龄的增长，他越来越喜欢安静地读书。",
+          "pinyin": "Suízhe niánlíng de zēngzhǎng, tā yuèláiyuè xǐhuan ānjìng de dúshū.",
+          "en": "As he grew older, he came to like reading quietly more and more."
+        }
+      ]
+    },
+    {
+      "hanzi": "十分",
+      "pinyin": "shífēn",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "very, fully, extremely",
+      "shortMeaning": "very",
+      "usage": [
+        [
+          "Before an adjective or verb of feeling: ",
+          {
+            "pattern": "十分 + adjective"
+          },
+          ", e.g. 十分高兴, 十分重要。"
+        ],
+        "More formal than 很.",
+        "十分 as “very” is different from 十分钟 (ten minutes). 分 here is not the minute."
+      ],
+      "examples": [
+        {
+          "zh": "听到这个好消息，他十分开心。",
+          "pinyin": "Tīngdào zhège hǎo xiāoxi, tā shífēn kāixīn.",
+          "en": "Hearing this good news, he was extremely happy."
+        },
+        {
+          "zh": "这个问题十分复杂，需要仔细研究。",
+          "pinyin": "Zhège wèntí shífēn fùzá, xūyào zǐxì yánjiū.",
+          "en": "This problem is extremely complicated and needs careful study."
+        }
+      ]
+    },
+    {
+      "hanzi": "普遍",
+      "pinyin": "pǔbiàn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "common, widespread, universal",
+      "shortMeaning": "widespread / common",
+      "usage": [
+        [
+          "Existing widely: ",
+          {
+            "pattern": "很普遍"
+          },
+          ", ",
+          {
+            "pattern": "普遍现象"
+          },
+          " (a common phenomenon)."
+        ],
+        [
+          "As an adverb: 普遍认为 (generally believe)."
+        ],
+        "普遍 means widespread; 普通 means ordinary."
+      ],
+      "examples": [
+        {
+          "zh": "用手机上网在年轻人中非常普遍。",
+          "pinyin": "Yòng shǒujī shàngwǎng zài niánqīngrén zhōng fēicháng pǔbiàn.",
+          "en": "Going online with a mobile phone is very common among young people."
+        },
+        {
+          "zh": "这种现象在很多城市都很普遍。",
+          "pinyin": "Zhè zhǒng xiànxiàng zài hěn duō chéngshì dōu hěn pǔbiàn.",
+          "en": "This phenomenon is very common in many cities."
+        }
+      ]
+    },
+    {
+      "hanzi": "部分",
+      "pinyin": "bùfen",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "part, portion, section",
+      "shortMeaning": "part",
+      "usage": [
+        [
+          "A part of a whole: ",
+          {
+            "pattern": "一部分"
+          },
+          ", ",
+          {
+            "pattern": "大部分"
+          },
+          " (most, the greater part)."
+        ],
+        "Measure word 个.",
+        "The second syllable is neutral: bùfen. 部分 is a part; 全部 is the whole."
+      ],
+      "examples": [
+        {
+          "zh": "这篇文章我只看了一部分，还没看完。",
+          "pinyin": "Zhè piān wénzhāng wǒ zhǐ kàn le yí bùfen, hái méi kàn wán.",
+          "en": "I have only read part of this article and haven’t finished it."
+        },
+        {
+          "zh": "大部分观众都觉得今天的演出很精彩。",
+          "pinyin": "Dà bùfen guānzhòng dōu juéde jīntiān de yǎnchū hěn jīngcǎi.",
+          "en": "Most of the audience felt that today’s performance was brilliant."
+        }
+      ]
+    },
+    {
+      "hanzi": "稍微",
+      "pinyin": "shāowēi",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "a little, slightly, somewhat",
+      "shortMeaning": "a little / slightly",
+      "usage": [
+        [
+          "Before an adjective or verb, often followed by 一点儿 or 一下: ",
+          {
+            "pattern": "稍微 + adjective + 一点儿"
+          },
+          ", e.g. 稍微快一点儿。"
+        ],
+        [
+          "稍微等一下 (wait a moment)."
+        ],
+        "稍微 is a small degree; 非常 is a high degree."
+      ],
+      "examples": [
+        {
+          "zh": "请稍微等一下，我马上就来。",
+          "pinyin": "Qǐng shāowēi děng yíxià, wǒ mǎshàng jiù lái.",
+          "en": "Please wait a moment; I’ll come right away."
+        },
+        {
+          "zh": "这件衣服稍微大了一点儿，有没有小一点儿的？",
+          "pinyin": "Zhè jiàn yīfu shāowēi dà le yìdiǎnr, yǒu méiyǒu xiǎo yìdiǎnr de?",
+          "en": "This piece of clothing is slightly too big. Do you have a smaller one?"
+        }
+      ]
+    },
+    {
+      "hanzi": "苦",
+      "pinyin": "kǔ",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "bitter; hard, suffering",
+      "shortMeaning": "bitter",
+      "usage": [
+        [
+          "Bitter in taste: ",
+          {
+            "pattern": "很苦"
+          },
+          ", 苦瓜 (bitter melon)."
+        ],
+        [
+          "Hard or miserable: 辛苦 (hard, laborious), 吃苦 (bear hardships)."
+        ],
+        "苦 is the opposite of 甜 (sweet) for taste, and of comfort for hardship."
+      ],
+      "examples": [
+        {
+          "zh": "这种药很苦，孩子不愿意吃。",
+          "pinyin": "Zhè zhǒng yào hěn kǔ, háizi bú yuànyì chī.",
+          "en": "This medicine is very bitter, and the child is unwilling to take it."
+        },
+        {
+          "zh": "咖啡不加糖的话，味道有点儿苦。",
+          "pinyin": "Kāfēi bù jiā táng dehuà, wèidao yǒudiǎnr kǔ.",
+          "en": "If you don’t add sugar, coffee tastes a bit bitter."
+        }
+      ]
+    },
+    {
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to save, to economize; province",
+      "shortMeaning": "to save / province",
+      "usage": [
+        [
+          "To save money, time or effort: ",
+          {
+            "pattern": "省钱"
+          },
+          " (save money), ",
+          {
+            "pattern": "省时间"
+          },
+          ", 省力。"
+        ],
+        [
+          "As a noun, a province: 广东省. This reading is also shěng."
+        ],
+        "The reading xǐng means “to examine oneself” or “to visit”, as in 反省 and 省亲, and is not the sense taught here. 节约 is more formal than 省."
+      ],
+      "examples": [
+        {
+          "zh": "坐公共汽车比坐出租车省钱。",
+          "pinyin": "Zuò gōnggòng qìchē bǐ zuò chūzūchē shěng qián.",
+          "en": "Taking the bus saves money compared with taking a taxi."
+        },
+        {
+          "zh": "这样做可以省不少时间。",
+          "pinyin": "Zhèyàng zuò kěyǐ shěng bù shǎo shíjiān.",
+          "en": "Doing it this way can save quite a lot of time."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "京剧 · 演员 · 观众 · 厚 · 演出 · 大概 · 来自 · 遍 · 偶尔 · 吃惊 · 基础 · 表演 · 正常 · 申请 · 有趣 · 开心 · 继续 · 由 · 讨论 · 大约 · 餐厅 · 纸袋 · 袋子 · 互联网 · 进行 · 错误 · 随着 · 十分 · 普遍 · 部分 · 稍微 · 苦 · 省"
+        },
+        ". Each word is used once.",
+        " 第 20 题填大约或大概都可以。"
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爷爷喜欢一边喝茶一边看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这位京剧",
+            {
+              "blank": ""
+            },
+            "表演得非常精彩。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的演出非常精彩，",
+            {
+              "blank": ""
+            },
+            "们不停地鼓掌。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本词典很",
+            {
+              "blank": ""
+            },
+            "，有一千多页。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "星期六晚上剧院",
+            {
+              "blank": ""
+            },
+            "京剧，你想去看吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "还不知道这件事，我去告诉他吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这些观众",
+            {
+              "blank": ""
+            },
+            "不同的国家，都喜欢京剧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这篇文章很有意思，我读了三",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我平时很少喝茶，",
+            {
+              "blank": ""
+            },
+            "喝一杯。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到这个消息，大家都非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的中文",
+            {
+              "blank": ""
+            },
+            "不错，所以进步很快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子们在台上",
+            {
+              "blank": ""
+            },
+            "节目，家长们在下面看。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "机器一切",
+            {
+              "blank": ""
+            },
+            "，可以放心使用。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他打算明年",
+            {
+              "blank": ""
+            },
+            "去国外读硕士。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本杂志里有很多",
+            {
+              "blank": ""
+            },
+            "的故事。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "和朋友一起看演出，大家都很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "休息十分钟以后，我们",
+            {
+              "blank": ""
+            },
+            "上课。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次活动",
+            {
+              "blank": ""
+            },
+            "王老师负责安排。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下课以后，同学们一起",
+            {
+              "blank": ""
+            },
+            "了这篇文章的内容。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从学校到剧院",
+            {
+              "blank": ""
+            },
+            "有五公里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "中午我们在学校",
+            {
+              "blank": ""
+            },
+            "吃饭。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "比塑料袋更环保。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个",
+            {
+              "blank": ""
+            },
+            "破了，里面的东西掉出来了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现在很多人通过",
+            {
+              "blank": ""
+            },
+            "买东西。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "会议正在",
+            {
+              "blank": ""
+            },
+            "，请不要大声说话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这篇作文里有几个语法",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "科技的发展，人们的生活越来越方便。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到这个好消息，他",
+            {
+              "blank": ""
+            },
+            "开心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "用手机上网在年轻人中非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这篇文章我只看了一",
+            {
+              "blank": ""
+            },
+            "，还没看完。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "等一下，我马上就来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这种药很",
+            {
+              "blank": ""
+            },
+            "，孩子不愿意吃。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "坐公共汽车比坐出租车",
+            {
+              "blank": ""
+            },
+            "钱。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "京剧（……一边看京剧。 …watching Beijing opera.）",
+            "演员（这位京剧演员…… This Beijing opera performer…）",
+            "观众（……观众们不停地鼓掌。 …the audience kept applauding.）",
+            "厚（这本词典很厚…… This dictionary is very thick…）",
+            "演出（星期六晚上剧院演出京剧…… The theatre is putting on Beijing opera on Saturday evening…）",
+            "大概（他大概还不知道这件事…… He probably doesn’t know about this yet…）; if item 20 is filled with 大概, item 6 may be filled with 大约.",
+            "来自（这些观众来自不同的国家…… These spectators come from different countries…）",
+            "遍（……我读了三遍。 …I read it three times.）",
+            "偶尔（……偶尔喝一杯。 …occasionally I have a cup.）",
+            "吃惊（……大家都非常吃惊。 …everyone was very surprised.）",
+            "基础（他的中文基础不错…… His foundation in Chinese is good…）",
+            "表演（孩子们在台上表演节目…… The children performed items on the stage…）",
+            "正常（机器一切正常…… The machine is completely normal…）",
+            "申请（……申请去国外读硕士。 …apply to study for a master’s degree abroad.）",
+            "有趣（……很多有趣的故事。 …many interesting stories.）",
+            "开心（……大家都很开心。 …everyone was very happy.）",
+            "继续（……我们继续上课。 …we continued the class.）",
+            "由（这次活动由王老师负责安排。 This activity will be arranged by Teacher Wang.）",
+            "讨论（……一起讨论了这篇文章的内容。 …discussed the content of this article together.）",
+            "大约（……大约／大概有五公里。 …about five kilometres. Both words mean “approximately” before a number. Also accepted: 大概; if item 20 is filled with 大概, item 6 must be filled with 大约.）",
+            "餐厅（……在学校餐厅吃饭。 …eat in the school canteen.）",
+            "纸袋（纸袋比塑料袋更环保。 Paper bags are more environmentally friendly than plastic bags.）",
+            "袋子（这个袋子破了…… This bag is torn…）",
+            "互联网（……通过互联网买东西。 …buy things through the Internet.）",
+            "进行（会议正在进行…… The meeting is in progress…）",
+            "错误（……有几个语法错误。 …a few grammar mistakes.）",
+            "随着（随着科技的发展…… As technology develops…）",
+            "十分（……他十分开心。 …he was extremely happy.）",
+            "普遍（……非常普遍。 …very common.）",
+            "部分（……只看了一部分…… …only read part…）",
+            "稍微（请稍微等一下…… Please wait a moment…）",
+            "苦（这种药很苦…… This medicine is very bitter…）",
+            "省（……比坐出租车省钱。 …saves money compared with taking a taxi.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Grandpa likes drinking tea while watching Beijing opera.”",
+        "Translate into Chinese: “These spectators come from different countries, and they all like Beijing opera.”",
+        "Translate into Chinese: “As technology develops, people’s lives are becoming more and more convenient.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这本词典很厚，有一千多页。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "听到这个消息，大家都非常吃惊。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他（　）还不知道这件事，我去告诉他吧。"
+          },
+          " A. 大概　B. 偶尔　C. 稍微"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这篇文章很有意思，我读了三（　）。"
+          },
+          " A. 遍　B. 页　C. 部分"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这次活动（　）王老师负责安排。"
+          },
+          " A. 由　B. 随着　C. 进行"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请（　）等一下，我马上就来。"
+          },
+          " A. 稍微　B. 十分　C. 普遍"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "坐公共汽车比坐出租车（　）钱。"
+          },
+          " A. 省　B. 苦　C. 厚"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "大概"
+          },
+          " and ",
+          {
+            "zh": "大约"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我们对于这个问题进行讨论了详细的。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "爷爷喜欢一边喝茶一边看京剧。",
+          "这些观众来自不同的国家，都喜欢京剧。",
+          "随着科技的发展，人们的生活越来越方便。",
+          "This dictionary is very thick and has more than a thousand pages.",
+          "Everyone was very surprised to hear this news.",
+          "A. 大概 — “He probably doesn’t know about this yet; I’ll go and tell him.”",
+          "A. 遍 — “This article is very interesting; I read it three times.”",
+          "A. 由 — “This activity will be arranged by Teacher Wang.”",
+          "A. 稍微 — “Please wait a moment; I’ll come right away.”",
+          "A. 省 — “Taking the bus saves money compared with taking a taxi.”",
+          "大概 can mean “probably” (他大概已经到了) or “approximately”. 大约 is mainly “approximately, about” before a number or quantity (大约五公里). For a guess about whether something is true, 大概 is more natural.",
+          {
+            "lang": "zh-Hans",
+            "content": "我们对这个问题进行了详细的讨论。（“进行”后面接表示动作的名词，如“讨论”，“详细的”要放在“讨论”前面。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小美",
+          "text": [
+            "星期六晚上有一场京剧",
+            {
+              "blank": "（1）"
+            },
+            "，你想去看吗？"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "想去！我",
+            {
+              "blank": "（2）"
+            },
+            "去看京剧，对京剧了解得不多。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "没关系。这场演出的",
+            {
+              "blank": "（3）"
+            },
+            "都很有名，听说表演非常精彩。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": "票贵吗？"
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "不贵。我们可以在网上买，这样比较",
+            {
+              "blank": "（4）"
+            },
+            "时间。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "好。演出",
+            {
+              "blank": "（5）"
+            },
+            "两个小时吧？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "对，演出__",
+            {
+              "blank": "（6）"
+            },
+            "__九点结束。结束后我们可以去附近的__",
+            {
+              "blank": "（7）"
+            },
+            "__吃点儿东西。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "好啊。看完演出，我一定很",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我也是。看完这次，如果有机会，我们以后可以",
+            {
+              "blank": "（9）"
+            },
+            "去看。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "那就这么定了。我现在",
+            {
+              "blank": "（10）"
+            },
+            "高兴！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "演出 · 偶尔 · 演员 · 省 · 大约 · 大概 · 餐厅 · 开心 · 继续 · 十分"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小美和小刚星期六晚上打算做什么？"
+        },
+        "（5）（6）两空，大约和大概可以互换。"
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）演出　（2）偶尔　（3）演员　（4）省　（5）大约 or 大概　（6）大概 or 大约　（5）and（6）must use different words; either pairing is correct, because both words mean “about” before a time.　（7）餐厅　（8）开心　（9）继续　（10）十分"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他们打算星期六晚上一起去看京剧演出，演出结束后去附近的餐厅吃点儿东西。"
+          },
+          "They plan to watch a Beijing opera performance together on Saturday evening, and then eat something at a nearby restaurant afterwards."
+        ]
+      }
+    }
+  ]
+}
