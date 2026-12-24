@@ -1,0 +1,1506 @@
+{
+  "schemaVersion": 2,
+  "id": "03",
+  "title": "经理对我印象不错 (The Manager Has a Good Impression of Me)",
+  "words": [
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "quite, rather, pretty (spoken)",
+      "shortMeaning": "quite / rather",
+      "usage": [
+        [
+          "A spoken degree adverb, a little more casual than 很: ",
+          {
+            "pattern": "挺 + adjective + 的"
+          },
+          ", e.g. 挺好的 (quite good), 挺忙的 (rather busy)."
+        ],
+        "It can also modify verbs that express feelings or states: 我挺喜欢这里的 (I quite like it here), 他挺会说话 (he is pretty good at talking).",
+        "The 的 at the end is common in speech but can be left out. 挺 is not normally used before 不 + adjective; say 不太… instead."
+      ],
+      "examples": [
+        {
+          "zh": "这家公司的工作环境挺不错的，同事们也很友好。",
+          "pinyin": "Zhè jiā gōngsī de gōngzuò huánjìng tǐng búcuò de, tóngshìmen yě hěn yǒuhǎo.",
+          "en": "The working environment at this company is pretty good, and the colleagues are friendly too."
+        },
+        {
+          "zh": "面试前我挺紧张的，不过见到经理以后就放松了。",
+          "pinyin": "Miànshì qián wǒ tǐng jǐnzhāng de, búguò jiàndào jīnglǐ yǐhòu jiù fàngsōng le.",
+          "en": "Before the interview I was rather nervous, but I relaxed after meeting the manager."
+        }
+      ]
+    },
+    {
+      "hanzi": "紧张",
+      "pinyin": "jǐnzhāng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "nervous; tense; (of time or supplies) tight",
+      "shortMeaning": "nervous / tense",
+      "usage": [
+        "Describes a person who feels nervous: 考试的时候很紧张 (very nervous during an exam). It can be softened with 有点儿: 我有点儿紧张.",
+        "Describes a situation or atmosphere that is tense: 紧张的气氛 (a tense atmosphere), 比赛很紧张 (the match was tense).",
+        "Also means time or resources are tight: 时间很紧张 (time is tight), 最近工作很紧张 (work has been very busy lately)."
+      ],
+      "examples": [
+        {
+          "zh": "第一次参加面试，他紧张得忘了自己想说什么。",
+          "pinyin": "Dì-yī cì cānjiā miànshì, tā jǐnzhāng de wàng le zìjǐ xiǎng shuō shénme.",
+          "en": "At his first interview, he was so nervous that he forgot what he wanted to say."
+        },
+        {
+          "zh": "明天要交报告，今天的时间很紧张，我们得抓紧。",
+          "pinyin": "Míngtiān yào jiāo bàogào, jīntiān de shíjiān hěn jǐnzhāng, wǒmen děi zhuājǐn.",
+          "en": "The report is due tomorrow, so time is tight today and we have to hurry."
+        }
+      ]
+    },
+    {
+      "hanzi": "信心",
+      "pinyin": "xìnxīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "confidence, faith (in oneself or something)",
+      "shortMeaning": "confidence",
+      "usage": [
+        [
+          "Common patterns: ",
+          {
+            "pattern": "对 + something/someone + 有信心"
+          },
+          " and ",
+          {
+            "pattern": "有信心 + verb"
+          },
+          ": 我对这次面试很有信心."
+        ],
+        "Often used with 充满: 充满信心 (full of confidence). To lose confidence is 失去信心.",
+        "信心 is confidence about succeeding; 相信 is the verb “to believe”. 自信 is self-confidence in general."
+      ],
+      "examples": [
+        {
+          "zh": "只要多练习，你就会对自己的中文更有信心。",
+          "pinyin": "Zhǐyào duō liànxí, nǐ jiù huì duì zìjǐ de Zhōngwén gèng yǒu xìnxīn.",
+          "en": "As long as you practise more, you will be more confident about your Chinese."
+        },
+        {
+          "zh": "经理的鼓励让我充满了信心。",
+          "pinyin": "Jīnglǐ de gǔlì ràng wǒ chōngmǎn le xìnxīn.",
+          "en": "The manager’s encouragement filled me with confidence."
+        }
+      ]
+    },
+    {
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ability, capability, competence",
+      "shortMeaning": "ability",
+      "usage": [
+        [
+          "The ability to do something: ",
+          {
+            "pattern": "verb/noun + 能力"
+          },
+          ", e.g. 工作能力 (work ability), 学习能力 (ability to learn), 解决问题的能力 (problem-solving ability)."
+        ],
+        "Common combinations: 提高能力 (improve one’s ability), 有能力 + verb (be able/competent to do something).",
+        "能力 is a person’s ability; 可能 is “possible / possibility”. Don’t confuse them."
+      ],
+      "examples": [
+        {
+          "zh": "公司招聘的时候，很看重应聘者解决问题的能力。",
+          "pinyin": "Gōngsī zhāopìn de shíhou, hěn kànzhòng yìngpìnzhě jiějué wèntí de nénglì.",
+          "en": "When recruiting, the company values applicants’ ability to solve problems."
+        },
+        {
+          "zh": "她的工作能力很强，大家都愿意和她合作。",
+          "pinyin": "Tā de gōngzuò nénglì hěn qiáng, dàjiā dōu yuànyì hé tā hézuò.",
+          "en": "She is very capable at work, and everyone is willing to work with her."
+        }
+      ]
+    },
+    {
+      "hanzi": "招聘",
+      "pinyin": "zhāopìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to recruit, to hire (done by an employer)",
+      "shortMeaning": "to recruit",
+      "usage": [
+        "The employer is the subject: 公司招聘新员工 (the company is recruiting new staff).",
+        "Common combinations: 招聘广告 (job advertisement), 招聘会 (job fair), 招聘信息 (job posting).",
+        "招聘 is what the employer does; 应聘 is what the job seeker does (to apply for a job)."
+      ],
+      "examples": [
+        {
+          "zh": "那家公司正在招聘会说英语的销售人员。",
+          "pinyin": "Nà jiā gōngsī zhèngzài zhāopìn huì shuō Yīngyǔ de xiāoshòu rényuán.",
+          "en": "That company is currently recruiting sales staff who can speak English."
+        },
+        {
+          "zh": "我在网上看到了他们的招聘广告，就决定试一试。",
+          "pinyin": "Wǒ zài wǎngshàng kàndào le tāmen de zhāopìn guǎnggào, jiù juédìng shì yi shì.",
+          "en": "I saw their job advertisement online and decided to give it a try."
+        }
+      ]
+    },
+    {
+      "hanzi": "提供",
+      "pinyin": "tígōng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to provide, to offer, to supply",
+      "shortMeaning": "to provide",
+      "usage": [
+        [
+          {
+            "pattern": "提供 + thing"
+          },
+          ": 提供帮助 (provide help), 提供机会 (offer an opportunity), 提供信息 (provide information)."
+        ],
+        [
+          {
+            "pattern": "给/为 + person + 提供 + thing"
+          },
+          ": 学校为学生提供免费的午饭."
+        ],
+        "More formal than 给. Common in job ads, services and written notices."
+      ],
+      "examples": [
+        {
+          "zh": "这家公司为新员工提供三个月的培训。",
+          "pinyin": "Zhè jiā gōngsī wèi xīn yuángōng tígōng sān ge yuè de péixùn.",
+          "en": "This company provides three months of training for new employees."
+        },
+        {
+          "zh": "如果你需要帮助，我们可以给你提供一些有用的材料。",
+          "pinyin": "Rúguǒ nǐ xūyào bāngzhù, wǒmen kěyǐ gěi nǐ tígōng yìxiē yǒuyòng de cáiliào.",
+          "en": "If you need help, we can provide you with some useful materials."
+        }
+      ]
+    },
+    {
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to be responsible for, to be in charge of; responsible",
+      "shortMeaning": "to be responsible for",
+      "usage": [
+        [
+          {
+            "pattern": "负责 + noun/verb phrase"
+          },
+          ": 他负责招聘新员工 (he is in charge of recruiting new staff)."
+        ],
+        [
+          "The person in charge is ",
+          {
+            "pattern": "负责 + 人"
+          },
+          ": 负责人 (the person in charge)."
+        ],
+        "As an adjective, responsible and reliable: 他对工作很负责 (he is very responsible about his work)."
+      ],
+      "examples": [
+        {
+          "zh": "王经理负责这个部门的招聘工作。",
+          "pinyin": "Wáng jīnglǐ fùzé zhège bùmén de zhāopìn gōngzuò.",
+          "en": "Manager Wang is in charge of recruiting for this department."
+        },
+        {
+          "zh": "她做事非常负责，交给她的任务总能按时完成。",
+          "pinyin": "Tā zuòshì fēicháng fùzé, jiāo gěi tā de rènwu zǒng néng ànshí wánchéng.",
+          "en": "She is very responsible in her work, and the tasks given to her are always finished on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "本来",
+      "pinyin": "běnlái",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "originally, at first; should have, ought to have",
+      "shortMeaning": "originally",
+      "usage": [
+        "Originally, before a change: 我本来想学法律，后来改学了经济.",
+        [
+          "Often suggests the original plan did not happen: ",
+          {
+            "pattern": "本来…，可是/但是…"
+          },
+          "."
+        ],
+        "As an adjective before a noun: 本来的样子 (the original appearance), 本来的计划 (the original plan)."
+      ],
+      "examples": [
+        {
+          "zh": "我本来打算今天去应聘，可是突然生病了。",
+          "pinyin": "Wǒ běnlái dǎsuàn jīntiān qù yìngpìn, kěshì tūrán shēngbìng le.",
+          "en": "I had originally planned to apply for the job today, but I suddenly fell ill."
+        },
+        {
+          "zh": "这条路本来很安静，现在开了很多商店。",
+          "pinyin": "Zhè tiáo lù běnlái hěn ānjìng, xiànzài kāi le hěn duō shāngdiàn.",
+          "en": "This street used to be very quiet, but now many shops have opened."
+        }
+      ]
+    },
+    {
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to apply for a job, to respond to a job offer",
+      "shortMeaning": "to apply for a job",
+      "usage": [
+        "The job seeker is the subject: 去一家公司应聘 (go to apply at a company).",
+        [
+          {
+            "pattern": "应聘 + position"
+          },
+          ": 她应聘了经理的职位 (she applied for the manager’s position)."
+        ],
+        "应聘 is more formal than 找工作 and is used for applying to a specific advertised job."
+      ],
+      "examples": [
+        {
+          "zh": "毕业以后，他去好几家公司应聘过。",
+          "pinyin": "Bìyè yǐhòu, tā qù hǎo jǐ jiā gōngsī yìngpìn guo.",
+          "en": "After graduating, he applied for jobs at several companies."
+        },
+        {
+          "zh": "来应聘的人很多，所以竞争非常激烈。",
+          "pinyin": "Lái yìngpìn de rén hěn duō, suǒyǐ jìngzhēng fēicháng jīliè.",
+          "en": "Many people came to apply, so the competition was very fierce."
+        }
+      ]
+    },
+    {
+      "hanzi": "材料",
+      "pinyin": "cáiliào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "material(s); documents, data (for an application)",
+      "shortMeaning": "materials",
+      "usage": [
+        "Physical materials: 建筑材料 (building materials), 这种材料很轻 (this material is very light).",
+        "Written materials or documents: 准备材料 (prepare documents), 申请材料 (application materials).",
+        "Measure word 份 for a set of documents: 一份材料."
+      ],
+      "examples": [
+        {
+          "zh": "请把你的应聘材料在星期五以前交给我。",
+          "pinyin": "Qǐng bǎ nǐ de yìngpìn cáiliào zài xīngqīwǔ yǐqián jiāo gěi wǒ.",
+          "en": "Please give me your application materials before Friday."
+        },
+        {
+          "zh": "老师让我们先查一些材料，再开始写报告。",
+          "pinyin": "Lǎoshī ràng wǒmen xiān chá yìxiē cáiliào, zài kāishǐ xiě bàogào.",
+          "en": "The teacher asked us to look up some materials first, and then start writing the report."
+        }
+      ]
+    },
+    {
+      "hanzi": "符合",
+      "pinyin": "fúhé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to meet, to conform to, to be in line with",
+      "shortMeaning": "to meet / to conform to",
+      "usage": [
+        [
+          {
+            "pattern": "符合 + requirement/standard/condition"
+          },
+          ": 符合要求 (meet the requirements), 符合条件 (meet the conditions)."
+        ],
+        "The subject is usually a thing, a person or an action that is checked against a standard.",
+        "符合 takes an object directly; it is not used with 和 or 跟."
+      ],
+      "examples": [
+        {
+          "zh": "你的专业和经验都符合我们的要求。",
+          "pinyin": "Nǐ de zhuānyè hé jīngyàn dōu fúhé wǒmen de yāoqiú.",
+          "en": "Both your major and your experience meet our requirements."
+        },
+        {
+          "zh": "这件衣服的大小不符合我的要求，我想换一件。",
+          "pinyin": "Zhè jiàn yīfu de dàxiǎo bù fúhé wǒ de yāoqiú, wǒ xiǎng huàn yí jiàn.",
+          "en": "The size of this piece of clothing doesn’t meet my needs, so I’d like to exchange it."
+        }
+      ]
+    },
+    {
+      "hanzi": "通知",
+      "pinyin": "tōngzhī",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to notify, to inform; a notice, notification",
+      "shortMeaning": "to notify / notice",
+      "usage": [
+        [
+          {
+            "pattern": "通知 + person + clause"
+          },
+          ": 经理通知我明天上午面试."
+        ],
+        "As a noun: 收到通知 (receive a notice), 发通知 (send out a notice). Measure word 个 or 份.",
+        "通知 is official information sent to people; 告诉 is the everyday “to tell”."
+      ],
+      "examples": [
+        {
+          "zh": "公司通知我下星期一去上班。",
+          "pinyin": "Gōngsī tōngzhī wǒ xià xīngqīyī qù shàngbān.",
+          "en": "The company notified me to start work next Monday."
+        },
+        {
+          "zh": "墙上贴着一张通知，说图书馆周末不开门。",
+          "pinyin": "Qiáng shàng tiē zhe yì zhāng tōngzhī, shuō túshūguǎn zhōumò bù kāimén.",
+          "en": "A notice on the wall says the library is closed at weekends."
+        }
+      ]
+    },
+    {
+      "hanzi": "律师",
+      "pinyin": "lǜshī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "lawyer, attorney",
+      "shortMeaning": "lawyer",
+      "usage": [
+        "Measure word 个 or 位 (polite): 一位律师. 当律师 means “to work as a lawyer”.",
+        "Common combinations: 请律师 (hire a lawyer), 律师事务所 (law firm).",
+        "A lawyer gives legal advice and represents clients; the law itself is 法律."
+      ],
+      "examples": [
+        {
+          "zh": "签合同以前，他先问了律师的意见。",
+          "pinyin": "Qiān hétong yǐqián, tā xiān wèn le lǜshī de yìjiàn.",
+          "en": "Before signing the contract, he first asked a lawyer for advice."
+        },
+        {
+          "zh": "我姐姐在一家律师事务所工作，她每天都很忙。",
+          "pinyin": "Wǒ jiějie zài yì jiā lǜshī shìwùsuǒ gōngzuò, tā měitiān dōu hěn máng.",
+          "en": "My sister works at a law firm, and she is busy every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "major, field of study; profession; professional",
+      "shortMeaning": "major / profession",
+      "usage": [
+        "University major: 我的专业是经济 (my major is economics). Ask 你学什么专业？",
+        "As an adjective, professional or specialised: 专业的意见 (professional advice), 很专业 (very professional).",
+        "专业 is a field of study; 职业 is a job or occupation."
+      ],
+      "examples": [
+        {
+          "zh": "你大学的专业和这份工作有关系吗？",
+          "pinyin": "Nǐ dàxué de zhuānyè hé zhè fèn gōngzuò yǒu guānxi ma?",
+          "en": "Is your university major related to this job?"
+        },
+        {
+          "zh": "他虽然不是律师，但是给出的意见非常专业。",
+          "pinyin": "Tā suīrán bú shì lǜshī, dànshì gěichū de yìjiàn fēicháng zhuānyè.",
+          "en": "Although he is not a lawyer, the advice he gave was very professional."
+        }
+      ]
+    },
+    {
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "pos": [
+        "conjunction",
+        "pronoun",
+        "adjective"
+      ],
+      "meaning": "in addition, besides; other, another",
+      "shortMeaning": "in addition / another",
+      "usage": [
+        "As a conjunction at the start of a sentence, adding a point: 另外，请带上你的身份证.",
+        "As a pronoun or adjective, the other one(s): 另外一个 (another one), 另外两个人 (the other two people).",
+        "另外 adds information; 别的 is the everyday word for “other”."
+      ],
+      "examples": [
+        {
+          "zh": "我会带上简历，另外，我还准备了一些作品。",
+          "pinyin": "Wǒ huì dài shàng jiǎnlì, lìngwài, wǒ hái zhǔnbèi le yìxiē zuòpǐn.",
+          "en": "I’ll bring my CV; in addition, I’ve also prepared some samples of my work."
+        },
+        {
+          "zh": "这件衬衫有点儿小，有没有另外一件大一点儿的？",
+          "pinyin": "Zhè jiàn chènshān yǒudiǎnr xiǎo, yǒu méiyǒu lìngwài yí jiàn dà yìdiǎnr de?",
+          "en": "This shirt is a bit small; do you have another one that’s a little bigger?"
+        }
+      ]
+    },
+    {
+      "hanzi": "收入",
+      "pinyin": "shōurù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "income, earnings",
+      "shortMeaning": "income",
+      "usage": [
+        "Money earned: 收入很高 (high income), 家庭收入 (family income). Measure word 笔 for a sum.",
+        "Common combinations: 增加收入 (increase income), 收入稳定 (stable income).",
+        "收入 is money coming in; 工资 is specifically wages or salary from a job."
+      ],
+      "examples": [
+        {
+          "zh": "这份工作的收入不错，而且假期也比较多。",
+          "pinyin": "Zhè fèn gōngzuò de shōurù búcuò, érqiě jiàqī yě bǐjiào duō.",
+          "en": "This job pays quite well, and it also has quite a lot of holiday."
+        },
+        {
+          "zh": "他每个月都会把一部分收入存起来。",
+          "pinyin": "Tā měi ge yuè dōu huì bǎ yí bùfen shōurù cún qǐlái.",
+          "en": "Every month he saves part of his income."
+        }
+      ]
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "we, us (including the listener)",
+      "shortMeaning": "we (including you)",
+      "usage": [
+        "Spoken and informal. Unlike 我们, 咱们 always includes the person being spoken to: 咱们一起去吧 (let’s go together).",
+        "我们 can include or exclude the listener; 咱们 is used when the speaker wants to sound friendly and close.",
+        "It can take 的: 咱们的计划 (our plan). Common in northern spoken Chinese."
+      ],
+      "examples": [
+        {
+          "zh": "时间不早了，咱们先去吃饭，然后再谈工作吧。",
+          "pinyin": "Shíjiān bù zǎo le, zánmen xiān qù chīfàn, ránhòu zài tán gōngzuò ba.",
+          "en": "It’s getting late; let’s eat first and then talk about work."
+        },
+        {
+          "zh": "咱们是老朋友了，有什么问题可以直接告诉我。",
+          "pinyin": "Zánmen shì lǎo péngyou le, yǒu shénme wèntí kěyǐ zhíjiē gàosu wǒ.",
+          "en": "We’re old friends, so if there’s any problem you can tell me directly."
+        }
+      ]
+    },
+    {
+      "hanzi": "安排",
+      "pinyin": "ānpái",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to arrange, to plan, to schedule; an arrangement",
+      "shortMeaning": "to arrange",
+      "usage": [
+        [
+          {
+            "pattern": "安排 + thing/activity"
+          },
+          ": 安排时间 (arrange time), 安排会议 (schedule a meeting)."
+        ],
+        [
+          {
+            "pattern": "安排 + person + verb"
+          },
+          ": 经理安排我去机场接客户."
+        ],
+        "As a noun: 周末有什么安排？ (What are your plans for the weekend?)"
+      ],
+      "examples": [
+        {
+          "zh": "请帮我安排一下明天上午的面试。",
+          "pinyin": "Qǐng bāng wǒ ānpái yíxià míngtiān shàngwǔ de miànshì.",
+          "en": "Please help me arrange the interview for tomorrow morning."
+        },
+        {
+          "zh": "公司已经安排好了新员工的培训。",
+          "pinyin": "Gōngsī yǐjīng ānpái hǎo le xīn yuángōng de péixùn.",
+          "en": "The company has already arranged the training for new employees."
+        }
+      ]
+    },
+    {
+      "hanzi": "首先",
+      "pinyin": "shǒuxiān",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "first of all, first, to begin with",
+      "shortMeaning": "first of all",
+      "usage": [
+        "Introduces the first point in a sequence, often followed by 其次 (secondly) or 然后 (then).",
+        "Usually placed at the start of a clause: 首先，我想感谢大家的帮助.",
+        "首先 orders ideas or steps; 第一 is “the first” in a numbered list and can also mean “first place”."
+      ],
+      "examples": [
+        {
+          "zh": "首先，请你简单地介绍一下自己。",
+          "pinyin": "Shǒuxiān, qǐng nǐ jiǎndān de jièshào yíxià zìjǐ.",
+          "en": "First of all, please briefly introduce yourself."
+        },
+        {
+          "zh": "要做好这件事，首先要有一个清楚的计划。",
+          "pinyin": "Yào zuò hǎo zhè jiàn shì, shǒuxiān yào yǒu yí ge qīngchu de jìhuà.",
+          "en": "To do this well, you first need a clear plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "正式",
+      "pinyin": "zhèngshì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "formal, official",
+      "shortMeaning": "formal / official",
+      "usage": [
+        "Describes something done officially: 正式通知 (official notice), 正式开始 (officially begin), 正式员工 (regular employee).",
+        "Describes clothing or behaviour suitable for formal occasions: 穿正式一点儿 (dress a bit more formally).",
+        "Can be used as an adverb with 地: 他正式地介绍了自己."
+      ],
+      "examples": [
+        {
+          "zh": "面试的时候，最好穿得正式一点儿。",
+          "pinyin": "Miànshì de shíhou, zuìhǎo chuān de zhèngshì yìdiǎnr.",
+          "en": "For an interview, it’s best to dress a little more formally."
+        },
+        {
+          "zh": "我们已经收到了公司的正式通知，下个月开始上班。",
+          "pinyin": "Wǒmen yǐjīng shōudào le gōngsī de zhèngshì tōngzhī, xià ge yuè kāishǐ shàngbān.",
+          "en": "We have received the company’s official notice and will start work next month."
+        }
+      ]
+    },
+    {
+      "hanzi": "留",
+      "pinyin": "liú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to leave (behind); to keep, to reserve; to stay",
+      "shortMeaning": "to leave / to keep",
+      "usage": [
+        "To leave something behind: 请留下你的电话号码 (please leave your phone number).",
+        "To keep or reserve: 给我留一个位置 (save a seat for me).",
+        "To stay: 留下来吃饭 (stay and eat). Also 留学 (study abroad)."
+      ],
+      "examples": [
+        {
+          "zh": "如果我不在，请把材料留在我的桌子上。",
+          "pinyin": "Rúguǒ wǒ bú zài, qǐng bǎ cáiliào liú zài wǒ de zhuōzi shàng.",
+          "en": "If I’m not here, please leave the materials on my desk."
+        },
+        {
+          "zh": "面试结束以后，经理让我留下联系方式。",
+          "pinyin": "Miànshì jiéshù yǐhòu, jīnglǐ ràng wǒ liú xià liánxì fāngshì.",
+          "en": "After the interview, the manager asked me to leave my contact details."
+        }
+      ]
+    },
+    {
+      "hanzi": "其次",
+      "pinyin": "qícì",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "secondly, next, second",
+      "shortMeaning": "secondly",
+      "usage": [
+        "Introduces the second point, usually after 首先: 首先…，其次….",
+        "Placed at the start of the clause: 其次，我们要考虑价格.",
+        "其次 means “second in order”; 以后 means “afterwards” in time."
+      ],
+      "examples": [
+        {
+          "zh": "首先要了解自己的优点，其次要知道自己需要提高什么。",
+          "pinyin": "Shǒuxiān yào liǎojiě zìjǐ de yōudiǎn, qícì yào zhīdào zìjǐ xūyào tígāo shénme.",
+          "en": "First you need to understand your strengths; secondly, you need to know what you need to improve."
+        },
+        {
+          "zh": "选择工作的时候，我首先考虑兴趣，其次才考虑收入。",
+          "pinyin": "Xuǎnzé gōngzuò de shíhou, wǒ shǒuxiān kǎolǜ xìngqù, qícì cái kǎolǜ shōurù.",
+          "en": "When choosing a job, I consider interest first and income only second."
+        }
+      ]
+    },
+    {
+      "hanzi": "诚实",
+      "pinyin": "chéngshí",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "honest, truthful",
+      "shortMeaning": "honest",
+      "usage": [
+        "Describes a person or behaviour: 诚实的人 (an honest person), 诚实地回答 (answer honestly).",
+        "Often used in advice: 做人要诚实 (one should be honest).",
+        "诚实 is about telling the truth; 老实 can mean honest but also quiet and well-behaved."
+      ],
+      "examples": [
+        {
+          "zh": "面试的时候要诚实，不要说自己不会的东西。",
+          "pinyin": "Miànshì de shíhou yào chéngshí, búyào shuō zìjǐ bú huì de dōngxi.",
+          "en": "Be honest in an interview, and don’t claim things you can’t do."
+        },
+        {
+          "zh": "大家都喜欢和诚实的人一起工作。",
+          "pinyin": "Dàjiā dōu xǐhuan hé chéngshí de rén yìqǐ gōngzuò.",
+          "en": "Everyone likes working with honest people."
+        }
+      ]
+    },
+    {
+      "hanzi": "改变",
+      "pinyin": "gǎibiàn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to change, to alter; a change",
+      "shortMeaning": "to change",
+      "usage": [
+        [
+          {
+            "pattern": "改变 + object"
+          },
+          ": 改变计划 (change a plan), 改变主意 (change one’s mind), 改变看法 (change one’s opinion)."
+        ],
+        "The subject can be a person or a thing that causes change: 这次旅行改变了他的生活.",
+        "改变 usually takes an object; 变 is intransitive: 天气变了 (the weather changed)."
+      ],
+      "examples": [
+        {
+          "zh": "毕业以后，他改变了原来的计划，决定先工作。",
+          "pinyin": "Bìyè yǐhòu, tā gǎibiàn le yuánlái de jìhuà, juédìng xiān gōngzuò.",
+          "en": "After graduating, he changed his original plan and decided to work first."
+        },
+        {
+          "zh": "换了新工作以后，她的生活有了很大的改变。",
+          "pinyin": "Huàn le xīn gōngzuò yǐhòu, tā de shēnghuó yǒu le hěn dà de gǎibiàn.",
+          "en": "After changing jobs, her life changed a lot."
+        }
+      ]
+    },
+    {
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to feel, to sense; feeling, sense",
+      "shortMeaning": "to feel / feeling",
+      "usage": [
+        "As a verb, followed by an adjective or clause: 我感觉有点儿累 (I feel a bit tired), 我感觉他不太高兴.",
+        "As a noun: 第一感觉 (first impression/feeling), 找到感觉 (get the feel of something).",
+        "感觉 is close to 觉得; 感觉 can also be a noun, while 觉得 cannot."
+      ],
+      "examples": [
+        {
+          "zh": "面试以后，我感觉经理对我的印象还不错。",
+          "pinyin": "Miànshì yǐhòu, wǒ gǎnjué jīnglǐ duì wǒ de yìnxiàng hái búcuò.",
+          "en": "After the interview, I felt that the manager had a fairly good impression of me."
+        },
+        {
+          "zh": "第一次站在台上说话，那种紧张的感觉我到现在还记得。",
+          "pinyin": "Dì-yī cì zhàn zài tái shàng shuōhuà, nà zhǒng jǐnzhāng de gǎnjué wǒ dào xiànzài hái jìde.",
+          "en": "I still remember that nervous feeling the first time I stood on stage to speak."
+        }
+      ]
+    },
+    {
+      "hanzi": "判断",
+      "pinyin": "pànduàn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to judge, to decide; judgment",
+      "shortMeaning": "to judge",
+      "usage": [
+        [
+          {
+            "pattern": "判断 + clause/object"
+          },
+          ": 很难判断他是不是诚实 (it’s hard to judge whether he is honest)."
+        ],
+        "As a noun: 做出判断 (make a judgment), 判断力 (judgment, the ability to judge).",
+        "判断 is deciding what is true or right based on information; 决定 is deciding what to do."
+      ],
+      "examples": [
+        {
+          "zh": "不能只根据一个人的衣服来判断他的能力。",
+          "pinyin": "Bù néng zhǐ gēnjù yí ge rén de yīfu lái pànduàn tā de nénglì.",
+          "en": "You can’t judge a person’s ability only by their clothes."
+        },
+        {
+          "zh": "材料还不够，现在很难做出判断。",
+          "pinyin": "Cáiliào hái bú gòu, xiànzài hěn nán zuòchū pànduàn.",
+          "en": "There isn’t enough information yet, so it’s hard to make a judgment now."
+        }
+      ]
+    },
+    {
+      "hanzi": "顾客",
+      "pinyin": "gùkè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "customer, client (of a shop or business)",
+      "shortMeaning": "customer",
+      "usage": [
+        "A person who buys goods or services. Measure word 位 (polite) or 个.",
+        "Common combinations: 顾客服务 (customer service), 顾客的要求 (customers’ requirements).",
+        "顾客 is a customer of a business; 客人 is a guest, e.g. at home or in a hotel."
+      ],
+      "examples": [
+        {
+          "zh": "商店的工作人员应该对每一位顾客都很热情。",
+          "pinyin": "Shāngdiàn de gōngzuò rényuán yīnggāi duì měi yí wèi gùkè dōu hěn rèqíng.",
+          "en": "Shop staff should be warm and friendly to every customer."
+        },
+        {
+          "zh": "这家饭馆的菜很好吃，所以顾客特别多。",
+          "pinyin": "Zhè jiā fànguǎn de cài hěn hǎochī, suǒyǐ gùkè tèbié duō.",
+          "en": "The food at this restaurant is delicious, so there are especially many customers."
+        }
+      ]
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "on time, punctual",
+      "shortMeaning": "on time / punctual",
+      "usage": [
+        "Doing something at the agreed time: 准时到达 (arrive on time), 准时开始 (start on time).",
+        "Describes a person: 他很准时 (he is very punctual).",
+        "准时 means exactly at the set time; 按时 means at the scheduled or regular time, e.g. 按时吃药."
+      ],
+      "examples": [
+        {
+          "zh": "请大家明天早上九点准时到会议室。",
+          "pinyin": "Qǐng dàjiā míngtiān zǎoshang jiǔ diǎn zhǔnshí dào huìyìshì.",
+          "en": "Please all arrive at the meeting room on time at nine tomorrow morning."
+        },
+        {
+          "zh": "他每次约会都很准时，从来没有迟到过。",
+          "pinyin": "Tā měi cì yuēhuì dōu hěn zhǔnshí, cónglái méiyǒu chídào guo.",
+          "en": "He is always punctual for appointments and has never been late."
+        }
+      ]
+    },
+    {
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "no matter (what, how, whether)",
+      "shortMeaning": "no matter",
+      "usage": [
+        [
+          {
+            "pattern": "不管 + question word …，都/也…"
+          },
+          ": 不管多难，我都要试一试."
+        ],
+        [
+          "Also ",
+          {
+            "pattern": "不管 A 还是 B，都…"
+          },
+          ": 不管你去还是不去，都告诉我一声."
+        ],
+        "不管 is common in speech; 无论 is more formal and has the same meaning."
+      ],
+      "examples": [
+        {
+          "zh": "不管结果怎么样，我都会认真准备这次面试。",
+          "pinyin": "Bùguǎn jiéguǒ zěnmeyàng, wǒ dōu huì rènzhēn zhǔnbèi zhè cì miànshì.",
+          "en": "No matter what the result is, I will prepare seriously for this interview."
+        },
+        {
+          "zh": "不管多忙，他每天都会准时回家吃晚饭。",
+          "pinyin": "Bùguǎn duō máng, tā měitiān dōu huì zhǔnshí huí jiā chī wǎnfàn.",
+          "en": "No matter how busy he is, he comes home on time for dinner every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "与",
+      "pinyin": "yǔ",
+      "pos": [
+        "conjunction",
+        "preposition"
+      ],
+      "meaning": "and, with (formal)",
+      "shortMeaning": "and / with (formal)",
+      "usage": [
+        "Formal equivalent of 和, common in writing, titles and notices: 老师与学生 (teachers and students).",
+        "As a preposition, “with”: 与朋友见面 (meet with a friend), 与…有关 (be related to).",
+        "In everyday speech, use 和 or 跟 instead of 与."
+      ],
+      "examples": [
+        {
+          "zh": "这次会议主要讨论公司与顾客之间的关系。",
+          "pinyin": "Zhè cì huìyì zhǔyào tǎolùn gōngsī yǔ gùkè zhījiān de guānxi.",
+          "en": "This meeting mainly discusses the relationship between the company and its customers."
+        },
+        {
+          "zh": "他的成功与多年的努力是分不开的。",
+          "pinyin": "Tā de chénggōng yǔ duōnián de nǔlì shì fēn bù kāi de.",
+          "en": "His success cannot be separated from many years of hard work."
+        }
+      ]
+    },
+    {
+      "hanzi": "约会",
+      "pinyin": "yuēhuì",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "appointment, date; to make an appointment, to go on a date",
+      "shortMeaning": "appointment / date",
+      "usage": [
+        "As a noun: 有一个约会 (have an appointment), 约会迟到 (be late for an appointment or date).",
+        "As a verb: 我跟朋友约会了 (I have arranged to meet a friend). Between romantic partners it means “to date”.",
+        "Measure word 个. 约会 can be a social or romantic meeting; a business meeting is usually 会议."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我下午有个约会，不能和你们一起去了。",
+          "pinyin": "Duìbuqǐ, wǒ xiàwǔ yǒu ge yuēhuì, bù néng hé nǐmen yìqǐ qù le.",
+          "en": "Sorry, I have an appointment this afternoon, so I can’t go with you."
+        },
+        {
+          "zh": "他们第一次约会是在学校旁边的咖啡馆。",
+          "pinyin": "Tāmen dì-yī cì yuēhuì shì zài xuéxiào pángbiān de kāfēiguǎn.",
+          "en": "Their first date was at the café next to the school."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "挺 · 紧张 · 信心 · 能力 · 招聘 · 提供 · 负责 · 本来 · 应聘 · 材料 · 符合 · 通知 · 律师 · 专业 · 另外 · 收入 · 咱们 · 安排 · 首先 · 正式 · 留 · 其次 · 诚实 · 改变 · 感觉 · 判断 · 顾客 · 准时 · 不管 · 与 · 约会"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家饭馆的菜",
+            {
+              "blank": ""
+            },
+            "好吃的，我们可以常来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "第一次上台唱歌，她",
+            {
+              "blank": ""
+            },
+            "得声音都变了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只要准备得充分，我就对考试有",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他有",
+            {
+              "blank": ""
+            },
+            "一个人完成这项工作。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们公司下个月要",
+            {
+              "blank": ""
+            },
+            "两名新司机。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "酒店可以为客人",
+            {
+              "blank": ""
+            },
+            "免费的早餐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次活动谁",
+            {
+              "blank": ""
+            },
+            "？我有问题可以找他。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "想周末去爬山，可是朋友临时有事。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她看到招聘广告以后，决定去那家公司",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "申请这份工作需要准备哪些",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你的条件完全",
+            {
+              "blank": ""
+            },
+            "我们的要求。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师",
+            {
+              "blank": ""
+            },
+            "我们，明天的考试改到下午。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个问题很复杂，最好请",
+            {
+              "blank": ""
+            },
+            "帮忙看看。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我大学学的",
+            {
+              "blank": ""
+            },
+            "是计算机。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我需要一张地图，",
+            {
+              "blank": ""
+            },
+            "还需要一份时间表。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的",
+            {
+              "blank": ""
+            },
+            "不高，但是生活过得很快乐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末",
+            {
+              "blank": ""
+            },
+            "一起去看电影吧！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "秘书已经",
+            {
+              "blank": ""
+            },
+            "好了下周的会议。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "，我想介绍一下今天会议的内容。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他已经通过了面试，成为了一名",
+            {
+              "blank": ""
+            },
+            "员工。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请在这里",
+            {
+              "blank": ""
+            },
+            "下你的名字和电话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "首先要保证质量，",
+            {
+              "blank": ""
+            },
+            "才考虑速度。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他是一个",
+            {
+              "blank": ""
+            },
+            "的人，从来不对朋友说谎。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下雨了，我们只好",
+            {
+              "blank": ""
+            },
+            "了下午的计划。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听了他的话，我",
+            {
+              "blank": ""
+            },
+            "他有点儿不高兴。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只看一次，很难",
+            {
+              "blank": ""
+            },
+            "一个人的性格。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那位",
+            {
+              "blank": ""
+            },
+            "对这双鞋不太满意，想换一双。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "火车",
+            {
+              "blank": ""
+            },
+            "开了，一分也没有晚。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "多累，他都坚持每天练习。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这份报告",
+            {
+              "blank": ""
+            },
+            "我们的计划有很大关系。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚上我有一个",
+            {
+              "blank": ""
+            },
+            "，所以不能参加你们的聚会。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "挺（这家饭馆的菜挺好吃的，我们可以常来。 The food at this restaurant is pretty good; we can come often.）",
+            "紧张（第一次上台唱歌，她紧张得声音都变了。 The first time she sang on stage, she was so nervous that her voice changed.）",
+            "信心（只要准备得充分，我就对考试有信心。 As long as I prepare well, I have confidence in the exam.）",
+            "能力（他有能力一个人完成这项工作。 He is capable of finishing this task on his own.）",
+            "招聘（我们公司下个月要招聘两名新司机。 Our company will recruit two new drivers next month.）",
+            "提供（酒店可以为客人提供免费的早餐。 The hotel can provide free breakfast for guests.）",
+            "负责（这次活动谁负责？我有问题可以找他。 Who is in charge of this event? I can ask him if I have a question.）",
+            "本来（我本来想周末去爬山，可是朋友临时有事。 I originally wanted to go hiking at the weekend, but my friend had something come up.）",
+            "应聘（她看到招聘广告以后，决定去那家公司应聘。 After seeing the job advertisement, she decided to apply to that company.）",
+            "材料（申请这份工作需要准备哪些材料？ What materials do I need to prepare to apply for this job?）",
+            "符合（你的条件完全符合我们的要求。 Your qualifications fully meet our requirements.）",
+            "通知（老师通知我们，明天的考试改到下午。 The teacher notified us that tomorrow’s exam has been moved to the afternoon.）",
+            "律师（这个问题很复杂，最好请律师帮忙看看。 This problem is very complicated; it’s best to ask a lawyer to look at it.）",
+            "专业（我大学学的专业是计算机。 The major I studied at university was computer science.）",
+            "另外（我需要一张地图，另外还需要一份时间表。 I need a map; in addition, I also need a timetable.）",
+            "收入（他的收入不高，但是生活过得很快乐。 His income is not high, but he lives very happily.）",
+            "咱们（周末咱们一起去看电影吧！ Let’s go to the movies together at the weekend!）",
+            "安排（秘书已经安排好了下周的会议。 The secretary has already arranged next week’s meetings.）",
+            "首先（首先，我想介绍一下今天会议的内容。 First of all, I’d like to introduce the content of today’s meeting.）",
+            "正式（他已经通过了面试，成为了一名正式员工。 He has passed the interview and become a regular employee.）",
+            "留（请在这里留下你的名字和电话。 Please leave your name and phone number here.）",
+            "其次（首先要保证质量，其次才考虑速度。 First ensure quality; only secondly consider speed.）",
+            "诚实（他是一个诚实的人，从来不对朋友说谎。 He is an honest person and never lies to his friends.）",
+            "改变（下雨了，我们只好改变了下午的计划。 It rained, so we had to change our afternoon plans.）",
+            "感觉（听了他的话，我感觉他有点儿不高兴。 After hearing what he said, I felt he was a little unhappy.）",
+            "判断（只看一次，很难判断一个人的性格。 It’s hard to judge a person’s character after seeing them only once.）",
+            "顾客（那位顾客对这双鞋不太满意，想换一双。 That customer wasn’t very satisfied with this pair of shoes and wanted to exchange them.）",
+            "准时（火车准时开了，一分也没有晚。 The train left on time, not a minute late.）",
+            "不管（不管多累，他都坚持每天练习。 No matter how tired he is, he keeps practising every day.）",
+            "与（这份报告与我们的计划有很大关系。 This report is closely related to our plan.）",
+            "约会（晚上我有一个约会，所以不能参加你们的聚会。 I have an appointment tonight, so I can’t join your gathering.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Before the interview, I was quite nervous, but I had confidence in myself.”",
+        "Translate into Chinese: “No matter how busy he is, he always arrives on time.”",
+        "Translate into Chinese: “First of all, please leave your phone number; secondly, please send us your application materials.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "那家公司正在招聘律师，你的专业很符合要求。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我本来打算去应聘，可是那天突然有了别的约会。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这家公司给新员工（　）了很多学习的机会。"
+          },
+          " A. 提供　B. 负责　C. 符合"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）是谁告诉你的，这件事都不能告诉别人。"
+          },
+          " A. 另外　B. 不管　C. 其次"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请大家明天八点（　）到学校门口。"
+          },
+          " A. 正式　B. 准时　C. 诚实"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "经理让我（　）一下明天的面试时间。"
+          },
+          " A. 安排　B. 判断　C. 改变"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他回答问题很（　），没有说一句假话。"
+          },
+          " A. 紧张　B. 诚实　C. 挺"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "招聘"
+          },
+          " and ",
+          {
+            "zh": "应聘"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他的专业很符合和我们的要求。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "面试以前，我挺紧张的，但是我对自己很有信心。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "不管他多忙，他总是准时到达。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "首先，请留下你的电话号码；其次，请把你的应聘材料发给我们。"
+          },
+          "That company is recruiting lawyers, and your major meets the requirements well.",
+          "I had originally planned to go and apply for the job, but that day I suddenly had another appointment.",
+          "A. 提供 — “This company provides new employees with many opportunities to learn.”",
+          "B. 不管 — “No matter who told you, you mustn’t tell anyone else about this.”",
+          "B. 准时 — “Please all arrive at the school gate on time at eight tomorrow.”",
+          "A. 安排 — “The manager asked me to arrange the time of tomorrow’s interview.”",
+          "B. 诚实 — “He answered the questions very honestly and didn’t say a single untrue word.”",
+          "招聘 is what a company or employer does: to recruit or hire people (公司招聘新员工). 应聘 is what a job seeker does: to apply for a job (我去那家公司应聘).",
+          {
+            "lang": "zh-Hans",
+            "content": "他的专业很符合我们的要求。（“符合”后面直接接宾语，中间不能加“和”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小雨",
+          "text": "听说你去那家公司面试了？结果怎么样？"
+        },
+        {
+          "speaker": "大伟",
+          "text": [
+            "嗯，我觉得还不错。开始的时候我",
+            {
+              "blank": "（1）"
+            },
+            "得要命，不过经理",
+            {
+              "blank": "（2）"
+            },
+            "好的。"
+          ]
+        },
+        {
+          "speaker": "小雨",
+          "text": "他们问了你什么？"
+        },
+        {
+          "speaker": "大伟",
+          "text": [
+            {
+              "blank": "（3）"
+            },
+            "，经理让我介绍一下自己的",
+            {
+              "blank": "（4）"
+            },
+            "和以前的工作。"
+          ]
+        },
+        {
+          "speaker": "小雨",
+          "text": "经理对你说了什么？"
+        },
+        {
+          "speaker": "大伟",
+          "text": [
+            "后来就不紧张了。经理说我的条件很",
+            {
+              "blank": "（5）"
+            },
+            "他们的要求，对我印象不错。"
+          ]
+        },
+        {
+          "speaker": "小雨",
+          "text": [
+            "太好了！那他们什么时候",
+            {
+              "blank": "（6）"
+            },
+            "你结果？"
+          ]
+        },
+        {
+          "speaker": "大伟",
+          "text": [
+            "他说这几天会打电话。",
+            {
+              "blank": "（7）"
+            },
+            "，他还让我把一些",
+            {
+              "blank": "（8）"
+            },
+            "留给他。"
+          ]
+        },
+        {
+          "speaker": "小雨",
+          "text": [
+            "你",
+            {
+              "blank": "（9）"
+            },
+            "打算去那家公司，现在还想去吗？"
+          ]
+        },
+        {
+          "speaker": "大伟",
+          "text": [
+            "是的，那里的工作内容我很感兴趣。",
+            {
+              "blank": "（10）"
+            },
+            "结果怎么样，这次经历都让我更有信心了。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "紧张 · 挺 · 首先 · 专业 · 符合 · 通知 · 另外 · 材料 · 本来 · 不管"
+        },
+        ". Then answer: ",
+        {
+          "zh": "经理对大伟的印象怎么样？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）紧张　（2）挺　（3）首先　（4）专业　（5）符合　（6）通知　（7）另外　（8）材料　（9）本来　（10）不管"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "经理对大伟的印象不错，说他的条件很符合公司的要求。"
+          },
+          "The manager had a good impression of Dawei and said his qualifications met the company’s requirements."
+        ]
+      }
+    }
+  ]
+}

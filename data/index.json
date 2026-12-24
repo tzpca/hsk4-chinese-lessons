@@ -17,7 +17,12 @@
       "kicker": "Chinese Level 4",
       "chapters": [
         { "id": "01", "file": "chapters/level-4/chapter-01.json" },
-        { "id": "02", "file": "chapters/level-4/chapter-02.json" }
+        { "id": "02", "file": "chapters/level-4/chapter-02.json" },
+        { "id": "03", "file": "chapters/level-4/chapter-03.json" },
+        { "id": "04", "file": "chapters/level-4/chapter-04.json" },
+        { "id": "05", "file": "chapters/level-4/chapter-05.json" },
+        { "id": "06", "file": "chapters/level-4/chapter-06.json" },
+        { "id": "07", "file": "chapters/level-4/chapter-07.json" }
       ]
     }
   ]
