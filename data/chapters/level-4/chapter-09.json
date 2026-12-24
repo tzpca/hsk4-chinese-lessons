@@ -1,0 +1,1680 @@
+{
+  "schemaVersion": 2,
+  "id": "09",
+  "title": "阳光总在风雨后 (Sunshine Always Comes After the Storm)",
+  "words": [
+    {
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "biscuit, cookie, cracker",
+      "shortMeaning": "biscuit / cookie",
+      "usage": [
+        "Measure words: 一块饼干 (a biscuit), 一包饼干 (a packet of biscuits).",
+        "Common combinations: 巧克力饼干 (chocolate biscuits), 吃饼干.",
+        "饼干 is a dry baked snack; 面包 is bread, and 蛋糕 is cake."
+      ],
+      "examples": [
+        {
+          "zh": "下午饿了，我吃了几块饼干。",
+          "pinyin": "Xiàwǔ è le, wǒ chī le jǐ kuài bǐnggān.",
+          "en": "I got hungry in the afternoon and ate a few biscuits."
+        },
+        {
+          "zh": "妈妈做的饼干又香又甜，孩子们都很喜欢。",
+          "pinyin": "Māma zuò de bǐnggān yòu xiāng yòu tián, háizimen dōu hěn xǐhuan.",
+          "en": "The biscuits Mum makes are fragrant and sweet, and the children all love them."
+        }
+      ]
+    },
+    {
+      "hanzi": "难道",
+      "pinyin": "nándào",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "could it be that…? (used in rhetorical questions)",
+      "shortMeaning": "could it be that…?",
+      "usage": [
+        [
+          "Used in a rhetorical question to express surprise, doubt or emphasis: ",
+          {
+            "pattern": "难道……吗？"
+          },
+          " The answer expected is usually the opposite of what the sentence says."
+        ],
+        [
+          "Often followed by ",
+          {
+            "pattern": "吗"
+          },
+          " or ends with ",
+          {
+            "pattern": "不成"
+          },
+          ": 难道你不知道吗？"
+        ],
+        "难道 does not ask for information; it shows the speaker’s attitude. 难 is “difficult”, and 道 here is not “road”."
+      ],
+      "examples": [
+        {
+          "zh": "都十点了，难道你还没起床吗？",
+          "pinyin": "Dōu shí diǎn le, nándào nǐ hái méi qǐchuáng ma?",
+          "en": "It’s already ten o’clock. Don’t tell me you still haven’t got up?"
+        },
+        {
+          "zh": "这么简单的问题，难道你也不会吗？",
+          "pinyin": "Zhème jiǎndān de wèntí, nándào nǐ yě bú huì ma?",
+          "en": "Such a simple question — don’t tell me you can’t do it either?"
+        }
+      ]
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to get, to obtain, to gain",
+      "shortMeaning": "to get / obtain",
+      "usage": [
+        [
+          "To get or obtain: ",
+          {
+            "pattern": "得 + noun"
+          },
+          ", e.g. 得到 (get, obtain), 得第一名 (come first)."
+        ],
+        "得 has three readings. As a verb meaning “to get”, it is dé. As “must, have to”, it is děi: 我得走了。 As a structural particle after a verb, it is de: 跑得快。",
+        "This card teaches dé “to get”. 得到 is the common two-syllable form. Don’t confuse it with the particle de in 跑得快 or děi “must”."
+      ],
+      "examples": [
+        {
+          "zh": "这次比赛他得了第一名，大家都为他高兴。",
+          "pinyin": "Zhè cì bǐsài tā dé le dì-yī míng, dàjiā dōu wèi tā gāoxìng.",
+          "en": "He came first in this competition, and everyone was happy for him."
+        },
+        {
+          "zh": "只要努力，就能得到好的结果。",
+          "pinyin": "Zhǐyào nǔlì, jiù néng dédào hǎo de jiéguǒ.",
+          "en": "As long as you work hard, you can get a good result."
+        }
+      ]
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to persist in, to keep on, to insist on",
+      "shortMeaning": "to persist in",
+      "usage": [
+        [
+          "Followed by a verb or noun: ",
+          {
+            "pattern": "坚持 + verb"
+          },
+          ", e.g. 坚持锻炼 (keep exercising), ",
+          {
+            "pattern": "坚持 + noun"
+          },
+          ", e.g. 坚持自己的想法."
+        ],
+        [
+          "Often with a duration: ",
+          {
+            "pattern": "坚持了 + time"
+          },
+          ", e.g. 他坚持跑步坚持了三年。"
+        ],
+        "坚持 means continuing despite difficulty; 保持 means keeping a state unchanged."
+      ],
+      "examples": [
+        {
+          "zh": "他每天坚持跑步，身体越来越好。",
+          "pinyin": "Tā měi tiān jiānchí pǎobù, shēntǐ yuèláiyuè hǎo.",
+          "en": "He keeps running every day, and his health is getting better and better."
+        },
+        {
+          "zh": "虽然很难，但是她还是坚持学下去。",
+          "pinyin": "Suīrán hěn nán, dànshì tā háishi jiānchí xué xiàqù.",
+          "en": "Although it was hard, she still kept on learning."
+        }
+      ]
+    },
+    {
+      "hanzi": "放弃",
+      "pinyin": "fàngqì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to give up, to abandon",
+      "shortMeaning": "to give up",
+      "usage": [
+        [
+          "Followed by a noun or verb: ",
+          {
+            "pattern": "放弃 + noun/verb"
+          },
+          ", e.g. 放弃机会 (give up an opportunity), 放弃学习."
+        ],
+        [
+          "Often in the negative as encouragement: ",
+          {
+            "pattern": "不要放弃"
+          },
+          " (don’t give up)."
+        ],
+        "放弃 is to stop pursuing something; 丢 is to lose or throw away an object."
+      ],
+      "examples": [
+        {
+          "zh": "遇到困难的时候，不要轻易放弃。",
+          "pinyin": "Yùdào kùnnan de shíhou, búyào qīngyì fàngqì.",
+          "en": "When you run into difficulties, don’t give up easily."
+        },
+        {
+          "zh": "为了照顾家人，他放弃了去国外工作的机会。",
+          "pinyin": "Wèile zhàogù jiārén, tā fàngqì le qù guówài gōngzuò de jīhuì.",
+          "en": "In order to look after his family, he gave up the chance to work abroad."
+        }
+      ]
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pay attention to, to take notice of, to be careful",
+      "shortMeaning": "to pay attention",
+      "usage": [
+        [
+          "Followed by a noun or clause: ",
+          {
+            "pattern": "注意 + noun/clause"
+          },
+          ", e.g. 注意安全 (pay attention to safety), 注意身体."
+        ],
+        [
+          "Used as a warning: ",
+          {
+            "pattern": "注意！"
+          },
+          " or 请注意……"
+        ],
+        "注意 is to direct attention or be careful; 照顾 is to look after someone."
+      ],
+      "examples": [
+        {
+          "zh": "过马路的时候要注意安全。",
+          "pinyin": "Guò mǎlù de shíhou yào zhùyì ānquán.",
+          "en": "Pay attention to safety when crossing the road."
+        },
+        {
+          "zh": "请注意，火车马上就要开了。",
+          "pinyin": "Qǐng zhùyì, huǒchē mǎshàng jiù yào kāi le.",
+          "en": "Attention please: the train is about to leave."
+        }
+      ]
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tennis; tennis ball",
+      "shortMeaning": "tennis",
+      "usage": [
+        [
+          "The sport: ",
+          {
+            "pattern": "打网球"
+          },
+          " (play tennis)."
+        ],
+        "Can also mean the ball itself. Measure word 个 for the ball.",
+        "网 is a net; 球 is a ball. 羽毛球 is badminton, and 乒乓球 is table tennis."
+      ],
+      "examples": [
+        {
+          "zh": "周末我常常和朋友一起打网球。",
+          "pinyin": "Zhōumò wǒ chángcháng hé péngyou yìqǐ dǎ wǎngqiú.",
+          "en": "At weekends I often play tennis with friends."
+        },
+        {
+          "zh": "他网球打得很好，还参加过比赛。",
+          "pinyin": "Tā wǎngqiú dǎ de hěn hǎo, hái cānjiā guo bǐsài.",
+          "en": "He plays tennis very well and has even taken part in competitions."
+        }
+      ]
+    },
+    {
+      "hanzi": "国际",
+      "pinyin": "guójì",
+      "pos": [
+        "adjective (non-predicate; used before a noun)"
+      ],
+      "meaning": "international",
+      "shortMeaning": "international",
+      "usage": [
+        [
+          "Usually before a noun: ",
+          {
+            "pattern": "国际 + noun"
+          },
+          ", e.g. 国际比赛 (international competition), 国际机场, 国际关系."
+        ],
+        "Rarely used alone as a predicate; say 这是一个国际会议, not 这个会议很国际.",
+        "国际 means between countries; 国内 means domestic, within a country."
+      ],
+      "examples": [
+        {
+          "zh": "这次国际比赛有很多国家的运动员参加。",
+          "pinyin": "Zhè cì guójì bǐsài yǒu hěn duō guójiā de yùndòngyuán cānjiā.",
+          "en": "Athletes from many countries took part in this international competition."
+        },
+        {
+          "zh": "他在一家国际公司工作，经常去国外出差。",
+          "pinyin": "Tā zài yì jiā guójì gōngsī gōngzuò, jīngcháng qù guówài chūchāi.",
+          "en": "He works at an international company and often goes abroad on business."
+        }
+      ]
+    },
+    {
+      "hanzi": "轻松",
+      "pinyin": "qīngsōng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "relaxed, light, easy",
+      "shortMeaning": "relaxed / easy",
+      "usage": [
+        [
+          "Describes a feeling or a task: ",
+          {
+            "pattern": "很轻松"
+          },
+          ", ",
+          {
+            "pattern": "轻松的音乐"
+          },
+          " (relaxing music), 轻松地完成."
+        ],
+        [
+          "Can be reduplicated: 轻轻松松 (nice and relaxed)."
+        ],
+        "轻松 describes an easy or relaxed state; 放松 is the action of relaxing."
+      ],
+      "examples": [
+        {
+          "zh": "考试结束了，我的心情轻松多了。",
+          "pinyin": "Kǎoshì jiéshù le, wǒ de xīnqíng qīngsōng duō le.",
+          "en": "The exam is over, and I feel much more relaxed."
+        },
+        {
+          "zh": "这个工作不太难，他很轻松地就做完了。",
+          "pinyin": "Zhège gōngzuò bú tài nán, tā hěn qīngsōng de jiù zuò wán le.",
+          "en": "This task isn’t very hard, and he finished it quite easily."
+        }
+      ]
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to win, to beat",
+      "shortMeaning": "to win",
+      "usage": [
+        [
+          "Win a game, match or argument: ",
+          {
+            "pattern": "赢了"
+          },
+          ", ",
+          {
+            "pattern": "赢 + opponent"
+          },
+          ", e.g. 我们赢了他们。"
+        ],
+        [
+          "The opposite is 输 (to lose). ",
+          {
+            "pattern": "赢球"
+          },
+          " means to win a ball game."
+        ],
+        "赢 is the result of winning; 胜利 is a noun meaning “victory”."
+      ],
+      "examples": [
+        {
+          "zh": "昨天的网球比赛，我们队赢了。",
+          "pinyin": "Zuótiān de wǎngqiú bǐsài, wǒmen duì yíng le.",
+          "en": "Our team won yesterday’s tennis match."
+        },
+        {
+          "zh": "只要大家一起努力，我们就一定能赢。",
+          "pinyin": "Zhǐyào dàjiā yìqǐ nǔlì, wǒmen jiù yídìng néng yíng.",
+          "en": "As long as everyone works hard together, we will surely win."
+        }
+      ]
+    },
+    {
+      "hanzi": "随便",
+      "pinyin": "suíbiàn",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "as one pleases, casually; casual, informal; (sometimes) careless",
+      "shortMeaning": "as one pleases",
+      "usage": [
+        [
+          "“As one likes”: ",
+          {
+            "pattern": "随便 + verb"
+          },
+          ", e.g. 随便坐 (sit wherever you like), 随便看看."
+        ],
+        [
+          "As an adjective, casual or informal: 穿着很随便. It can also mean careless: 说话太随便了。"
+        ],
+        "随便 can be friendly (“as you like”, “help yourself”) or slightly negative (“careless”), depending on context."
+      ],
+      "examples": [
+        {
+          "zh": "你随便坐，别客气。",
+          "pinyin": "Nǐ suíbiàn zuò, bié kèqi.",
+          "en": "Sit wherever you like; make yourself at home."
+        },
+        {
+          "zh": "晚饭吃什么？随便，你决定吧。",
+          "pinyin": "Wǎnfàn chī shénme? Suíbiàn, nǐ juédìng ba.",
+          "en": "What shall we have for dinner? Anything is fine; you decide."
+        }
+      ]
+    },
+    {
+      "hanzi": "汗",
+      "pinyin": "hàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sweat, perspiration",
+      "shortMeaning": "sweat",
+      "usage": [
+        [
+          "Common combinations: ",
+          {
+            "pattern": "出汗"
+          },
+          " (to sweat), ",
+          {
+            "pattern": "流汗"
+          },
+          " (to sweat), 一身汗 (covered in sweat)."
+        ],
+        "Measure word is not usually used; say 出了很多汗.",
+        "汗 is the noun. The verb is 出汗 or 流汗. 汗 is read hán only in 可汗 (khan), which is unrelated."
+      ],
+      "examples": [
+        {
+          "zh": "跑完步以后，他出了很多汗。",
+          "pinyin": "Pǎo wán bù yǐhòu, tā chū le hěn duō hàn.",
+          "en": "After running, he was sweating a lot."
+        },
+        {
+          "zh": "天气太热了，我身上都是汗。",
+          "pinyin": "Tiānqì tài rè le, wǒ shēnshang dōu shì hàn.",
+          "en": "The weather is too hot, and I’m covered in sweat."
+        }
+      ]
+    },
+    {
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "pos": [
+        "preposition",
+        "verb"
+      ],
+      "meaning": "by means of, through; to pass (a place, a test)",
+      "shortMeaning": "through / to pass",
+      "usage": [
+        [
+          "As a preposition, “by means of”: ",
+          {
+            "pattern": "通过 + means"
+          },
+          ", e.g. 通过努力 (through hard work), 通过网络."
+        ],
+        [
+          "As a verb, “to pass”: ",
+          {
+            "pattern": "通过考试"
+          },
+          " (pass an exam), 通过检查."
+        ],
+        "通过 as a preposition introduces the method; 经过 means “to pass by” or “after going through”."
+      ],
+      "examples": [
+        {
+          "zh": "通过这次经历，他明白了很多道理。",
+          "pinyin": "Tōngguò zhè cì jīnglì, tā míngbai le hěn duō dàolǐ.",
+          "en": "Through this experience, he came to understand many things."
+        },
+        {
+          "zh": "她努力学习，终于通过了考试。",
+          "pinyin": "Tā nǔlì xuéxí, zhōngyú tōngguò le kǎoshì.",
+          "en": "She studied hard and finally passed the exam."
+        }
+      ]
+    },
+    {
+      "hanzi": "篇",
+      "pinyin": "piān",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for articles, essays and other writings",
+      "shortMeaning": "measure word (writings)",
+      "usage": [
+        [
+          "Used for written pieces: ",
+          {
+            "pattern": "一篇文章"
+          },
+          " (an article), 一篇小说, 两篇日记."
+        ],
+        "Also used for a piece of writing as a whole, not for a single page (page is 页).",
+        "篇 counts articles; 页 counts pages; 本 counts books."
+      ],
+      "examples": [
+        {
+          "zh": "老师让我们写一篇关于旅行的文章。",
+          "pinyin": "Lǎoshī ràng wǒmen xiě yì piān guānyú lǚxíng de wénzhāng.",
+          "en": "The teacher asked us to write an article about travel."
+        },
+        {
+          "zh": "这篇课文不长，我十分钟就读完了。",
+          "pinyin": "Zhè piān kèwén bù cháng, wǒ shí fēnzhōng jiù dú wán le.",
+          "en": "This text isn’t long; I finished reading it in ten minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "作家",
+      "pinyin": "zuòjiā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "writer, author",
+      "shortMeaning": "writer",
+      "usage": [
+        "A person who writes books or literary works. Measure word 位 or 个.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "著名作家"
+          },
+          " (famous writer), 成为一名作家."
+        ],
+        "作家 is a writer of literature; 作者 is the author of a particular work. 记者 is a reporter."
+      ],
+      "examples": [
+        {
+          "zh": "这位作家写了很多有名的小说。",
+          "pinyin": "Zhè wèi zuòjiā xiě le hěn duō yǒumíng de xiǎoshuō.",
+          "en": "This writer has written many famous novels."
+        },
+        {
+          "zh": "她从小就喜欢读书，长大以后成了一名作家。",
+          "pinyin": "Tā cóngxiǎo jiù xǐhuan dúshū, zhǎngdà yǐhòu chéng le yì míng zuòjiā.",
+          "en": "She loved reading from childhood and became a writer when she grew up."
+        }
+      ]
+    },
+    {
+      "hanzi": "当时",
+      "pinyin": "dāngshí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "at that time, then",
+      "shortMeaning": "at that time",
+      "usage": [
+        [
+          "Refers to a time in the past that has been mentioned: ",
+          {
+            "pattern": "当时 + clause"
+          },
+          ", e.g. 当时我还是个学生。"
+        ],
+        [
+          "Can be followed by 的: 当时的情况 (the situation at that time)."
+        ],
+        "当时 is “at that time” in the past; 现在 is now. 当 is “to be” or “when”."
+      ],
+      "examples": [
+        {
+          "zh": "当时我还小，很多事情都不懂。",
+          "pinyin": "Dāngshí wǒ hái xiǎo, hěn duō shìqing dōu bù dǒng.",
+          "en": "At that time I was still young and didn’t understand many things."
+        },
+        {
+          "zh": "他当时很紧张，不过后来慢慢放松了。",
+          "pinyin": "Tā dāngshí hěn jǐnzhāng, búguò hòulái mànmàn fàngsōng le.",
+          "en": "He was very nervous at the time, but later he gradually relaxed."
+        }
+      ]
+    },
+    {
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "but, however",
+      "shortMeaning": "but",
+      "usage": [
+        [
+          "Connects two clauses with a contrast: ",
+          {
+            "pattern": "……，可是……"
+          }
+        ],
+        [
+          "Often used with 虽然: ",
+          {
+            "pattern": "虽然……，可是……"
+          },
+          " (although…, …)."
+        ],
+        "可是 is similar to 但是 and 不过. 可是 is common in speech; 但是 is a little more formal."
+      ],
+      "examples": [
+        {
+          "zh": "我想去，可是今天没有时间。",
+          "pinyin": "Wǒ xiǎng qù, kěshì jīntiān méiyǒu shíjiān.",
+          "en": "I want to go, but I don’t have time today."
+        },
+        {
+          "zh": "虽然失败了，可是他没有放弃。",
+          "pinyin": "Suīrán shībài le, kěshì tā méiyǒu fàngqì.",
+          "en": "Although he failed, he didn’t give up."
+        }
+      ]
+    },
+    {
+      "hanzi": "正确",
+      "pinyin": "zhèngquè",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "correct, right, proper",
+      "shortMeaning": "correct",
+      "usage": [
+        [
+          "Describes answers, methods or opinions: ",
+          {
+            "pattern": "正确的答案"
+          },
+          " (the correct answer), 方法正确."
+        ],
+        [
+          "As an adverb with 地: 正确地回答问题."
+        ],
+        "正确 is more formal than 对. 对 is the everyday word for “right”."
+      ],
+      "examples": [
+        {
+          "zh": "请选择正确的答案。",
+          "pinyin": "Qǐng xuǎnzé zhèngquè de dá'àn.",
+          "en": "Please choose the correct answer."
+        },
+        {
+          "zh": "他的判断是正确的，我们都同意。",
+          "pinyin": "Tā de pànduàn shì zhèngquè de, wǒmen dōu tóngyì.",
+          "en": "His judgement was correct, and we all agreed."
+        }
+      ]
+    },
+    {
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "ideal, aspiration; ideal, satisfactory",
+      "shortMeaning": "ideal",
+      "usage": [
+        [
+          "As a noun, a goal one hopes to achieve: ",
+          {
+            "pattern": "实现理想"
+          },
+          " (realize an ideal). Measure word 个."
+        ],
+        [
+          "As an adjective, “ideal, satisfactory”: 这个工作很理想, 理想的结果."
+        ],
+        "理想 as a noun is a long-term goal; 想法 is simply an idea or thought."
+      ],
+      "examples": [
+        {
+          "zh": "她的理想是成为一名作家。",
+          "pinyin": "Tā de lǐxiǎng shì chéngwéi yì míng zuòjiā.",
+          "en": "Her dream is to become a writer."
+        },
+        {
+          "zh": "这份工作不太理想，我想再看看别的。",
+          "pinyin": "Zhè fèn gōngzuò bú tài lǐxiǎng, wǒ xiǎng zài kànkan biéde.",
+          "en": "This job isn’t very satisfactory; I’d like to look at others."
+        }
+      ]
+    },
+    {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "brave, courageous",
+      "shortMeaning": "brave",
+      "usage": [
+        [
+          "Describes a person or an action: ",
+          {
+            "pattern": "很勇敢"
+          },
+          ", ",
+          {
+            "pattern": "勇敢地 + verb"
+          },
+          ", 勇敢的孩子."
+        ],
+        "Often used to encourage someone: 勇敢一点儿！",
+        "勇敢 is being brave in the face of fear or difficulty; 大胆 means bold, sometimes daring."
+      ],
+      "examples": [
+        {
+          "zh": "面对困难，我们要勇敢一点儿。",
+          "pinyin": "Miànduì kùnnan, wǒmen yào yǒnggǎn yìdiǎnr.",
+          "en": "When facing difficulties, we should be a bit braver."
+        },
+        {
+          "zh": "那个勇敢的孩子跳进水里，救起了一个小朋友。",
+          "pinyin": "Nàge yǒnggǎn de háizi tiào jìn shuǐ lǐ, jiù qǐ le yí ge xiǎopéngyǒu.",
+          "en": "That brave child jumped into the water and saved a little child."
+        }
+      ]
+    },
+    {
+      "hanzi": "结果",
+      "pinyin": "jiéguǒ",
+      "pos": [
+        "noun",
+        "conjunction"
+      ],
+      "meaning": "result, outcome; as a result",
+      "shortMeaning": "result",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "考试的结果"
+          },
+          " (the result of the exam), 结果怎么样？"
+        ],
+        [
+          "As a conjunction, “as a result”: ",
+          {
+            "pattern": "……，结果……"
+          },
+          ", often for an unexpected outcome."
+        ],
+        "结果 is the outcome; 过程 is the process. Don’t confuse 结果 with 如果 (if)."
+      ],
+      "examples": [
+        {
+          "zh": "考试结果出来了，她考得很好。",
+          "pinyin": "Kǎoshì jiéguǒ chūlái le, tā kǎo de hěn hǎo.",
+          "en": "The exam results are out, and she did very well."
+        },
+        {
+          "zh": "他没带伞，结果在路上被雨淋湿了。",
+          "pinyin": "Tā méi dài sǎn, jiéguǒ zài lùshang bèi yǔ lín shī le.",
+          "en": "He didn’t take an umbrella, and as a result he got wet in the rain on the way."
+        }
+      ]
+    },
+    {
+      "hanzi": "失败",
+      "pinyin": "shībài",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to fail, to be defeated; failure",
+      "shortMeaning": "to fail / failure",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "失败了"
+          },
+          ", 比赛失败."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "失败是成功之母"
+          },
+          " (failure is the mother of success). Measure word 次."
+        ],
+        "失败 is the opposite of 成功 (success). It is not the same as 输, which is specifically losing a contest."
+      ],
+      "examples": [
+        {
+          "zh": "第一次失败了没关系，再试一次吧。",
+          "pinyin": "Dì-yī cì shībài le méi guānxi, zài shì yí cì ba.",
+          "en": "It doesn’t matter if you fail the first time; try again."
+        },
+        {
+          "zh": "失败并不可怕，可怕的是失败以后不再努力。",
+          "pinyin": "Shībài bìng bù kěpà, kěpà de shì shībài yǐhòu bú zài nǔlì.",
+          "en": "Failure itself isn’t frightening; what is frightening is no longer making an effort after failing."
+        }
+      ]
+    },
+    {
+      "hanzi": "过程",
+      "pinyin": "guòchéng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "process, course",
+      "shortMeaning": "process",
+      "usage": [
+        [
+          "The course of something happening: ",
+          {
+            "pattern": "学习的过程"
+          },
+          " (the process of learning), 在……的过程中."
+        ],
+        "Measure word 个.",
+        "过程 is how something develops over time; 结果 is the outcome."
+      ],
+      "examples": [
+        {
+          "zh": "学习的过程虽然辛苦，但是很有意思。",
+          "pinyin": "Xuéxí de guòchéng suīrán xīnkǔ, dànshì hěn yǒu yìsi.",
+          "en": "The process of learning is hard, but it is very interesting."
+        },
+        {
+          "zh": "在做这件事的过程中，我学到了很多东西。",
+          "pinyin": "Zài zuò zhè jiàn shì de guòchéng zhōng, wǒ xué dào le hěn duō dōngxi.",
+          "en": "In the course of doing this, I learned a lot."
+        }
+      ]
+    },
+    {
+      "hanzi": "至少",
+      "pinyin": "zhìshǎo",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "at least",
+      "shortMeaning": "at least",
+      "usage": [
+        [
+          "Before a number or quantity: ",
+          {
+            "pattern": "至少 + number"
+          },
+          ", e.g. 至少十分钟, 至少三个人."
+        ],
+        "Can also mean “at the very least” when making a judgement: 至少他已经努力了。",
+        "至少 is the opposite of 至多 / 最多 (at most). 最少 can also mean “at least”, but 至少 is more common for this sense."
+      ],
+      "examples": [
+        {
+          "zh": "从这里走到学校至少要二十分钟。",
+          "pinyin": "Cóng zhèlǐ zǒu dào xuéxiào zhìshǎo yào èrshí fēnzhōng.",
+          "en": "It takes at least twenty minutes to walk from here to the school."
+        },
+        {
+          "zh": "每天至少喝八杯水，对身体有好处。",
+          "pinyin": "Měi tiān zhìshǎo hē bā bēi shuǐ, duì shēntǐ yǒu hǎochu.",
+          "en": "Drinking at least eight glasses of water a day is good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "总结",
+      "pinyin": "zǒngjié",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to summarize, to sum up; summary",
+      "shortMeaning": "to summarize / summary",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "总结 + noun"
+          },
+          ", e.g. 总结经验 (sum up experience), 总结一下."
+        ],
+        [
+          "As a noun: 写总结 (write a summary). Measure word 个 or 份."
+        ],
+        "总结 looks back and draws conclusions; 结束 simply means “to end”."
+      ],
+      "examples": [
+        {
+          "zh": "每做完一件事，他都会总结一下经验。",
+          "pinyin": "Měi zuò wán yí jiàn shì, tā dōu huì zǒngjié yíxià jīngyàn.",
+          "en": "Every time he finishes something, he sums up the experience."
+        },
+        {
+          "zh": "请你把今天会议的内容总结一下。",
+          "pinyin": "Qǐng nǐ bǎ jīntiān huìyì de nèiróng zǒngjié yíxià.",
+          "en": "Please summarize the content of today’s meeting."
+        }
+      ]
+    },
+    {
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take, to get, to fetch, to withdraw",
+      "shortMeaning": "to take / fetch",
+      "usage": [
+        [
+          "To fetch or collect: ",
+          {
+            "pattern": "取 + noun"
+          },
+          ", e.g. 取钱 (withdraw money), 取包裹 (pick up a parcel), 取东西."
+        ],
+        [
+          "Often with a direction complement: 取出来, 取回来."
+        ],
+        "取 is to get something from a place; 拿 is to hold or take in the hand. 取得 means “to obtain”."
+      ],
+      "examples": [
+        {
+          "zh": "我去银行取一点儿钱。",
+          "pinyin": "Wǒ qù yínháng qǔ yìdiǎnr qián.",
+          "en": "I’m going to the bank to withdraw some money."
+        },
+        {
+          "zh": "你的包裹到了，请到楼下取一下。",
+          "pinyin": "Nǐ de bāoguǒ dào le, qǐng dào lóu xià qǔ yíxià.",
+          "en": "Your parcel has arrived; please go downstairs to pick it up."
+        }
+      ]
+    },
+    {
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to experience, to go through; experience",
+      "shortMeaning": "experience",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "经历 + noun"
+          },
+          ", e.g. 经历了很多困难 (go through many difficulties)."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "一次难忘的经历"
+          },
+          " (an unforgettable experience). Measure word 次 or 段."
+        ],
+        "经历 is what one has gone through; 经验 is knowledge or skill gained from experience."
+      ],
+      "examples": [
+        {
+          "zh": "他经历了很多困难，但是从来没有放弃。",
+          "pinyin": "Tā jīnglì le hěn duō kùnnan, dànshì cónglái méiyǒu fàngqì.",
+          "en": "He has gone through many difficulties, but he has never given up."
+        },
+        {
+          "zh": "那次旅行是我最难忘的一次经历。",
+          "pinyin": "Nà cì lǚxíng shì wǒ zuì nánwàng de yí cì jīnglì.",
+          "en": "That trip was the most unforgettable experience of my life."
+        }
+      ]
+    },
+    {
+      "hanzi": "许多",
+      "pinyin": "xǔduō",
+      "pos": [
+        "numeral",
+        "adjective"
+      ],
+      "meaning": "many, a lot of, much",
+      "shortMeaning": "many",
+      "usage": [
+        [
+          "Before a noun: ",
+          {
+            "pattern": "许多 + noun"
+          },
+          ", e.g. 许多人, 许多问题. A measure word is often omitted."
+        ],
+        "More common in written language than in casual speech.",
+        "许多 is similar to 很多. 许多 is a little more formal."
+      ],
+      "examples": [
+        {
+          "zh": "公园里有许多孩子在玩。",
+          "pinyin": "Gōngyuán lǐ yǒu xǔduō háizi zài wán.",
+          "en": "There are many children playing in the park."
+        },
+        {
+          "zh": "这本书讲了许多有意思的故事。",
+          "pinyin": "Zhè běn shū jiǎng le xǔduō yǒu yìsi de gùshi.",
+          "en": "This book tells many interesting stories."
+        }
+      ]
+    },
+    {
+      "hanzi": "区别",
+      "pinyin": "qūbié",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "difference; to distinguish, to differentiate",
+      "shortMeaning": "difference",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "A 和 B 的区别"
+          },
+          " (the difference between A and B), 有区别."
+        ],
+        [
+          "As a verb: ",
+          {
+            "pattern": "区别 + A 和 B"
+          },
+          ", e.g. 区别这两个词."
+        ],
+        "区别 is similar to 不同. 区别 can be a noun or a verb; 不同 is usually an adjective."
+      ],
+      "examples": [
+        {
+          "zh": "这两个词的区别是什么？",
+          "pinyin": "Zhè liǎng ge cí de qūbié shì shénme?",
+          "en": "What is the difference between these two words?"
+        },
+        {
+          "zh": "请区别这两个句子的意思。",
+          "pinyin": "Qǐng qūbié zhè liǎng ge jùzi de yìsi.",
+          "en": "Please distinguish the meanings of these two sentences."
+        }
+      ]
+    },
+    {
+      "hanzi": "暂时",
+      "pinyin": "zànshí",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "temporary; temporarily, for the time being",
+      "shortMeaning": "temporary",
+      "usage": [
+        [
+          "As an adverb before a verb: ",
+          {
+            "pattern": "暂时 + verb"
+          },
+          ", e.g. 暂时不能来, 暂时住在朋友家."
+        ],
+        [
+          "As an adjective with 的: 暂时的困难 (temporary difficulties)."
+        ],
+        "暂时 means for a short time, not permanently; 临时 means provisional or at short notice."
+      ],
+      "examples": [
+        {
+          "zh": "电梯暂时不能用，请走楼梯。",
+          "pinyin": "Diàntī zànshí bù néng yòng, qǐng zǒu lóutī.",
+          "en": "The lift is temporarily out of use; please use the stairs."
+        },
+        {
+          "zh": "这个问题暂时还没有解决，我们再想想办法。",
+          "pinyin": "Zhège wèntí zànshí hái méiyǒu jiějué, wǒmen zài xiǎngxiang bànfǎ.",
+          "en": "This problem hasn’t been solved for the time being; let’s think of another solution."
+        }
+      ]
+    },
+    {
+      "hanzi": "面对",
+      "pinyin": "miànduì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to face, to confront",
+      "shortMeaning": "to face",
+      "usage": [
+        [
+          "Followed by a problem, situation or person: ",
+          {
+            "pattern": "面对 + noun"
+          },
+          ", e.g. 面对困难 (face difficulties), 面对失败."
+        ],
+        [
+          "Often at the start of a sentence: 面对……，……"
+        ],
+        "面对 is to face a situation directly; 对面 is “opposite” as a place."
+      ],
+      "examples": [
+        {
+          "zh": "面对困难，我们要勇敢，不要放弃。",
+          "pinyin": "Miànduì kùnnan, wǒmen yào yǒnggǎn, búyào fàngqì.",
+          "en": "When facing difficulties, we should be brave and not give up."
+        },
+        {
+          "zh": "面对这么多问题，他仍然很冷静。",
+          "pinyin": "Miànduì zhème duō wèntí, tā réngrán hěn lěngjìng.",
+          "en": "Faced with so many problems, he remained calm."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "饼干 · 难道 · 得 · 坚持 · 放弃 · 注意 · 网球 · 国际 · 轻松 · 赢 · 随便 · 汗 · 通过 · 篇 · 作家 · 当时 · 可是 · 正确 · 理想 · 勇敢 · 结果 · 失败 · 过程 · 至少 · 总结 · 取 · 经历 · 许多 · 区别 · 暂时 · 面对"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下午饿了，我吃了几块",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "都十点了，",
+            {
+              "blank": ""
+            },
+            "你还没起床吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次比赛他",
+            {
+              "blank": ""
+            },
+            "了第一名，大家都为他高兴。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他每天",
+            {
+              "blank": ""
+            },
+            "跑步，身体越来越好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "遇到困难的时候，不要轻易",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "过马路的时候要",
+            {
+              "blank": ""
+            },
+            "安全。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末我常常和朋友一起打",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次",
+            {
+              "blank": ""
+            },
+            "比赛有很多国家的运动员参加。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "考试结束了，我的心情",
+            {
+              "blank": ""
+            },
+            "多了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天的比赛我们队",
+            {
+              "blank": ""
+            },
+            "了，大家高兴极了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "坐，别客气。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "跑完步以后，他出了很多",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "这次经历，他明白了很多道理。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师让我们写一",
+            {
+              "blank": ""
+            },
+            "关于旅行的文章。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这位",
+            {
+              "blank": ""
+            },
+            "写了很多有名的小说。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "我还小，很多事情都不懂。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我想去，",
+            {
+              "blank": ""
+            },
+            "今天没有时间。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请选择",
+            {
+              "blank": ""
+            },
+            "的答案。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她的",
+            {
+              "blank": ""
+            },
+            "是成为一名作家。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "面对困难，我们要",
+            {
+              "blank": ""
+            },
+            "一点儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "考试",
+            {
+              "blank": ""
+            },
+            "出来了，她考得很好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "第一次",
+            {
+              "blank": ""
+            },
+            "了没关系，再试一次吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学习的",
+            {
+              "blank": ""
+            },
+            "虽然辛苦，但是很有意思。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从这里走到学校",
+            {
+              "blank": ""
+            },
+            "要二十分钟。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每做完一件事，他都会",
+            {
+              "blank": ""
+            },
+            "一下经验。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我去银行",
+            {
+              "blank": ""
+            },
+            "一点儿钱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那次旅行是我最难忘的一次",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "公园里有",
+            {
+              "blank": ""
+            },
+            "孩子在玩。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这两个词的",
+            {
+              "blank": ""
+            },
+            "是什么？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "电梯",
+            {
+              "blank": ""
+            },
+            "不能用，请走楼梯。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "困难，我们要勇敢，不要放弃。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "饼干（……我吃了几块饼干。 …I ate a few biscuits.）",
+            "难道（……难道你还没起床吗？ …don’t tell me you still haven’t got up?）",
+            "得（……他得了第一名…… …he came first…）",
+            "坚持（他每天坚持跑步…… He keeps running every day…）",
+            "放弃（……不要轻易放弃。 …don’t give up easily.）",
+            "注意（……要注意安全。 …pay attention to safety.）",
+            "网球（……一起打网球。 …play tennis together.）",
+            "国际（这次国际比赛…… This international competition…）",
+            "轻松（……我的心情轻松多了。 …I feel much more relaxed.）",
+            "赢（……我们队赢了，大家高兴极了。 …our team won, and everyone was extremely happy.）",
+            "随便（你随便坐…… Sit wherever you like…）",
+            "汗（……他出了很多汗。 …he was sweating a lot.）",
+            "通过（通过这次经历…… Through this experience…）",
+            "篇（……写一篇关于旅行的文章。 …write an article about travel.）",
+            "作家（这位作家写了很多有名的小说。 This writer has written many famous novels.）",
+            "当时（当时我还小…… At that time I was still young…）",
+            "可是（我想去，可是今天没有时间。 I want to go, but I don’t have time today.）",
+            "正确（请选择正确的答案。 Please choose the correct answer.）",
+            "理想（她的理想是成为一名作家。 Her dream is to become a writer.）",
+            "勇敢（……我们要勇敢一点儿。 …we should be a bit braver.）",
+            "结果（考试结果出来了…… The exam results are out…）",
+            "失败（第一次失败了没关系…… It doesn’t matter if you fail the first time…）",
+            "过程（学习的过程虽然辛苦…… The process of learning is hard…）",
+            "至少（……至少要二十分钟。 …takes at least twenty minutes.）",
+            "总结（……他都会总结一下经验。 …he sums up the experience.）",
+            "取（我去银行取一点儿钱。 I’m going to the bank to withdraw some money.）",
+            "经历（……我最难忘的一次经历。 …my most unforgettable experience.）",
+            "许多（公园里有许多孩子在玩。 There are many children playing in the park.）",
+            "区别（这两个词的区别是什么？ What is the difference between these two words?）",
+            "暂时（电梯暂时不能用…… The lift is temporarily out of use…）",
+            "面对（面对困难…… When facing difficulties…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Although he failed the first time, he didn’t give up and kept practising.”",
+        "Translate into Chinese: “Through hard work, she finally passed the international exam.”",
+        "Translate into Chinese: “When facing difficulties, we should be brave and sum up our experience.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "遇到困难的时候，不要轻易放弃。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "学习的过程虽然辛苦，但是很有意思。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "都十二点了，____你还在工作吗？"
+          },
+          " A. 难道　B. 随便　C. 至少"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请在银行____一些钱，下午要买东西。"
+          },
+          " A. 取　B. 赢　C. 篇"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个问题____还没有解决，我们明天再讨论。"
+          },
+          " A. 暂时　B. 当时　C. 正确"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "老师让我们写一（　）作文。"
+          },
+          " A. 篇　B. 条　C. 位"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "____困难，他从来没有放弃自己的理想。"
+          },
+          " A. 面对　B. 通过　C. 注意"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "经历"
+          },
+          " and ",
+          {
+            "zh": "经验"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "虽然下雨，可是但是我们还是去了。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "虽然他第一次失败了，可是他没有放弃，仍然坚持练习。",
+          "通过努力，她终于通过了国际考试。",
+          "面对困难的时候，我们应该勇敢，并且总结经验。",
+          "When you run into difficulties, don’t give up easily.",
+          "The process of learning is hard, but it is very interesting.",
+          "A. 难道 — “It’s already twelve. Don’t tell me you are still working?”",
+          "A. 取 — “Please withdraw some money at the bank; we need to buy things this afternoon.”",
+          "A. 暂时 — “This problem hasn’t been solved for the time being; we’ll discuss it again tomorrow.”",
+          "A. 篇 — “The teacher asked us to write a composition.”",
+          "A. 面对 — “Facing difficulties, he never gave up his ideal.”",
+          "经历 is what a person has gone through (一次难忘的经历). 经验 is the knowledge or skill gained from experience (工作经验).",
+          {
+            "lang": "zh-Hans",
+            "content": "虽然下雨，可是我们还是去了。（“可是”和“但是”意思相同，不要连在一起用。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "听说你上星期参加了网球比赛？",
+            {
+              "blank": "（1）"
+            },
+            "怎么样？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我输了。我准备了很久，",
+            {
+              "blank": "（2）"
+            },
+            "还是没有赢。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "没关系。比赛的",
+            {
+              "blank": "（3）"
+            },
+            "比结果更重要。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "你说得对。这次比赛是我一次难忘的",
+            {
+              "blank": "（4）"
+            },
+            "，我也发现自己还有很多地方要",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "那你以后打算怎么办？"
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我不想",
+            {
+              "blank": "（6）"
+            },
+            "。我要继续",
+            {
+              "blank": "（7）"
+            },
+            "练习，每天",
+            {
+              "blank": "（8）"
+            },
+            "练一个小时。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "好！只要坚持，你一定会进步的。"
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "谢谢。",
+            {
+              "blank": "（9）"
+            },
+            "让人难过，但它也让我变得更",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "阳光总在风雨后。加油！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "结果 · 可是 · 过程 · 经历 · 注意 · 放弃 · 坚持 · 至少 · 失败 · 勇敢"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李比赛以后有什么打算？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）结果　（2）可是　（3）过程　（4）经历　（5）注意　（6）放弃　（7）坚持　（8）至少　（9）失败　（10）勇敢"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小李不想放弃，打算继续坚持练习，每天至少练一个小时。"
+          },
+          "Xiao Li doesn’t want to give up and plans to keep practising, for at least an hour every day."
+        ]
+      }
+    }
+  ]
+}

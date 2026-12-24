@@ -44,6 +44,17 @@ export function levelWordCount(levelId = defaultLevelId) {
   return chapters(levelId).reduce((n, c) => n + c.words.length, 0);
 }
 
+// Distinct hanzi of the level, matching the site: the all-words and flagged decks and the
+// landing "Review all ... words (N)" count show a repeated hanzi only once (first occurrence).
+export function levelUniqueWordCount(levelId = defaultLevelId) {
+  const seen = new Set();
+  for (const w of levelWords(levelId)) {
+    const hz = String(w.hanzi || "").trim();
+    if (hz) seen.add(hz);
+  }
+  return seen.size;
+}
+
 // All words of the level in chapter order, with chapter id and word-card anchor (#wN).
 export function levelWords(levelId = defaultLevelId) {
   const out = [];

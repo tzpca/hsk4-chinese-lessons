@@ -101,7 +101,10 @@ The test files are committed and can be reached by URL on GitHub Pages, but noth
 │       │   ├── chapter-04.json # Level 4 Chapter 4: 不要太着急赚钱 (Don't Be in Too Much of a Hurry to Make Money)
 │       │   ├── chapter-05.json # Level 4 Chapter 5: 只买对的，不买贵的 (Buy What's Right, Not What's Expensive)
 │       │   ├── chapter-06.json # Level 4 Chapter 6: 一分钱一分货 (You Get What You Pay For)
-│       │   └── chapter-07.json # Level 4 Chapter 7: 最好的医生是自己 (The Best Doctor Is Yourself)
+│       │   ├── chapter-07.json # Level 4 Chapter 7: 最好的医生是自己 (The Best Doctor Is Yourself)
+│       │   ├── chapter-08.json # Level 4 Chapter 8: 生活中不缺少美 (There Is No Lack of Beauty in Life)
+│       │   ├── chapter-09.json # Level 4 Chapter 9: 阳光总在风雨后 (Sunshine Always Comes After the Storm)
+│       │   └── chapter-10.json # Level 4 Chapter 10: 幸福的标准 (The Standard of Happiness)
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01 (old links keep working)
@@ -179,5 +182,5 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 - Inline formatting (pattern highlights, blanks, bold, Chinese spans) uses the structured rich-text format described in [DESIGN.md](DESIGN.md); never put HTML in the JSON.
 - Stroke practice uses the characters in each word's `hanzi` field; nothing extra needs to be added to the JSON for new chapters.
 - Word popovers match lesson text against the published learning words of the current level, using the browser's word segmentation plus a small audited list of combined forms. When adding chapters, no data changes are needed; new words are picked up from the chapter files automatically.
-- Level 4 Chapters 1 to 7 follow textbook Lessons 1 to 7 and list every vocabulary item of those lessons. For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
+- Level 4 Chapters 1 to 10 follow textbook Lessons 1 to 10 and list every vocabulary item of those lessons. For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
 - The home page lists a level's chapters in the order of that level's "chapters" list in data/index.json. "Latest chapter" opens the last chapter in that list, and previous/next links follow the same order, so adding a chapter to the list updates all three.

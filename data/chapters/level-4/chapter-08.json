@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": 2,
+  "id": "08",
+  "title": "生活中不缺少美 (There Is No Lack of Beauty in Life)",
+  "words": [
+    {
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "chocolate",
+      "shortMeaning": "chocolate",
+      "usage": [
+        "A loanword from “chocolate”. Measure words: 一块巧克力 (a piece of chocolate), 一盒巧克力 (a box of chocolates).",
+        "Common combinations: 巧克力蛋糕 (chocolate cake), 巧克力糖 (chocolate sweets), 黑巧克力 (dark chocolate).",
+        "巧克力 is the food itself; it is not used for the colour brown (use 咖啡色 or 棕色)."
+      ],
+      "examples": [
+        {
+          "zh": "孩子们都很喜欢吃巧克力。",
+          "pinyin": "Háizimen dōu hěn xǐhuan chī qiǎokèlì.",
+          "en": "Children all love eating chocolate."
+        },
+        {
+          "zh": "她生日那天，男朋友送了她一盒巧克力。",
+          "pinyin": "Tā shēngrì nà tiān, nánpéngyou sòng le tā yì hé qiǎokèlì.",
+          "en": "On her birthday, her boyfriend gave her a box of chocolates."
+        }
+      ]
+    },
+    {
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "relative, relation (family)",
+      "shortMeaning": "relative",
+      "usage": [
+        "Family members outside the immediate household, such as uncles, aunts and cousins. Measure word 个 or 位: 一个亲戚, 一位亲戚.",
+        [
+          "Common combinations: ",
+          {
+            "pattern": "走亲戚"
+          },
+          " (visit relatives), ",
+          {
+            "pattern": "亲戚朋友"
+          },
+          " (relatives and friends)."
+        ],
+        "The second syllable is neutral: qīnqi. 亲戚 is broader than 家人, which usually means the people in one’s own household."
+      ],
+      "examples": [
+        {
+          "zh": "春节的时候，我们全家去外地看亲戚。",
+          "pinyin": "Chūnjié de shíhou, wǒmen quán jiā qù wàidì kàn qīnqi.",
+          "en": "During the Spring Festival, our whole family goes out of town to visit relatives."
+        },
+        {
+          "zh": "他在北京没有亲戚，有困难的时候常常找朋友帮忙。",
+          "pinyin": "Tā zài Běijīng méiyǒu qīnqi, yǒu kùnnan de shíhou chángcháng zhǎo péngyou bāngmáng.",
+          "en": "He has no relatives in Beijing, so when he has difficulties he often asks friends for help."
+        }
+      ]
+    },
+    {
+      "hanzi": "伤心",
+      "pinyin": "shāngxīn",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "sad, heartbroken; to be sad, to grieve",
+      "shortMeaning": "sad / heartbroken",
+      "usage": [
+        [
+          "Describes deep sadness: ",
+          {
+            "pattern": "很伤心"
+          },
+          ", ",
+          {
+            "pattern": "伤心地哭了"
+          },
+          " (cried sadly)."
+        ],
+        [
+          "Can take a cause with 为: ",
+          {
+            "pattern": "为 + something + 伤心"
+          },
+          ", e.g. 别为这件事伤心了。"
+        ],
+        "伤心 is stronger and more emotional than 难过; 难过 can also mean feeling unwell."
+      ],
+      "examples": [
+        {
+          "zh": "听到奶奶生病的消息，她伤心得哭了。",
+          "pinyin": "Tīngdào nǎinai shēngbìng de xiāoxi, tā shāngxīn de kū le.",
+          "en": "When she heard that her grandmother was ill, she was so sad that she cried."
+        },
+        {
+          "zh": "别伤心了，事情已经过去了，我们一起想办法吧。",
+          "pinyin": "Bié shāngxīn le, shìqing yǐjīng guòqù le, wǒmen yìqǐ xiǎng bànfǎ ba.",
+          "en": "Don’t be sad; it’s over now. Let’s think of a solution together."
+        }
+      ]
+    },
+    {
+      "hanzi": "使",
+      "pinyin": "shǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to make, to cause, to enable; (formal) to use",
+      "shortMeaning": "to make / cause",
+      "usage": [
+        [
+          "Most often in the pattern ",
+          {
+            "pattern": "使 + somebody/something + verb/adjective"
+          },
+          ", meaning “make someone do or feel something”: 运动使人健康。"
+        ],
+        "In written or formal language, 使 can mean “to use”: 使用 is the common everyday word for “to use”.",
+        "使 is more formal than 让. In conversation, 让 is more common: 这个消息让我很高兴。"
+      ],
+      "examples": [
+        {
+          "zh": "每天锻炼使她的身体越来越好。",
+          "pinyin": "Měi tiān duànliàn shǐ tā de shēntǐ yuèláiyuè hǎo.",
+          "en": "Exercising every day makes her health better and better."
+        },
+        {
+          "zh": "这个好消息使我感到非常高兴。",
+          "pinyin": "Zhège hǎo xiāoxi shǐ wǒ gǎndào fēicháng gāoxìng.",
+          "en": "This good news made me feel very happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mood, state of mind, feelings",
+      "shortMeaning": "mood",
+      "usage": [
+        [
+          "Common combinations: ",
+          {
+            "pattern": "心情好/不好"
+          },
+          " (be in a good/bad mood), ",
+          {
+            "pattern": "心情愉快"
+          },
+          " (be in a cheerful mood)."
+        ],
+        "Measure word 种: 用一种轻松的心情 (with a relaxed state of mind).",
+        "心情 is how you feel at a particular time; 性格 is your long-term personality."
+      ],
+      "examples": [
+        {
+          "zh": "今天天气很好，我的心情也不错。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo, wǒ de xīnqíng yě búcuò.",
+          "en": "The weather is nice today, and I’m in a good mood too."
+        },
+        {
+          "zh": "听到这个消息以后，他的心情变得很不好。",
+          "pinyin": "Tīngdào zhège xiāoxi yǐhòu, tā de xīnqíng biàn de hěn bù hǎo.",
+          "en": "After hearing this news, he got into a very bad mood."
+        }
+      ]
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yúkuài",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "happy, pleasant, cheerful",
+      "shortMeaning": "happy / pleasant",
+      "usage": [
+        [
+          "Describes a pleasant feeling or experience: ",
+          {
+            "pattern": "心情愉快"
+          },
+          ", ",
+          {
+            "pattern": "愉快的旅行"
+          },
+          " (a pleasant trip)."
+        ],
+        [
+          "Often used in good wishes: ",
+          {
+            "pattern": "祝你周末愉快！"
+          },
+          " (Have a nice weekend!), 祝你旅途愉快！"
+        ],
+        "愉快 is a little more formal than 高兴 or 快乐, and often describes an experience as well as a feeling."
+      ],
+      "examples": [
+        {
+          "zh": "祝你周末愉快！",
+          "pinyin": "Zhù nǐ zhōumò yúkuài!",
+          "en": "Have a nice weekend!"
+        },
+        {
+          "zh": "我们在海边度过了一个愉快的下午。",
+          "pinyin": "Wǒmen zài hǎi biān dùguò le yí ge yúkuài de xiàwǔ.",
+          "en": "We spent a pleasant afternoon by the sea."
+        }
+      ]
+    },
+    {
+      "hanzi": "景色",
+      "pinyin": "jǐngsè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "scenery, view, landscape",
+      "shortMeaning": "scenery",
+      "usage": [
+        [
+          "Describes natural or outdoor views: ",
+          {
+            "pattern": "景色很美"
+          },
+          " (the scenery is beautiful), 山上的景色."
+        ],
+        "Measure word 处 or 片 for places with scenery, but usually no measure word when talking about scenery in general.",
+        "景色 is the view itself; 风景 is very similar and often interchangeable. 颜色 is colour."
+      ],
+      "examples": [
+        {
+          "zh": "秋天的时候，山上的景色特别漂亮。",
+          "pinyin": "Qiūtiān de shíhou, shān shàng de jǐngsè tèbié piàoliang.",
+          "en": "In autumn, the scenery in the mountains is especially beautiful."
+        },
+        {
+          "zh": "我们站在高处，欣赏着远处美丽的景色。",
+          "pinyin": "Wǒmen zhàn zài gāochù, xīnshǎng zhe yuǎnchù měilì de jǐngsè.",
+          "en": "We stood on high ground, enjoying the beautiful scenery in the distance."
+        }
+      ]
+    },
+    {
+      "hanzi": "放松",
+      "pinyin": "fàngsōng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to relax, to loosen; relaxed",
+      "shortMeaning": "to relax",
+      "usage": [
+        [
+          "Relax the body or mind: ",
+          {
+            "pattern": "放松一下"
+          },
+          " (relax a bit), 放松心情 (relax one’s mind)."
+        ],
+        [
+          "As an adjective: 考试以后，大家都很放松。"
+        ],
+        "放松 is about letting go of tension; 轻松 describes a light, easy feeling or task."
+      ],
+      "examples": [
+        {
+          "zh": "工作了一天，晚上听听音乐，放松一下。",
+          "pinyin": "Gōngzuò le yì tiān, wǎnshang tīngting yīnyuè, fàngsōng yíxià.",
+          "en": "After a day’s work, listen to some music in the evening to relax a bit."
+        },
+        {
+          "zh": "考试结束了，大家终于可以放松了。",
+          "pinyin": "Kǎoshì jiéshù le, dàjiā zhōngyú kěyǐ fàngsōng le.",
+          "en": "The exam is over, and everyone can finally relax."
+        }
+      ]
+    },
+    {
+      "hanzi": "压力",
+      "pinyin": "yālì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "pressure, stress",
+      "shortMeaning": "pressure",
+      "usage": [
+        [
+          "Physical or mental pressure: ",
+          {
+            "pattern": "工作压力"
+          },
+          " (work pressure), ",
+          {
+            "pattern": "学习压力"
+          },
+          " (study pressure)."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "压力很大"
+          },
+          " (the pressure is great), ",
+          {
+            "pattern": "减轻压力"
+          },
+          " (reduce pressure), 缓解压力."
+        ],
+        "压力 can be physical (水的压力) but in daily life usually means mental stress."
+      ],
+      "examples": [
+        {
+          "zh": "最近工作压力很大，他常常睡不好。",
+          "pinyin": "Zuìjìn gōngzuò yālì hěn dà, tā chángcháng shuì bu hǎo.",
+          "en": "Recently the pressure at work has been heavy, and he often can’t sleep well."
+        },
+        {
+          "zh": "听音乐、散步都可以帮助我们减轻压力。",
+          "pinyin": "Tīng yīnyuè, sànbù dōu kěyǐ bāngzhù wǒmen jiǎnqīng yālì.",
+          "en": "Listening to music and taking walks can both help us reduce stress."
+        }
+      ]
+    },
+    {
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to recall, to remember, to look back on; memory, recollection",
+      "shortMeaning": "to recall / memory",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "回忆 + past event"
+          },
+          ", e.g. 回忆小时候的事情 (recall things from childhood)."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "美好的回忆"
+          },
+          " (happy memories). Measure word 段: 一段回忆."
+        ],
+        "回忆 looks back on the past on purpose; 记得 means still having something in memory."
+      ],
+      "examples": [
+        {
+          "zh": "看到这张照片，我就回忆起小时候的生活。",
+          "pinyin": "Kàndào zhè zhāng zhàopiàn, wǒ jiù huíyì qǐ xiǎoshíhou de shēnghuó.",
+          "en": "When I see this photo, I recall my life as a child."
+        },
+        {
+          "zh": "那次旅行给我留下了美好的回忆。",
+          "pinyin": "Nà cì lǚxíng gěi wǒ liúxià le měihǎo de huíyì.",
+          "en": "That trip left me with happy memories."
+        }
+      ]
+    },
+    {
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to happen, to occur, to take place",
+      "shortMeaning": "to happen",
+      "usage": [
+        [
+          "The thing that happens is usually the subject: ",
+          {
+            "pattern": "发生 + 了 + event"
+          },
+          ", e.g. 发生了一件事, or 事情发生在昨天。"
+        ],
+        [
+          "Common questions: ",
+          {
+            "pattern": "发生了什么事？"
+          },
+          " (What happened?)"
+        ],
+        "发生 is used for events, often unexpected ones; 出现 means “to appear”."
+      ],
+      "examples": [
+        {
+          "zh": "昨天晚上这里发生了一件奇怪的事。",
+          "pinyin": "Zuótiān wǎnshang zhèlǐ fāshēng le yí jiàn qíguài de shì.",
+          "en": "Something strange happened here last night."
+        },
+        {
+          "zh": "路上发生了交通事故，所以我们来晚了。",
+          "pinyin": "Lùshang fāshēng le jiāotōng shìgù, suǒyǐ wǒmen lái wǎn le.",
+          "en": "There was a traffic accident on the road, so we arrived late."
+        }
+      ]
+    },
+    {
+      "hanzi": "成为",
+      "pinyin": "chéngwéi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to become, to turn into",
+      "shortMeaning": "to become",
+      "usage": [
+        [
+          "Followed by a noun: ",
+          {
+            "pattern": "成为 + noun"
+          },
+          ", e.g. 成为一名医生 (become a doctor), 成为好朋友."
+        ],
+        "Often used for a change of identity, role or status, and common in written language.",
+        "成为 is followed by a noun; 变得 is usually followed by an adjective: 天气变得冷了。"
+      ],
+      "examples": [
+        {
+          "zh": "他从小就想成为一名医生。",
+          "pinyin": "Tā cóngxiǎo jiù xiǎng chéngwéi yì míng yīshēng.",
+          "en": "Ever since he was little, he has wanted to become a doctor."
+        },
+        {
+          "zh": "经过几年的努力，她成为了公司的经理。",
+          "pinyin": "Jīngguò jǐ nián de nǔlì, tā chéngwéi le gōngsī de jīnglǐ.",
+          "en": "After several years of hard work, she became the manager of the company."
+        }
+      ]
+    },
+    {
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "as long as, provided that",
+      "shortMeaning": "as long as",
+      "usage": [
+        [
+          "Introduces a sufficient condition, usually followed by ",
+          {
+            "pattern": "就"
+          },
+          ": ",
+          {
+            "pattern": "只要……，就……"
+          },
+          " (as long as…, then…)."
+        ],
+        "The 只要 clause can come before or after the subject: 只要你努力，就能成功。/ 你只要努力，就能成功。",
+        "只要 gives a condition that is enough; 只有……才…… means “only if…”. 就要 is “be about to”."
+      ],
+      "examples": [
+        {
+          "zh": "只要你每天坚持练习，就一定能说得越来越好。",
+          "pinyin": "Zhǐyào nǐ měi tiān jiānchí liànxí, jiù yídìng néng shuō de yuèláiyuè hǎo.",
+          "en": "As long as you keep practising every day, you will surely speak better and better."
+        },
+        {
+          "zh": "只要天气好，我们就去公园散步。",
+          "pinyin": "Zhǐyào tiānqì hǎo, wǒmen jiù qù gōngyuán sànbù.",
+          "en": "As long as the weather is good, we’ll go for a walk in the park."
+        }
+      ]
+    },
+    {
+      "hanzi": "师傅",
+      "pinyin": "shīfu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "master worker, skilled worker; polite form of address for a skilled worker or driver",
+      "shortMeaning": "master worker",
+      "usage": [
+        "A person skilled in a trade, such as a cook, repair worker or driver. Measure word 位.",
+        [
+          "Polite way to address such a person, or a taxi driver: ",
+          {
+            "pattern": "师傅，请在前面停车。"
+          }
+        ],
+        "The second syllable is neutral: shīfu. 师傅 is different from 师父 (one’s teacher in a trade or martial art), though they sound the same."
+      ],
+      "examples": [
+        {
+          "zh": "师傅，请问去火车站怎么走？",
+          "pinyin": "Shīfu, qǐngwèn qù huǒchēzhàn zěnme zǒu?",
+          "en": "Excuse me, sir, how do I get to the railway station?"
+        },
+        {
+          "zh": "这位师傅修电视的技术很好，大家都喜欢找他。",
+          "pinyin": "Zhè wèi shīfu xiū diànshì de jìshù hěn hǎo, dàjiā dōu xǐhuan zhǎo tā.",
+          "en": "This technician is very good at repairing TVs, and everyone likes to ask him for help."
+        }
+      ]
+    },
+    {
+      "hanzi": "大使馆",
+      "pinyin": "dàshǐguǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "embassy",
+      "shortMeaning": "embassy",
+      "usage": [
+        [
+          "The office of a country’s ambassador in another country: ",
+          {
+            "pattern": "中国大使馆"
+          },
+          " (the Chinese Embassy), 去大使馆办签证."
+        ],
+        "Measure word 个 or 座.",
+        "大使 is an ambassador; 大使馆 is the embassy building or office. A consulate is 领事馆."
+      ],
+      "examples": [
+        {
+          "zh": "我明天要去大使馆办签证。",
+          "pinyin": "Wǒ míngtiān yào qù dàshǐguǎn bàn qiānzhèng.",
+          "en": "Tomorrow I have to go to the embassy to apply for a visa."
+        },
+        {
+          "zh": "大使馆离我们学校不远，坐地铁二十分钟就到了。",
+          "pinyin": "Dàshǐguǎn lí wǒmen xuéxiào bù yuǎn, zuò dìtiě èrshí fēnzhōng jiù dào le.",
+          "en": "The embassy isn’t far from our school; you can get there in twenty minutes by subway."
+        }
+      ]
+    },
+    {
+      "hanzi": "堵车",
+      "pinyin": "dǔchē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be stuck in traffic, to have a traffic jam",
+      "shortMeaning": "traffic jam",
+      "usage": [
+        [
+          "A verb-object phrase: ",
+          {
+            "pattern": "堵车了"
+          },
+          " (there is a traffic jam), 路上堵车."
+        ],
+        [
+          "Often used to explain being late: ",
+          {
+            "pattern": "因为堵车"
+          },
+          " (because of traffic)."
+        ],
+        "堵车 describes the situation of traffic being blocked; 交通堵塞 is the more formal noun."
+      ],
+      "examples": [
+        {
+          "zh": "早上上班的时候常常堵车，所以我提前出门。",
+          "pinyin": "Zǎoshang shàngbān de shíhou chángcháng dǔchē, suǒyǐ wǒ tíqián chūmén.",
+          "en": "There is often a traffic jam on the way to work in the morning, so I leave early."
+        },
+        {
+          "zh": "对不起，我来晚了，路上堵车堵得很厉害。",
+          "pinyin": "Duìbuqǐ, wǒ lái wǎn le, lùshang dǔchē dǔ de hěn lìhai.",
+          "en": "Sorry I’m late; the traffic on the way was really bad."
+        }
+      ]
+    },
+    {
+      "hanzi": "距离",
+      "pinyin": "jùlí",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "distance; to be at a distance from",
+      "shortMeaning": "distance",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "A 和 B 之间的距离"
+          },
+          " (the distance between A and B), 距离很远."
+        ],
+        [
+          "As a verb, “to be … away from”: ",
+          {
+            "pattern": "A 距离 B + distance"
+          },
+          ", e.g. 我家距离学校两公里。"
+        ],
+        "距离 is more formal than 离. In conversation 离 is more common: 我家离学校很近。"
+      ],
+      "examples": [
+        {
+          "zh": "从我家到公司的距离不太远，走路二十分钟就到了。",
+          "pinyin": "Cóng wǒ jiā dào gōngsī de jùlí bú tài yuǎn, zǒulù èrshí fēnzhōng jiù dào le.",
+          "en": "The distance from my home to the company isn’t too far; it takes twenty minutes on foot."
+        },
+        {
+          "zh": "这两个城市之间的距离大约有三百公里。",
+          "pinyin": "Zhè liǎng ge chéngshì zhījiān de jùlí dàyuē yǒu sānbǎi gōnglǐ.",
+          "en": "The distance between these two cities is about three hundred kilometres."
+        }
+      ]
+    },
+    {
+      "hanzi": "耐心",
+      "pinyin": "nàixīn",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "patient; patience",
+      "shortMeaning": "patient / patience",
+      "usage": [
+        [
+          {
+            "pattern": "很有耐心"
+          },
+          " (very patient; 耐心 is a noun here), ",
+          {
+            "pattern": "耐心地 + verb"
+          },
+          " (do something patiently)."
+        ],
+        [
+          "As a noun: 做这件事需要耐心 (doing this requires patience), 失去耐心."
+        ],
+        "耐心 is patience with people or tasks; 细心 means careful and attentive to detail."
+      ],
+      "examples": [
+        {
+          "zh": "老师很有耐心，每个问题都讲得很清楚。",
+          "pinyin": "Lǎoshī hěn yǒu nàixīn, měi ge wèntí dōu jiǎng de hěn qīngchu.",
+          "en": "The teacher is very patient and explains every question clearly."
+        },
+        {
+          "zh": "孩子还小，请你耐心地教他。",
+          "pinyin": "Háizi hái xiǎo, qǐng nǐ nàixīn de jiāo tā.",
+          "en": "The child is still small, so please teach him patiently."
+        }
+      ]
+    },
+    {
+      "hanzi": "生命",
+      "pinyin": "shēngmìng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "life (as opposed to death)",
+      "shortMeaning": "life",
+      "usage": [
+        [
+          "Life in the biological sense: ",
+          {
+            "pattern": "保护生命"
+          },
+          " (protect life), 挽救生命 (save a life)."
+        ],
+        "Measure word 条: 一条生命 (a life).",
+        "生命 is life as opposed to death; 生活 is daily life or living; 一生 is a person’s whole lifetime."
+      ],
+      "examples": [
+        {
+          "zh": "医生们努力工作，挽救了许多人的生命。",
+          "pinyin": "Yīshēngmen nǔlì gōngzuò, wǎnjiù le xǔduō rén de shēngmìng.",
+          "en": "The doctors worked hard and saved many people’s lives."
+        },
+        {
+          "zh": "生命只有一次，我们应该珍惜每一天。",
+          "pinyin": "Shēngmìng zhǐyǒu yí cì, wǒmen yīnggāi zhēnxī měi yì tiān.",
+          "en": "We only live once, so we should cherish every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "缺少",
+      "pinyin": "quēshǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lack, to be short of, to be missing",
+      "shortMeaning": "to lack",
+      "usage": [
+        [
+          "Followed by the thing that is lacking: ",
+          {
+            "pattern": "缺少 + noun"
+          },
+          ", e.g. 缺少经验 (lack experience), 缺少时间."
+        ],
+        "The subject can be a person or a place/situation: 这个城市缺少绿色.",
+        "缺少 is close to 缺乏, which is more formal. 少 as a verb can also mean “to be short of”."
+      ],
+      "examples": [
+        {
+          "zh": "他刚开始工作，还缺少经验。",
+          "pinyin": "Tā gāng kāishǐ gōngzuò, hái quēshǎo jīngyàn.",
+          "en": "He has just started working and still lacks experience."
+        },
+        {
+          "zh": "生活中不缺少美，而是缺少发现美的眼睛。",
+          "pinyin": "Shēnghuó zhōng bù quēshǎo měi, ér shì quēshǎo fāxiàn měi de yǎnjing.",
+          "en": "Life is not short of beauty; what is lacking are eyes that discover beauty."
+        }
+      ]
+    },
+    {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "everywhere, all over",
+      "shortMeaning": "everywhere",
+      "usage": [
+        [
+          "Before a verb or at the start of a clause: ",
+          {
+            "pattern": "到处 + verb"
+          },
+          ", e.g. 到处走走 (walk around everywhere), 到处都是人."
+        ],
+        [
+          "Often followed by ",
+          {
+            "pattern": "都"
+          },
+          ": 春天来了，到处都是花。"
+        ],
+        "到处 means “in every place”; 处处 is similar but more literary."
+      ],
+      "examples": [
+        {
+          "zh": "周末公园里到处都是人，非常热闹。",
+          "pinyin": "Zhōumò gōngyuán lǐ dàochù dōu shì rén, fēicháng rènao.",
+          "en": "At weekends the park is full of people everywhere and very lively."
+        },
+        {
+          "zh": "我到处找我的钥匙，最后在包里找到了。",
+          "pinyin": "Wǒ dàochù zhǎo wǒ de yàoshi, zuìhòu zài bāo lǐ zhǎodào le.",
+          "en": "I looked everywhere for my keys and finally found them in my bag."
+        }
+      ]
+    },
+    {
+      "hanzi": "态度",
+      "pinyin": "tàidu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "attitude, manner",
+      "shortMeaning": "attitude",
+      "usage": [
+        [
+          "One’s attitude towards something: ",
+          {
+            "pattern": "对 + something + 的态度"
+          },
+          ", e.g. 他对工作的态度很认真。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "态度很好/不好"
+          },
+          " (have a good/bad manner), 服务态度 (service attitude)."
+        ],
+        "The second syllable is neutral: tàidu. 态度 describes how a person behaves or feels about something; 样子 is appearance."
+      ],
+      "examples": [
+        {
+          "zh": "这家商店的服务员态度很好，顾客都很满意。",
+          "pinyin": "Zhè jiā shāngdiàn de fúwùyuán tàidu hěn hǎo, gùkè dōu hěn mǎnyì.",
+          "en": "The staff at this shop have a very good manner, and the customers are all satisfied."
+        },
+        {
+          "zh": "他对学习的态度很认真，所以进步很快。",
+          "pinyin": "Tā duì xuéxí de tàidu hěn rènzhēn, suǒyǐ jìnbù hěn kuài.",
+          "en": "His attitude to study is very serious, so he makes rapid progress."
+        }
+      ]
+    },
+    {
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "therefore, so, for this reason",
+      "shortMeaning": "therefore",
+      "usage": [
+        [
+          "Introduces a result, usually at the start of the second clause: ",
+          {
+            "pattern": "……，因此……"
+          }
+        ],
+        "Often follows a clause that gives the reason; 因为……，所以…… is the more common pair in speech, while 因此 usually stands alone at the start of the result clause.",
+        "因此 is more formal and written than 所以. Don’t use 因为 and 因此 together in casual speech if 所以 is enough."
+      ],
+      "examples": [
+        {
+          "zh": "他每天坚持锻炼，因此身体一直很好。",
+          "pinyin": "Tā měi tiān jiānchí duànliàn, yīncǐ shēntǐ yìzhí hěn hǎo.",
+          "en": "He keeps exercising every day, and therefore he has always been in good health."
+        },
+        {
+          "zh": "今天路上堵车，因此我迟到了十分钟。",
+          "pinyin": "Jīntiān lùshang dǔchē, yīncǐ wǒ chídào le shí fēnzhōng.",
+          "en": "There was a traffic jam today, so I was ten minutes late."
+        }
+      ]
+    },
+    {
+      "hanzi": "科学",
+      "pinyin": "kēxué",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "science; scientific",
+      "shortMeaning": "science",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "学习科学"
+          },
+          ", 科学家 (scientist)."
+        ],
+        [
+          "As an adjective, “scientific, rational”: ",
+          {
+            "pattern": "科学的方法"
+          },
+          " (a scientific method), 这样安排很科学."
+        ],
+        "科学 as an adjective means based on reason or good method, not just about science as a subject."
+      ],
+      "examples": [
+        {
+          "zh": "他对科学很感兴趣，长大以后想当科学家。",
+          "pinyin": "Tā duì kēxué hěn gǎn xìngqù, zhǎngdà yǐhòu xiǎng dāng kēxuéjiā.",
+          "en": "He is very interested in science and wants to be a scientist when he grows up."
+        },
+        {
+          "zh": "学习要有科学的方法，不能只靠努力。",
+          "pinyin": "Xuéxí yào yǒu kēxué de fāngfǎ, bù néng zhǐ kào nǔlì.",
+          "en": "Studying needs a scientific method; you can’t rely on hard work alone."
+        }
+      ]
+    },
+    {
+      "hanzi": "证明",
+      "pinyin": "zhèngmíng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to prove, to certify; proof, certificate",
+      "shortMeaning": "to prove / proof",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "证明 + clause/noun"
+          },
+          ", e.g. 事实证明…… (facts prove that…)."
+        ],
+        "As a noun, “proof” or “certificate”: 拿出证明 (show proof), 开证明 (issue a certificate). Measure word 张 or 份.",
+        "证明 shows that something is true; 说明 means “to explain” or “to show”."
+      ],
+      "examples": [
+        {
+          "zh": "事实证明，他的想法是正确的。",
+          "pinyin": "Shìshí zhèngmíng, tā de xiǎngfǎ shì zhèngquè de.",
+          "en": "The facts proved that his idea was correct."
+        },
+        {
+          "zh": "请带上能证明你是学生的证件，这样可以买便宜一些的票。",
+          "pinyin": "Qǐng dài shàng néng zhèngmíng nǐ shì xuésheng de zhèngjiàn, zhèyàng kěyǐ mǎi piányi yìxiē de piào.",
+          "en": "Please bring a document that proves you are a student, so you can buy a slightly cheaper ticket."
+        }
+      ]
+    },
+    {
+      "hanzi": "往往",
+      "pinyin": "wǎngwǎng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "often, frequently, more often than not",
+      "shortMeaning": "often",
+      "usage": [
+        [
+          "Before a verb, describing what usually happens in a certain situation: ",
+          {
+            "pattern": "往往 + verb"
+          }
+        ],
+        "Often used for a general tendency based on past experience, not for one planned future action.",
+        "往往 is about what usually happens under certain conditions; 常常 simply means “often”. Don’t say 明天我往往去…."
+      ],
+      "examples": [
+        {
+          "zh": "周末的商场往往人很多，最好早点去。",
+          "pinyin": "Zhōumò de shāngchǎng wǎngwǎng rén hěn duō, zuìhǎo zǎodiǎn qù.",
+          "en": "Shopping malls are often crowded at weekends, so it’s best to go early."
+        },
+        {
+          "zh": "他往往工作到很晚才回家。",
+          "pinyin": "Tā wǎngwǎng gōngzuò dào hěn wǎn cái huí jiā.",
+          "en": "He often works until very late before going home."
+        }
+      ]
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "sunshine, sunlight; sunny, cheerful",
+      "shortMeaning": "sunshine",
+      "usage": [
+        "As a noun: 阳光很好 (the sunshine is nice), 在阳光下 (in the sunshine), 享受阳光 (enjoy the sunshine).",
+        [
+          "As an adjective, describing a cheerful person: 他是一个阳光的男孩。"
+        ],
+        "阳光 is sunlight; 太阳 is the sun itself."
+      ],
+      "examples": [
+        {
+          "zh": "早上的阳光从窗户照进来，房间里很亮。",
+          "pinyin": "Zǎoshang de yángguāng cóng chuānghu zhào jìnlái, fángjiān lǐ hěn liàng.",
+          "en": "The morning sunshine shines in through the window, and the room is very bright."
+        },
+        {
+          "zh": "多出去晒晒太阳，享受阳光，对身体有好处。",
+          "pinyin": "Duō chūqù shàishai tàiyáng, xiǎngshòu yángguāng, duì shēntǐ yǒu hǎochu.",
+          "en": "Going out more to enjoy the sunshine is good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "积极",
+      "pinyin": "jījí",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "active, positive, proactive",
+      "shortMeaning": "active / positive",
+      "usage": [
+        [
+          "Active and willing: ",
+          {
+            "pattern": "积极参加"
+          },
+          " (take an active part in), 工作很积极."
+        ],
+        [
+          "Positive in outlook: ",
+          {
+            "pattern": "积极的态度"
+          },
+          " (a positive attitude), 积极的影响."
+        ],
+        "积极 is the opposite of 消极 (passive, negative). It is different from 主动, which stresses taking the initiative."
+      ],
+      "examples": [
+        {
+          "zh": "她在班里很积极，每次活动都参加。",
+          "pinyin": "Tā zài bān lǐ hěn jījí, měi cì huódòng dōu cānjiā.",
+          "en": "She is very active in class and takes part in every activity."
+        },
+        {
+          "zh": "遇到困难的时候，我们应该保持积极的态度。",
+          "pinyin": "Yùdào kùnnan de shíhou, wǒmen yīnggāi bǎochí jījí de tàidu.",
+          "en": "When we meet difficulties, we should keep a positive attitude."
+        }
+      ]
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "characteristic, feature, distinguishing trait",
+      "shortMeaning": "characteristic",
+      "usage": [
+        [
+          "A feature that makes someone or something different: ",
+          {
+            "pattern": "……的特点"
+          },
+          ", e.g. 这个城市的特点."
+        ],
+        "Measure word 个: 一个特点. Often used with 有: 有什么特点？",
+        "特点 is a neutral characteristic; 优点 is a good point, and 缺点 is a weak point."
+      ],
+      "examples": [
+        {
+          "zh": "每个地方都有自己的特点。",
+          "pinyin": "Měi ge dìfang dōu yǒu zìjǐ de tèdiǎn.",
+          "en": "Every place has its own characteristics."
+        },
+        {
+          "zh": "这种水果的特点是又甜又便宜。",
+          "pinyin": "Zhè zhǒng shuǐguǒ de tèdiǎn shì yòu tián yòu piányi.",
+          "en": "The characteristic of this kind of fruit is that it is both sweet and cheap."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "巧克力 · 亲戚 · 伤心 · 使 · 心情 · 愉快 · 景色 · 放松 · 压力 · 回忆 · 发生 · 成为 · 只要 · 师傅 · 大使馆 · 堵车 · 距离 · 耐心 · 生命 · 缺少 · 到处 · 态度 · 因此 · 科学 · 证明 · 往往 · 阳光 · 积极 · 特点"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子们都喜欢吃",
+            {
+              "blank": ""
+            },
+            "，但是吃太多对牙不好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "过年的时候，我们常常去看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小狗丢了，她",
+            {
+              "blank": ""
+            },
+            "得哭了好几天。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多运动",
+            {
+              "blank": ""
+            },
+            "人身体健康，心情也会更好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到这个好消息，我的",
+            {
+              "blank": ""
+            },
+            "特别好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "祝你旅行",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这里的",
+            {
+              "blank": ""
+            },
+            "非常美，很多游客来拍照。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "工作累了，听听音乐，",
+            {
+              "blank": ""
+            },
+            "一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "最近考试太多，他的",
+            {
+              "blank": ""
+            },
+            "很大，晚上睡不好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "看到老照片，她",
+            {
+              "blank": ""
+            },
+            "起了小时候的生活。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天这里",
+            {
+              "blank": ""
+            },
+            "了一件奇怪的事情。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他努力学习，后来",
+            {
+              "blank": ""
+            },
+            "了一名优秀的医生。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "你每天坚持练习，就一定能进步。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "，请问去火车站怎么走？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我明天要去",
+            {
+              "blank": ""
+            },
+            "办签证。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早上上班的时候常常",
+            {
+              "blank": ""
+            },
+            "，所以我提前出门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从我家到学校的",
+            {
+              "blank": ""
+            },
+            "不太远，走路十分钟就到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师很有",
+            {
+              "blank": ""
+            },
+            "，一遍一遍地教我们。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "只有一次，我们应该珍惜每一天。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他刚开始工作，还",
+            {
+              "blank": ""
+            },
+            "经验。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春天来了，公园里",
+            {
+              "blank": ""
+            },
+            "都是花。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家商店的服务员",
+            {
+              "blank": ""
+            },
+            "很好，顾客都很满意。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他每天坚持锻炼，",
+            {
+              "blank": ""
+            },
+            "身体一直很好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他对",
+            {
+              "blank": ""
+            },
+            "很感兴趣，长大以后想当科学家。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "事实",
+            {
+              "blank": ""
+            },
+            "，他的想法是正确的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末的商场",
+            {
+              "blank": ""
+            },
+            "人很多，最好早点去。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早上的",
+            {
+              "blank": ""
+            },
+            "从窗户照进来，房间里很亮。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "遇到困难的时候，我们应该保持",
+            {
+              "blank": ""
+            },
+            "的态度。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每个地方都有自己的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "巧克力（孩子们都喜欢吃巧克力…… Children all like eating chocolate…）",
+            "亲戚（……我们常常去看亲戚。 …we often go to visit relatives.）",
+            "伤心（……她伤心得哭了好几天。 …she was so sad that she cried for several days.）",
+            "使（多运动使人身体健康…… Exercising more makes people healthy…）",
+            "心情（……我的心情特别好。 …I was in a particularly good mood.）",
+            "愉快（祝你旅行愉快！ Have a pleasant trip!）",
+            "景色（这里的景色非常美…… The scenery here is very beautiful…）",
+            "放松（……放松一下吧。 …relax a bit.）",
+            "压力（……他的压力很大…… …he is under a lot of pressure…）",
+            "回忆（……她回忆起了小时候的生活。 …she recalled her life as a child.）",
+            "发生（昨天这里发生了一件奇怪的事情。 Something strange happened here yesterday.）",
+            "成为（……后来成为了一名优秀的医生。 …later he became an outstanding doctor.）",
+            "只要（只要你每天坚持练习…… As long as you keep practising every day…）",
+            "师傅（师傅，请问去火车站怎么走？ Excuse me, sir, how do I get to the railway station?）",
+            "大使馆（我明天要去大使馆办签证。 Tomorrow I’m going to the embassy to apply for a visa.）",
+            "堵车（早上上班的时候常常堵车…… There is often a traffic jam on the way to work in the morning…）",
+            "距离（从我家到学校的距离不太远…… The distance from my home to the school isn’t too far…）",
+            "耐心（老师很有耐心…… The teacher is very patient…）",
+            "生命（生命只有一次…… We only live once…）",
+            "缺少（……还缺少经验。 …still lacks experience.）",
+            "到处（……公园里到处都是花。 …the park is full of flowers everywhere.）",
+            "态度（……服务员态度很好…… …the staff have a very good manner…）",
+            "因此（……因此身体一直很好。 …therefore he has always been healthy.）",
+            "科学（他对科学很感兴趣…… He is very interested in science…）",
+            "证明（事实证明…… The facts prove…）",
+            "往往（周末的商场往往人很多…… Shopping malls are often crowded at weekends…）",
+            "阳光（早上的阳光从窗户照进来…… The morning sunshine shines in through the window…）",
+            "积极（……保持积极的态度。 …keep a positive attitude.）",
+            "特点（每个地方都有自己的特点。 Every place has its own characteristics.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “As long as you keep a positive attitude, you can find beauty everywhere in life.”",
+        "Translate into Chinese: “The traffic jam made me ten minutes late, so I called the teacher to explain.”",
+        "Translate into Chinese: “When work pressure is heavy, listening to music can help you relax.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "听到奶奶生病的消息，她伤心得哭了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "他每天坚持锻炼，因此身体一直很好。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "听到这个好消息，我的（　）特别好。"
+          },
+          " A. 景色　B. 心情　C. 距离"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）你努力，就一定能成功。"
+          },
+          " A. 只要　B. 因此　C. 往往"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "周末公园里（　）都是人，非常热闹。"
+          },
+          " A. 到处　B. 耐心　C. 积极"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他刚来这个公司，还（　）经验。"
+          },
+          " A. 缺少　B. 成为　C. 发生"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "事实（　），多运动对身体有好处。"
+          },
+          " A. 证明　B. 回忆　C. 放松"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "心情"
+          },
+          " and ",
+          {
+            "zh": "性格"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "只要你努力，才能成功。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "只要保持积极的态度，就能在生活中到处发现美。",
+          "堵车使我迟到了十分钟，因此我给老师打电话说明了一下。",
+          "工作压力大的时候，听音乐可以帮助你放松。",
+          "When she heard that her grandmother was ill, she was so sad that she cried.",
+          "He keeps exercising every day, and therefore he has always been in good health.",
+          "B. 心情 — “When I heard this good news, I was in a particularly good mood.”",
+          "A. 只要 — “As long as you work hard, you will surely succeed.”",
+          "A. 到处 — “At weekends the park is full of people everywhere and very lively.”",
+          "A. 缺少 — “He has just come to this company and still lacks experience.”",
+          "A. 证明 — “The facts prove that exercising more is good for your health.”",
+          "心情 is a person’s mood or feelings at a particular time (今天我心情很好). 性格 is a person’s long-term character or personality (她性格很开朗).",
+          {
+            "lang": "zh-Hans",
+            "content": "只要你努力，就能成功。（“只要”一般和“就”搭配，不和“才”搭配。“才”常和“只有”搭配：只有努力，才能成功。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小美",
+          "text": "小刚，你怎么看起来不太高兴？"
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "最近工作",
+            {
+              "blank": "（1）"
+            },
+            "很大，我总觉得很累，",
+            {
+              "blank": "（2）"
+            },
+            "也不太好。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "那你应该",
+            {
+              "blank": "（3）"
+            },
+            "一下。周末我们去公园走走吧，那里的",
+            {
+              "blank": "（4）"
+            },
+            "很美。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "好啊。上次去的时候，我觉得特别",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "对了，上个星期你去",
+            {
+              "blank": "（6）"
+            },
+            "办签证，顺利吗？"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "顺利，不过回来的路上",
+            {
+              "blank": "（7）"
+            },
+            "，我晚了一个小时才到家。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（8）"
+            },
+            "，那天你没来参加我们的聚会。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "是啊，真不好意思。以后有活动，我会",
+            {
+              "blank": "（9）"
+            },
+            "参加的。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "生活中不缺少美，",
+            {
+              "blank": "（10）"
+            },
+            "你用心去发现。周末见！"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": "周末见！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "压力 · 心情 · 放松 · 景色 · 愉快 · 大使馆 · 堵车 · 因此 · 积极 · 只要"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小美建议小刚周末做什么？为什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）压力　（2）心情　（3）放松　（4）景色　（5）愉快　（6）大使馆　（7）堵车　（8）因此　（9）积极　（10）只要"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小美建议小刚周末去公园走走，因为那里的景色很美，可以帮助他放松。"
+          },
+          "Xiaomei suggested that Xiaogang go for a walk in the park at the weekend, because the scenery there is beautiful and can help him relax."
+        ]
+      }
+    }
+  ]
+}
