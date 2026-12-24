@@ -263,13 +263,17 @@
     );
   }
 
-  function renderControls() {
+  /* where: "top" (above the card: Previous, position, Next) or "bottom"
+     (below the card: Previous, position, Show answer / Show front, Next).
+     Only the top position counter is a live region, so each move is announced once. */
+  function renderControls(where) {
     var n = cards.length;
     var last = index >= n - 1;
-    return el("div", { class: "flash-controls" },
+    var top = where === "top";
+    return el("div", { class: "flash-controls flash-controls-" + where, "data-controls": where },
       el("button", { type: "button", class: "flash-btn", "data-action": "prev", disabled: index <= 0 }, "← Previous"),
-      el("p", { class: "flash-position", "aria-live": "polite" }, "Card " + (index + 1) + " of " + n),
-      el("button", { type: "button", class: "flash-btn flash-flip", "data-action": "flip" }, flipped ? "Show front" : "Show answer"),
+      el("p", { class: "flash-position", "aria-live": top ? "polite" : null }, "Card " + (index + 1) + " of " + n),
+      top ? null : el("button", { type: "button", class: "flash-btn flash-flip", "data-action": "flip" }, flipped ? "Show front" : "Show answer"),
       el("button", { type: "button", class: "flash-btn", "data-action": "next", disabled: last }, "Next →"),
       last ? el("p", { class: "flash-end" }, "End of deck") : null
     );
@@ -304,8 +308,9 @@
     }
     if (index > cards.length - 1) index = cards.length - 1;
     if (index < 0) index = 0;
+    stage.appendChild(renderControls("top"));
     stage.appendChild(renderCardArea(cards[index]));
-    stage.appendChild(renderControls());
+    stage.appendChild(renderControls("bottom"));
     if (deck === "chapter" && chapterId) {
       stage.appendChild(el("p", { class: "flash-back-link" },
         el("a", { href: H.lessonUrl(levelId, chapterId) }, "Back to " + H.chapterLabel(chapterId))));
@@ -383,29 +388,64 @@
     rerender(focusCard ? ".flash-card" : null);
   }
 
+  /* Selector of a control button within its own bar (top or bottom). */
+  function actionSelector(button) {
+    var bar = button.closest("[data-controls]");
+    var action = "[data-action='" + button.getAttribute("data-action") + "']";
+    return bar ? "[data-controls='" + bar.getAttribute("data-controls") + "'] " + action : action;
+  }
+
   /* Selector of the control that has focus, so it can be refocused after a re-render. */
   function focusedSelector() {
     var a = document.activeElement;
     if (!(a instanceof Element) || !main.contains(a)) return null;
     if (a.classList.contains("flash-card")) return ".flash-card";
-    if (a.hasAttribute("data-action")) return "[data-action='" + a.getAttribute("data-action") + "']";
+    if (a.hasAttribute("data-action")) return actionSelector(a);
     return null;
   }
 
+  function headerHeight() {
+    var header = document.querySelector(".site-header");
+    return header ? header.getBoundingClientRect().height : 0;
+  }
+
+  /* After moving to another card, if the page is scrolled down past the top of the
+     flash card area (e.g. after using the bottom Next on a tall back), bring the
+     top of #flash-stage into view below the sticky header. */
+  function revealStageIfScrolledPast() {
+    var stage = document.getElementById("flash-stage");
+    if (!stage) return;
+    var offset = headerHeight() + 8;
+    if (stage.getBoundingClientRect().top >= offset) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var top = Math.max(0, window.scrollY + stage.getBoundingClientRect().top - offset);
+    try {
+      window.scrollTo({ top: top, left: 0, behavior: reduce ? "auto" : "smooth" });
+    } catch (e) {
+      window.scrollTo(0, top);
+    }
+  }
+
   function move(delta, focusSelector) {
+    if (!cards.length) return;
     var next = index + delta;
     if (next < 0 || next > cards.length - 1) return;
+    var scrolledPast = (function () {
+      var stage = document.getElementById("flash-stage");
+      return !!stage && stage.getBoundingClientRect().top < headerHeight() + 8;
+    })();
     index = next;
-    flipped = false;
+    flipped = false; /* every newly shown card starts on the front */
     rerender(focusSelector || null);
     /* If the focused control became disabled at the end of the deck, move focus to the card. */
     if (focusSelector) {
       var target = main.querySelector(focusSelector);
       if (!target || target.disabled) {
         var card = main.querySelector(".flash-card");
-        if (card) card.focus();
+        if (card) card.focus({ preventScroll: true });
       }
     }
+    if (scrolledPast) revealStageIfScrolledPast();
   }
 
   function toggleFlag() {
@@ -460,13 +500,14 @@
     if (action && main.contains(action)) {
       var a = action.getAttribute("data-action");
       if (a === "flip") flip(false);
-      else if (a === "prev") move(-1, action.disabled ? null : "[data-action='prev']");
-      else if (a === "next") move(1, action.disabled ? null : "[data-action='next']");
+      else if (a === "prev") move(-1, action.disabled ? null : actionSelector(action));
+      else if (a === "next") move(1, action.disabled ? null : actionSelector(action));
       return;
     }
 
     var cardEl = t.closest(".flash-card");
     if (cardEl && main.contains(cardEl)) {
+      if (Date.now() < suppressClickUntil) return; /* trailing click after a swipe never flips */
       if (flipped && hasSelectionInside(cardEl)) return; /* selecting text on the back does not flip */
       flip(false);
     }
@@ -499,11 +540,57 @@
     else move(1, keep);
   }
 
+  /* ---------- touch swipe on the card ---------- */
+
+  var SWIPE_MIN_DX = 50;
+  var SWIPE_MAX_MS = 600;
+  var SWIPE_CLICK_SUPPRESS_MS = 400;
+  var touchStart = null;       /* { x, y, time } for a single-finger touch that began on the card */
+  var suppressClickUntil = 0;
+
+  function cardOf(target) {
+    return target instanceof Element ? target.closest(".flash-card") : null;
+  }
+
+  function onTouchStart(e) {
+    touchStart = null;
+    if (!e.touches || e.touches.length !== 1) return;
+    if (!cardOf(e.target)) return;
+    var t = e.touches[0];
+    touchStart = { x: t.clientX, y: t.clientY, time: Date.now() };
+  }
+
+  function onTouchEnd(e) {
+    var start = touchStart;
+    touchStart = null;
+    if (!start || !e.changedTouches || e.changedTouches.length !== 1) return;
+    var cardEl = main.querySelector(".flash-card");
+    if (!cardEl || !cardOf(e.target)) return;
+    if (e.touches && e.touches.length > 0) return;
+    if (hasSelectionInside(cardEl)) return;
+    var t = e.changedTouches[0];
+    var dx = t.clientX - start.x;
+    var dy = t.clientY - start.y;
+    var dt = Date.now() - start.time;
+    if (Math.abs(dx) < SWIPE_MIN_DX) return;
+    if (Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    if (dt > SWIPE_MAX_MS) return;
+    suppressClickUntil = Date.now() + SWIPE_CLICK_SUPPRESS_MS;
+    move(dx < 0 ? 1 : -1, null);
+  }
+
+  function onTouchCancel() {
+    touchStart = null;
+  }
+
   function onStorage(e) {
     if (!level) return;
     if (e.key !== H.flagsKey && e.key !== null) return;
-    var current = cards[index] ? cards[index].hanzi : null;
-    if (deck === "flagged" && current && !H.isFlagged(levelId, current)) flipped = false;
+    var before = cards[index] || null;
+    var after = buildDeck();
+    var shown = after[Math.min(index, after.length - 1)] || null;
+    /* If the word displayed at the current position changes, the new card starts on the front. */
+    if (!before || !shown || before.hanzi !== shown.hanzi || before.chapterId !== shown.chapterId) flipped = false;
     rerender(null);
   }
 
@@ -560,6 +647,9 @@
         main.addEventListener("change", onChange);
         main.addEventListener("keydown", onKeydown);
         window.addEventListener("storage", onStorage);
+        main.addEventListener("touchstart", onTouchStart, { passive: true });
+        main.addEventListener("touchend", onTouchEnd, { passive: true });
+        main.addEventListener("touchcancel", onTouchCancel, { passive: true });
       });
     }).catch(function () {
       showLoadError(level);
