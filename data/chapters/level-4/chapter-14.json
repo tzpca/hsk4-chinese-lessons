@@ -1,0 +1,1715 @@
+{
+  "schemaVersion": 2,
+  "id": "14",
+  "title": "保护地球母亲 (Protecting Mother Earth)",
+  "words": [
+    {
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to go on a business trip, to be away on business",
+      "shortMeaning": "go on a business trip",
+      "usage": [
+        "A verb-object word: 去外地出差, 出差回来。 It is not followed by a place object; say 去上海出差.",
+        "Often with a duration: 出差一个星期, 出了三天差。",
+        "出差 is a business trip; 旅行 is travelling for pleasure."
+      ],
+      "examples": [
+        {
+          "zh": "我爸爸下个月要去北京出差。",
+          "pinyin": "Wǒ bàba xià ge yuè yào qù Běijīng chūchāi.",
+          "en": "My father is going to Beijing on a business trip next month."
+        },
+        {
+          "zh": "他经常出差，所以很少在家。",
+          "pinyin": "Tā jīngcháng chūchāi, suǒyǐ hěn shǎo zài jiā.",
+          "en": "He often goes on business trips, so he is rarely at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "毛巾",
+      "pinyin": "máojīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "towel",
+      "shortMeaning": "towel",
+      "usage": [
+        [
+          "Measure word 条: ",
+          {
+            "pattern": "一条毛巾"
+          },
+          "。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "用毛巾擦手"
+          },
+          ", 洗脸毛巾。"
+        ],
+        "毛巾 is a towel; 纸巾 is a paper tissue."
+      ],
+      "examples": [
+        {
+          "zh": "洗完澡以后，请用毛巾把头发擦干。",
+          "pinyin": "Xǐ wán zǎo yǐhòu, qǐng yòng máojīn bǎ tóufa cā gān.",
+          "en": "After a bath, please dry your hair with a towel."
+        },
+        {
+          "zh": "出差的时候，我习惯自己带一条毛巾。",
+          "pinyin": "Chūchāi de shíhou, wǒ xíguàn zìjǐ dài yì tiáo máojīn.",
+          "en": "When I go on a business trip, I usually bring my own towel."
+        }
+      ]
+    },
+    {
+      "hanzi": "牙膏",
+      "pinyin": "yágāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "toothpaste",
+      "shortMeaning": "toothpaste",
+      "usage": [
+        [
+          "Measure words: 一支牙膏, 一管牙膏。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "挤牙膏"
+          },
+          " (squeeze toothpaste onto a toothbrush)."
+        ],
+        "牙 is tooth and 膏 is paste. 牙刷 is a toothbrush."
+      ],
+      "examples": [
+        {
+          "zh": "牙膏用完了，我得去买一支新的。",
+          "pinyin": "Yágāo yòng wán le, wǒ děi qù mǎi yì zhī xīn de.",
+          "en": "The toothpaste is used up; I have to go and buy a new tube."
+        },
+        {
+          "zh": "出差前，别忘了把牙膏和牙刷放进包里。",
+          "pinyin": "Chūchāi qián, bié wàng le bǎ yágāo hé yáshuā fàng jìn bāo lǐ.",
+          "en": "Before a business trip, don’t forget to put the toothpaste and toothbrush in your bag."
+        }
+      ]
+    },
+    {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "heavy; serious; important",
+      "shortMeaning": "heavy",
+      "usage": [
+        [
+          "Heavy: ",
+          {
+            "pattern": "很重"
+          },
+          ", 这个箱子很重。"
+        ],
+        "Serious or important: 病得很重 (seriously ill), 责任很重 (a heavy responsibility).",
+        "The reading chóng means “again” or “repeat”, as in 重新 and 重复. 重 is the opposite of 轻 (light)."
+      ],
+      "examples": [
+        {
+          "zh": "这个箱子太重了，我一个人拿不动。",
+          "pinyin": "Zhège xiāngzi tài zhòng le, wǒ yí ge rén ná bu dòng.",
+          "en": "This box is too heavy; I can’t carry it by myself."
+        },
+        {
+          "zh": "出差时，行李不要带得太重。",
+          "pinyin": "Chūchāi shí, xíngli búyào dài de tài zhòng.",
+          "en": "When travelling on business, don’t bring luggage that is too heavy."
+        }
+      ]
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to walk, to go; OK, all right; capable",
+      "shortMeaning": "to walk / OK",
+      "usage": [
+        [
+          "To walk: ",
+          {
+            "pattern": "行走"
+          },
+          ", 人行道 (pavement). In speech 走 is more common."
+        ],
+        [
+          "OK, all right: ",
+          {
+            "pattern": "行"
+          },
+          "！, 不行 (not OK). Capable: 他真行。"
+        ],
+        "The reading háng means “row, line” or “profession”, as in 银行 and 行业. This card teaches xíng."
+      ],
+      "examples": [
+        {
+          "zh": "明天一起去公园，行吗？",
+          "pinyin": "Míngtiān yìqǐ qù gōngyuán, xíng ma?",
+          "en": "Let’s go to the park together tomorrow, OK?"
+        },
+        {
+          "zh": "这件事交给他办，他一定行。",
+          "pinyin": "Zhè jiàn shì jiāo gěi tā bàn, tā yídìng xíng.",
+          "en": "Leave this matter to him; he can certainly handle it."
+        }
+      ]
+    },
+    {
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to save, to economize; province",
+      "shortMeaning": "to save / province",
+      "usage": [
+        [
+          "To save money, time or effort: ",
+          {
+            "pattern": "省钱"
+          },
+          " (save money), ",
+          {
+            "pattern": "省时间"
+          },
+          ", 省力。"
+        ],
+        [
+          "As a noun, a province: 广东省. This reading is also shěng."
+        ],
+        "The reading xǐng means “to examine oneself” or “to visit”, as in 反省 and 省亲, and is not the sense taught here. 节约 is more formal than 省."
+      ],
+      "examples": [
+        {
+          "zh": "自己带毛巾和牙膏，可以省一些钱。",
+          "pinyin": "Zìjǐ dài máojīn hé yágāo, kěyǐ shěng yìxiē qián.",
+          "en": "Bringing your own towel and toothpaste can save some money."
+        },
+        {
+          "zh": "坐地铁去机场，既省时间又省钱。",
+          "pinyin": "Zuò dìtiě qù jīchǎng, jì shěng shíjiān yòu shěng qián.",
+          "en": "Taking the subway to the airport saves both time and money."
+        }
+      ]
+    },
+    {
+      "hanzi": "污染",
+      "pinyin": "wūrǎn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to pollute, to contaminate; pollution",
+      "shortMeaning": "pollution / to pollute",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "污染 + noun"
+          },
+          ", e.g. 污染环境, 污染空气。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "空气污染"
+          },
+          ", 水污染, 减少污染。"
+        ],
+        "污染 is pollution; 保护环境 is to protect the environment."
+      ],
+      "examples": [
+        {
+          "zh": "工厂排出的废水污染了这条河。",
+          "pinyin": "Gōngchǎng pái chū de fèishuǐ wūrǎn le zhè tiáo hé.",
+          "en": "The waste water discharged by the factory polluted this river."
+        },
+        {
+          "zh": "为了减少空气污染，很多人选择坐公共汽车。",
+          "pinyin": "Wèile jiǎnshǎo kōngqì wūrǎn, hěn duō rén xuǎnzé zuò gōnggòng qìchē.",
+          "en": "To reduce air pollution, many people choose to take the bus."
+        }
+      ]
+    },
+    {
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bathroom, restroom, toilet",
+      "shortMeaning": "bathroom / restroom",
+      "usage": [
+        [
+          "A polite word for the toilet or bathroom. Measure word 个 or 间."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "去卫生间"
+          },
+          ", 公共卫生间 (public restroom)."
+        ],
+        "卫生间 is polite; 厕所 is more direct. 洗手间 is also common."
+      ],
+      "examples": [
+        {
+          "zh": "请问，卫生间在哪里？",
+          "pinyin": "Qǐngwèn, wèishēngjiān zài nǎli?",
+          "en": "Excuse me, where is the restroom?"
+        },
+        {
+          "zh": "酒店的卫生间里放着毛巾和牙膏。",
+          "pinyin": "Jiǔdiàn de wèishēngjiān lǐ fàng zhe máojīn hé yágāo.",
+          "en": "There are towels and toothpaste in the hotel bathroom."
+        }
+      ]
+    },
+    {
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "dirty, filthy",
+      "shortMeaning": "dirty",
+      "usage": [
+        [
+          "Dirty: ",
+          {
+            "pattern": "很脏"
+          },
+          ", 衣服脏了。"
+        ],
+        [
+          "Make something dirty: 把……弄脏。"
+        ],
+        "The reading zàng means “internal organs”, as in 心脏. 脏 is the opposite of 干净 (clean)."
+      ],
+      "examples": [
+        {
+          "zh": "这条毛巾用了好几天，有点儿脏了。",
+          "pinyin": "Zhè tiáo máojīn yòng le hǎo jǐ tiān, yǒudiǎnr zāng le.",
+          "en": "This towel has been used for several days and is a bit dirty."
+        },
+        {
+          "zh": "河水被污染以后，变得又脏又难闻。",
+          "pinyin": "Héshuǐ bèi wūrǎn yǐhòu, biàn de yòu zāng yòu nánwén.",
+          "en": "After the river water was polluted, it became dirty and smelly."
+        }
+      ]
+    },
+    {
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "sorry, apologetic; to feel sorry",
+      "shortMeaning": "sorry",
+      "usage": [
+        [
+          "An apology: ",
+          {
+            "pattern": "很抱歉"
+          },
+          ", 抱歉，我来晚了。"
+        ],
+        [
+          "More formal than 对不起. Often used in notices or polite speech."
+        ],
+        "抱歉 expresses regret; 遗憾 means “it’s a pity” about a situation."
+      ],
+      "examples": [
+        {
+          "zh": "抱歉，让您久等了。",
+          "pinyin": "Bàoqiàn, ràng nín jiǔ děng le.",
+          "en": "Sorry to have kept you waiting."
+        },
+        {
+          "zh": "很抱歉，今天的票已经卖完了。",
+          "pinyin": "Hěn bàoqiàn, jīntiān de piào yǐjīng mài wán le.",
+          "en": "I’m very sorry, today’s tickets are already sold out."
+        }
+      ]
+    },
+    {
+      "hanzi": "空",
+      "pinyin": "kōng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "empty; hollow; in the air",
+      "shortMeaning": "empty",
+      "usage": [
+        [
+          "Empty: ",
+          {
+            "pattern": "空的"
+          },
+          ", 空盒子, 房间是空的。"
+        ],
+        [
+          "In the air: 空中, 天空。"
+        ],
+        "The reading kòng means “free time” or “to leave empty”, as in 有空 and 空儿. 空 (kōng) is the opposite of 满 (full)."
+      ],
+      "examples": [
+        {
+          "zh": "这个盒子是空的，里面什么都没有。",
+          "pinyin": "Zhège hézi shì kōng de, lǐmiàn shénme dōu méiyǒu.",
+          "en": "This box is empty; there is nothing inside."
+        },
+        {
+          "zh": "晚上的公共汽车很空，座位很多。",
+          "pinyin": "Wǎnshang de gōnggòng qìchē hěn kōng, zuòwèi hěn duō.",
+          "en": "The bus is quite empty in the evening, with many seats free."
+        }
+      ]
+    },
+    {
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "box, case",
+      "shortMeaning": "box",
+      "usage": [
+        [
+          "Measure word 个: 一个盒子。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "纸盒子"
+          },
+          ", 把东西放进盒子里。"
+        ],
+        "The second syllable is neutral: hézi. 盒子 is a box; 箱子 is a larger case or suitcase."
+      ],
+      "examples": [
+        {
+          "zh": "请把这些礼物放进盒子里。",
+          "pinyin": "Qǐng bǎ zhèxiē lǐwù fàng jìn hézi lǐ.",
+          "en": "Please put these gifts into the box."
+        },
+        {
+          "zh": "这个盒子是用纸做的，可以回收。",
+          "pinyin": "Zhège hézi shì yòng zhǐ zuò de, kěyǐ huíshōu.",
+          "en": "This box is made of paper and can be recycled."
+        }
+      ]
+    },
+    {
+      "hanzi": "扔",
+      "pinyin": "rēng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to throw, to throw away",
+      "shortMeaning": "to throw / throw away",
+      "usage": [
+        [
+          "To throw: ",
+          {
+            "pattern": "扔 + noun"
+          },
+          ", 扔球。"
+        ],
+        [
+          "To throw away: ",
+          {
+            "pattern": "扔掉"
+          },
+          ", 不要乱扔垃圾。"
+        ],
+        "扔 is to throw or discard; 丢 can mean “to lose” or “to throw away”."
+      ],
+      "examples": [
+        {
+          "zh": "请不要把垃圾扔在地上。",
+          "pinyin": "Qǐng búyào bǎ lājī rēng zài dìshang.",
+          "en": "Please don’t throw rubbish on the ground."
+        },
+        {
+          "zh": "这些旧盒子别扔，还可以再用。",
+          "pinyin": "Zhèxiē jiù hézi bié rēng, hái kěyǐ zài yòng.",
+          "en": "Don’t throw away these old boxes; they can still be used again."
+        }
+      ]
+    },
+    {
+      "hanzi": "以",
+      "pinyin": "yǐ",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "with, by means of; according to; (in) order to",
+      "shortMeaning": "with / by means of",
+      "usage": [
+        [
+          "By means of: ",
+          {
+            "pattern": "以 + noun"
+          },
+          ", e.g. 以实际行动保护环境。"
+        ],
+        [
+          "The pattern ",
+          {
+            "pattern": "以……为……"
+          },
+          ": 以小组为单位 (in groups), 以……为主. In order to: 以便, 以免. Also 以前, 以后, 以为, where 以 is part of a fixed word."
+        ],
+        "以 is formal and common in writing. In speech 用 is more common for “with, by means of”."
+      ],
+      "examples": [
+        {
+          "zh": "我们应该以实际行动来保护地球。",
+          "pinyin": "Wǒmen yīnggāi yǐ shíjì xíngdòng lái bǎohù dìqiú.",
+          "en": "We should protect the Earth with practical actions."
+        },
+        {
+          "zh": "请以小组为单位完成这个任务。",
+          "pinyin": "Qǐng yǐ xiǎozǔ wéi dānwèi wánchéng zhège rènwu.",
+          "en": "Please complete this task in groups."
+        }
+      ]
+    },
+    {
+      "hanzi": "速度",
+      "pinyin": "sùdù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "speed, velocity, pace",
+      "shortMeaning": "speed",
+      "usage": [
+        [
+          "How fast something moves or happens: ",
+          {
+            "pattern": "速度很快"
+          },
+          ", 提高速度。"
+        ],
+        [
+          "Common combinations: 加快速度, 降低速度。"
+        ],
+        "速度 is speed; 时间 is time."
+      ],
+      "examples": [
+        {
+          "zh": "汽车的速度太快，容易发生事故。",
+          "pinyin": "Qìchē de sùdù tài kuài, róngyì fāshēng shìgù.",
+          "en": "If a car’s speed is too high, accidents happen easily."
+        },
+        {
+          "zh": "地球变暖的速度比以前更快了。",
+          "pinyin": "Dìqiú biàn nuǎn de sùdù bǐ yǐqián gèng kuài le.",
+          "en": "The speed at which the Earth is warming is faster than before."
+        }
+      ]
+    },
+    {
+      "hanzi": "地球",
+      "pinyin": "dìqiú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "the Earth, the globe",
+      "shortMeaning": "the Earth",
+      "usage": [
+        [
+          "The planet we live on: ",
+          {
+            "pattern": "保护地球"
+          },
+          ", 地球母亲。"
+        ],
+        [
+          "Often with 上: 地球上 (on Earth)."
+        ],
+        "地球 is the planet; 世界 is the world of people and places."
+      ],
+      "examples": [
+        {
+          "zh": "地球是我们共同的家，我们要好好保护它。",
+          "pinyin": "Dìqiú shì wǒmen gòngtóng de jiā, wǒmen yào hǎohǎo bǎohù tā.",
+          "en": "The Earth is our common home, and we should protect it well."
+        },
+        {
+          "zh": "保护地球母亲，要从身边的小事做起。",
+          "pinyin": "Bǎohù dìqiú mǔqīn, yào cóng shēnbiān de xiǎoshì zuò qǐ.",
+          "en": "Protecting Mother Earth should start with small things around us."
+        }
+      ]
+    },
+    {
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "since, now that, given that",
+      "shortMeaning": "since / now that",
+      "usage": [
+        [
+          "Introduces a fact that is already known, followed by a conclusion: ",
+          {
+            "pattern": "既然……，就……"
+          },
+          "。"
+        ],
+        [
+          "Often at the start of the first clause."
+        ],
+        "既然 means “since” for a known fact; 因为 means “because” and gives a reason."
+      ],
+      "examples": [
+        {
+          "zh": "既然你已经知道了，我就不再解释了。",
+          "pinyin": "Jìrán nǐ yǐjīng zhīdào le, wǒ jiù bú zài jiěshì le.",
+          "en": "Since you already know, I won’t explain it again."
+        },
+        {
+          "zh": "既然大家都同意，我们就这样决定吧。",
+          "pinyin": "Jìrán dàjiā dōu tóngyì, wǒmen jiù zhèyàng juédìng ba.",
+          "en": "Since everyone agrees, let’s decide it this way."
+        }
+      ]
+    },
+    {
+      "hanzi": "停",
+      "pinyin": "tíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to stop, to halt; to park",
+      "shortMeaning": "to stop",
+      "usage": [
+        [
+          "To stop moving: ",
+          {
+            "pattern": "停下来"
+          },
+          ", 车停了。"
+        ],
+        [
+          "To park: ",
+          {
+            "pattern": "停车"
+          },
+          ", 停车场。"
+        ],
+        "停 is to stop or park; 停止 is more formal."
+      ],
+      "examples": [
+        {
+          "zh": "汽车在门口停了下来。",
+          "pinyin": "Qìchē zài ménkǒu tíng le xiàlái.",
+          "en": "The car stopped at the entrance."
+        },
+        {
+          "zh": "这里不能停车，请把车停到那边。",
+          "pinyin": "Zhèlǐ bù néng tíng chē, qǐng bǎ chē tíng dào nàbiān.",
+          "en": "You cannot park here; please park the car over there."
+        }
+      ]
+    },
+    {
+      "hanzi": "得意",
+      "pinyin": "déyì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "proud of oneself, pleased with oneself, smug",
+      "shortMeaning": "pleased with oneself",
+      "usage": [
+        [
+          "Pleased with one’s own success: ",
+          {
+            "pattern": "很得意"
+          },
+          ", 得意地笑了。"
+        ],
+        [
+          "Can sound slightly critical if someone is too pleased with themselves."
+        ],
+        "得意 is being pleased with oneself; 骄傲 can mean proud, sometimes too proud."
+      ],
+      "examples": [
+        {
+          "zh": "考试得了第一名，他心里很得意。",
+          "pinyin": "Kǎoshì dé le dì-yī míng, tā xīnli hěn déyì.",
+          "en": "He came first in the exam and felt very pleased with himself."
+        },
+        {
+          "zh": "不要因为一点儿成绩就得意，还要继续努力。",
+          "pinyin": "Búyào yīnwèi yìdiǎnr chéngjì jiù déyì, hái yào jìxù nǔlì.",
+          "en": "Don’t be pleased with yourself over a little achievement; you still need to keep working hard."
+        }
+      ]
+    },
+    {
+      "hanzi": "目的",
+      "pinyin": "mùdì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "purpose, aim, goal",
+      "shortMeaning": "purpose / aim",
+      "usage": [
+        [
+          "The aim of an action: ",
+          {
+            "pattern": "目的是……"
+          },
+          ", 达到目的。"
+        ],
+        [
+          "Common combinations: 主要目的, 有目的。 Measure word 个."
+        ],
+        "目的 is the purpose of doing something; 目标 is a goal or target."
+      ],
+      "examples": [
+        {
+          "zh": "这次活动的目的是让大家了解保护地球的重要性。",
+          "pinyin": "Zhè cì huódòng de mùdì shì ràng dàjiā liǎojiě bǎohù dìqiú de zhòngyàoxìng.",
+          "en": "The purpose of this activity is to help everyone understand the importance of protecting the Earth."
+        },
+        {
+          "zh": "他学习中文的目的是以后去中国工作。",
+          "pinyin": "Tā xuéxí Zhōngwén de mùdì shì yǐhòu qù Zhōngguó gōngzuò.",
+          "en": "His purpose in learning Chinese is to work in China later."
+        }
+      ]
+    },
+    {
+      "hanzi": "暖",
+      "pinyin": "nuǎn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "warm",
+      "shortMeaning": "warm",
+      "usage": [
+        [
+          "Warm: ",
+          {
+            "pattern": "很暖"
+          },
+          ", 天气变暖了。"
+        ],
+        [
+          "Common combinations: 暖和 (nuǎnhuo), 温暖。"
+        ],
+        "暖 is warm; 热 is hot; 冷 is cold."
+      ],
+      "examples": [
+        {
+          "zh": "春天来了，天气越来越暖了。",
+          "pinyin": "Chūntiān lái le, tiānqì yuèláiyuè nuǎn le.",
+          "en": "Spring has come, and the weather is getting warmer and warmer."
+        },
+        {
+          "zh": "地球变暖会影响很多动物的生活。",
+          "pinyin": "Dìqiú biàn nuǎn huì yǐngxiǎng hěn duō dòngwù de shēnghuó.",
+          "en": "Global warming will affect the lives of many animals."
+        }
+      ]
+    },
+    {
+      "hanzi": "塑料袋",
+      "pinyin": "sùliàodài",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "plastic bag",
+      "shortMeaning": "plastic bag",
+      "usage": [
+        [
+          "A bag made of plastic. Measure word 个."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "用塑料袋"
+          },
+          ", 少用塑料袋。"
+        ],
+        "塑料袋 is a plastic bag; 纸袋 is a paper bag."
+      ],
+      "examples": [
+        {
+          "zh": "超市不再免费提供塑料袋了。",
+          "pinyin": "Chāoshì bú zài miǎnfèi tígōng sùliàodài le.",
+          "en": "The supermarket no longer provides plastic bags for free."
+        },
+        {
+          "zh": "少用塑料袋，可以减少污染。",
+          "pinyin": "Shǎo yòng sùliàodài, kěyǐ jiǎnshǎo wūrǎn.",
+          "en": "Using fewer plastic bags can reduce pollution."
+        }
+      ]
+    },
+    {
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "thereupon, as a result, so",
+      "shortMeaning": "so / thereupon",
+      "usage": [
+        [
+          "Links two events; the second happens because of the first: ",
+          {
+            "pattern": "……，于是……"
+          },
+          "。"
+        ],
+        [
+          "Used in narration, often in written language."
+        ],
+        "于是 shows what happened next as a result; 所以 gives a reason or conclusion."
+      ],
+      "examples": [
+        {
+          "zh": "他发现盒子是空的，于是又去买了一个。",
+          "pinyin": "Tā fāxiàn hézi shì kōng de, yúshì yòu qù mǎi le yí ge.",
+          "en": "He found that the box was empty, so he went and bought another one."
+        },
+        {
+          "zh": "下雨了，于是我们决定留在家里。",
+          "pinyin": "Xià yǔ le, yúshì wǒmen juédìng liú zài jiā lǐ.",
+          "en": "It started to rain, so we decided to stay at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "鼓励",
+      "pinyin": "gǔlì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to encourage; encouragement",
+      "shortMeaning": "to encourage",
+      "usage": [
+        [
+          "To encourage someone: ",
+          {
+            "pattern": "鼓励 + person + verb"
+          },
+          ", e.g. 老师鼓励我们多说中文。"
+        ],
+        [
+          "As a noun: 得到鼓励 (receive encouragement)."
+        ],
+        "鼓励 is to encourage; 表扬 is to praise."
+      ],
+      "examples": [
+        {
+          "zh": "老师鼓励大家少用塑料袋，多用布袋。",
+          "pinyin": "Lǎoshī gǔlì dàjiā shǎo yòng sùliàodài, duō yòng bùdài.",
+          "en": "The teacher encouraged everyone to use fewer plastic bags and more cloth bags."
+        },
+        {
+          "zh": "父母的鼓励让他更有信心了。",
+          "pinyin": "Fùmǔ de gǔlì ràng tā gèng yǒu xìnxīn le.",
+          "en": "His parents’ encouragement made him more confident."
+        }
+      ]
+    },
+    {
+      "hanzi": "拒绝",
+      "pinyin": "jùjué",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to refuse, to reject, to decline",
+      "shortMeaning": "to refuse",
+      "usage": [
+        [
+          "To refuse: ",
+          {
+            "pattern": "拒绝 + noun/verb"
+          },
+          ", e.g. 拒绝邀请, 拒绝回答。"
+        ],
+        [
+          "Often used for a clear, firm refusal."
+        ],
+        "拒绝 is to refuse; 接受 is to accept."
+      ],
+      "examples": [
+        {
+          "zh": "她拒绝了那家商店提供的塑料袋。",
+          "pinyin": "Tā jùjué le nà jiā shāngdiàn tígōng de sùliàodài.",
+          "en": "She refused the plastic bag offered by that shop."
+        },
+        {
+          "zh": "他拒绝回答这个问题。",
+          "pinyin": "Tā jùjué huídá zhège wèntí.",
+          "en": "He refused to answer this question."
+        }
+      ]
+    },
+    {
+      "hanzi": "减少",
+      "pinyin": "jiǎnshǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to reduce, to decrease, to lessen",
+      "shortMeaning": "to reduce",
+      "usage": [
+        [
+          "To make something smaller in number: ",
+          {
+            "pattern": "减少 + noun"
+          },
+          ", e.g. 减少污染, 减少浪费。"
+        ],
+        [
+          "Can also be intransitive: 人数减少了。"
+        ],
+        "减少 is the opposite of 增加 (increase)."
+      ],
+      "examples": [
+        {
+          "zh": "我们应该减少使用塑料袋。",
+          "pinyin": "Wǒmen yīnggāi jiǎnshǎo shǐyòng sùliàodài.",
+          "en": "We should reduce our use of plastic bags."
+        },
+        {
+          "zh": "坐公共汽车可以减少空气污染。",
+          "pinyin": "Zuò gōnggòng qìchē kěyǐ jiǎnshǎo kōngqì wūrǎn.",
+          "en": "Taking the bus can reduce air pollution."
+        }
+      ]
+    },
+    {
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "quantity, amount, number",
+      "shortMeaning": "quantity / amount",
+      "usage": [
+        [
+          "How many or how much: ",
+          {
+            "pattern": "数量很多"
+          },
+          ", 数量减少。"
+        ],
+        [
+          "Common combinations: 增加数量, 数量不多, 统计数量。"
+        ],
+        "数量 is quantity; 质量 is quality."
+      ],
+      "examples": [
+        {
+          "zh": "近年来，塑料袋的使用数量有所减少。",
+          "pinyin": "Jìnniánlái, sùliàodài de shǐyòng shùliàng yǒusuǒ jiǎnshǎo.",
+          "en": "In recent years, the number of plastic bags used has decreased somewhat."
+        },
+        {
+          "zh": "这种动物的数量越来越少了。",
+          "pinyin": "Zhè zhǒng dòngwù de shùliàng yuèláiyuè shǎo le.",
+          "en": "The number of this kind of animal is getting smaller and smaller."
+        }
+      ]
+    },
+    {
+      "hanzi": "温度",
+      "pinyin": "wēndù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "temperature",
+      "shortMeaning": "temperature",
+      "usage": [
+        [
+          "How hot or cold something is: ",
+          {
+            "pattern": "温度很高"
+          },
+          ", 温度下降。"
+        ],
+        [
+          "Common combinations: 室内温度, 测量温度。"
+        ],
+        "温度 is temperature; 速度 is speed."
+      ],
+      "examples": [
+        {
+          "zh": "今天的温度比昨天高了五度。",
+          "pinyin": "Jīntiān de wēndù bǐ zuótiān gāo le wǔ dù.",
+          "en": "Today’s temperature is five degrees higher than yesterday’s."
+        },
+        {
+          "zh": "地球的温度正在慢慢升高。",
+          "pinyin": "Dìqiú de wēndù zhèngzài mànmàn shēnggāo.",
+          "en": "The temperature of the Earth is slowly rising."
+        }
+      ]
+    },
+    {
+      "hanzi": "乘坐",
+      "pinyin": "chéngzuò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to ride, to take (a vehicle)",
+      "shortMeaning": "to ride / take",
+      "usage": [
+        [
+          "Followed by a vehicle: ",
+          {
+            "pattern": "乘坐 + vehicle"
+          },
+          ", e.g. 乘坐飞机, 乘坐地铁。"
+        ],
+        [
+          "More formal than 坐. Common in notices and writing."
+        ],
+        "乘坐 is formal “to take” a vehicle; 坐 is the everyday word."
+      ],
+      "examples": [
+        {
+          "zh": "请乘坐电梯上楼。",
+          "pinyin": "Qǐng chéngzuò diàntī shàng lóu.",
+          "en": "Please take the lift upstairs."
+        },
+        {
+          "zh": "乘坐公共交通工具出行，可以减少污染。",
+          "pinyin": "Chéngzuò gōnggòng jiāotōng gōngjù chūxíng, kěyǐ jiǎnshǎo wūrǎn.",
+          "en": "Travelling by public transport can reduce pollution."
+        }
+      ]
+    },
+    {
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lose (something); to throw, to discard",
+      "shortMeaning": "to lose / throw away",
+      "usage": [
+        [
+          "To lose: ",
+          {
+            "pattern": "丢了"
+          },
+          ", 钱包丢了。"
+        ],
+        [
+          "To throw away: ",
+          {
+            "pattern": "丢掉"
+          },
+          ", 把垃圾丢掉。"
+        ],
+        "丢 can mean lose or throw away. 扔 is mainly to throw or discard."
+      ],
+      "examples": [
+        {
+          "zh": "我把钥匙丢了，进不了门。",
+          "pinyin": "Wǒ bǎ yàoshi diū le, jìn bu liǎo mén.",
+          "en": "I lost my keys and can’t get in."
+        },
+        {
+          "zh": "不要把垃圾丢进河里。",
+          "pinyin": "Búyào bǎ lājī diū jìn hé lǐ.",
+          "en": "Don’t throw rubbish into the river."
+        }
+      ]
+    },
+    {
+      "hanzi": "垃圾桶",
+      "pinyin": "lājītǒng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "rubbish bin, garbage can, trash can",
+      "shortMeaning": "rubbish bin",
+      "usage": [
+        [
+          "A container for rubbish. Measure word 个."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "扔进垃圾桶"
+          },
+          ", 分类垃圾桶。"
+        ],
+        "垃圾 is rubbish and 桶 is a bucket or bin."
+      ],
+      "examples": [
+        {
+          "zh": "请把垃圾扔进垃圾桶里。",
+          "pinyin": "Qǐng bǎ lājī rēng jìn lājītǒng lǐ.",
+          "en": "Please throw the rubbish into the bin."
+        },
+        {
+          "zh": "路边有很多垃圾桶，城市看起来干净多了。",
+          "pinyin": "Lùbiān yǒu hěn duō lājītǒng, chéngshì kàn qǐlái gānjìng duō le.",
+          "en": "There are many rubbish bins by the road, and the city looks much cleaner."
+        }
+      ]
+    },
+    {
+      "hanzi": "美丽",
+      "pinyin": "měilì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "beautiful, pretty",
+      "shortMeaning": "beautiful",
+      "usage": [
+        [
+          "Describes scenery, places or people: ",
+          {
+            "pattern": "很美丽"
+          },
+          ", ",
+          {
+            "pattern": "美丽的 + noun"
+          },
+          "。"
+        ],
+        [
+          "More literary than 漂亮."
+        ],
+        "美丽 is beautiful, often of scenery; 漂亮 is pretty and more common in speech."
+      ],
+      "examples": [
+        {
+          "zh": "这里的风景非常美丽，吸引了很多游客。",
+          "pinyin": "Zhèlǐ de fēngjǐng fēicháng měilì, xīyǐn le hěn duō yóukè.",
+          "en": "The scenery here is very beautiful and has attracted many tourists."
+        },
+        {
+          "zh": "我们要保护地球，让它永远美丽。",
+          "pinyin": "Wǒmen yào bǎohù dìqiú, ràng tā yǒngyuǎn měilì.",
+          "en": "We must protect the Earth and keep it beautiful forever."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "出差 · 毛巾 · 牙膏 · 重 · 行 · 省 · 污染 · 卫生间 · 脏 · 抱歉 · 空 · 盒子 · 扔 · 以 · 速度 · 地球 · 既然 · 停 · 得意 · 目的 · 暖 · 塑料袋 · 于是 · 鼓励 · 拒绝 · 减少 · 数量 · 温度 · 乘坐 · 丢 · 垃圾桶 · 美丽"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我爸爸下个月要去北京",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "洗完澡以后，请用",
+            {
+              "blank": ""
+            },
+            "把头发擦干。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "用完了，我得去买一支新的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个箱子太",
+            {
+              "blank": ""
+            },
+            "了，我一个人拿不动。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天一起去公园，",
+            {
+              "blank": ""
+            },
+            "吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "自己带毛巾和牙膏，可以",
+            {
+              "blank": ""
+            },
+            "一些钱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "工厂排出的废水",
+            {
+              "blank": ""
+            },
+            "了这条河。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，",
+            {
+              "blank": ""
+            },
+            "在哪里？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这条毛巾用了好几天，有点儿",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "，让您久等了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个盒子是",
+            {
+              "blank": ""
+            },
+            "的，里面什么都没有。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把这些礼物放进",
+            {
+              "blank": ""
+            },
+            "里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子们在操场上",
+            {
+              "blank": ""
+            },
+            "球玩。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们应该",
+            {
+              "blank": ""
+            },
+            "实际行动来保护地球。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "汽车的",
+            {
+              "blank": ""
+            },
+            "太快，容易发生事故。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "是我们共同的家，我们要好好保护它。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "你已经知道了，我就不再解释了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "汽车在门口",
+            {
+              "blank": ""
+            },
+            "了下来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "考试得了第一名，他心里很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次活动的",
+            {
+              "blank": ""
+            },
+            "是让大家了解保护地球的重要性。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春天来了，天气越来越",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "超市不再免费提供",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他发现盒子是空的，",
+            {
+              "blank": ""
+            },
+            "又去买了一个。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师",
+            {
+              "blank": ""
+            },
+            "大家少用塑料袋，多用布袋。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她",
+            {
+              "blank": ""
+            },
+            "了那家商店提供的塑料袋。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们应该",
+            {
+              "blank": ""
+            },
+            "使用塑料袋。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这种动物的",
+            {
+              "blank": ""
+            },
+            "越来越少了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的",
+            {
+              "blank": ""
+            },
+            "比昨天高了五度。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "电梯上楼。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我把钥匙",
+            {
+              "blank": ""
+            },
+            "了，进不了门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把垃圾扔进",
+            {
+              "blank": ""
+            },
+            "里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这里的风景非常",
+            {
+              "blank": ""
+            },
+            "，吸引了很多游客。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "出差（……去北京出差。 …go to Beijing on a business trip.）",
+            "毛巾（……请用毛巾把头发擦干。 …please dry your hair with a towel.）",
+            "牙膏（牙膏用完了…… The toothpaste is used up…）",
+            "重（这个箱子太重了…… This box is too heavy…）",
+            "行（……行吗？ …OK?）",
+            "省（……可以省一些钱。 …can save some money.）",
+            "污染（……污染了这条河。 …polluted this river.）",
+            "卫生间（请问，卫生间在哪里？ Excuse me, where is the restroom?）",
+            "脏（……有点儿脏了。 …is a bit dirty.）",
+            "抱歉（抱歉，让您久等了。 Sorry to have kept you waiting.）",
+            "空（这个盒子是空的…… This box is empty…）",
+            "盒子（……放进盒子里。 …put into the box.）",
+            "扔（孩子们在操场上扔球玩。 The children are throwing a ball around on the playground.）",
+            "以（我们应该以实际行动来保护地球。 We should protect the Earth with practical actions.）",
+            "速度（汽车的速度太快…… If a car’s speed is too high…）",
+            "地球（地球是我们共同的家…… The Earth is our common home…）",
+            "既然（既然你已经知道了…… Since you already know…）",
+            "停（汽车在门口停了下来。 The car stopped at the entrance.）",
+            "得意（……他心里很得意。 …he felt very pleased with himself.）",
+            "目的（这次活动的目的是…… The purpose of this activity is…）",
+            "暖（……天气越来越暖了。 …the weather is getting warmer and warmer.）",
+            "塑料袋（……免费提供塑料袋了。 …provide plastic bags for free.）",
+            "于是（……于是又去买了一个。 …so he went and bought another one.）",
+            "鼓励（老师鼓励大家少用塑料袋…… The teacher encouraged everyone to use fewer plastic bags…）",
+            "拒绝（她拒绝了那家商店提供的塑料袋。 She refused the plastic bag offered by that shop.）",
+            "减少（我们应该减少使用塑料袋。 We should reduce our use of plastic bags.）",
+            "数量（这种动物的数量越来越少了。 The number of this kind of animal is getting smaller and smaller.）",
+            "温度（今天的温度比昨天高了五度。 Today’s temperature is five degrees higher than yesterday’s.）",
+            "乘坐（请乘坐电梯上楼。 Please take the lift upstairs.）",
+            "丢（我把钥匙丢了…… I lost my keys…）",
+            "垃圾桶（请把垃圾扔进垃圾桶里。 Please throw the rubbish into the bin.）",
+            "美丽（这里的风景非常美丽…… The scenery here is very beautiful…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “The Earth is our common home, and we should protect it well.”",
+        "Translate into Chinese: “Since everyone agrees, let’s decide it this way.”",
+        "Translate into Chinese: “Using fewer plastic bags can reduce pollution.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请不要把垃圾扔在地上。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "地球的温度正在慢慢升高。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）你已经知道了，我就不再解释了。"
+          },
+          " A. 既然　B. 于是　C. 目的"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "孩子们在操场上（　）球玩。"
+          },
+          " A. 扔　B. 停　C. 省"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她（　）了那家商店提供的塑料袋。"
+          },
+          " A. 拒绝　B. 鼓励　C. 乘坐"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们应该（　）使用塑料袋。"
+          },
+          " A. 减少　B. 增加　C. 污染"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个盒子是（　）的，里面什么都没有。"
+          },
+          " A. 空　B. 重　C. 脏"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "既然"
+          },
+          " and ",
+          {
+            "zh": "因为"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "既然下雨了所以我们不去公园了。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "地球是我们共同的家，我们要好好保护它。",
+          "既然大家都同意，我们就这样决定吧。",
+          "少用塑料袋，可以减少污染。",
+          "Please don’t throw rubbish on the ground.",
+          "The temperature of the Earth is slowly rising.",
+          "A. 既然 — “Since you already know, I won’t explain it again.”",
+          "A. 扔 — “The children are throwing a ball around on the playground.”",
+          "A. 拒绝 — “She refused the plastic bag offered by that shop.”",
+          "A. 减少 — “We should reduce our use of plastic bags.”",
+          "A. 空 — “This box is empty; there is nothing inside.”",
+          "既然 introduces a fact that is already known and is often followed by 就 (既然大家都同意，我们就这样决定吧). 因为 gives the reason for something and is often followed by 所以 (因为下雨，所以我们没去).",
+          {
+            "lang": "zh-Hans",
+            "content": "既然下雨了，我们就不去公园了。（“既然”后面要用“就”，不用“所以”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": "明天我们去公园捡垃圾，你去吗？"
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "去！保护",
+            {
+              "blank": "（1）"
+            },
+            "是每个人的责任。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "对。公园里的垃圾越来越多，环境都被",
+            {
+              "blank": "（2）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我们要",
+            {
+              "blank": "（3）"
+            },
+            "使用塑料袋，把垃圾扔进",
+            {
+              "blank": "（4）"
+            },
+            "里。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "好。我带几个__",
+            {
+              "blank": "（5）"
+            },
+            "__盒子，用来装捡到的垃圾。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            {
+              "blank": "（6）"
+            },
+            "你已经准备好了，那我们明天早上八点出发吧。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "行。上次活动下雨了，我们__",
+            {
+              "blank": "（7）"
+            },
+            "__把时间改到了下午。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "没问题。希望通过这次活动，能",
+            {
+              "blank": "（8）"
+            },
+            "更多的人一起保护环境。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "我也希望公园能一直这么",
+            {
+              "blank": "（9）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "那就这么定了。时间不早了，",
+            {
+              "blank": "（10）"
+            },
+            "，我得先回家准备一下。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "地球 · 污染 · 减少 · 垃圾桶 · 空 · 既然 · 于是 · 鼓励 · 美丽 · 抱歉"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王和小李明天打算做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）地球　（2）污染　（3）减少　（4）垃圾桶　（5）空　（6）既然　（7）于是　（8）鼓励　（9）美丽　（10）抱歉"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他们打算明天去公园捡垃圾，一起保护环境。"
+          },
+          "They plan to go to the park tomorrow to pick up rubbish and protect the environment together."
+        ]
+      }
+    }
+  ]
+}

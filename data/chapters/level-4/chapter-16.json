@@ -1,0 +1,1663 @@
+{
+  "schemaVersion": 2,
+  "id": "16",
+  "title": "生活可以更美好 (Life Can Be Better)",
+  "words": [
+    {
+      "hanzi": "博士",
+      "pinyin": "bóshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "doctor (PhD), doctoral degree; learned person",
+      "shortMeaning": "PhD / doctor",
+      "usage": [
+        [
+          "A doctoral degree or a person who has one: ",
+          {
+            "pattern": "读博士"
+          },
+          ", 博士学位。"
+        ],
+        [
+          "Measure word 个 or 位."
+        ],
+        "博士 is a PhD; 医生 is a medical doctor; 硕士 is a master’s degree."
+      ],
+      "examples": [
+        {
+          "zh": "她在大学读博士，研究中国文化。",
+          "pinyin": "Tā zài dàxué dú bóshì, yánjiū Zhōngguó wénhuà.",
+          "en": "She is studying for a PhD at university and researches Chinese culture."
+        },
+        {
+          "zh": "我的哥哥去年拿到了博士学位。",
+          "pinyin": "Wǒ de gēge qùnián nádào le bóshì xuéwèi.",
+          "en": "My elder brother got his doctoral degree last year."
+        }
+      ]
+    },
+    {
+      "hanzi": "签证",
+      "pinyin": "qiānzhèng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "visa",
+      "shortMeaning": "visa",
+      "usage": [
+        [
+          "Permission to enter a country: ",
+          {
+            "pattern": "办签证"
+          },
+          ", 申请签证。"
+        ],
+        [
+          "Measure word 个."
+        ],
+        "签证 is a visa; 护照 is a passport."
+      ],
+      "examples": [
+        {
+          "zh": "去国外留学以前，要先办好签证。",
+          "pinyin": "Qù guówài liúxué yǐqián, yào xiān bàn hǎo qiānzhèng.",
+          "en": "Before going abroad to study, you must first get your visa."
+        },
+        {
+          "zh": "他的签证下个月就到期了。",
+          "pinyin": "Tā de qiānzhèng xià ge yuè jiù dàoqī le.",
+          "en": "His visa will expire next month."
+        }
+      ]
+    },
+    {
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to sign up, to register, to enter one’s name",
+      "shortMeaning": "to sign up",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "报名参加"
+          },
+          ", 报名考试。"
+        ],
+        [
+          "Can be separated: 报了名。"
+        ],
+        "报名 is to sign up; 申请 is to apply formally."
+      ],
+      "examples": [
+        {
+          "zh": "我想报名参加这次汉语比赛。",
+          "pinyin": "Wǒ xiǎng bàomíng cānjiā zhè cì Hànyǔ bǐsài.",
+          "en": "I want to sign up for this Chinese competition."
+        },
+        {
+          "zh": "报名时间到这个星期五截止。",
+          "pinyin": "Bàomíng shíjiān dào zhège xīngqīwǔ jiézhǐ.",
+          "en": "Registration closes this Friday."
+        }
+      ]
+    },
+    {
+      "hanzi": "表格",
+      "pinyin": "biǎogé",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "form, table, chart",
+      "shortMeaning": "form / table",
+      "usage": [
+        [
+          "A form to fill in: ",
+          {
+            "pattern": "填表格"
+          },
+          "。"
+        ],
+        [
+          "Measure word 张 or 份."
+        ],
+        "表格 is a form or table; 表 can be a watch or a form."
+      ],
+      "examples": [
+        {
+          "zh": "请先填写这张表格，再交给工作人员。",
+          "pinyin": "Qǐng xiān tiánxiě zhè zhāng biǎogé, zài jiāo gěi gōngzuò rényuán.",
+          "en": "Please fill in this form first, and then hand it to the staff."
+        },
+        {
+          "zh": "报名的时候，需要交一张表格和一张照片。",
+          "pinyin": "Bàomíng de shíhou, xūyào jiāo yì zhāng biǎogé hé yì zhāng zhàopiàn.",
+          "en": "When signing up, you need to hand in a form and a photo."
+        }
+      ]
+    },
+    {
+      "hanzi": "传真",
+      "pinyin": "chuánzhēn",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "fax; to fax",
+      "shortMeaning": "fax",
+      "usage": [
+        [
+          "A fax: ",
+          {
+            "pattern": "发传真"
+          },
+          ", 收到传真。"
+        ],
+        [
+          "As a verb: 把文件传真过去。"
+        ],
+        "传真 is a fax; 邮件 is mail."
+      ],
+      "examples": [
+        {
+          "zh": "请把这份表格用传真发给我。",
+          "pinyin": "Qǐng bǎ zhè fèn biǎogé yòng chuánzhēn fā gěi wǒ.",
+          "en": "Please send this form to me by fax."
+        },
+        {
+          "zh": "我已经收到你的传真了。",
+          "pinyin": "Wǒ yǐjīng shōudào nǐ de chuánzhēn le.",
+          "en": "I have already received your fax."
+        }
+      ]
+    },
+    {
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "number (of a phone, room, ticket, etc.)",
+      "shortMeaning": "number",
+      "usage": [
+        [
+          "An identifying number: ",
+          {
+            "pattern": "电话号码"
+          },
+          ", 房间号码。"
+        ],
+        [
+          "Measure word 个."
+        ],
+        "号码 is a number used as a label; 数字 is a numeral or digit."
+      ],
+      "examples": [
+        {
+          "zh": "请写下你的电话号码。",
+          "pinyin": "Qǐng xiě xià nǐ de diànhuà hàomǎ.",
+          "en": "Please write down your phone number."
+        },
+        {
+          "zh": "我忘了他的房间号码。",
+          "pinyin": "Wǒ wàng le tā de fángjiān hàomǎ.",
+          "en": "I forgot his room number."
+        }
+      ]
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to visit, to tour (a place)",
+      "shortMeaning": "to visit",
+      "usage": [
+        [
+          "To visit a place to look around: ",
+          {
+            "pattern": "参观 + place"
+          },
+          ", e.g. 参观博物馆, 参观学校。"
+        ],
+        [
+          "Not used for visiting a person; use 看 or 拜访."
+        ],
+        "参观 is to tour a place; 访问 is to visit formally, often a person or country."
+      ],
+      "examples": [
+        {
+          "zh": "明天我们要去参观博物馆。",
+          "pinyin": "Míngtiān wǒmen yào qù cānguān bówùguǎn.",
+          "en": "Tomorrow we are going to visit the museum."
+        },
+        {
+          "zh": "欢迎大家来我们学校参观。",
+          "pinyin": "Huānyíng dàjiā lái wǒmen xuéxiào cānguān.",
+          "en": "Everyone is welcome to visit our school."
+        }
+      ]
+    },
+    {
+      "hanzi": "激动",
+      "pinyin": "jīdòng",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "excited, stirred, agitated",
+      "shortMeaning": "excited",
+      "usage": [
+        [
+          "Excited or moved: ",
+          {
+            "pattern": "很激动"
+          },
+          ", 激动得说不出话。"
+        ],
+        [
+          "Can be positive excitement or strong emotion."
+        ],
+        "激动 is excited or stirred; 兴奋 is excited and happy."
+      ],
+      "examples": [
+        {
+          "zh": "听到自己被录取的消息，他激动得跳了起来。",
+          "pinyin": "Tīngdào zìjǐ bèi lùqǔ de xiāoxi, tā jīdòng de tiào le qǐlái.",
+          "en": "Hearing that he had been admitted, he was so excited that he jumped up."
+        },
+        {
+          "zh": "见到多年不见的朋友，她非常激动。",
+          "pinyin": "Jiàndào duō nián bú jiàn de péngyou, tā fēicháng jīdòng.",
+          "en": "Seeing a friend she hadn’t seen for many years, she was very excited."
+        }
+      ]
+    },
+    {
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "young man, lad",
+      "shortMeaning": "young man",
+      "usage": [
+        [
+          "An informal word for a young man. Measure word 个."
+        ],
+        [
+          "Often friendly: ",
+          {
+            "pattern": "这个小伙子"
+          },
+          "。"
+        ],
+        "小伙子 is a young man; 姑娘 is a young woman."
+      ],
+      "examples": [
+        {
+          "zh": "那个小伙子很有礼貌，主动给老人让座。",
+          "pinyin": "Nàge xiǎohuǒzi hěn yǒu lǐmào, zhǔdòng gěi lǎorén ràng zuò.",
+          "en": "That young man is very polite and offered his seat to an older person."
+        },
+        {
+          "zh": "几个小伙子正在操场上打篮球。",
+          "pinyin": "Jǐ ge xiǎohuǒzi zhèngzài cāochǎng shàng dǎ lánqiú.",
+          "en": "Several young men are playing basketball on the sports ground."
+        }
+      ]
+    },
+    {
+      "hanzi": "记者",
+      "pinyin": "jìzhě",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "reporter, journalist",
+      "shortMeaning": "reporter",
+      "usage": [
+        [
+          "A person who reports news. Measure word 个 or 位."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "新闻记者"
+          },
+          ", 接受记者采访。"
+        ],
+        "记者 reports news; 导游 guides tourists."
+      ],
+      "examples": [
+        {
+          "zh": "记者采访了参加比赛的学生。",
+          "pinyin": "Jìzhě cǎifǎng le cānjiā bǐsài de xuésheng.",
+          "en": "The reporter interviewed the students who took part in the competition."
+        },
+        {
+          "zh": "她大学毕业以后当了一名记者。",
+          "pinyin": "Tā dàxué bìyè yǐhòu dāng le yì míng jìzhě.",
+          "en": "After graduating from university, she became a reporter."
+        }
+      ]
+    },
+    {
+      "hanzi": "代表",
+      "pinyin": "dàibiǎo",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to represent; representative, delegate",
+      "shortMeaning": "to represent / representative",
+      "usage": [
+        [
+          "To represent: ",
+          {
+            "pattern": "代表 + group"
+          },
+          ", e.g. 代表学校参加比赛。"
+        ],
+        [
+          "As a noun: 学生代表 (student representative)."
+        ],
+        "代表 is to represent or a representative."
+      ],
+      "examples": [
+        {
+          "zh": "他代表我们班去参加比赛。",
+          "pinyin": "Tā dàibiǎo wǒmen bān qù cānjiā bǐsài.",
+          "en": "He represented our class in the competition."
+        },
+        {
+          "zh": "每位代表都要在表格上签名。",
+          "pinyin": "Měi wèi dàibiǎo dōu yào zài biǎogé shàng qiānmíng.",
+          "en": "Each representative must sign the form."
+        }
+      ]
+    },
+    {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "I’m afraid (that), probably, perhaps",
+      "shortMeaning": "I’m afraid / probably",
+      "usage": [
+        [
+          "Before a clause, a worried guess: ",
+          {
+            "pattern": "恐怕……"
+          },
+          ", e.g. 恐怕要下雨了。"
+        ],
+        [
+          "Often introduces unwelcome news politely."
+        ],
+        "恐怕 is “I’m afraid”; 害怕 is “to be afraid of” something."
+      ],
+      "examples": [
+        {
+          "zh": "现在出发，恐怕来不及了。",
+          "pinyin": "Xiànzài chūfā, kǒngpà láibují le.",
+          "en": "If we set out now, I’m afraid it will be too late."
+        },
+        {
+          "zh": "他恐怕不能来参加今天的会议。",
+          "pinyin": "Tā kǒngpà bù néng lái cānjiā jīntiān de huìyì.",
+          "en": "I’m afraid he can’t come to today’s meeting."
+        }
+      ]
+    },
+    {
+      "hanzi": "失望",
+      "pinyin": "shīwàng",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "disappointed; to lose hope",
+      "shortMeaning": "disappointed",
+      "usage": [
+        [
+          "Disappointed: ",
+          {
+            "pattern": "很失望"
+          },
+          ", 让人失望。"
+        ],
+        [
+          "Often 对……失望 (disappointed with…)."
+        ],
+        "失望 is disappointed; 希望 is hope."
+      ],
+      "examples": [
+        {
+          "zh": "没买到票，他感到很失望。",
+          "pinyin": "Méi mǎidào piào, tā gǎndào hěn shīwàng.",
+          "en": "He felt very disappointed that he didn’t get a ticket."
+        },
+        {
+          "zh": "不要因为一次失败就失望。",
+          "pinyin": "Búyào yīnwèi yí cì shībài jiù shīwàng.",
+          "en": "Don’t be disappointed because of one failure."
+        }
+      ]
+    },
+    {
+      "hanzi": "郊区",
+      "pinyin": "jiāoqū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "suburbs, outskirts",
+      "shortMeaning": "suburbs",
+      "usage": [
+        [
+          "The area outside a city centre: ",
+          {
+            "pattern": "住在郊区"
+          },
+          "。"
+        ],
+        [
+          "Often 郊区的房子。"
+        ],
+        "郊区 is the suburbs; 市区 is the city centre."
+      ],
+      "examples": [
+        {
+          "zh": "他们家住在郊区，环境很安静。",
+          "pinyin": "Tāmen jiā zhù zài jiāoqū, huánjìng hěn ānjìng.",
+          "en": "Their home is in the suburbs, and the surroundings are very quiet."
+        },
+        {
+          "zh": "周末我们去郊区爬山。",
+          "pinyin": "Zhōumò wǒmen qù jiāoqū páshān.",
+          "en": "At the weekend we go to the suburbs to climb a mountain."
+        }
+      ]
+    },
+    {
+      "hanzi": "到底",
+      "pinyin": "dàodǐ",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "after all, in the end; (in questions) on earth, exactly",
+      "shortMeaning": "after all / on earth",
+      "usage": [
+        [
+          "In questions, emphasis: ",
+          {
+            "pattern": "到底……？"
+          },
+          ", e.g. 你到底想去哪里？"
+        ],
+        [
+          "In the end: 他到底还是来了。"
+        ],
+        "到底 in a question means “on earth”; 终于 means “finally”."
+      ],
+      "examples": [
+        {
+          "zh": "你到底想吃什么？",
+          "pinyin": "Nǐ dàodǐ xiǎng chī shénme?",
+          "en": "What on earth do you want to eat?"
+        },
+        {
+          "zh": "虽然很难，但他到底还是完成了这个任务。",
+          "pinyin": "Suīrán hěn nán, dàn tā dàodǐ háishi wánchéng le zhège rènwu.",
+          "en": "Although it was difficult, he managed to complete this task in the end."
+        }
+      ]
+    },
+    {
+      "hanzi": "呀",
+      "pinyin": "ya",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "ah, oh (sentence particle, variant of 啊)",
+      "shortMeaning": "ah / oh",
+      "usage": [
+        [
+          "At the end of a sentence, after a sound ending in a, e, i, o or ü: ",
+          {
+            "pattern": "……呀"
+          },
+          "。"
+        ],
+        [
+          "Shows surprise, a question or a soft tone."
+        ],
+        "呀 is a variant of 啊. It is usually neutral in tone: ya."
+      ],
+      "examples": [
+        {
+          "zh": "这里的风景真美呀！",
+          "pinyin": "Zhèlǐ de fēngjǐng zhēn měi ya!",
+          "en": "The scenery here is really beautiful!"
+        },
+        {
+          "zh": "你怎么还没来呀？",
+          "pinyin": "Nǐ zěnme hái méi lái ya?",
+          "en": "Why haven’t you come yet?"
+        }
+      ]
+    },
+    {
+      "hanzi": "导游",
+      "pinyin": "dǎoyóu",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "tour guide; to guide a tour",
+      "shortMeaning": "tour guide",
+      "usage": [
+        [
+          "A guide: ",
+          {
+            "pattern": "当导游"
+          },
+          ", 导游小姐。 Measure word 个 or 位."
+        ],
+        [
+          "As a verb, to guide visitors."
+        ],
+        "导游 guides tourists; 记者 reports news."
+      ],
+      "examples": [
+        {
+          "zh": "导游带我们参观了这座城市。",
+          "pinyin": "Dǎoyóu dài wǒmen cānguān le zhè zuò chéngshì.",
+          "en": "The tour guide took us to visit this city."
+        },
+        {
+          "zh": "这位导游介绍得很详细，大家都很满意。",
+          "pinyin": "Zhè wèi dǎoyóu jièshào de hěn xiángxì, dàjiā dōu hěn mǎnyì.",
+          "en": "This tour guide explained things in detail, and everyone was satisfied."
+        }
+      ]
+    },
+    {
+      "hanzi": "礼貌",
+      "pinyin": "lǐmào",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "courtesy, manners; polite",
+      "shortMeaning": "politeness / polite",
+      "usage": [
+        [
+          "Manners: ",
+          {
+            "pattern": "有礼貌"
+          },
+          ", 没有礼貌。"
+        ],
+        [
+          "Polite: 礼貌地回答。"
+        ],
+        "礼貌 is politeness; 尊重 is respect."
+      ],
+      "examples": [
+        {
+          "zh": "对别人有礼貌，是一种很好的习惯。",
+          "pinyin": "Duì biérén yǒu lǐmào, shì yì zhǒng hěn hǎo de xíguàn.",
+          "en": "Being polite to others is a very good habit."
+        },
+        {
+          "zh": "他很有礼貌地向老师问好。",
+          "pinyin": "Tā hěn yǒu lǐmào de xiàng lǎoshī wèn hǎo.",
+          "en": "He greeted the teacher very politely."
+        }
+      ]
+    },
+    {
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to forgive, to excuse, to pardon",
+      "shortMeaning": "to forgive",
+      "usage": [
+        [
+          "To forgive: ",
+          {
+            "pattern": "原谅 + person"
+          },
+          ", e.g. 请原谅我。"
+        ],
+        [
+          "Often in apologies."
+        ],
+        "谅 keeps its fourth tone: yuánliàng. 原谅 is to forgive; 抱歉 is to feel sorry."
+      ],
+      "examples": [
+        {
+          "zh": "请原谅我来晚了。",
+          "pinyin": "Qǐng yuánliàng wǒ lái wǎn le.",
+          "en": "Please forgive me for being late."
+        },
+        {
+          "zh": "他已经向朋友道歉了，朋友原谅了他。",
+          "pinyin": "Tā yǐjīng xiàng péngyou dàoqiàn le, péngyou yuánliàng le tā.",
+          "en": "He had already apologized to his friend, and his friend forgave him."
+        }
+      ]
+    },
+    {
+      "hanzi": "挂",
+      "pinyin": "guà",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hang, to hang up; to hang up (the phone)",
+      "shortMeaning": "to hang",
+      "usage": [
+        [
+          "To hang: ",
+          {
+            "pattern": "挂 + noun"
+          },
+          ", 把画挂在墙上。"
+        ],
+        [
+          "To hang up the phone: ",
+          {
+            "pattern": "挂电话"
+          },
+          "。"
+        ],
+        "挂 is to hang; 放 is to put or place."
+      ],
+      "examples": [
+        {
+          "zh": "他把照片挂在了墙上。",
+          "pinyin": "Tā bǎ zhàopiàn guà zài le qiáng shàng.",
+          "en": "He hung the photo on the wall."
+        },
+        {
+          "zh": "请先别挂电话，我去叫他。",
+          "pinyin": "Qǐng xiān bié guà diànhuà, wǒ qù jiào tā.",
+          "en": "Please don’t hang up yet; I’ll go and call him."
+        }
+      ]
+    },
+    {
+      "hanzi": "同情",
+      "pinyin": "tóngqíng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to sympathize with, to pity; sympathy",
+      "shortMeaning": "to sympathize",
+      "usage": [
+        [
+          "To sympathize: ",
+          {
+            "pattern": "同情 + person"
+          },
+          ", e.g. 我很同情他。"
+        ],
+        [
+          "As a noun: 表示同情。"
+        ],
+        "同情 is sympathy; 同意 is agreement."
+      ],
+      "examples": [
+        {
+          "zh": "大家都同情那个丢了钱包的游客。",
+          "pinyin": "Dàjiā dōu tóngqíng nàge diū le qiánbāo de yóukè.",
+          "en": "Everyone sympathized with the tourist who had lost his wallet."
+        },
+        {
+          "zh": "听到这个不幸的消息，她表示同情。",
+          "pinyin": "Tīngdào zhège búxìng de xiāoxi, tā biǎoshì tóngqíng.",
+          "en": "Hearing this unfortunate news, she expressed sympathy."
+        }
+      ]
+    },
+    {
+      "hanzi": "推",
+      "pinyin": "tuī",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to push; to postpone",
+      "shortMeaning": "to push",
+      "usage": [
+        [
+          "To push: ",
+          {
+            "pattern": "推门"
+          },
+          ", 推车。"
+        ],
+        [
+          "To postpone: 把会议推到明天。"
+        ],
+        "推 is to push; 拉 is to pull."
+      ],
+      "examples": [
+        {
+          "zh": "请推门进来，不要拉门。",
+          "pinyin": "Qǐng tuī mén jìnlái, búyào lā mén.",
+          "en": "Please push the door to come in; don’t pull it."
+        },
+        {
+          "zh": "他推着自行车走过了桥。",
+          "pinyin": "Tā tuī zhe zìxíngchē zǒu guò le qiáo.",
+          "en": "He pushed his bicycle across the bridge."
+        }
+      ]
+    },
+    {
+      "hanzi": "预习",
+      "pinyin": "yùxí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to prepare a lesson before class, to preview",
+      "shortMeaning": "to preview lessons",
+      "usage": [
+        [
+          "To study before class: ",
+          {
+            "pattern": "预习 + noun"
+          },
+          ", e.g. 预习课文。"
+        ],
+        [
+          "Often 预习一下。"
+        ],
+        "预习 is before class; 复习 is to review after class."
+      ],
+      "examples": [
+        {
+          "zh": "上课以前，请先预习新课文。",
+          "pinyin": "Shàngkè yǐqián, qǐng xiān yùxí xīn kèwén.",
+          "en": "Before class, please preview the new text first."
+        },
+        {
+          "zh": "他每天晚上都预习第二天的课。",
+          "pinyin": "Tā měi tiān wǎnshang dōu yùxí dì-èr tiān de kè.",
+          "en": "Every evening he prepares the next day’s lessons."
+        }
+      ]
+    },
+    {
+      "hanzi": "重点",
+      "pinyin": "zhòngdiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "key point, emphasis, focus",
+      "shortMeaning": "key point",
+      "usage": [
+        [
+          "The important point: ",
+          {
+            "pattern": "重点是……"
+          },
+          ", 学习重点。"
+        ],
+        [
+          "As an adverb-like modifier: 重点介绍。"
+        ],
+        "重点 is the key point; 重要 means important."
+      ],
+      "examples": [
+        {
+          "zh": "老师把今天的重点写在了黑板上。",
+          "pinyin": "Lǎoshī bǎ jīntiān de zhòngdiǎn xiě zài le hēibǎn shàng.",
+          "en": "The teacher wrote today’s key points on the blackboard."
+        },
+        {
+          "zh": "复习的时候，要抓住重点。",
+          "pinyin": "Fùxí de shíhou, yào zhuāzhù zhòngdiǎn.",
+          "en": "When reviewing, you should grasp the key points."
+        }
+      ]
+    },
+    {
+      "hanzi": "马虎",
+      "pinyin": "mǎhu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "careless, casual, sloppy",
+      "shortMeaning": "careless",
+      "usage": [
+        [
+          "Careless: ",
+          {
+            "pattern": "很马虎"
+          },
+          ", 做事马虎。"
+        ],
+        [
+          "Often reduplicated: 马马虎虎 (so-so, or careless)."
+        ],
+        "The second syllable is neutral: mǎhu. 马虎 is careless; 仔细 is careful."
+      ],
+      "examples": [
+        {
+          "zh": "他做事太马虎，经常出错。",
+          "pinyin": "Tā zuòshì tài mǎhu, jīngcháng chūcuò.",
+          "en": "He is too careless in doing things and often makes mistakes."
+        },
+        {
+          "zh": "填表格的时候不能马虎。",
+          "pinyin": "Tián biǎogé de shíhou bù néng mǎhu.",
+          "en": "You must not be careless when filling in a form."
+        }
+      ]
+    },
+    {
+      "hanzi": "自信",
+      "pinyin": "zìxìn",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "self-confident; self-confidence",
+      "shortMeaning": "confident",
+      "usage": [
+        [
+          "Confident: ",
+          {
+            "pattern": "很自信"
+          },
+          ", 自信地回答。"
+        ],
+        [
+          "As a noun: 有自信, 缺乏自信。"
+        ],
+        "自信 is confidence in oneself; 相信 is to believe."
+      ],
+      "examples": [
+        {
+          "zh": "她很自信，回答问题时声音很大。",
+          "pinyin": "Tā hěn zìxìn, huídá wèntí shí shēngyīn hěn dà.",
+          "en": "She is very confident and speaks loudly when answering questions."
+        },
+        {
+          "zh": "多练习可以让你更自信。",
+          "pinyin": "Duō liànxí kěyǐ ràng nǐ gèng zìxìn.",
+          "en": "More practice can make you more confident."
+        }
+      ]
+    },
+    {
+      "hanzi": "冷静",
+      "pinyin": "lěngjìng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "calm, cool-headed, sober",
+      "shortMeaning": "calm",
+      "usage": [
+        [
+          "Calm: ",
+          {
+            "pattern": "保持冷静"
+          },
+          ", 冷静下来。"
+        ],
+        [
+          "Often advice: 冷静一点儿。"
+        ],
+        "冷静 is calm in thinking or emotion; 安静 is quiet."
+      ],
+      "examples": [
+        {
+          "zh": "遇到问题的时候，要冷静地想办法。",
+          "pinyin": "Yùdào wèntí de shíhou, yào lěngjìng de xiǎng bànfǎ.",
+          "en": "When you meet a problem, think of a solution calmly."
+        },
+        {
+          "zh": "请冷静一点儿，我们慢慢说。",
+          "pinyin": "Qǐng lěngjìng yìdiǎnr, wǒmen mànmàn shuō.",
+          "en": "Please calm down a little; let’s talk slowly."
+        }
+      ]
+    },
+    {
+      "hanzi": "输",
+      "pinyin": "shū",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lose (a game or contest); to transport",
+      "shortMeaning": "to lose / transport",
+      "usage": [
+        [
+          "To lose a contest: ",
+          {
+            "pattern": "输了"
+          },
+          ", 输给……"
+        ],
+        [
+          "To transport: 运输, 输血。"
+        ],
+        "输 as “lose” is the opposite of 赢 (win). The reference gloss “to transport” is the other sense."
+      ],
+      "examples": [
+        {
+          "zh": "这场比赛我们输了，但是大家都很努力。",
+          "pinyin": "Zhè chǎng bǐsài wǒmen shū le, dànshì dàjiā dōu hěn nǔlì.",
+          "en": "We lost this match, but everyone tried very hard."
+        },
+        {
+          "zh": "输了比赛以后，他并没有失望，而是继续练习。",
+          "pinyin": "Shū le bǐsài yǐhòu, tā bìng méiyǒu shīwàng, érshì jìxù liànxí.",
+          "en": "After losing the match, he was not disappointed, but continued practising."
+        }
+      ]
+    },
+    {
+      "hanzi": "重视",
+      "pinyin": "zhòngshì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to value, to attach importance to, to take seriously",
+      "shortMeaning": "to value",
+      "usage": [
+        [
+          "To regard as important: ",
+          {
+            "pattern": "重视 + noun"
+          },
+          ", e.g. 重视教育, 重视健康。"
+        ],
+        [
+          "Often 对……很重视。"
+        ],
+        "重视 is to attach importance to; 重要 is important."
+      ],
+      "examples": [
+        {
+          "zh": "父母很重视孩子的教育。",
+          "pinyin": "Fùmǔ hěn zhòngshì háizi de jiàoyù.",
+          "en": "Parents attach great importance to their children’s education."
+        },
+        {
+          "zh": "学校越来越重视学生的身体健康。",
+          "pinyin": "Xuéxiào yuèláiyuè zhòngshì xuésheng de shēntǐ jiànkāng.",
+          "en": "The school attaches more and more importance to students’ physical health."
+        }
+      ]
+    },
+    {
+      "hanzi": "敢",
+      "pinyin": "gǎn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to dare, to have the courage to",
+      "shortMeaning": "to dare",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "敢 + verb"
+          },
+          ", e.g. 敢说, 不敢问。"
+        ],
+        [
+          "Question: 你敢吗？"
+        ],
+        "敢 is to dare; 愿意 is to be willing."
+      ],
+      "examples": [
+        {
+          "zh": "他不敢一个人走夜路。",
+          "pinyin": "Tā bù gǎn yí ge rén zǒu yèlù.",
+          "en": "He doesn’t dare to walk alone at night."
+        },
+        {
+          "zh": "有问题要敢问老师。",
+          "pinyin": "Yǒu wèntí yào gǎn wèn lǎoshī.",
+          "en": "If you have a question, you should dare to ask the teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "尊重",
+      "pinyin": "zūnzhòng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to respect; respect",
+      "shortMeaning": "to respect",
+      "usage": [
+        [
+          "To respect: ",
+          {
+            "pattern": "尊重 + person/noun"
+          },
+          ", e.g. 尊重别人, 尊重意见。"
+        ],
+        [
+          "As a noun: 受到尊重。"
+        ],
+        "尊重 is to respect; 尊敬 is to respect, often someone older or of higher status."
+      ],
+      "examples": [
+        {
+          "zh": "我们应该尊重别人的选择。",
+          "pinyin": "Wǒmen yīnggāi zūnzhòng biérén de xuǎnzé.",
+          "en": "We should respect other people’s choices."
+        },
+        {
+          "zh": "老师尊重每个学生的想法。",
+          "pinyin": "Lǎoshī zūnzhòng měi ge xuésheng de xiǎngfǎ.",
+          "en": "The teacher respects every student’s ideas."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "博士 · 签证 · 报名 · 表格 · 传真 · 号码 · 参观 · 激动 · 小伙子 · 记者 · 代表 · 恐怕 · 失望 · 郊区 · 到底 · 呀 · 导游 · 礼貌 · 原谅 · 挂 · 同情 · 推 · 预习 · 重点 · 马虎 · 自信 · 冷静 · 输 · 重视 · 敢 · 尊重"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她在大学读",
+            {
+              "blank": ""
+            },
+            "，研究中国文化。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "去国外留学以前，要先办好",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我想",
+            {
+              "blank": ""
+            },
+            "参加这次汉语比赛。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请先填写这张",
+            {
+              "blank": ""
+            },
+            "，再交给工作人员。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把这份表格用",
+            {
+              "blank": ""
+            },
+            "发给我。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请写下你的电话",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天我们要去",
+            {
+              "blank": ""
+            },
+            "博物馆。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到自己被录取的消息，他",
+            {
+              "blank": ""
+            },
+            "得跳了起来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那个",
+            {
+              "blank": ""
+            },
+            "很有礼貌，主动给老人让座。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "采访了参加比赛的学生。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "我们班去参加比赛。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现在出发，",
+            {
+              "blank": ""
+            },
+            "来不及了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "没买到票，他感到很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他们家住在",
+            {
+              "blank": ""
+            },
+            "，环境很安静。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "想吃什么？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这里的风景真美",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "带我们参观了这座城市。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对别人有",
+            {
+              "blank": ""
+            },
+            "，是一种很好的习惯。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "我来晚了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他把照片",
+            {
+              "blank": ""
+            },
+            "在了墙上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "大家都",
+            {
+              "blank": ""
+            },
+            "那个丢了钱包的游客。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "门进来，不要拉门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "上课以前，请先",
+            {
+              "blank": ""
+            },
+            "新课文。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师把今天的",
+            {
+              "blank": ""
+            },
+            "写在了黑板上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他做事太",
+            {
+              "blank": ""
+            },
+            "，经常出错。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她很",
+            {
+              "blank": ""
+            },
+            "，回答问题时声音很大。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "遇到问题的时候，要",
+            {
+              "blank": ""
+            },
+            "地想办法。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这场比赛我们",
+            {
+              "blank": ""
+            },
+            "了，但是大家都很努力。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "父母很",
+            {
+              "blank": ""
+            },
+            "孩子的教育。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他不",
+            {
+              "blank": ""
+            },
+            "一个人走夜路。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们应该",
+            {
+              "blank": ""
+            },
+            "别人的选择。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "博士（她在大学读博士…… She is studying for a PhD…）",
+            "签证（……要先办好签证。 …get your visa first.）",
+            "报名（我想报名参加…… I want to sign up…）",
+            "表格（请先填写这张表格…… Please fill in this form first…）",
+            "传真（……用传真发给我。 …send to me by fax.）",
+            "号码（请写下你的电话号码。 Please write down your phone number.）",
+            "参观（……去参观博物馆。 …visit the museum.）",
+            "激动（……他激动得跳了起来。 …he was so excited that he jumped up.）",
+            "小伙子（那个小伙子很有礼貌…… That young man is very polite…）",
+            "记者（记者采访了…… The reporter interviewed…）",
+            "代表（他代表我们班…… He represented our class…）",
+            "恐怕（……恐怕来不及了。 …I’m afraid it will be too late.）",
+            "失望（……他感到很失望。 …he felt very disappointed.）",
+            "郊区（他们家住在郊区…… Their home is in the suburbs…）",
+            "到底（你到底想吃什么？ What on earth do you want to eat?）",
+            "呀（这里的风景真美呀！ The scenery here is really beautiful!）",
+            "导游（导游带我们参观了这座城市。 The tour guide took us to visit this city.）",
+            "礼貌（对别人有礼貌…… Being polite to others…）",
+            "原谅（请原谅我来晚了。 Please forgive me for being late.）",
+            "挂（他把照片挂在了墙上。 He hung the photo on the wall.）",
+            "同情（大家都同情那个丢了钱包的游客。 Everyone sympathized with the tourist…）",
+            "推（请推门进来…… Please push the door to come in…）",
+            "预习（……请先预习新课文。 …please preview the new text first.）",
+            "重点（老师把今天的重点写在了黑板上。 The teacher wrote today’s key points on the blackboard.）",
+            "马虎（他做事太马虎…… He is too careless…）",
+            "自信（她很自信…… She is very confident…）",
+            "冷静（……要冷静地想办法。 …think of a solution calmly.）",
+            "输（这场比赛我们输了…… We lost this match…）",
+            "重视（父母很重视孩子的教育。 Parents attach great importance to their children’s education.）",
+            "敢（他不敢一个人走夜路。 He doesn’t dare to walk alone at night.）",
+            "尊重（我们应该尊重别人的选择。 We should respect other people’s choices.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Before going abroad to study, you must first get your visa.”",
+        "Translate into Chinese: “Tomorrow we are going to visit the museum.”",
+        "Translate into Chinese: “We should respect other people’s choices.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "没买到票，他感到很失望。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "请原谅我来晚了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "现在出发，（　）来不及了。"
+          },
+          " A. 恐怕　B. 到底　C. 激动"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你（　）想吃什么？"
+          },
+          " A. 到底　B. 恐怕　C. 马虎"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请（　）门进来，不要拉门。"
+          },
+          " A. 推　B. 挂　C. 敢"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他做事太（　），经常出错。"
+          },
+          " A. 马虎　B. 冷静　C. 自信"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "父母很（　）孩子的教育。"
+          },
+          " A. 重视　B. 尊重　C. 同情"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "重视"
+          },
+          " and ",
+          {
+            "zh": "尊重"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他很重视别人的选择，所以从来不随便批评别人。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "去国外留学以前，要先办好签证。",
+          "明天我们要去参观博物馆。",
+          "我们应该尊重别人的选择。",
+          "He felt very disappointed that he didn’t get a ticket.",
+          "Please forgive me for being late.",
+          "A. 恐怕 — “If we set out now, I’m afraid it will be too late.”",
+          "A. 到底 — “What on earth do you want to eat?”",
+          "A. 推 — “Please push the door to come in; don’t pull it.”",
+          "A. 马虎 — “He is too careless in doing things and often makes mistakes.”",
+          "A. 重视 — “Parents attach great importance to their children’s education.”",
+          "重视 means to attach importance to something (父母很重视孩子的教育). 尊重 means to respect a person, an opinion or a choice (尊重别人的选择).",
+          {
+            "lang": "zh-Hans",
+            "content": "他很尊重别人的选择，所以从来不随便批评别人。（尊重别人的选择，不用“重视”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "听说你要去国外读",
+            {
+              "blank": "（1）"
+            },
+            "，签证办好了吗？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "还没有。我已经填好了",
+            {
+              "blank": "（2）"
+            },
+            "，明天去学校",
+            {
+              "blank": "（3）"
+            },
+            "，然后才能办签证。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": "需要准备什么材料？"
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "护照、照片，还有学校的通知。对了，你能把你的电话",
+            {
+              "blank": "（4）"
+            },
+            "给我吗？有问题我好问你。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "当然可以。如果材料不齐，",
+            {
+              "blank": "（5）"
+            },
+            "会比较麻烦。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": "是啊，我有点儿紧张。"
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "别紧张，要",
+            {
+              "blank": "（6）"
+            },
+            "一点儿。你准备得已经很认真了。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "谢谢你。上次考试我因为太",
+            {
+              "blank": "（7）"
+            },
+            "，错了好几道题，所以这次我特别小心。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "你现在比以前",
+            {
+              "blank": "（8）"
+            },
+            "多了。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": "希望这次一切顺利。办好了，我请你吃饭！"
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "好",
+            {
+              "blank": "（9）"
+            },
+            "！那就说定了。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "嗯。不管结果怎么样，我都会",
+            {
+              "blank": "（10）"
+            },
+            "自己的选择。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "博士 · 表格 · 报名 · 号码 · 恐怕 · 冷静 · 马虎 · 自信 · 呀 · 尊重"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张明天打算去做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）博士　（2）表格　（3）报名　（4）号码　（5）恐怕　（6）冷静　（7）马虎　（8）自信　（9）呀　（10）尊重"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他明天打算去学校报名，然后才能办理出国读博士的签证。"
+          },
+          "Tomorrow he plans to go to the school to register, and only then can he apply for a visa to study for a PhD abroad."
+        ]
+      }
+    }
+  ]
+}
