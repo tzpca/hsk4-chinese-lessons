@@ -31,7 +31,8 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │   └── chapters/
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1 content
-│       │   └── chapter-02.json # Level 4 Chapter 2 content
+│       │   ├── chapter-02.json # Level 4 Chapter 2 content
+│       │   ├── chapter-03.json … chapter-07.json # Level 4 Chapters 3 to 7 content
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01
@@ -76,7 +77,7 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 - "Next chapter →" (only if a next chapter exists in the same level) → `lesson.html?level=<levelId>&chapter=<nextId>`
 - "Back to top ↑" at the end, linking to `#top`
 
-On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 2 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The word menu offers a "Practice exercises ↓" link only when the chapter has exercises.
+On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 7 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The word menu offers a "Practice exercises ↓" link only when the chapter has exercises.
 
 ## Levels and URLs
 
@@ -105,7 +106,7 @@ Each word card on the lesson page ends with a collapsible `<details class="strok
 
 ## Word menu for large chapters
 
-Each lesson page starts with an "In this chapter" word menu, rendered by `renderToc()` in `assets/lesson.js`. Level 4 Chapters 1 and 2 follow textbook Lessons 1 and 2 and hold 32 and 30 words, so the earlier two-column numbered list (one column on phones) grew too tall to scan, especially on phones. The menu is now a compact chip grid inside a collapsible panel.
+Each lesson page starts with an "In this chapter" word menu, rendered by `renderToc()` in `assets/lesson.js`. Level 4 Chapters 1 to 7 follow textbook Lessons 1 to 7 and hold 30 to 33 words each, so the earlier two-column numbered list (one column on phones) grew too tall to scan, especially on phones. The menu is now a compact chip grid inside a collapsible panel.
 
 - **Structure**: `<details class="toc" open>` with a `<summary>` holding `<strong>In this chapter</strong>` and a right-aligned count `<span class="toc-count">32 words</span>`. It is open by default; readers can collapse it to jump straight to the word cards. Native `<details>` needs no JavaScript.
 - Inside, `<nav aria-label="Words in this chapter">` holds `<ol class="toc-grid">` with one chip per word, then `<p class="toc-foot"><a href="#exercises">Practice exercises ↓</a></p>` (only when the chapter has exercises).
@@ -115,7 +116,7 @@ Each lesson page starts with an "In this chapter" word menu, rendered by `render
   - Wider than 600 px (desktop/tablet): `grid-template-columns: repeat(auto-fill, minmax(150px, 1fr))`; each chip shows number, hanzi and pinyin. This gives 5 columns at 1280 px.
   - `max-width: 600px` (phones): 4 columns; chips show number and hanzi only. The pinyin is hidden visually (`display: none`) but stays in the accessible name, which avoids pinyin breaking mid-word.
   - `max-width: 359px` (small phones): 3 columns.
-- **Content scale for textbook-sized chapters**: each word keeps the same `schemaVersion 2` fields and key order, with 3 usage notes and 2 original example sentences. The three exercise sections keep their structure: Exercise A has one blank per word with each word used once (32 / 30 items), Exercise B has 12 items, and Exercise C is a short dialogue with 10 numbered blanks. All explanations, examples and exercises are original; no textbook passages are copied.
+- **Content scale for textbook-sized chapters**: each word keeps the same `schemaVersion 2` fields and key order, with 3 usage notes and 2 original example sentences. The three exercise sections keep their structure: Exercise A has one blank per word with each word used once (30 to 33 items). Empty fill-in blanks render as a visible 70 px underline (`.blank`), and numbered dialogue blanks show （1） to （10）. Exercise B has 12 items, and Exercise C is a short dialogue with 10 numbered blanks. All explanations, examples and exercises are original; no textbook passages are copied.
 
 ## JSON schema reference
 
@@ -459,3 +460,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-23 | Rename the shared site global to `window.ChineseLessons` and the stroke-practice global to `window.HanziPractice`. |
 | 2026-12-23 | Ask search engines not to index the site: `noindex, nofollow` meta on every HTML page plus a root `robots.txt`. |
 | 2026-12-24 | Regenerate Level 4 Chapters 1 and 2 from textbook Lessons 1 and 2 (32 and 30 words); replace the numbered word list with a compact, collapsible chip grid that stays scannable on phones. |
+| 2026-12-24 | Add Level 4 Chapters 3 to 7 from textbook Lessons 3 to 7 (31, 31, 31, 31 and 33 words) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 7) and previous/next update from the manifest, with no code changes. |

@@ -1,0 +1,1528 @@
+{
+  "schemaVersion": 2,
+  "id": "07",
+  "title": "最好的医生是自己 (The Best Doctor Is Yourself)",
+  "words": [
+    {
+      "hanzi": "流血",
+      "pinyin": "liúxuè",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to bleed, to lose blood",
+      "shortMeaning": "to bleed",
+      "usage": [
+        "Blood coming out of a wound: 伤口流血了 (the wound is bleeding).",
+        "Separable in some uses, but usually 流血 as a whole.",
+        "流 means to flow; 血 is blood."
+      ],
+      "examples": [
+        {
+          "zh": "他的手破了，一直在流血，要马上包起来。",
+          "pinyin": "Tā de shǒu pò le, yìzhí zài liúxuè, yào mǎshàng bāo qǐlái.",
+          "en": "His hand was cut and kept bleeding, so it needed to be bandaged right away."
+        },
+        {
+          "zh": "伤口不大，流了一点儿血，擦干净就好了。",
+          "pinyin": "Shāngkǒu bú dà, liú le yìdiǎnr xuè, cā gānjìng jiù hǎo le.",
+          "en": "The wound isn’t big; it bled a little, and it was fine after being wiped clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "擦",
+      "pinyin": "cā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wipe, to rub; to apply (cream)",
+      "shortMeaning": "to wipe",
+      "usage": [
+        [
+          {
+            "pattern": "擦 + object"
+          },
+          ": 擦桌子 (wipe the table), 擦汗 (wipe sweat), 擦玻璃."
+        ],
+        "Also to apply: 擦药 (apply medicine).",
+        "擦 is wiping a surface; 洗 is washing."
+      ],
+      "examples": [
+        {
+          "zh": "请用干净的纸把桌子擦干净。",
+          "pinyin": "Qǐng yòng gānjìng de zhǐ bǎ zhuōzi cā gānjìng.",
+          "en": "Please wipe the table clean with a clean tissue."
+        },
+        {
+          "zh": "运动以后，他擦了擦脸上的汗。",
+          "pinyin": "Yùndòng yǐhòu, tā cā le cā liǎn shàng de hàn.",
+          "en": "After exercising, he wiped the sweat off his face."
+        }
+      ]
+    },
+    {
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "climate",
+      "shortMeaning": "climate",
+      "usage": [
+        "The usual weather of a place over a long time: 气候温暖 (mild climate), 气候变化.",
+        "天气 is the weather on a particular day; 气候 is climate.",
+        "Common: 适应气候 (adapt to the climate)."
+      ],
+      "examples": [
+        {
+          "zh": "这里的气候四季分明，冬天不太冷。",
+          "pinyin": "Zhèlǐ de qìhòu sìjì fēnmíng, dōngtiān bú tài lěng.",
+          "en": "The climate here has four distinct seasons, and winter is not too cold."
+        },
+        {
+          "zh": "刚来的时候，他还不习惯北方的气候。",
+          "pinyin": "Gāng lái de shíhou, tā hái bù xíguàn běifāng de qìhòu.",
+          "en": "When he first arrived, he wasn’t used to the northern climate yet."
+        }
+      ]
+    },
+    {
+      "hanzi": "估计",
+      "pinyin": "gūjì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to estimate, to reckon, to think (probably)",
+      "shortMeaning": "to estimate",
+      "usage": [
+        "To estimate a number or time: 估计一下时间 (estimate the time).",
+        "To reckon or think probably: 我估计他今天不会来.",
+        "估计 is an approximate judgment, not a certain fact."
+      ],
+      "examples": [
+        {
+          "zh": "我估计这次旅行要花三千块左右。",
+          "pinyin": "Wǒ gūjì zhè cì lǚxíng yào huā sānqiān kuài zuǒyòu.",
+          "en": "I estimate this trip will cost about three thousand yuan."
+        },
+        {
+          "zh": "看天这么阴，我估计下午会下雨。",
+          "pinyin": "Kàn tiān zhème yīn, wǒ gūjì xiàwǔ huì xiàyǔ.",
+          "en": "Seeing how cloudy the sky is, I think it will probably rain this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "咳嗽",
+      "pinyin": "késou",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to cough; a cough",
+      "shortMeaning": "to cough",
+      "usage": [
+        "To cough: 他咳嗽了几天 (he has been coughing for a few days).",
+        "As a noun: 咳嗽很厉害 (a bad cough).",
+        "Often with 感冒: 感冒以后一直咳嗽."
+      ],
+      "examples": [
+        {
+          "zh": "他感冒了，一直咳嗽，晚上睡不好。",
+          "pinyin": "Tā gǎnmào le, yìzhí késou, wǎnshang shuì bù hǎo.",
+          "en": "He has a cold and keeps coughing, so he doesn’t sleep well at night."
+        },
+        {
+          "zh": "如果你咳嗽得很严重，最好去看大夫。",
+          "pinyin": "Rúguǒ nǐ késou de hěn yánzhòng, zuìhǎo qù kàn dàifu.",
+          "en": "If your cough is serious, it’s best to see a doctor."
+        }
+      ]
+    },
+    {
+      "hanzi": "严重",
+      "pinyin": "yánzhòng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "serious, grave",
+      "shortMeaning": "serious",
+      "usage": [
+        "Describes problems that are serious: 问题很严重 (the problem is serious), 严重的病.",
+        "Can modify nouns with 的: 严重的后果 (serious consequences).",
+        "严重 is serious in a negative sense; 重要 is important."
+      ],
+      "examples": [
+        {
+          "zh": "他的病不严重，休息几天就会好。",
+          "pinyin": "Tā de bìng bù yánzhòng, xiūxi jǐ tiān jiù huì hǎo.",
+          "en": "His illness isn’t serious; he will recover after a few days’ rest."
+        },
+        {
+          "zh": "空气污染越来越严重，大家都很担心。",
+          "pinyin": "Kōngqì wūrǎn yuèláiyuè yánzhòng, dàjiā dōu hěn dānxīn.",
+          "en": "Air pollution is getting more and more serious, and everyone is worried."
+        }
+      ]
+    },
+    {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "window",
+      "shortMeaning": "window",
+      "usage": [
+        "Measure word 扇: 一扇窗户. 开窗户 (open the window), 关窗户.",
+        "窗户 is the window itself; 窗口 can mean a window opening or a service window.",
+        "The second syllable is neutral: chuānghu."
+      ],
+      "examples": [
+        {
+          "zh": "请打开窗户，让新鲜空气进来。",
+          "pinyin": "Qǐng dǎkāi chuānghu, ràng xīnxiān kōngqì jìnlái.",
+          "en": "Please open the window and let fresh air in."
+        },
+        {
+          "zh": "从窗户往外看，可以看到远处的山。",
+          "pinyin": "Cóng chuānghu wǎng wài kàn, kěyǐ kàndào yuǎnchù de shān.",
+          "en": "Looking out of the window, you can see the mountains in the distance."
+        }
+      ]
+    },
+    {
+      "hanzi": "空气",
+      "pinyin": "kōngqì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "air",
+      "shortMeaning": "air",
+      "usage": [
+        "The air around us: 空气新鲜 (fresh air), 空气不好.",
+        "Common combinations: 呼吸空气, 空气污染 (air pollution).",
+        "空气 is air; 天气 is weather."
+      ],
+      "examples": [
+        {
+          "zh": "早上公园里的空气特别新鲜。",
+          "pinyin": "Zǎoshang gōngyuán lǐ de kōngqì tèbié xīnxiān.",
+          "en": "The air in the park is especially fresh in the morning."
+        },
+        {
+          "zh": "房间里空气不好，打开窗户吧。",
+          "pinyin": "Fángjiān lǐ kōngqì bù hǎo, dǎkāi chuānghu ba.",
+          "en": "The air in the room isn’t good; let’s open the window."
+        }
+      ]
+    },
+    {
+      "hanzi": "抽烟",
+      "pinyin": "chōuyān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to smoke (cigarettes)",
+      "shortMeaning": "to smoke",
+      "usage": [
+        "A verb-object word: 抽烟 (smoke), 不抽烟 (don’t smoke).",
+        "不能抽烟 means smoking is not allowed. 禁止抽烟 is more formal.",
+        "抽烟 is smoking; 烟 is the cigarette or smoke."
+      ],
+      "examples": [
+        {
+          "zh": "大夫劝他不要再抽烟了，抽烟对身体不好。",
+          "pinyin": "Dàifu quàn tā búyào zài chōuyān le, chōuyān duì shēntǐ bù hǎo.",
+          "en": "The doctor advised him not to smoke anymore, because smoking is bad for health."
+        },
+        {
+          "zh": "这里不能抽烟，请到外面去。",
+          "pinyin": "Zhèlǐ bù néng chōuyān, qǐng dào wàimiàn qù.",
+          "en": "Smoking is not allowed here; please go outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "动作",
+      "pinyin": "dòngzuò",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "movement, action, motion",
+      "shortMeaning": "movement",
+      "usage": [
+        "A movement of the body: 动作很快 (moves quickly), 动作慢.",
+        "Measure word 个: 做一个动作.",
+        "动作 is a physical movement; 行动 is action or behaviour more generally."
+      ],
+      "examples": [
+        {
+          "zh": "这个动作有点儿难，你先看我做一遍。",
+          "pinyin": "Zhège dòngzuò yǒudiǎnr nán, nǐ xiān kàn wǒ zuò yí biàn.",
+          "en": "This movement is a bit difficult; watch me do it once first."
+        },
+        {
+          "zh": "他动作很快，一会儿就把房间收拾好了。",
+          "pinyin": "Tā dòngzuò hěn kuài, yíhuìr jiù bǎ fángjiān shōushi hǎo le.",
+          "en": "He moves quickly and tidied the room in no time."
+        }
+      ]
+    },
+    {
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "handsome, good-looking (usually of men)",
+      "shortMeaning": "handsome",
+      "usage": [
+        "Describes a man as handsome: 他很帅. Also 帅哥 (handsome guy).",
+        "Can describe style: 这个动作很帅.",
+        "漂亮 is more often used for women or things; 帅 is mainly for men."
+      ],
+      "examples": [
+        {
+          "zh": "照片上的他看起来很帅，大家都说他像电影明星。",
+          "pinyin": "Zhàopiàn shàng de tā kàn qǐlái hěn shuài, dàjiā dōu shuō tā xiàng diànyǐng míngxīng.",
+          "en": "He looks very handsome in the photo, and everyone says he looks like a movie star."
+        },
+        {
+          "zh": "他穿这件衣服特别帅。",
+          "pinyin": "Tā chuān zhè jiàn yīfu tèbié shuài.",
+          "en": "He looks especially handsome in this piece of clothing."
+        }
+      ]
+    },
+    {
+      "hanzi": "出现",
+      "pinyin": "chūxiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to appear, to emerge, to arise",
+      "shortMeaning": "to appear",
+      "usage": [
+        "Something comes into sight or happens: 出现问题 (a problem appears), 出现在门口.",
+        "Usually intransitive; the thing that appears is the subject.",
+        "出现 is to appear; 发现 is to discover."
+      ],
+      "examples": [
+        {
+          "zh": "如果身体出现不舒服的情况，要及时休息。",
+          "pinyin": "Rúguǒ shēntǐ chūxiàn bù shūfu de qíngkuàng, yào jíshí xiūxi.",
+          "en": "If you start to feel unwell, you should rest promptly."
+        },
+        {
+          "zh": "天上出现了一道彩虹，非常漂亮。",
+          "pinyin": "Tiān shàng chūxiàn le yí dào cǎihóng, fēicháng piàoliang.",
+          "en": "A rainbow appeared in the sky; it was very beautiful."
+        }
+      ]
+    },
+    {
+      "hanzi": "后悔",
+      "pinyin": "hòuhuǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to regret, to be sorry afterwards",
+      "shortMeaning": "to regret",
+      "usage": [
+        [
+          {
+            "pattern": "后悔 + verb/clause"
+          },
+          ": 我后悔没听大夫的话."
+        ],
+        "Can take 了: 他后悔了.",
+        "后悔 is regretting something already done; 遗憾 is feeling sorry or regretful, often milder."
+      ],
+      "examples": [
+        {
+          "zh": "我后悔以前抽烟，现在开始注意身体了。",
+          "pinyin": "Wǒ hòuhuǐ yǐqián chōuyān, xiànzài kāishǐ zhùyì shēntǐ le.",
+          "en": "I regret smoking before, and now I’ve started to take care of my health."
+        },
+        {
+          "zh": "要是早点儿出发，我们就不会后悔了。",
+          "pinyin": "Yàoshi zǎo diǎnr chūfā, wǒmen jiù bú huì hòuhuǐ le.",
+          "en": "If we had set off earlier, we wouldn’t have regretted it."
+        }
+      ]
+    },
+    {
+      "hanzi": "来不及",
+      "pinyin": "láibují",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be too late (to do something), there’s not enough time",
+      "shortMeaning": "there’s not enough time",
+      "usage": [
+        [
+          {
+            "pattern": "来不及 + verb"
+          },
+          ": 来不及吃饭 (no time to eat), 来不及了 (it’s too late)."
+        ],
+        "Opposite: 来得及 (there is still time).",
+        "来不及 means time is insufficient before a deadline."
+      ],
+      "examples": [
+        {
+          "zh": "快走吧，不然就来不及上车了。",
+          "pinyin": "Kuài zǒu ba, bùrán jiù láibují shàng chē le.",
+          "en": "Let’s hurry, otherwise we won’t have time to catch the bus."
+        },
+        {
+          "zh": "早上起晚了，我来不及吃早饭。",
+          "pinyin": "Zǎoshang qǐ wǎn le, wǒ láibují chī zǎofàn.",
+          "en": "I got up late this morning and didn’t have time to eat breakfast."
+        }
+      ]
+    },
+    {
+      "hanzi": "反对",
+      "pinyin": "fǎnduì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to oppose, to be against",
+      "shortMeaning": "to oppose",
+      "usage": [
+        [
+          {
+            "pattern": "反对 + noun/verb"
+          },
+          ": 反对这个计划 (oppose this plan), 反对抽烟."
+        ],
+        "Opposite: 同意 or 支持.",
+        "反对 is to be against; 批评 is to criticise."
+      ],
+      "examples": [
+        {
+          "zh": "大家都反对在房间里抽烟。",
+          "pinyin": "Dàjiā dōu fǎnduì zài fángjiān lǐ chōuyān.",
+          "en": "Everyone is against smoking in the room."
+        },
+        {
+          "zh": "我反对太晚睡觉，那样对身体不好。",
+          "pinyin": "Wǒ fǎnduì tài wǎn shuìjiào, nàyàng duì shēntǐ bù hǎo.",
+          "en": "I’m against going to bed too late; that’s bad for health."
+        }
+      ]
+    },
+    {
+      "hanzi": "大夫",
+      "pinyin": "dàifu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "doctor (spoken, especially northern China)",
+      "shortMeaning": "doctor",
+      "usage": [
+        "Spoken word for doctor, similar to 医生. Measure word 个 or 位.",
+        "看大夫 means to see a doctor.",
+        "The second syllable is neutral: dàifu. In other words 夫 may be fū."
+      ],
+      "examples": [
+        {
+          "zh": "你咳嗽这么久，应该去看看大夫。",
+          "pinyin": "Nǐ késou zhème jiǔ, yīnggāi qù kànkan dàifu.",
+          "en": "You’ve been coughing for so long; you should go and see a doctor."
+        },
+        {
+          "zh": "大夫说他需要多休息，不要太累。",
+          "pinyin": "Dàifu shuō tā xūyào duō xiūxi, búyào tài lèi.",
+          "en": "The doctor said he needs to rest more and not get too tired."
+        }
+      ]
+    },
+    {
+      "hanzi": "植物",
+      "pinyin": "zhíwù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "plant",
+      "shortMeaning": "plant",
+      "usage": [
+        "Plants in general: 绿色植物 (green plants), 植物园 (botanical garden).",
+        "Measure word 种 for kinds.",
+        "植物 is plants; 动物 is animals."
+      ],
+      "examples": [
+        {
+          "zh": "房间里放一些植物，空气会更好。",
+          "pinyin": "Fángjiān lǐ fàng yìxiē zhíwù, kōngqì huì gèng hǎo.",
+          "en": "Putting some plants in the room makes the air better."
+        },
+        {
+          "zh": "这种植物喜欢阳光，要放在窗户旁边。",
+          "pinyin": "Zhè zhǒng zhíwù xǐhuan yángguāng, yào fàng zài chuānghu pángbiān.",
+          "en": "This kind of plant likes sunlight and should be placed by the window."
+        }
+      ]
+    },
+    {
+      "hanzi": "研究",
+      "pinyin": "yánjiū",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to research, to study carefully; research",
+      "shortMeaning": "to research",
+      "usage": [
+        [
+          {
+            "pattern": "研究 + object"
+          },
+          ": 研究问题 (study a problem), 研究植物."
+        ],
+        "As a noun: 做研究 (do research), 研究结果.",
+        "研究 is careful study or research; 学习 is learning."
+      ],
+      "examples": [
+        {
+          "zh": "教授正在研究气候和健康的关系。",
+          "pinyin": "Jiàoshòu zhèngzài yánjiū qìhòu hé jiànkāng de guānxi.",
+          "en": "The professor is researching the relationship between climate and health."
+        },
+        {
+          "zh": "这个问题还需要进一步研究。",
+          "pinyin": "Zhège wèntí hái xūyào jìnyíbù yánjiū.",
+          "en": "This problem still needs further research."
+        }
+      ]
+    },
+    {
+      "hanzi": "超过",
+      "pinyin": "chāoguò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to exceed, to surpass, to be more than",
+      "shortMeaning": "to exceed",
+      "usage": [
+        [
+          {
+            "pattern": "超过 + number/limit"
+          },
+          ": 超过一百 (more than a hundred), 超过时间."
+        ],
+        "Also to overtake: 超过前面的车.",
+        "超过 means going beyond a point or amount."
+      ],
+      "examples": [
+        {
+          "zh": "今天来看病的人超过了五十个。",
+          "pinyin": "Jīntiān lái kànbìng de rén chāoguò le wǔshí ge.",
+          "en": "More than fifty people came to see the doctor today."
+        },
+        {
+          "zh": "他跑步的速度超过了班里所有的同学。",
+          "pinyin": "Tā pǎobù de sùdù chāoguò le bān lǐ suǒyǒu de tóngxué.",
+          "en": "His running speed surpassed all his classmates."
+        }
+      ]
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sànbù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take a walk, to stroll",
+      "shortMeaning": "to take a walk",
+      "usage": [
+        "A verb-object word: 散步, 散散步, 出去散步.",
+        "Often after meals: 饭后散步.",
+        "散步 is a leisurely walk; 走路 is walking as movement."
+      ],
+      "examples": [
+        {
+          "zh": "晚饭后，我们一起去公园散步。",
+          "pinyin": "Wǎnfàn hòu, wǒmen yìqǐ qù gōngyuán sànbù.",
+          "en": "After dinner, we went for a walk in the park together."
+        },
+        {
+          "zh": "每天散步半个小时，对身体有好处。",
+          "pinyin": "Měitiān sànbù bàn ge xiǎoshí, duì shēntǐ yǒu hǎochu.",
+          "en": "Walking for half an hour every day is good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "指",
+      "pinyin": "zhǐ",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "finger; to point (at), to point out",
+      "shortMeaning": "finger / to point",
+      "usage": [
+        "As a noun, finger: 手指 (finger), 指头.",
+        [
+          "As a verb, to point: ",
+          {
+            "pattern": "指着 + object"
+          },
+          ": 他指着地图告诉我怎么走."
+        ],
+        "指出 means to point out."
+      ],
+      "examples": [
+        {
+          "zh": "他用手指指着窗户，让我看外面的鸟。",
+          "pinyin": "Tā yòng shǒuzhǐ zhǐ zhe chuānghu, ràng wǒ kàn wàimiàn de niǎo.",
+          "en": "He pointed at the window with his finger and asked me to look at the birds outside."
+        },
+        {
+          "zh": "请不要用手指指着别人，这样不礼貌。",
+          "pinyin": "Qǐng búyào yòng shǒuzhǐ zhǐ zhe biérén, zhèyàng bù lǐmào.",
+          "en": "Please don’t point at other people with your finger; it’s impolite."
+        }
+      ]
+    },
+    {
+      "hanzi": "精神",
+      "pinyin": "jīngshen",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "energy, spirit, vigour; lively, spirited",
+      "shortMeaning": "energy / spirit",
+      "usage": [
+        "As a noun, energy or spirit: 精神很好 (full of energy), 没有精神.",
+        "As an adjective, lively: 你今天看起来很精神.",
+        "精神 can also mean mind or spirit in 精神压力 (mental pressure). The second syllable is neutral."
+      ],
+      "examples": [
+        {
+          "zh": "睡了一个好觉以后，他精神好多了。",
+          "pinyin": "Shuì le yí ge hǎo jiào yǐhòu, tā jīngshen hǎo duō le.",
+          "en": "After a good sleep, he felt much more energetic."
+        },
+        {
+          "zh": "运动以后，大家的精神都很好。",
+          "pinyin": "Yùndòng yǐhòu, dàjiā de jīngshen dōu hěn hǎo.",
+          "en": "After exercise, everyone was in high spirits."
+        }
+      ]
+    },
+    {
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "professor",
+      "shortMeaning": "professor",
+      "usage": [
+        "A university teacher of high rank. Measure word 位 or 个.",
+        "Also a verb jiāoshòu meaning “to teach”, but the noun is jiàoshòu.",
+        "教授 is a professor; 老师 is a teacher in general."
+      ],
+      "examples": [
+        {
+          "zh": "王教授研究健康问题已经二十年了。",
+          "pinyin": "Wáng jiàoshòu yánjiū jiànkāng wèntí yǐjīng èrshí nián le.",
+          "en": "Professor Wang has been researching health issues for twenty years."
+        },
+        {
+          "zh": "教授告诉我们，最好的医生是自己。",
+          "pinyin": "Jiàoshòu gàosu wǒmen, zuì hǎo de yīshēng shì zìjǐ.",
+          "en": "The professor told us that the best doctor is oneself."
+        }
+      ]
+    },
+    {
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "number, figure, digit",
+      "shortMeaning": "number",
+      "usage": [
+        "A written number: 数字很大 (the number is big), 阿拉伯数字.",
+        "Also figures or statistics: 这些数字说明问题很严重.",
+        "数字 is a numeral or figure; 号码 is a number used as an identifier, like a phone number."
+      ],
+      "examples": [
+        {
+          "zh": "请把这些数字记下来，这是检查的结果。",
+          "pinyin": "Qǐng bǎ zhèxiē shùzì jì xiàlái, zhè shì jiǎnchá de jiéguǒ.",
+          "en": "Please write down these numbers; they are the results of the check-up."
+        },
+        {
+          "zh": "报告里的数字说明，越来越多的人开始运动了。",
+          "pinyin": "Bàogào lǐ de shùzì shuōmíng, yuèláiyuè duō de rén kāishǐ yùndòng le.",
+          "en": "The figures in the report show that more and more people are starting to exercise."
+        }
+      ]
+    },
+    {
+      "hanzi": "说明",
+      "pinyin": "shuōmíng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to explain, to show, to illustrate; explanation, instructions",
+      "shortMeaning": "to explain",
+      "usage": [
+        [
+          {
+            "pattern": "说明 + clause/object"
+          },
+          ": 这说明他很累 (this shows he is very tired)."
+        ],
+        "As a noun: 说明书 (instructions), 使用说明.",
+        "说明 is to explain or indicate; 解释 is to explain the meaning."
+      ],
+      "examples": [
+        {
+          "zh": "大夫说明了吃药的方法，让他按时吃药。",
+          "pinyin": "Dàifu shuōmíng le chī yào de fāngfǎ, ràng tā ànshí chī yào.",
+          "en": "The doctor explained how to take the medicine and told him to take it on time."
+        },
+        {
+          "zh": "这些数字说明运动对健康有好处。",
+          "pinyin": "Zhèxiē shùzì shuōmíng yùndòng duì jiànkāng yǒu hǎochu.",
+          "en": "These figures show that exercise is good for health."
+        }
+      ]
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "if, in case (spoken)",
+      "shortMeaning": "if",
+      "usage": [
+        [
+          {
+            "pattern": "要是…，就…"
+          },
+          ": 要是明天下雨，我们就不去了."
+        ],
+        "Spoken equivalent of 如果.",
+        "要是 usually starts the condition clause."
+      ],
+      "examples": [
+        {
+          "zh": "要是你还咳嗽，就去看看大夫吧。",
+          "pinyin": "Yàoshi nǐ hái késou, jiù qù kànkan dàifu ba.",
+          "en": "If you are still coughing, go and see a doctor."
+        },
+        {
+          "zh": "要是每天散步，身体会越来越好。",
+          "pinyin": "Yàoshi měitiān sànbù, shēntǐ huì yuèláiyuè hǎo.",
+          "en": "If you take a walk every day, your health will get better and better."
+        }
+      ]
+    },
+    {
+      "hanzi": "既",
+      "pinyin": "jì",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "both, as well as (in 既…又/也…)",
+      "shortMeaning": "both",
+      "usage": [
+        [
+          {
+            "pattern": "既 A 又/也 B"
+          },
+          ": 既便宜又好 (both cheap and good)."
+        ],
+        "Links two qualities or actions that are both true.",
+        "既 is formal/written compared with 又…又…, but 既…又… is common."
+      ],
+      "examples": [
+        {
+          "zh": "这种水果既好吃又便宜。",
+          "pinyin": "Zhè zhǒng shuǐguǒ jì hǎochī yòu piányi.",
+          "en": "This kind of fruit is both delicious and cheap."
+        },
+        {
+          "zh": "散步既能锻炼身体，又能让人精神更好。",
+          "pinyin": "Sànbù jì néng duànliàn shēntǐ, yòu néng ràng rén jīngshen gèng hǎo.",
+          "en": "Walking can both exercise the body and make people feel more energetic."
+        }
+      ]
+    },
+    {
+      "hanzi": "减肥",
+      "pinyin": "jiǎnféi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lose weight, to slim down",
+      "shortMeaning": "to lose weight",
+      "usage": [
+        "A verb-object word: 减肥, 想减肥.",
+        "Methods: 运动减肥, 少吃东西减肥.",
+        "减肥 is losing weight; 瘦 is thin."
+      ],
+      "examples": [
+        {
+          "zh": "他想减肥，所以每天晚饭后去散步。",
+          "pinyin": "Tā xiǎng jiǎnféi, suǒyǐ měitiān wǎnfàn hòu qù sànbù.",
+          "en": "He wants to lose weight, so he goes for a walk after dinner every day."
+        },
+        {
+          "zh": "减肥不能只靠少吃饭，还要坚持运动。",
+          "pinyin": "Jiǎnféi bù néng zhǐ kào shǎo chīfàn, hái yào jiānchí yùndòng.",
+          "en": "Losing weight can’t rely only on eating less; you also need to keep exercising."
+        }
+      ]
+    },
+    {
+      "hanzi": "辛苦",
+      "pinyin": "xīnkǔ",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "hard, exhausting; to work hard; (thanks for) the hard work",
+      "shortMeaning": "hard work",
+      "usage": [
+        "Describes hard work: 工作很辛苦 (the work is hard).",
+        "Polite thanks: 辛苦了 (thank you for your hard work).",
+        "辛苦 is about effort and tiredness; 累 is tired."
+      ],
+      "examples": [
+        {
+          "zh": "大夫每天工作很辛苦，我们要感谢他们。",
+          "pinyin": "Dàifu měitiān gōngzuò hěn xīnkǔ, wǒmen yào gǎnxiè tāmen.",
+          "en": "Doctors work hard every day, and we should thank them."
+        },
+        {
+          "zh": "辛苦了！先坐下来喝杯水吧。",
+          "pinyin": "Xīnkǔ le! Xiān zuò xiàlái hē bēi shuǐ ba.",
+          "en": "Thanks for your hard work! Sit down and have a glass of water first."
+        }
+      ]
+    },
+    {
+      "hanzi": "肚子",
+      "pinyin": "dùzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "belly, stomach, abdomen",
+      "shortMeaning": "belly",
+      "usage": [
+        "The belly: 肚子疼 (stomach ache), 肚子饿 (hungry).",
+        "Measure word is not usually used.",
+        "肚子 is the belly; 胃 is the stomach organ, more medical."
+      ],
+      "examples": [
+        {
+          "zh": "我肚子有点儿疼，可能是午饭吃坏了。",
+          "pinyin": "Wǒ dùzi yǒudiǎnr téng, kěnéng shì wǔfàn chī huài le.",
+          "en": "My stomach hurts a little; maybe I ate something bad at lunch."
+        },
+        {
+          "zh": "运动以后他肚子饿了，吃了一大碗面。",
+          "pinyin": "Yùndòng yǐhòu tā dùzi è le, chī le yí dà wǎn miàn.",
+          "en": "After exercise he was hungry and ate a big bowl of noodles."
+        }
+      ]
+    },
+    {
+      "hanzi": "感情",
+      "pinyin": "gǎnqíng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "feelings, emotion, affection",
+      "shortMeaning": "feelings",
+      "usage": [
+        "Emotional bond: 感情很好 (have a good relationship), 感情深.",
+        "Feelings: 伤感情 (hurt feelings).",
+        "感情 is affection or emotion between people; 感觉 is a feeling or sensation."
+      ],
+      "examples": [
+        {
+          "zh": "他们俩认识很多年了，感情非常好。",
+          "pinyin": "Tāmen liǎ rènshi hěn duō nián le, gǎnqíng fēicháng hǎo.",
+          "en": "The two of them have known each other for many years and are very close."
+        },
+        {
+          "zh": "说话的时候要注意，不要伤害别人的感情。",
+          "pinyin": "Shuōhuà de shíhou yào zhùyì, búyào shānghài biérén de gǎnqíng.",
+          "en": "Be careful when you speak, and don’t hurt other people’s feelings."
+        }
+      ]
+    },
+    {
+      "hanzi": "烦恼",
+      "pinyin": "fánnǎo",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "worried, annoyed, troubled; worry, trouble",
+      "shortMeaning": "worried",
+      "usage": [
+        "As an adjective: 为工作烦恼 (worried about work), 很烦恼.",
+        "As a noun: 生活中的烦恼 (worries in life).",
+        "烦恼 is worry or annoyance; 担心 is to worry about something."
+      ],
+      "examples": [
+        {
+          "zh": "别为这件小事烦恼了，休息一下吧。",
+          "pinyin": "Bié wèi zhè jiàn xiǎoshì fánnǎo le, xiūxi yíxià ba.",
+          "en": "Don’t worry about this small matter; take a rest."
+        },
+        {
+          "zh": "散步可以帮助我忘记一天的烦恼。",
+          "pinyin": "Sànbù kěyǐ bāngzhù wǒ wàngjì yì tiān de fánnǎo.",
+          "en": "Walking can help me forget the day’s worries."
+        }
+      ]
+    },
+    {
+      "hanzi": "掉",
+      "pinyin": "diào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to fall, to drop; (result) off, away",
+      "shortMeaning": "to fall / to drop",
+      "usage": [
+        "To fall or drop: 杯子掉在地上 (the cup fell on the floor), 掉眼泪.",
+        "As a result complement, off or away: 擦掉 (wipe off), 扔掉 (throw away), 卖掉.",
+        "掉 as a complement shows removal or loss."
+      ],
+      "examples": [
+        {
+          "zh": "小心，杯子要从桌子上掉下去了。",
+          "pinyin": "Xiǎoxīn, bēizi yào cóng zhuōzi shàng diào xiàqù le.",
+          "en": "Careful, the cup is about to fall off the table."
+        },
+        {
+          "zh": "请把黑板上的字擦掉。",
+          "pinyin": "Qǐng bǎ hēibǎn shàng de zì cā diào.",
+          "en": "Please wipe the words off the blackboard."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "流血 · 擦 · 气候 · 估计 · 咳嗽 · 严重 · 窗户 · 空气 · 抽烟 · 动作 · 帅 · 出现 · 后悔 · 来不及 · 反对 · 大夫 · 植物 · 研究 · 超过 · 散步 · 指 · 精神 · 教授 · 数字 · 说明 · 要是 · 既 · 减肥 · 辛苦 · 肚子 · 感情 · 烦恼 · 掉"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的手指破了，正在",
+            {
+              "blank": ""
+            },
+            "，快拿纸来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把窗户",
+            {
+              "blank": ""
+            },
+            "干净，外面就能看得更清楚。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "南方的",
+            {
+              "blank": ""
+            },
+            "比较湿，北方比较干。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "他今天不会来，因为他感冒了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "了一个星期，还没有好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个问题很",
+            {
+              "blank": ""
+            },
+            "，我们必须马上解决。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天气热，请把",
+            {
+              "blank": ""
+            },
+            "打开。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "打开窗户以后，房间里的",
+            {
+              "blank": ""
+            },
+            "好多了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "医院里不能",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师做了一个",
+            {
+              "blank": ""
+            },
+            "，让学生们跟着做。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他哥哥长得很",
+            {
+              "blank": ""
+            },
+            "，很多人都喜欢他。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天空中",
+            {
+              "blank": ""
+            },
+            "了一道美丽的彩虹。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "没有早点儿开始运动。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "时间不够了，现在去已经",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "很多人",
+            {
+              "blank": ""
+            },
+            "在公共场所抽烟。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我身体不舒服，下午要去看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "阳台上有几盆绿色的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "科学家正在",
+            {
+              "blank": ""
+            },
+            "这种植物。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的温度",
+            {
+              "blank": ""
+            },
+            "了三十度，非常热。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚饭后出去",
+            {
+              "blank": ""
+            },
+            "，对身体有好处。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他",
+            {
+              "blank": ""
+            },
+            "着那本书，告诉我在哪里买的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "休息好了以后，他",
+            {
+              "blank": ""
+            },
+            "很好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那位",
+            {
+              "blank": ""
+            },
+            "讲的健康课非常有意思。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请写出这些",
+            {
+              "blank": ""
+            },
+            "的意思。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这些结果",
+            {
+              "blank": ""
+            },
+            "运动对身体有好处。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "明天不下雨，我们就去散步。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这种运动",
+            {
+              "blank": ""
+            },
+            "简单又有用。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她每天跑步，是为了",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈工作了一天，很",
+            {
+              "blank": ""
+            },
+            "，我们帮她做晚饭吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "饿了，想吃点儿东西。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他们的",
+            {
+              "blank": ""
+            },
+            "很好，很少吵架。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不要为已经过去的事情",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "风太大，帽子从他头上",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "流血（他的手指破了，正在流血，快拿纸来。 His finger is cut and bleeding; bring some paper quickly.）",
+            "擦（请把窗户擦干净，外面就能看得更清楚。 Please wipe the window clean so we can see outside more clearly.）",
+            "气候（南方的气候比较湿，北方比较干。 The climate in the south is relatively humid, and in the north it is relatively dry.）",
+            "估计（我估计他今天不会来，因为他感冒了。 I think he probably won’t come today, because he has a cold.）",
+            "咳嗽（他咳嗽了一个星期，还没有好。 He has been coughing for a week and still hasn’t recovered.）",
+            "严重（这个问题很严重，我们必须马上解决。 This problem is very serious; we must solve it immediately.）",
+            "窗户（天气热，请把窗户打开。 It’s hot; please open the window.）",
+            "空气（打开窗户以后，房间里的空气好多了。 After the window was opened, the air in the room was much better.）",
+            "抽烟（医院里不能抽烟。 Smoking is not allowed in the hospital.）",
+            "动作（老师做了一个动作，让学生们跟着做。 The teacher made a movement and asked the students to follow.）",
+            "帅（他哥哥长得很帅，很多人都喜欢他。 His older brother is very handsome, and many people like him.）",
+            "出现（天空中出现了一道美丽的彩虹。 A beautiful rainbow appeared in the sky.）",
+            "后悔（我后悔没有早点儿开始运动。 I regret not starting to exercise earlier.）",
+            "来不及（时间不够了，现在去已经来不及了。 There isn’t enough time; it’s already too late to go now.）",
+            "反对（很多人反对在公共场所抽烟。 Many people oppose smoking in public places.）",
+            "大夫（我身体不舒服，下午要去看大夫。 I’m not feeling well and will see a doctor this afternoon.）",
+            "植物（阳台上有几盆绿色的植物。 There are several pots of green plants on the balcony.）",
+            "研究（科学家正在研究这种植物。 Scientists are researching this plant.）",
+            "超过（今天的温度超过了三十度，非常热。 Today’s temperature exceeded thirty degrees; it was very hot.）",
+            "散步（晚饭后出去散步，对身体有好处。 Going for a walk after dinner is good for your health.）",
+            "指（他指着那本书，告诉我在哪里买的。 He pointed at that book and told me where he bought it.）",
+            "精神（休息好了以后，他精神很好。 After a good rest, he was full of energy.）",
+            "教授（那位教授讲的健康课非常有意思。 The health class given by that professor was very interesting.）",
+            "数字（请写出这些数字的意思。 Please write the meaning of these numbers.）",
+            "说明（这些结果说明运动对身体有好处。 These results show that exercise is good for the body.）",
+            "要是（要是明天不下雨，我们就去散步。 If it doesn’t rain tomorrow, we’ll go for a walk.）",
+            "既（这种运动既简单又有用。 This kind of exercise is both simple and useful.）",
+            "减肥（她每天跑步，是为了减肥。 She runs every day in order to lose weight.）",
+            "辛苦（妈妈工作了一天，很辛苦，我们帮她做晚饭吧。 Mum has worked all day and is very tired from it; let’s help her make dinner.）",
+            "肚子（我肚子饿了，想吃点儿东西。 I’m hungry and want to eat something.）",
+            "感情（他们的感情很好，很少吵架。 They have a very good relationship and rarely quarrel.）",
+            "烦恼（不要为已经过去的事情烦恼。 Don’t worry about things that are already past.）",
+            "掉（风太大，帽子从他头上掉了。 The wind was so strong that his hat fell off his head.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “If you keep coughing, you’d better go and see a doctor.”",
+        "Translate into Chinese: “Taking a walk after dinner is both good for the body and able to reduce worries.”",
+        "Translate into Chinese: “I regret smoking before; now I have already stopped.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请打开窗户，让新鲜空气进来。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "大夫说他的病不严重，多休息就会好。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "早上起晚了，我（　）吃早饭就出门了。"
+          },
+          " A. 来不及　B. 后悔　C. 反对"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他（　）今天会下雨，所以带了伞。"
+          },
+          " A. 估计　B. 说明　C. 研究"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这种水果（　）好吃又便宜。"
+          },
+          " A. 既　B. 要是　C. 超过"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他用手（　）着窗户外面的鸟。"
+          },
+          " A. 指　B. 动作　C. 精神"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "别为这件小事（　）了，出去走走吧。"
+          },
+          " A. 烦恼　B. 辛苦　C. 流血"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "气候"
+          },
+          " and ",
+          {
+            "zh": "天气"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "要是明天如果下雨，我们就在家休息。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "要是你一直咳嗽，最好去看看大夫。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "晚饭后散步既对身体有好处，又能减少烦恼。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "我后悔以前抽烟，现在已经不抽了。"
+          },
+          "Please open the window and let fresh air in.",
+          "The doctor said his illness isn’t serious and he will recover with more rest.",
+          "A. 来不及 — “I got up late in the morning and went out without having time to eat breakfast.”",
+          "A. 估计 — “He thought it would probably rain today, so he brought an umbrella.”",
+          "A. 既 — “This kind of fruit is both delicious and cheap.”",
+          "A. 指 — “He pointed with his hand at the bird outside the window.”",
+          "A. 烦恼 — “Don’t worry about this small matter; go out for a walk.”",
+          "天气 is the weather at a particular time, such as today or tomorrow (今天天气很好). 气候 is the usual weather of a place over a long period (这里的气候很温暖).",
+          {
+            "lang": "zh-Hans",
+            "content": "要是明天下雨，我们就在家休息。（“要是”和“如果”都表示“如果”，不要连在一起用。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": "你最近看起来精神不太好，是不是太累了？"
+        },
+        {
+          "speaker": "小周",
+          "text": [
+            "是啊，我感冒了，一直",
+            {
+              "blank": "（1）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "去看",
+            {
+              "blank": "（2）"
+            },
+            "了吗？"
+          ]
+        },
+        {
+          "speaker": "小周",
+          "text": [
+            "还没。我",
+            {
+              "blank": "（3）"
+            },
+            "问题不严重，休息几天就好。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "不能这样。",
+            {
+              "blank": "（4）"
+            },
+            "咳嗽超过一个星期，就应该去看看。"
+          ]
+        },
+        {
+          "speaker": "小周",
+          "text": [
+            "你说得对。我以前不注意身体，现在有点儿",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "最好的医生是自己。平时多开",
+            {
+              "blank": "（6）"
+            },
+            "，让新鲜",
+            {
+              "blank": "（7）"
+            },
+            "进来，也别",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小周",
+          "text": [
+            "好。我还想每天晚饭后去",
+            {
+              "blank": "（9）"
+            },
+            "，这样",
+            {
+              "blank": "（10）"
+            },
+            "能锻炼身体，又能减少烦恼。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": "这个办法很好，我们一起去吧。"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "咳嗽 · 大夫 · 估计 · 要是 · 后悔 · 窗户 · 空气 · 抽烟 · 散步 · 既"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李建议小周平时怎么做？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）咳嗽　（2）大夫　（3）估计　（4）要是　（5）后悔　（6）窗户　（7）空气　（8）抽烟　（9）散步　（10）既"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小李建议小周平时多开窗户，让新鲜空气进来，不要抽烟。"
+          },
+          "Xiao Li suggested that Xiao Zhou open the window more often to let fresh air in and not smoke."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "schemaVersion": 2,
+  "id": "06",
+  "title": "一分钱一分货 (You Get What You Pay For)",
+  "words": [
+    {
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "fruit juice",
+      "shortMeaning": "fruit juice",
+      "usage": [
+        "Juice made from fruit: 橙汁 is orange juice, 苹果汁 apple juice. 果汁 is the general word.",
+        "Measure word 杯 or 瓶: 一杯果汁, 一瓶果汁.",
+        "果汁 is juice; 水果 is fruit."
+      ],
+      "examples": [
+        {
+          "zh": "天气热的时候，我喜欢喝一杯冰果汁。",
+          "pinyin": "Tiānqì rè de shíhou, wǒ xǐhuan hē yì bēi bīng guǒzhī.",
+          "en": "When the weather is hot, I like to drink a glass of iced fruit juice."
+        },
+        {
+          "zh": "这瓶果汁是用新鲜的西红柿做的。",
+          "pinyin": "Zhè píng guǒzhī shì yòng xīnxiān de xīhóngshì zuò de.",
+          "en": "This bottle of juice is made from fresh tomatoes."
+        }
+      ]
+    },
+    {
+      "hanzi": "售货员",
+      "pinyin": "shòuhuòyuán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "salesclerk, shop assistant",
+      "shortMeaning": "salesclerk",
+      "usage": [
+        "A person who sells goods in a shop. Measure word 个 or 位.",
+        "售货员 helps customers find goods and answers questions.",
+        "售货员 is a shop assistant; 顾客 is the customer."
+      ],
+      "examples": [
+        {
+          "zh": "我问售货员这双袜子有没有别的颜色。",
+          "pinyin": "Wǒ wèn shòuhuòyuán zhè shuāng wàzi yǒu méiyǒu biéde yánsè.",
+          "en": "I asked the salesclerk whether these socks came in other colours."
+        },
+        {
+          "zh": "那位售货员很热情，给我介绍了几种果汁。",
+          "pinyin": "Nà wèi shòuhuòyuán hěn rèqíng, gěi wǒ jièshào le jǐ zhǒng guǒzhī.",
+          "en": "That salesclerk was very friendly and introduced me to several kinds of juice."
+        }
+      ]
+    },
+    {
+      "hanzi": "袜子",
+      "pinyin": "wàzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "socks",
+      "shortMeaning": "socks",
+      "usage": [
+        "Measure word 双 for a pair, 只 for one: 一双袜子.",
+        "Common combinations: 穿袜子 (put on socks), 棉袜子 (cotton socks).",
+        "袜子 is socks; 鞋子 is shoes."
+      ],
+      "examples": [
+        {
+          "zh": "冬天到了，我想买几双厚一点儿的袜子。",
+          "pinyin": "Dōngtiān dào le, wǒ xiǎng mǎi jǐ shuāng hòu yìdiǎnr de wàzi.",
+          "en": "Winter is coming, and I want to buy a few pairs of thicker socks."
+        },
+        {
+          "zh": "这双袜子很便宜，可是穿了一次就破了。",
+          "pinyin": "Zhè shuāng wàzi hěn piányi, kěshì chuān le yí cì jiù pò le.",
+          "en": "This pair of socks was very cheap, but it broke after being worn once."
+        }
+      ]
+    },
+    {
+      "hanzi": "打扰",
+      "pinyin": "dǎrǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to disturb, to bother, to interrupt",
+      "shortMeaning": "to disturb",
+      "usage": [
+        "To disturb someone: 别打扰他 (don’t disturb him), 打扰别人休息.",
+        "Polite opening: 打扰了 (sorry to bother you).",
+        "打扰 is interrupting or bothering someone; 麻烦 is to trouble someone with a request."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，打扰了，请问这里卖会员卡吗？",
+          "pinyin": "Duìbuqǐ, dǎrǎo le, qǐngwèn zhèlǐ mài huìyuánkǎ ma?",
+          "en": "Sorry to bother you; excuse me, do you sell membership cards here?"
+        },
+        {
+          "zh": "他正在工作，我们不要打扰他。",
+          "pinyin": "Tā zhèngzài gōngzuò, wǒmen búyào dǎrǎo tā.",
+          "en": "He is working, so let’s not disturb him."
+        }
+      ]
+    },
+    {
+      "hanzi": "竟然",
+      "pinyin": "jìngrán",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "unexpectedly, surprisingly",
+      "shortMeaning": "unexpectedly",
+      "usage": [
+        "Shows surprise that something happened contrary to expectation: 他竟然忘了自己的生日.",
+        "Usually placed before the verb or adjective.",
+        "竟然 is surprise at an unexpected result; 居然 is very similar."
+      ],
+      "examples": [
+        {
+          "zh": "这么便宜的袜子，质量竟然这么好。",
+          "pinyin": "Zhème piányi de wàzi, zhìliàng jìngrán zhème hǎo.",
+          "en": "These socks are so cheap, yet their quality is surprisingly so good."
+        },
+        {
+          "zh": "我以为他不会来，他竟然来了。",
+          "pinyin": "Wǒ yǐwéi tā bú huì lái, tā jìngrán lái le.",
+          "en": "I thought he wouldn’t come, but unexpectedly he did."
+        }
+      ]
+    },
+    {
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tomato",
+      "shortMeaning": "tomato",
+      "usage": [
+        "Measure word 个: 一个西红柿. Also called 番茄.",
+        "Used in cooking and juice: 西红柿炒鸡蛋 (tomato and egg stir-fry).",
+        "西红柿 is tomato; don’t confuse with 西瓜 (watermelon)."
+      ],
+      "examples": [
+        {
+          "zh": "西红柿对皮肤有好处，很多人喜欢吃。",
+          "pinyin": "Xīhóngshì duì pífū yǒu hǎochu, hěn duō rén xǐhuan chī.",
+          "en": "Tomatoes are good for the skin, and many people like to eat them."
+        },
+        {
+          "zh": "请帮我买两个西红柿和一瓶果汁。",
+          "pinyin": "Qǐng bāng wǒ mǎi liǎng ge xīhóngshì hé yì píng guǒzhī.",
+          "en": "Please buy me two tomatoes and a bottle of juice."
+        }
+      ]
+    },
+    {
+      "hanzi": "百分之",
+      "pinyin": "bǎifēnzhī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "percent (placed before the number)",
+      "shortMeaning": "percent",
+      "usage": [
+        [
+          "Structure: ",
+          {
+            "pattern": "百分之 + number"
+          },
+          ": 百分之十 (10%), 百分之百 (100%)."
+        ],
+        "百分之 comes before the number, unlike English “percent” after it.",
+        "Used for proportions: 价格降低了百分之二十."
+      ],
+      "examples": [
+        {
+          "zh": "这件衣服便宜了百分之三十。",
+          "pinyin": "Zhè jiàn yīfu piányi le bǎifēnzhī sānshí.",
+          "en": "This piece of clothing is 30 percent cheaper."
+        },
+        {
+          "zh": "调查发现，百分之八十的顾客更看重质量。",
+          "pinyin": "Diàochá fāxiàn, bǎifēnzhī bāshí de gùkè gèng kànzhòng zhìliàng.",
+          "en": "The survey found that 80 percent of customers care more about quality."
+        }
+      ]
+    },
+    {
+      "hanzi": "倍",
+      "pinyin": "bèi",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "times, -fold",
+      "shortMeaning": "times / -fold",
+      "usage": [
+        "Expresses multiples: 两倍 (twice, two times), 三倍 (three times).",
+        [
+          {
+            "pattern": "A 是 B 的 + number + 倍"
+          },
+          ": 这个价格是那个的两倍."
+        ],
+        "增加了一倍 means increased by 100%, becoming twice as much. Be careful with “increase by” vs “increase to”."
+      ],
+      "examples": [
+        {
+          "zh": "这家店的价格是那家店的两倍，但是质量更好。",
+          "pinyin": "Zhè jiā diàn de jiàgé shì nà jiā diàn de liǎng bèi, dànshì zhìliàng gèng hǎo.",
+          "en": "The price at this shop is twice that at that shop, but the quality is better."
+        },
+        {
+          "zh": "今年的生意比去年增加了一倍。",
+          "pinyin": "Jīnnián de shēngyi bǐ qùnián zēngjiā le yí bèi.",
+          "en": "This year’s business has doubled compared with last year."
+        }
+      ]
+    },
+    {
+      "hanzi": "皮肤",
+      "pinyin": "pífū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "skin",
+      "shortMeaning": "skin",
+      "usage": [
+        "The skin of a person: 皮肤很好 (good skin), 皮肤干 (dry skin).",
+        "Common combinations: 保护皮肤 (protect the skin), 皮肤病 (skin disease).",
+        "皮肤 is skin; 皮 can mean skin or peel."
+      ],
+      "examples": [
+        {
+          "zh": "多喝水对皮肤有好处。",
+          "pinyin": "Duō hē shuǐ duì pífū yǒu hǎochu.",
+          "en": "Drinking more water is good for the skin."
+        },
+        {
+          "zh": "冬天天气干燥，她的皮肤有点儿干。",
+          "pinyin": "Dōngtiān tiānqì gānzào, tā de pífū yǒudiǎnr gān.",
+          "en": "The weather is dry in winter, and her skin is a bit dry."
+        }
+      ]
+    },
+    {
+      "hanzi": "好处",
+      "pinyin": "hǎochu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "benefit, advantage, good point",
+      "shortMeaning": "benefit",
+      "usage": [
+        [
+          {
+            "pattern": "对 + person/thing + 有好处"
+          },
+          ": 运动对身体有好处."
+        ],
+        "Opposite: 坏处 (disadvantage, harm).",
+        "好处 is a benefit; 优点 is a merit or strong point of something."
+      ],
+      "examples": [
+        {
+          "zh": "每天散步对身体有很多好处。",
+          "pinyin": "Měitiān sànbù duì shēntǐ yǒu hěn duō hǎochu.",
+          "en": "Taking a walk every day has many benefits for the body."
+        },
+        {
+          "zh": "用会员卡买东西有什么好处？",
+          "pinyin": "Yòng huìyuánkǎ mǎi dōngxi yǒu shénme hǎochu?",
+          "en": "What are the benefits of using a membership card to buy things?"
+        }
+      ]
+    },
+    {
+      "hanzi": "尝",
+      "pinyin": "cháng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to taste, to try (food)",
+      "shortMeaning": "to taste",
+      "usage": [
+        [
+          {
+            "pattern": "尝 + food"
+          },
+          ": 尝一尝 (have a taste), 尝一下."
+        ],
+        "Can be reduplicated: 尝尝.",
+        "尝 is tasting food; 试 is trying something in general."
+      ],
+      "examples": [
+        {
+          "zh": "你可以尝一下这种果汁，味道很特别。",
+          "pinyin": "Nǐ kěyǐ cháng yíxià zhè zhǒng guǒzhī, wèidao hěn tèbié.",
+          "en": "You can taste this kind of juice; the flavour is very special."
+        },
+        {
+          "zh": "这些西红柿看起来很好，我先尝一个。",
+          "pinyin": "Zhèxiē xīhóngshì kàn qǐlái hěn hǎo, wǒ xiān cháng yí ge.",
+          "en": "These tomatoes look very good; I’ll taste one first."
+        }
+      ]
+    },
+    {
+      "hanzi": "轻",
+      "pinyin": "qīng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "light (in weight); gentle, soft",
+      "shortMeaning": "light",
+      "usage": [
+        "Light in weight: 这个包很轻 (this bag is light). Opposite: 重 (heavy).",
+        "Gentle or soft: 轻一点儿 (a bit more gently), 轻声 (in a low voice).",
+        "轻 can also mean not serious: 轻伤 (minor injury)."
+      ],
+      "examples": [
+        {
+          "zh": "这个箱子很轻，我一个人就能拿。",
+          "pinyin": "Zhège xiāngzi hěn qīng, wǒ yí ge rén jiù néng ná.",
+          "en": "This box is very light; I can carry it by myself."
+        },
+        {
+          "zh": "请轻一点儿关门，孩子正在睡觉。",
+          "pinyin": "Qǐng qīng yìdiǎnr guān mén, háizi zhèngzài shuìjiào.",
+          "en": "Please close the door more gently; the child is sleeping."
+        }
+      ]
+    },
+    {
+      "hanzi": "方面",
+      "pinyin": "fāngmiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "aspect, side, field",
+      "shortMeaning": "aspect",
+      "usage": [
+        [
+          {
+            "pattern": "在 + noun + 方面"
+          },
+          ": 在学习方面 (in terms of study), 在工作方面."
+        ],
+        "一方面…，另一方面… means “on the one hand… on the other hand…”.",
+        "方面 is an aspect; 方向 is direction."
+      ],
+      "examples": [
+        {
+          "zh": "这双袜子在质量方面比那双好。",
+          "pinyin": "Zhè shuāng wàzi zài zhìliàng fāngmiàn bǐ nà shuāng hǎo.",
+          "en": "This pair of socks is better than that pair in terms of quality."
+        },
+        {
+          "zh": "他在语言方面很有能力，会说三种语言。",
+          "pinyin": "Tā zài yǔyán fāngmiàn hěn yǒu nénglì, huì shuō sān zhǒng yǔyán.",
+          "en": "He is very capable with languages and can speak three languages."
+        }
+      ]
+    },
+    {
+      "hanzi": "值得",
+      "pinyin": "zhídé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be worth, to deserve",
+      "shortMeaning": "worth",
+      "usage": [
+        [
+          {
+            "pattern": "值得 + verb"
+          },
+          ": 值得买 (worth buying), 值得看 (worth seeing)."
+        ],
+        [
+          {
+            "pattern": "值得 + noun"
+          },
+          " is less common; usually followed by a verb."
+        ],
+        "值得 means something deserves the time, money or effort."
+      ],
+      "examples": [
+        {
+          "zh": "这本书很有意思，值得一读。",
+          "pinyin": "Zhè běn shū hěn yǒu yìsi, zhídé yì dú.",
+          "en": "This book is very interesting and worth reading."
+        },
+        {
+          "zh": "虽然价格高一点儿，但是质量好，值得买。",
+          "pinyin": "Suīrán jiàgé gāo yìdiǎnr, dànshì zhìliàng hǎo, zhídé mǎi.",
+          "en": "Although the price is a bit higher, the quality is good, so it’s worth buying."
+        }
+      ]
+    },
+    {
+      "hanzi": "活动",
+      "pinyin": "huódòng",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "activity, event; to move about, to exercise",
+      "shortMeaning": "activity",
+      "usage": [
+        "As a noun, an activity or event: 参加活动 (take part in an activity), 促销活动 (promotion).",
+        "As a verb, to move around: 出去活动活动 (go out and move around).",
+        "Measure word 个 or 次."
+      ],
+      "examples": [
+        {
+          "zh": "商店正在举行打折活动，很多人来买东西。",
+          "pinyin": "Shāngdiàn zhèngzài jǔxíng dǎzhé huódòng, hěn duō rén lái mǎi dōngxi.",
+          "en": "The shop is holding a discount event, and many people are coming to shop."
+        },
+        {
+          "zh": "坐久了要起来活动活动。",
+          "pinyin": "Zuò jiǔ le yào qǐlái huódòng huódòng.",
+          "en": "If you’ve been sitting for a long time, you should get up and move around."
+        }
+      ]
+    },
+    {
+      "hanzi": "内",
+      "pinyin": "nèi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "inside, within (a period or limit)",
+      "shortMeaning": "inside / within",
+      "usage": [
+        "Within a time: 三天内 (within three days), 一年内.",
+        "Inside a place or range: 室内 (indoors), 国内 (within the country).",
+        "内 is more formal than 里 and often used after a time or limit."
+      ],
+      "examples": [
+        {
+          "zh": "请在七天内把东西寄回来。",
+          "pinyin": "Qǐng zài qī tiān nèi bǎ dōngxi jì huílái.",
+          "en": "Please send the item back within seven days."
+        },
+        {
+          "zh": "会员卡在一年内都可以使用。",
+          "pinyin": "Huìyuánkǎ zài yì nián nèi dōu kěyǐ shǐyòng.",
+          "en": "The membership card can be used within one year."
+        }
+      ]
+    },
+    {
+      "hanzi": "免费",
+      "pinyin": "miǎnfèi",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "free of charge; to be free",
+      "shortMeaning": "free of charge",
+      "usage": [
+        "No payment needed: 免费送货 (free delivery), 免费参加 (join for free).",
+        "免费 is a verb-object word and can be used before a verb.",
+        "免费 means no money; 自由 means freedom."
+      ],
+      "examples": [
+        {
+          "zh": "会员可以免费修理一次。",
+          "pinyin": "Huìyuán kěyǐ miǎnfèi xiūlǐ yí cì.",
+          "en": "Members can get one free repair."
+        },
+        {
+          "zh": "这家博物馆星期一免费开放。",
+          "pinyin": "Zhè jiā bówùguǎn xīngqīyī miǎnfèi kāifàng.",
+          "en": "This museum is open free of charge on Mondays."
+        }
+      ]
+    },
+    {
+      "hanzi": "修理",
+      "pinyin": "xiūlǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to repair, to fix",
+      "shortMeaning": "to repair",
+      "usage": [
+        [
+          {
+            "pattern": "修理 + object"
+          },
+          ": 修理自行车 (repair a bicycle), 修理电脑."
+        ],
+        "The person who repairs is 修理工.",
+        "修理 is to fix something broken; 整理 is to tidy or arrange."
+      ],
+      "examples": [
+        {
+          "zh": "我的手机坏了，需要找人修理。",
+          "pinyin": "Wǒ de shǒujī huài le, xūyào zhǎo rén xiūlǐ.",
+          "en": "My phone is broken and needs to be repaired."
+        },
+        {
+          "zh": "这家店可以修理各种电器。",
+          "pinyin": "Zhè jiā diàn kěyǐ xiūlǐ gè zhǒng diànqì.",
+          "en": "This shop can repair all kinds of electrical appliances."
+        }
+      ]
+    },
+    {
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to support, to back; support",
+      "shortMeaning": "to support",
+      "usage": [
+        [
+          {
+            "pattern": "支持 + person/idea"
+          },
+          ": 支持你的决定 (support your decision)."
+        ],
+        "As a noun: 感谢大家的支持 (thank you for everyone’s support).",
+        "支持 can be emotional or practical support."
+      ],
+      "examples": [
+        {
+          "zh": "父母很支持他开自己的小店。",
+          "pinyin": "Fùmǔ hěn zhīchí tā kāi zìjǐ de xiǎo diàn.",
+          "en": "His parents strongly support him opening his own small shop."
+        },
+        {
+          "zh": "谢谢大家一直以来的支持。",
+          "pinyin": "Xièxie dàjiā yìzhí yǐlái de zhīchí.",
+          "en": "Thank you all for your support all along."
+        }
+      ]
+    },
+    {
+      "hanzi": "举行",
+      "pinyin": "jǔxíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hold (a meeting, event or ceremony)",
+      "shortMeaning": "to hold (an event)",
+      "usage": [
+        [
+          {
+            "pattern": "举行 + event"
+          },
+          ": 举行会议 (hold a meeting), 举行比赛 (hold a competition), 举行活动."
+        ],
+        "More formal. The event is the object.",
+        "举行 is close to 举办; both mean to hold an event."
+      ],
+      "examples": [
+        {
+          "zh": "学校下星期要举行运动会。",
+          "pinyin": "Xuéxiào xià xīngqī yào jǔxíng yùndònghuì.",
+          "en": "The school will hold a sports meet next week."
+        },
+        {
+          "zh": "婚礼在星期六举行，请准时参加。",
+          "pinyin": "Hūnlǐ zài xīngqīliù jǔxíng, qǐng zhǔnshí cānjiā.",
+          "en": "The wedding will be held on Saturday; please attend on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "满",
+      "pinyin": "mǎn",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "full, filled; to fill",
+      "shortMeaning": "full",
+      "usage": [
+        "Full: 杯子满了 (the cup is full), 人满了 (full of people).",
+        [
+          {
+            "pattern": "满 + time/number"
+          },
+          ": 满一年 (a full year), 满十八岁."
+        ],
+        "满意 means satisfied."
+      ],
+      "examples": [
+        {
+          "zh": "周末商店里挤满了人，买东西要排队。",
+          "pinyin": "Zhōumò shāngdiàn lǐ jǐmǎn le rén, mǎi dōngxi yào páiduì.",
+          "en": "At the weekend the shop is packed with people, and you have to queue to buy things."
+        },
+        {
+          "zh": "杯子已经满了，别再倒了。",
+          "pinyin": "Bēizi yǐjīng mǎn le, bié zài dào le.",
+          "en": "The cup is already full; don’t pour any more."
+        }
+      ]
+    },
+    {
+      "hanzi": "其中",
+      "pinyin": "qízhōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "among them, among which, inside",
+      "shortMeaning": "among them",
+      "usage": [
+        "Refers to part of a group already mentioned: 我们班有三十个人，其中十个是女生.",
+        "Usually placed before the part being singled out.",
+        "其中 means “among them”; 中间 means “in the middle”."
+      ],
+      "examples": [
+        {
+          "zh": "商店里有很多袜子，其中这双最便宜。",
+          "pinyin": "Shāngdiàn lǐ yǒu hěn duō wàzi, qízhōng zhè shuāng zuì piányi.",
+          "en": "There are many socks in the shop, and among them this pair is the cheapest."
+        },
+        {
+          "zh": "他买了三瓶果汁，其中一瓶是西红柿的。",
+          "pinyin": "Tā mǎi le sān píng guǒzhī, qízhōng yì píng shì xīhóngshì de.",
+          "en": "He bought three bottles of juice, one of which was tomato juice."
+        }
+      ]
+    },
+    {
+      "hanzi": "小说",
+      "pinyin": "xiǎoshuō",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "novel, fiction",
+      "shortMeaning": "novel",
+      "usage": [
+        "Measure word 本: 一本小说. 写小说 means to write novels.",
+        "Common combinations: 爱情小说 (romance novel), 小说家 (novelist).",
+        "小说 is fiction; 文章 is an article or essay."
+      ],
+      "examples": [
+        {
+          "zh": "这本小说很有意思，值得一看。",
+          "pinyin": "Zhè běn xiǎoshuō hěn yǒu yìsi, zhídé yí kàn.",
+          "en": "This novel is very interesting and worth reading."
+        },
+        {
+          "zh": "她每天晚上都看一会儿小说。",
+          "pinyin": "Tā měitiān wǎnshang dōu kàn yíhuìr xiǎoshuō.",
+          "en": "She reads a novel for a while every evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "会员卡",
+      "pinyin": "huìyuánkǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "membership card",
+      "shortMeaning": "membership card",
+      "usage": [
+        "A card showing membership of a shop, club or organisation. Measure word 张.",
+        "Common combinations: 办会员卡 (get a membership card), 用会员卡.",
+        "会员 is a member; 卡 is a card."
+      ],
+      "examples": [
+        {
+          "zh": "用会员卡买东西可以便宜百分之十。",
+          "pinyin": "Yòng huìyuánkǎ mǎi dōngxi kěyǐ piányi bǎifēnzhī shí.",
+          "en": "Using a membership card to buy things gets you 10 percent off."
+        },
+        {
+          "zh": "请问办一张会员卡需要什么材料？",
+          "pinyin": "Qǐngwèn bàn yì zhāng huìyuánkǎ xūyào shénme cáiliào?",
+          "en": "Excuse me, what documents do I need to get a membership card?"
+        }
+      ]
+    },
+    {
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "all, every",
+      "shortMeaning": "all",
+      "usage": [
+        "Before a noun: 所有的人 (all people), 所有商品 (all goods).",
+        "Often with 都: 所有的学生都来了.",
+        "所有 is close to 一切; 所有 usually comes before a noun with 的."
+      ],
+      "examples": [
+        {
+          "zh": "今天所有的果汁都便宜百分之二十。",
+          "pinyin": "Jīntiān suǒyǒu de guǒzhī dōu piányi bǎifēnzhī èrshí.",
+          "en": "Today all fruit juice is 20 percent cheaper."
+        },
+        {
+          "zh": "所有的会员都可以参加这次活动。",
+          "pinyin": "Suǒyǒu de huìyuán dōu kěyǐ cānjiā zhè cì huódòng.",
+          "en": "All members can take part in this event."
+        }
+      ]
+    },
+    {
+      "hanzi": "获得",
+      "pinyin": "huòdé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to obtain, to gain, to win (formal)",
+      "shortMeaning": "to obtain",
+      "usage": [
+        [
+          {
+            "pattern": "获得 + noun"
+          },
+          ": 获得机会 (get an opportunity), 获得奖金 (win a bonus), 获得成功."
+        ],
+        "More formal than 得到.",
+        "获得 is often used for abstract things like success, experience or awards."
+      ],
+      "examples": [
+        {
+          "zh": "他因为工作努力，获得了公司的奖金。",
+          "pinyin": "Tā yīnwèi gōngzuò nǔlì, huòdé le gōngsī de jiǎngjīn.",
+          "en": "Because he worked hard, he received a bonus from the company."
+        },
+        {
+          "zh": "参加这次活动，可以获得一张会员卡。",
+          "pinyin": "Cānjiā zhè cì huódòng, kěyǐ huòdé yì zhāng huìyuánkǎ.",
+          "en": "By taking part in this event, you can get a membership card."
+        }
+      ]
+    },
+    {
+      "hanzi": "情况",
+      "pinyin": "qíngkuàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "situation, circumstances, condition",
+      "shortMeaning": "situation",
+      "usage": [
+        "The state of things: 实际情况 (actual situation), 情况怎么样？",
+        "Common combinations: 了解情况 (understand the situation), 情况变化.",
+        "情况 is the situation; 事情 is a matter or event."
+      ],
+      "examples": [
+        {
+          "zh": "请先了解一下情况，再做决定。",
+          "pinyin": "Qǐng xiān liǎojiě yíxià qíngkuàng, zài zuò juédìng.",
+          "en": "Please understand the situation first, and then make a decision."
+        },
+        {
+          "zh": "现在的情况跟以前不一样了。",
+          "pinyin": "Xiànzài de qíngkuàng gēn yǐqián bù yíyàng le.",
+          "en": "The situation now is different from before."
+        }
+      ]
+    },
+    {
+      "hanzi": "例如",
+      "pinyin": "lìrú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "for example, such as",
+      "shortMeaning": "for example",
+      "usage": [
+        "Introduces an example: 有些水果很便宜，例如西红柿.",
+        "Usually followed by the example, and often a pause in speech.",
+        "例如 is more formal than 比如."
+      ],
+      "examples": [
+        {
+          "zh": "很多水果都可以做成果汁，例如葡萄和西红柿。",
+          "pinyin": "Hěn duō shuǐguǒ dōu kěyǐ zuò chéng guǒzhī, lìrú pútao hé xīhóngshì.",
+          "en": "Many fruits can be made into juice, for example grapes and tomatoes."
+        },
+        {
+          "zh": "他有很多爱好，例如看小说和散步。",
+          "pinyin": "Tā yǒu hěn duō àihào, lìrú kàn xiǎoshuō hé sànbù.",
+          "en": "He has many hobbies, for example reading novels and taking walks."
+        }
+      ]
+    },
+    {
+      "hanzi": "举办",
+      "pinyin": "jǔbàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hold, to conduct, to organise (an event)",
+      "shortMeaning": "to hold / to conduct",
+      "usage": [
+        [
+          {
+            "pattern": "举办 + event"
+          },
+          ": 举办活动 (hold an activity), 举办展览 (hold an exhibition)."
+        ],
+        "Close to 举行. 举办 often stresses organising the event.",
+        "The organiser is the subject."
+      ],
+      "examples": [
+        {
+          "zh": "商场这个月要举办一次大型打折活动。",
+          "pinyin": "Shāngchǎng zhège yuè yào jǔbàn yí cì dàxíng dǎzhé huódòng.",
+          "en": "The shopping mall will hold a big discount event this month."
+        },
+        {
+          "zh": "学校每年都会举办艺术节。",
+          "pinyin": "Xuéxiào měi nián dōu huì jǔbàn yìshù jié.",
+          "en": "The school holds an art festival every year."
+        }
+      ]
+    },
+    {
+      "hanzi": "各",
+      "pinyin": "gè",
+      "pos": [
+        "pronoun",
+        "adjective"
+      ],
+      "meaning": "each, every, various",
+      "shortMeaning": "each / various",
+      "usage": [
+        "Before a noun or measure word: 各国 (various countries), 各位 (everyone), 各种各样 (all kinds).",
+        "各 stresses each individual of a group.",
+        "各 is often used in formal notices: 各位顾客 (dear customers)."
+      ],
+      "examples": [
+        {
+          "zh": "商店里有各种各样的袜子。",
+          "pinyin": "Shāngdiàn lǐ yǒu gè zhǒng gè yàng de wàzi.",
+          "en": "There are all kinds of socks in the shop."
+        },
+        {
+          "zh": "各位顾客，今天所有商品都打折。",
+          "pinyin": "Gè wèi gùkè, jīntiān suǒyǒu shāngpǐn dōu dǎzhé.",
+          "en": "Dear customers, all goods are discounted today."
+        }
+      ]
+    },
+    {
+      "hanzi": "降低",
+      "pinyin": "jiàngdī",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to reduce, to lower, to bring down",
+      "shortMeaning": "to reduce",
+      "usage": [
+        [
+          {
+            "pattern": "降低 + noun"
+          },
+          ": 降低价格 (lower the price), 降低成本 (reduce costs)."
+        ],
+        "The subject can be a person or a change.",
+        "降低 is to make something lower; 减少 is to reduce the amount or number."
+      ],
+      "examples": [
+        {
+          "zh": "为了吸引顾客，商店降低了价格。",
+          "pinyin": "Wèile xīyǐn gùkè, shāngdiàn jiàngdī le jiàgé.",
+          "en": "To attract customers, the shop lowered its prices."
+        },
+        {
+          "zh": "多运动可以降低生病的可能性。",
+          "pinyin": "Duō yùndòng kěyǐ jiàngdī shēngbìng de kěnéngxìng.",
+          "en": "More exercise can reduce the chance of getting ill."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "果汁 · 售货员 · 袜子 · 打扰 · 竟然 · 西红柿 · 百分之 · 倍 · 皮肤 · 好处 · 尝 · 轻 · 方面 · 值得 · 活动 · 内 · 免费 · 修理 · 支持 · 举行 · 满 · 其中 · 小说 · 会员卡 · 所有 · 获得 · 情况 · 例如 · 举办 · 各 · 降低"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早饭的时候，我喝了一杯",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "告诉我，这种袜子今天打折。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双",
+            {
+              "blank": ""
+            },
+            "太小了，我想换一双大一点儿的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对不起，",
+            {
+              "blank": ""
+            },
+            "一下，请问洗手间在哪里？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他平时很安静，今天",
+            {
+              "blank": ""
+            },
+            "说了那么多话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我买了几个",
+            {
+              "blank": ""
+            },
+            "，准备做汤。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次活动，会员可以便宜",
+            {
+              "blank": ""
+            },
+            "二十。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个包的价格是那个包的三",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "冬天要注意保护",
+            {
+              "blank": ""
+            },
+            "，不要让它太干。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早睡早起对身体有",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "一下这个汤，看看咸不咸。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双鞋很",
+            {
+              "blank": ""
+            },
+            "，走路很舒服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "在价格",
+            {
+              "blank": ""
+            },
+            "，这家店比较便宜。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个地方风景很美，",
+            {
+              "blank": ""
+            },
+            "去看看。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末商场有一个打折",
+            {
+              "blank": ""
+            },
+            "，我们去看看吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请在三个月",
+            {
+              "blank": ""
+            },
+            "用完这张卡。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天办会员卡是",
+            {
+              "blank": ""
+            },
+            "的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的自行车坏了，你能帮我",
+            {
+              "blank": ""
+            },
+            "一下吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不管你做什么决定，我都",
+            {
+              "blank": ""
+            },
+            "你。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "会议在上午九点",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "瓶子里的水已经",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们班有二十个学生，",
+            {
+              "blank": ""
+            },
+            "五个是外国人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他最近在写一本",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请出示您的",
+            {
+              "blank": ""
+            },
+            "，可以打折。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "的问题都解决了，我们可以放心了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她在比赛中",
+            {
+              "blank": ""
+            },
+            "了第一名。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你先说说现在的",
+            {
+              "blank": ""
+            },
+            "吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我喜欢吃水果，",
+            {
+              "blank": ""
+            },
+            "苹果和葡萄。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学校准备",
+            {
+              "blank": ""
+            },
+            "一次汉语比赛。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "位顾客都可以参加这个活动。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "商店",
+            {
+              "blank": ""
+            },
+            "了价格，所以顾客更多了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "果汁（早饭的时候，我喝了一杯果汁。 At breakfast I drank a glass of fruit juice.）",
+            "售货员（售货员告诉我，这种袜子今天打折。 The salesclerk told me these socks are discounted today.）",
+            "袜子（这双袜子太小了，我想换一双大一点儿的。 This pair of socks is too small; I’d like to change to a bigger pair.）",
+            "打扰（对不起，打扰一下，请问洗手间在哪里？ Sorry to bother you; excuse me, where is the toilet?）",
+            "竟然（他平时很安静，今天竟然说了那么多话。 He is usually very quiet, but today he surprisingly said so much.）",
+            "西红柿（我买了几个西红柿，准备做汤。 I bought a few tomatoes to make soup.）",
+            "百分之（这次活动，会员可以便宜百分之二十。 For this event, members get 20 percent off.）",
+            "倍（这个包的价格是那个包的三倍。 The price of this bag is three times that of that bag.）",
+            "皮肤（冬天要注意保护皮肤，不要让它太干。 In winter, take care to protect your skin and don’t let it get too dry.）",
+            "好处（早睡早起对身体有好处。 Going to bed early and getting up early is good for your health.）",
+            "尝（你尝一下这个汤，看看咸不咸。 Taste this soup and see whether it is salty.）",
+            "轻（这双鞋很轻，走路很舒服。 This pair of shoes is very light and comfortable to walk in.）",
+            "方面（在价格方面，这家店比较便宜。 In terms of price, this shop is relatively cheap.）",
+            "值得（这个地方风景很美，值得去看看。 This place has beautiful scenery and is worth visiting.）",
+            "活动（周末商场有一个打折活动，我们去看看吧。 There is a discount event at the mall this weekend; let’s go and have a look.）",
+            "内（请在三个月内用完这张卡。 Please use up this card within three months.）",
+            "免费（今天办会员卡是免费的。 Getting a membership card is free today.）",
+            "修理（我的自行车坏了，你能帮我修理一下吗？ My bicycle is broken; can you help me fix it?）",
+            "支持（不管你做什么决定，我都支持你。 No matter what decision you make, I will support you.）",
+            "举行（会议在上午九点举行。 The meeting will be held at nine in the morning.）",
+            "满（瓶子里的水已经满了。 The bottle is already full of water.）",
+            "其中（我们班有二十个学生，其中五个是外国人。 There are twenty students in our class, five of whom are foreigners.）",
+            "小说（他最近在写一本小说。 He has recently been writing a novel.）",
+            "会员卡（请出示您的会员卡，可以打折。 Please show your membership card to get a discount.）",
+            "所有（所有的问题都解决了，我们可以放心了。 All the problems have been solved, so we can relax.）",
+            "获得（她在比赛中获得了第一名。 She won first place in the competition.）",
+            "情况（你先说说现在的情况吧。 Tell me about the current situation first.）",
+            "例如（我喜欢吃水果，例如苹果和葡萄。 I like eating fruit, for example apples and grapes.）",
+            "举办（学校准备举办一次汉语比赛。 The school is preparing to hold a Chinese competition.）",
+            "各（各位顾客都可以参加这个活动。 Every customer can take part in this event.）",
+            "降低（商店降低了价格，所以顾客更多了。 The shop lowered its prices, so there were more customers.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Although this pair of socks is cheap, the quality is surprisingly good.”",
+        "Translate into Chinese: “Members can get 20 percent off, and repairs are free within one year.”",
+        "Translate into Chinese: “Sorry to bother you; may I taste this juice?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这家店的价格是那家店的两倍，但是质量更好，值得买。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "商店正在举办活动，所有的顾客都可以获得一张免费的会员卡。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "对不起，（　）了，请问售货员在哪里？"
+          },
+          " A. 打扰　B. 支持　C. 修理"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件衣服便宜了（　）三十。"
+          },
+          " A. 百分之　B. 倍　C. 其中"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请在七天（　）把东西寄回来。"
+          },
+          " A. 内　B. 满　C. 各"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这本书很有意思，很（　）一看。"
+          },
+          " A. 值得　B. 获得　C. 降低"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他买了五瓶果汁，（　）两瓶是西红柿的。"
+          },
+          " A. 其中　B. 例如　C. 所有"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "举行"
+          },
+          " and ",
+          {
+            "zh": "举办"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "这个价格是那个的两倍多一倍。"
+          },
+          " Write a correct sentence that means “This price is twice that one.”"
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "这双袜子虽然便宜，质量竟然很好。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "会员可以便宜百分之二十，一年内修理免费。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "对不起，打扰了，我可以尝一下这种果汁吗？"
+          },
+          "The price at this shop is twice that at that shop, but the quality is better, so it’s worth buying.",
+          "The shop is holding an event, and all customers can get a free membership card.",
+          "A. 打扰 — “Sorry to bother you; excuse me, where is the salesclerk?”",
+          "A. 百分之 — “This piece of clothing is 30 percent cheaper.”",
+          "A. 内 — “Please send the item back within seven days.”",
+          "A. 值得 — “This book is very interesting and well worth reading.”",
+          "A. 其中 — “He bought five bottles of juice, two of which were tomato juice.”",
+          "Both mean “to hold” an event. 举行 is often used for meetings, ceremonies and competitions that take place (会议在九点举行). 举办 often stresses organising an event (学校举办艺术节). In many cases they can be exchanged.",
+          {
+            "lang": "zh-Hans",
+            "content": "这个价格是那个的两倍。（表示“两倍”用“是……的两倍”，不要再说“多一倍”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "对不起，",
+            {
+              "blank": "（1）"
+            },
+            "一下，请问这双",
+            {
+              "blank": "（2）"
+            },
+            "怎么卖？"
+          ]
+        },
+        {
+          "speaker": "售货员",
+          "text": [
+            "这双五十块。如果您有",
+            {
+              "blank": "（3）"
+            },
+            "，可以便宜",
+            {
+              "blank": "（4）"
+            },
+            "十。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "我没有。办一张需要钱吗？"
+        },
+        {
+          "speaker": "售货员",
+          "text": [
+            "今天办卡是",
+            {
+              "blank": "（5）"
+            },
+            "的。会员买东西还有别的",
+            {
+              "blank": "（6）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "什么好处？"
+        },
+        {
+          "speaker": "售货员",
+          "text": [
+            "一年",
+            {
+              "blank": "（7）"
+            },
+            "，如果东西坏了，我们可以帮您",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "那很好。"
+        },
+        {
+          "speaker": "售货员",
+          "text": [
+            "这双袜子质量很好，",
+            {
+              "blank": "（9）"
+            },
+            "买。我们周末还有打折",
+            {
+              "blank": "（10）"
+            },
+            "，欢迎再来。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "好，我办一张会员卡，再买这双袜子。"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "打扰 · 袜子 · 会员卡 · 百分之 · 免费 · 好处 · 内 · 修理 · 值得 · 活动"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王最后决定做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）打扰　（2）袜子　（3）会员卡　（4）百分之　（5）免费　（6）好处　（7）内　（8）修理　（9）值得　（10）活动"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王决定办一张会员卡，再买那双袜子。"
+          },
+          "Xiao Wang decided to get a membership card and buy that pair of socks."
+        ]
+      }
+    }
+  ]
+}

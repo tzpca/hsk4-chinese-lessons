@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": 2,
+  "id": "05",
+  "title": "只买对的，不买贵的 (Buy What's Right, Not What's Expensive)",
+  "words": [
+    {
+      "hanzi": "家具",
+      "pinyin": "jiājù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "furniture",
+      "shortMeaning": "furniture",
+      "usage": [
+        "Furniture such as tables, chairs and beds. It is usually uncountable: 买家具 (buy furniture), 一套家具 (a set of furniture).",
+        "Common combinations: 家具店 (furniture shop), 旧家具 (old furniture).",
+        "Don’t say 一个家具 for one piece; use 一件家具."
+      ],
+      "examples": [
+        {
+          "zh": "搬进新房子以前，我们先去家具店看了看。",
+          "pinyin": "Bān jìn xīn fángzi yǐqián, wǒmen xiān qù jiājù diàn kàn le kàn.",
+          "en": "Before moving into the new house, we first went to look around the furniture shop."
+        },
+        {
+          "zh": "这套家具价格不贵，质量也不错。",
+          "pinyin": "Zhè tào jiājù jiàgé bú guì, zhìliàng yě búcuò.",
+          "en": "This set of furniture isn’t expensive, and the quality is pretty good."
+        }
+      ]
+    },
+    {
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sofa, couch",
+      "shortMeaning": "sofa",
+      "usage": [
+        "Measure word 个 or 套: 一个沙发, 一套沙发.",
+        "Common combinations: 坐在沙发上 (sit on the sofa), 沙发床 (sofa bed).",
+        "沙发 is a loanword from “sofa”."
+      ],
+      "examples": [
+        {
+          "zh": "客厅里放着一个很大的沙发，坐上去很舒服。",
+          "pinyin": "Kètīng lǐ fàng zhe yí ge hěn dà de shāfā, zuò shàngqù hěn shūfu.",
+          "en": "There is a very big sofa in the living room, and it’s very comfortable to sit on."
+        },
+        {
+          "zh": "这个沙发样子很好看，可是价格有点儿贵。",
+          "pinyin": "Zhège shāfā yàngzi hěn hǎokàn, kěshì jiàgé yǒudiǎnr guì.",
+          "en": "This sofa looks very nice, but the price is a bit high."
+        }
+      ]
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to give a discount, to be on sale",
+      "shortMeaning": "to give a discount",
+      "usage": [
+        "A separable verb: 打八折 (sell at 20% off), 打了折 (discounted).",
+        "打九折 means the price is 90% of the original, i.e. 10% off.",
+        "商店打折 means the shop is offering discounts."
+      ],
+      "examples": [
+        {
+          "zh": "这家商店周末打折，很多东西都便宜了。",
+          "pinyin": "Zhè jiā shāngdiàn zhōumò dǎzhé, hěn duō dōngxi dōu piányi le.",
+          "en": "This shop has discounts at the weekend, and many things have become cheaper."
+        },
+        {
+          "zh": "这件衣服打八折以后，价格很合适。",
+          "pinyin": "Zhè jiàn yīfu dǎ bā zhé yǐhòu, jiàgé hěn héshì.",
+          "en": "After a 20% discount, the price of this piece of clothing is very reasonable."
+        }
+      ]
+    },
+    {
+      "hanzi": "价格",
+      "pinyin": "jiàgé",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "price",
+      "shortMeaning": "price",
+      "usage": [
+        "The price of goods: 价格很高 (the price is high), 价格合理 (reasonable price).",
+        "Common combinations: 降低价格 (lower the price), 价格便宜.",
+        "价格 is more formal than 价钱. Ask 这个多少钱？ for “how much is this?”"
+      ],
+      "examples": [
+        {
+          "zh": "买东西的时候，不能只看价格，还要看质量。",
+          "pinyin": "Mǎi dōngxi de shíhou, bù néng zhǐ kàn jiàgé, hái yào kàn zhìliàng.",
+          "en": "When buying things, you can’t look only at the price; you also have to look at the quality."
+        },
+        {
+          "zh": "这家店的价格比别的店便宜一些。",
+          "pinyin": "Zhè jiā diàn de jiàgé bǐ biéde diàn piányi yìxiē.",
+          "en": "The prices at this shop are a bit cheaper than at other shops."
+        }
+      ]
+    },
+    {
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "quality",
+      "shortMeaning": "quality",
+      "usage": [
+        "How good something is: 质量很好 (good quality), 质量问题 (quality problem).",
+        "Common combinations: 提高质量 (improve quality), 保证质量 (guarantee quality).",
+        "质量 is quality; 数量 is quantity."
+      ],
+      "examples": [
+        {
+          "zh": "这台冰箱价格虽然高一点儿，但是质量很好。",
+          "pinyin": "Zhè tái bīngxiāng jiàgé suīrán gāo yìdiǎnr, dànshì zhìliàng hěn hǎo.",
+          "en": "Although this fridge is a bit more expensive, its quality is very good."
+        },
+        {
+          "zh": "顾客越来越重视商品的质量。",
+          "pinyin": "Gùkè yuèláiyuè zhòngshì shāngpǐn de zhìliàng.",
+          "en": "Customers pay more and more attention to the quality of goods."
+        }
+      ]
+    },
+    {
+      "hanzi": "肯定",
+      "pinyin": "kěndìng",
+      "pos": [
+        "adverb",
+        "adjective",
+        "verb"
+      ],
+      "meaning": "certainly, definitely; positive, sure; to affirm",
+      "shortMeaning": "certainly",
+      "usage": [
+        "As an adverb, certainly: 他肯定知道 (he certainly knows).",
+        "As an adjective, positive or definite: 肯定的回答 (a positive answer).",
+        "As a verb, to affirm or approve: 老师肯定了他的努力."
+      ],
+      "examples": [
+        {
+          "zh": "这么便宜又质量好的东西，肯定很快就卖完了。",
+          "pinyin": "Zhème piányi yòu zhìliàng hǎo de dōngxi, kěndìng hěn kuài jiù mài wán le.",
+          "en": "Things that are so cheap and of good quality will certainly sell out quickly."
+        },
+        {
+          "zh": "我肯定把钥匙放在桌子上了，可是现在找不到。",
+          "pinyin": "Wǒ kěndìng bǎ yàoshi fàng zài zhuōzi shàng le, kěshì xiànzài zhǎo bú dào.",
+          "en": "I’m sure I put the keys on the table, but now I can’t find them."
+        }
+      ]
+    },
+    {
+      "hanzi": "流行",
+      "pinyin": "liúxíng",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to be popular, to be in fashion; popular, fashionable",
+      "shortMeaning": "popular",
+      "usage": [
+        "To be in fashion: 今年流行这种颜色 (this colour is popular this year).",
+        "As an adjective: 流行歌曲 (pop songs), 流行的样子 (a fashionable style).",
+        "流行 means widely liked or current; 受欢迎 means welcomed or well liked."
+      ],
+      "examples": [
+        {
+          "zh": "今年夏天流行穿白色的裙子。",
+          "pinyin": "Jīnnián xiàtiān liúxíng chuān báisè de qúnzi.",
+          "en": "Wearing white skirts is in fashion this summer."
+        },
+        {
+          "zh": "这首歌非常流行，年轻人都会唱。",
+          "pinyin": "Zhè shǒu gē fēicháng liúxíng, niánqīngrén dōu huì chàng.",
+          "en": "This song is very popular, and young people can all sing it."
+        }
+      ]
+    },
+    {
+      "hanzi": "顺便",
+      "pinyin": "shùnbiàn",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "in passing, conveniently, while doing something else",
+      "shortMeaning": "in passing",
+      "usage": [
+        "Doing something as an extra while doing the main thing: 下班的时候顺便买点儿菜.",
+        [
+          "Often ",
+          {
+            "pattern": "顺便 + verb"
+          },
+          ": 顺便问一下 (ask in passing), 顺便看看."
+        ],
+        "顺便 means without extra effort or a special trip."
+      ],
+      "examples": [
+        {
+          "zh": "你去超市的时候，能不能顺便帮我买一瓶果汁？",
+          "pinyin": "Nǐ qù chāoshì de shíhou, néng bù néng shùnbiàn bāng wǒ mǎi yì píng guǒzhī?",
+          "en": "When you go to the supermarket, could you buy me a bottle of juice while you’re there?"
+        },
+        {
+          "zh": "我路过书店，顺便进去看了看新书。",
+          "pinyin": "Wǒ lùguò shūdiàn, shùnbiàn jìnqù kàn le kàn xīn shū.",
+          "en": "I passed the bookshop and went in to have a look at the new books while I was there."
+        }
+      ]
+    },
+    {
+      "hanzi": "台",
+      "pinyin": "tái",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "measure word for machines and appliances; platform, stage",
+      "shortMeaning": "measure word for machines",
+      "usage": [
+        "Measure word for machines: 一台电脑 (a computer), 一台冰箱 (a fridge), 一台电视.",
+        "As a noun, a stage or platform: 站在台上 (stand on the stage).",
+        "台 is for machines; 个 is general and can sometimes replace it in speech, but 台 is more precise."
+      ],
+      "examples": [
+        {
+          "zh": "我们家需要买一台新的洗衣机。",
+          "pinyin": "Wǒmen jiā xūyào mǎi yì tái xīn de xǐyījī.",
+          "en": "Our family needs to buy a new washing machine."
+        },
+        {
+          "zh": "这台空调制冷效果很好，就是有点儿贵。",
+          "pinyin": "Zhè tái kōngtiáo zhìlěng xiàoguǒ hěn hǎo, jiùshì yǒudiǎnr guì.",
+          "en": "This air conditioner cools very well; it’s just a bit expensive."
+        }
+      ]
+    },
+    {
+      "hanzi": "光",
+      "pinyin": "guāng",
+      "pos": [
+        "adverb",
+        "noun",
+        "adjective"
+      ],
+      "meaning": "only, merely; light; bare, used up",
+      "shortMeaning": "only",
+      "usage": [
+        [
+          "As an adverb in speech, only: ",
+          {
+            "pattern": "光 + verb"
+          },
+          " , e.g. 光说不做 (only talk and don’t act), 光买贵的."
+        ],
+        "As a noun, light: 阳光 (sunlight), 灯光 (lamplight).",
+        "As an adjective or result, used up or bare: 钱花光了 (the money is all spent)."
+      ],
+      "examples": [
+        {
+          "zh": "买东西不能光看广告，要看看实际的质量。",
+          "pinyin": "Mǎi dōngxi bù néng guāng kàn guǎnggào, yào kànkan shíjì de zhìliàng.",
+          "en": "When shopping, you can’t just look at the advertisements; you have to look at the actual quality."
+        },
+        {
+          "zh": "房间里的光太暗了，请把灯打开。",
+          "pinyin": "Fángjiān lǐ de guāng tài àn le, qǐng bǎ dēng dǎkāi.",
+          "en": "The light in the room is too dim; please turn on the lamp."
+        }
+      ]
+    },
+    {
+      "hanzi": "实在",
+      "pinyin": "shízài",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "really, indeed; honest, down-to-earth",
+      "shortMeaning": "really",
+      "usage": [
+        "As an adverb, really: 实在太贵了 (really too expensive), 实在对不起.",
+        "As an adjective, honest and solid: 他这个人很实在 (he is an honest, down-to-earth person).",
+        "实在 as “really” is stronger than 真 and often expresses a feeling or judgment."
+      ],
+      "examples": [
+        {
+          "zh": "这件大衣实在太贵了，我再考虑考虑。",
+          "pinyin": "Zhè jiàn dàyī shízài tài guì le, wǒ zài kǎolǜ kǎolǜ.",
+          "en": "This coat is really too expensive; I’ll think it over some more."
+        },
+        {
+          "zh": "他说话很实在，不会为了卖东西夸大优点。",
+          "pinyin": "Tā shuōhuà hěn shízài, bú huì wèile mài dōngxi kuādà yōudiǎn.",
+          "en": "He speaks honestly and won’t exaggerate the advantages just to sell something."
+        }
+      ]
+    },
+    {
+      "hanzi": "制冷",
+      "pinyin": "zhìlěng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to refrigerate, to cool (of appliances)",
+      "shortMeaning": "cooling",
+      "usage": [
+        "Used for appliances that make things cold: 制冷效果 (cooling performance).",
+        "Common on air conditioners and fridges: 这台空调制冷很快.",
+        "制冷 is a technical word; 变冷 is the everyday “become cold”."
+      ],
+      "examples": [
+        {
+          "zh": "夏天买空调，最重要的是看制冷效果。",
+          "pinyin": "Xiàtiān mǎi kōngtiáo, zuì zhòngyào de shì kàn zhìlěng xiàoguǒ.",
+          "en": "When buying an air conditioner in summer, the most important thing is to look at the cooling performance."
+        },
+        {
+          "zh": "这台冰箱制冷不太好，里面的东西不够凉。",
+          "pinyin": "Zhè tái bīngxiāng zhìlěng bú tài hǎo, lǐmiàn de dōngxi bú gòu liáng.",
+          "en": "This fridge doesn’t cool very well, and the things inside aren’t cold enough."
+        }
+      ]
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "effect, result, effectiveness",
+      "shortMeaning": "effect",
+      "usage": [
+        "The result produced: 效果很好 (the effect is good), 没有效果 (no effect).",
+        "Common combinations: 制冷效果, 学习效果 (learning results).",
+        "效果 is the effect or result; 影响 is influence."
+      ],
+      "examples": [
+        {
+          "zh": "这种药的效果不错，吃了以后好多了。",
+          "pinyin": "Zhè zhǒng yào de xiàoguǒ búcuò, chī le yǐhòu hǎo duō le.",
+          "en": "This medicine works quite well; I feel much better after taking it."
+        },
+        {
+          "zh": "新的学习方法效果很好，我的成绩提高了。",
+          "pinyin": "Xīn de xuéxí fāngfǎ xiàoguǒ hěn hǎo, wǒ de chéngjì tígāo le.",
+          "en": "The new study method works well, and my grades have improved."
+        }
+      ]
+    },
+    {
+      "hanzi": "现金",
+      "pinyin": "xiànjīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cash",
+      "shortMeaning": "cash",
+      "usage": [
+        "Money in notes and coins: 付现金 (pay in cash), 用现金 (use cash).",
+        "Opposite of card or electronic payment.",
+        "现金 is cash; 钱 is money in general."
+      ],
+      "examples": [
+        {
+          "zh": "这家小店只能用现金，不能刷卡。",
+          "pinyin": "Zhè jiā xiǎo diàn zhǐ néng yòng xiànjīn, bù néng shuākǎ.",
+          "en": "This small shop only accepts cash, not cards."
+        },
+        {
+          "zh": "我身上没有带现金，可以用手机付钱吗？",
+          "pinyin": "Wǒ shēnshang méiyǒu dài xiànjīn, kěyǐ yòng shǒujī fù qián ma?",
+          "en": "I don’t have any cash on me; can I pay with my phone?"
+        }
+      ]
+    },
+    {
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to invite; invitation",
+      "shortMeaning": "to invite",
+      "usage": [
+        [
+          {
+            "pattern": "邀请 + person + verb"
+          },
+          ": 他邀请我参加他的生日聚会."
+        ],
+        "As a noun: 收到邀请 (receive an invitation), 邀请信 (invitation letter).",
+        "邀请 is more formal than 请."
+      ],
+      "examples": [
+        {
+          "zh": "朋友邀请我们周末去他家吃饭。",
+          "pinyin": "Péngyou yāoqǐng wǒmen zhōumò qù tā jiā chīfàn.",
+          "en": "A friend invited us to his home for dinner at the weekend."
+        },
+        {
+          "zh": "谢谢你的邀请，我一定准时到。",
+          "pinyin": "Xièxie nǐ de yāoqǐng, wǒ yídìng zhǔnshí dào.",
+          "en": "Thank you for your invitation; I’ll definitely arrive on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grape",
+      "shortMeaning": "grape",
+      "usage": [
+        "Measure word for a bunch is 串: 一串葡萄. Also 一颗葡萄 for one grape.",
+        "Common combinations: 葡萄汁 (grape juice), 葡萄酒 (wine).",
+        "The second syllable is neutral: pútao."
+      ],
+      "examples": [
+        {
+          "zh": "夏天的葡萄又甜又便宜，我买了一大串。",
+          "pinyin": "Xiàtiān de pútao yòu tián yòu piányi, wǒ mǎi le yí dà chuàn.",
+          "en": "Summer grapes are sweet and cheap, so I bought a big bunch."
+        },
+        {
+          "zh": "这些葡萄味道很好，你可以尝一颗。",
+          "pinyin": "Zhèxiē pútao wèidao hěn hǎo, nǐ kěyǐ cháng yì kē.",
+          "en": "These grapes taste very good; you can try one."
+        }
+      ]
+    },
+    {
+      "hanzi": "艺术",
+      "pinyin": "yìshù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "art",
+      "shortMeaning": "art",
+      "usage": [
+        "Art in general: 学习艺术 (study art), 艺术作品 (work of art).",
+        "Common combinations: 艺术家 (artist), 艺术节 (art festival).",
+        "艺术 is art; 技术 is technique or technology."
+      ],
+      "examples": [
+        {
+          "zh": "她对艺术很感兴趣，周末常常去看画展。",
+          "pinyin": "Tā duì yìshù hěn gǎn xìngqù, zhōumò chángcháng qù kàn huàzhǎn.",
+          "en": "She is very interested in art and often goes to see painting exhibitions at weekends."
+        },
+        {
+          "zh": "这件家具不只是家具，也是一件艺术品。",
+          "pinyin": "Zhè jiàn jiājù bù zhǐ shì jiājù, yě shì yí jiàn yìshùpǐn.",
+          "en": "This piece of furniture is not only furniture but also a work of art."
+        }
+      ]
+    },
+    {
+      "hanzi": "广告",
+      "pinyin": "guǎnggào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "advertisement, commercial",
+      "shortMeaning": "advertisement",
+      "usage": [
+        "Measure word 个 or 则: 一个广告. 做广告 means to advertise.",
+        "Common combinations: 广告牌 (billboard), 电视广告 (TV commercial).",
+        "广告 tries to persuade people to buy; it may not show the actual quality."
+      ],
+      "examples": [
+        {
+          "zh": "电视上的广告说得很好，可是实际效果不一定一样。",
+          "pinyin": "Diànshì shàng de guǎnggào shuō de hěn hǎo, kěshì shíjì xiàoguǒ bù yídìng yíyàng.",
+          "en": "The advertisement on TV sounds very good, but the actual effect is not necessarily the same."
+        },
+        {
+          "zh": "我是看了网上的广告才知道这家店的。",
+          "pinyin": "Wǒ shì kàn le wǎngshàng de guǎnggào cái zhīdào zhè jiā diàn de.",
+          "en": "I only learned about this shop after seeing an advertisement online."
+        }
+      ]
+    },
+    {
+      "hanzi": "味道",
+      "pinyin": "wèidao",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "taste, flavour; smell",
+      "shortMeaning": "flavour",
+      "usage": [
+        "Taste of food: 味道很好 (tastes good), 什么味道 (what taste/smell).",
+        "Can also mean smell: 有一股奇怪的味道.",
+        "味道 is taste or smell; 尝 is the verb “to taste”."
+      ],
+      "examples": [
+        {
+          "zh": "这家饭馆的菜味道不错，价格也不贵。",
+          "pinyin": "Zhè jiā fànguǎn de cài wèidao búcuò, jiàgé yě bú guì.",
+          "en": "The dishes at this restaurant taste good, and the prices aren’t expensive either."
+        },
+        {
+          "zh": "这种葡萄味道有点儿酸，我不太喜欢。",
+          "pinyin": "Zhè zhǒng pútao wèidao yǒudiǎnr suān, wǒ bú tài xǐhuan.",
+          "en": "This kind of grape tastes a bit sour, and I don’t like it very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "优点",
+      "pinyin": "yōudiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "advantage, merit, strong point",
+      "shortMeaning": "advantage",
+      "usage": [
+        "A good point: 优点很多 (has many advantages), 最大的优点.",
+        "Opposite: 缺点 (shortcoming).",
+        "Measure word 个."
+      ],
+      "examples": [
+        {
+          "zh": "这个沙发的优点是坐着舒服，缺点是太大了。",
+          "pinyin": "Zhège shāfā de yōudiǎn shì zuò zhe shūfu, quēdiǎn shì tài dà le.",
+          "en": "The advantage of this sofa is that it’s comfortable to sit on; the disadvantage is that it’s too big."
+        },
+        {
+          "zh": "每个人都有优点，也有缺点。",
+          "pinyin": "Měi ge rén dōu yǒu yōudiǎn, yě yǒu quēdiǎn.",
+          "en": "Everyone has strengths and also weaknesses."
+        }
+      ]
+    },
+    {
+      "hanzi": "实际",
+      "pinyin": "shíjì",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "actual, real, practical; reality",
+      "shortMeaning": "actual",
+      "usage": [
+        "Actual or real: 实际情况 (the actual situation), 实际价格 (the actual price).",
+        "Practical: 这个办法很实际 (this method is practical).",
+        "As a noun: 实际上 (in fact, actually)."
+      ],
+      "examples": [
+        {
+          "zh": "广告上的照片很漂亮，可是实际的样子不太一样。",
+          "pinyin": "Guǎnggào shàng de zhàopiàn hěn piàoliang, kěshì shíjì de yàngzi bú tài yíyàng.",
+          "en": "The photo in the advertisement is beautiful, but the actual appearance is not quite the same."
+        },
+        {
+          "zh": "实际上，便宜的东西不一定质量差。",
+          "pinyin": "Shíjì shàng, piányi de dōngxi bù yídìng zhìliàng chà.",
+          "en": "In fact, cheap things are not necessarily of poor quality."
+        }
+      ]
+    },
+    {
+      "hanzi": "考虑",
+      "pinyin": "kǎolǜ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to consider, to think over",
+      "shortMeaning": "to consider",
+      "usage": [
+        [
+          {
+            "pattern": "考虑 + object/clause"
+          },
+          ": 考虑价格 (consider the price), 考虑一下 (think it over)."
+        ],
+        "Can be reduplicated: 考虑考虑.",
+        "考虑 is thinking carefully before deciding; 想 is the general “think”."
+      ],
+      "examples": [
+        {
+          "zh": "买家具以前，要考虑家里的大小和实际需要。",
+          "pinyin": "Mǎi jiājù yǐqián, yào kǎolǜ jiā lǐ de dàxiǎo hé shíjì xūyào.",
+          "en": "Before buying furniture, you should consider the size of your home and your actual needs."
+        },
+        {
+          "zh": "这个问题我还要再考虑考虑，明天告诉你。",
+          "pinyin": "Zhège wèntí wǒ hái yào zài kǎolǜ kǎolǜ, míngtiān gàosu nǐ.",
+          "en": "I still need to think this over some more; I’ll tell you tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "标准",
+      "pinyin": "biāozhǔn",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "standard, criterion; standard, conforming to a standard",
+      "shortMeaning": "standard",
+      "usage": [
+        "As a noun: 符合标准 (meet the standard), 生活标准 (standard of living).",
+        "As an adjective: 标准的普通话 (standard Mandarin).",
+        "每个人的标准不同 means everyone’s criteria are different."
+      ],
+      "examples": [
+        {
+          "zh": "买东西的标准不一样，有人看价格，有人看质量。",
+          "pinyin": "Mǎi dōngxi de biāozhǔn bù yíyàng, yǒu rén kàn jiàgé, yǒu rén kàn zhìliàng.",
+          "en": "People have different standards when shopping: some look at price, others at quality."
+        },
+        {
+          "zh": "这件产品符合质量标准，可以放心买。",
+          "pinyin": "Zhè jiàn chǎnpǐn fúhé zhìliàng biāozhǔn, kěyǐ fàngxīn mǎi.",
+          "en": "This product meets the quality standard, so you can buy it with confidence."
+        }
+      ]
+    },
+    {
+      "hanzi": "样子",
+      "pinyin": "yàngzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "appearance, look, shape; manner",
+      "shortMeaning": "appearance",
+      "usage": [
+        "Appearance: 样子很好看 (looks nice), 什么样子 (what does it look like).",
+        "Manner or way: 看他的样子，好像很累.",
+        "样子 is how something looks; 颜色 is colour."
+      ],
+      "examples": [
+        {
+          "zh": "这双鞋样子不错，可是穿起来不舒服。",
+          "pinyin": "Zhè shuāng xié yàngzi búcuò, kěshì chuān qǐlái bù shūfu.",
+          "en": "This pair of shoes looks nice, but they aren’t comfortable to wear."
+        },
+        {
+          "zh": "你看看这个包的样子，喜欢吗？",
+          "pinyin": "Nǐ kànkan zhège bāo de yàngzi, xǐhuan ma?",
+          "en": "Look at the appearance of this bag; do you like it?"
+        }
+      ]
+    },
+    {
+      "hanzi": "年龄",
+      "pinyin": "niánlíng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "age (of a person)",
+      "shortMeaning": "age",
+      "usage": [
+        "A person’s age, more formal than 岁数: 年龄大小 (age), 不同年龄的人.",
+        "Ask age politely: 您多大年龄？ More common: 你多大了？",
+        "年龄 is for people; for things, use 年 or 时间."
+      ],
+      "examples": [
+        {
+          "zh": "不同年龄的人喜欢的东西也不一样。",
+          "pinyin": "Bùtóng niánlíng de rén xǐhuan de dōngxi yě bù yíyàng.",
+          "en": "People of different ages like different things."
+        },
+        {
+          "zh": "这份工作没有年龄限制，只要有能力就可以。",
+          "pinyin": "Zhè fèn gōngzuò méiyǒu niánlíng xiànzhì, zhǐyào yǒu nénglì jiù kěyǐ.",
+          "en": "This job has no age limit; as long as you are capable, it’s fine."
+        }
+      ]
+    },
+    {
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to waste; wasteful",
+      "shortMeaning": "to waste",
+      "usage": [
+        [
+          {
+            "pattern": "浪费 + noun"
+          },
+          ": 浪费钱 (waste money), 浪费时间 (waste time), 浪费水."
+        ],
+        "As an adjective: 太浪费了 (too wasteful).",
+        "浪费 means using more than needed or using something without benefit."
+      ],
+      "examples": [
+        {
+          "zh": "买了不用的东西，就是浪费钱。",
+          "pinyin": "Mǎi le bú yòng de dōngxi, jiùshì làngfèi qián.",
+          "en": "Buying things you don’t use is just wasting money."
+        },
+        {
+          "zh": "别浪费时间了，我们快决定买哪一个吧。",
+          "pinyin": "Bié làngfèi shíjiān le, wǒmen kuài juédìng mǎi nǎ yí ge ba.",
+          "en": "Don’t waste time; let’s quickly decide which one to buy."
+        }
+      ]
+    },
+    {
+      "hanzi": "购物",
+      "pinyin": "gòuwù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to shop, to go shopping",
+      "shortMeaning": "to shop",
+      "usage": [
+        "More formal than 买东西: 网上购物 (online shopping), 购物中心 (shopping centre).",
+        "Usually used as a verb-object word and not followed by another object.",
+        "购物 is shopping; 购买 is to purchase, more formal."
+      ],
+      "examples": [
+        {
+          "zh": "周末很多人去购物中心购物。",
+          "pinyin": "Zhōumò hěn duō rén qù gòuwù zhōngxīn gòuwù.",
+          "en": "At weekends many people go shopping at the shopping centre."
+        },
+        {
+          "zh": "现在网上购物很方便，不用出门就能买到东西。",
+          "pinyin": "Xiànzài wǎngshàng gòuwù hěn fāngbiàn, búyòng chūmén jiù néng mǎidào dōngxi.",
+          "en": "Online shopping is very convenient now; you can buy things without going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "尤其",
+      "pinyin": "yóuqí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "especially, particularly",
+      "shortMeaning": "especially",
+      "usage": [
+        [
+          {
+            "pattern": "尤其 + 是 + noun/clause"
+          },
+          ": 我喜欢水果，尤其是葡萄."
+        ],
+        "Highlights one case among others.",
+        "尤其 is stronger and more specific than 特别."
+      ],
+      "examples": [
+        {
+          "zh": "他喜欢运动，尤其喜欢打篮球。",
+          "pinyin": "Tā xǐhuan yùndòng, yóuqí xǐhuan dǎ lánqiú.",
+          "en": "He likes sports, especially basketball."
+        },
+        {
+          "zh": "冬天很冷，尤其是早上，出门要多穿衣服。",
+          "pinyin": "Dōngtiān hěn lěng, yóuqí shì zǎoshang, chūmén yào duō chuān yīfu.",
+          "en": "Winter is very cold, especially in the morning, so wear more clothes when you go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to receive, to suffer, to be subjected to",
+      "shortMeaning": "to receive",
+      "usage": [
+        [
+          {
+            "pattern": "受到 + noun"
+          },
+          ": 受到欢迎 (be welcomed), 受到影响 (be affected), 受到批评 (be criticised)."
+        ],
+        "Often passive in meaning: the subject receives the action.",
+        "受到 is often followed by abstract nouns, not concrete objects. For receiving a gift, use 收到."
+      ],
+      "examples": [
+        {
+          "zh": "这种新手机受到了很多年轻人的欢迎。",
+          "pinyin": "Zhè zhǒng xīn shǒujī shòudào le hěn duō niánqīngrén de huānyíng.",
+          "en": "This new phone has been welcomed by many young people."
+        },
+        {
+          "zh": "他的建议受到了经理的重视。",
+          "pinyin": "Tā de jiànyì shòudào le jīnglǐ de zhòngshì.",
+          "en": "His suggestion received the manager’s attention."
+        }
+      ]
+    },
+    {
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "pos": [
+        "pronoun",
+        "adjective"
+      ],
+      "meaning": "any, whichever, whatever",
+      "shortMeaning": "any",
+      "usage": [
+        "Before a noun: 任何人 (anyone), 任何问题 (any problem), 任何时候 (any time).",
+        "Often with 都: 任何人都不能进去 (nobody may go in).",
+        "任何 stresses “no matter which”; it is more formal than 什么."
+      ],
+      "examples": [
+        {
+          "zh": "没有任何人告诉我今天商店打折。",
+          "pinyin": "Méiyǒu rènhé rén gàosu wǒ jīntiān shāngdiàn dǎzhé.",
+          "en": "Nobody told me the shop has discounts today."
+        },
+        {
+          "zh": "买东西以前，不要相信任何广告说的话。",
+          "pinyin": "Mǎi dōngxi yǐqián, búyào xiāngxìn rènhé guǎnggào shuō de huà.",
+          "en": "Before buying something, don’t believe everything any advertisement says."
+        }
+      ]
+    },
+    {
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to send, to post, to mail",
+      "shortMeaning": "to send",
+      "usage": [
+        [
+          {
+            "pattern": "寄 + thing + (给 + person)"
+          },
+          ": 寄信 (send a letter), 寄包裹 (send a parcel)."
+        ],
+        "寄 is sending by post; 送 is to deliver or give, and 发 is to send a message.",
+        "Common: 寄到 (send to a place)."
+      ],
+      "examples": [
+        {
+          "zh": "我要把这个礼物寄给国外的朋友。",
+          "pinyin": "Wǒ yào bǎ zhège lǐwù jì gěi guówài de péngyou.",
+          "en": "I want to send this gift to a friend abroad."
+        },
+        {
+          "zh": "请把发票寄到我的地址。",
+          "pinyin": "Qǐng bǎ fāpiào jì dào wǒ de dìzhǐ.",
+          "en": "Please mail the invoice to my address."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "家具 · 沙发 · 打折 · 价格 · 质量 · 肯定 · 流行 · 顺便 · 台 · 光 · 实在 · 制冷 · 效果 · 现金 · 邀请 · 葡萄 · 艺术 · 广告 · 味道 · 优点 · 实际 · 考虑 · 标准 · 样子 · 年龄 · 浪费 · 购物 · 尤其 · 受到 · 任何 · 寄"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "搬新家以后，我们买了一些新",
+            {
+              "blank": ""
+            },
+            "，有床、桌子和椅子。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "客人来了，请他们坐在",
+            {
+              "blank": ""
+            },
+            "上吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双鞋正在",
+            {
+              "blank": ""
+            },
+            "，比原来便宜五十块。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "两家店的",
+            {
+              "blank": ""
+            },
+            "差不多，但是这家的东西更好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服虽然便宜，",
+            {
+              "blank": ""
+            },
+            "却很好，穿了两年还像新的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他答应了的事",
+            {
+              "blank": ""
+            },
+            "会做到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这首歌在年轻人中非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你去邮局的时候，",
+            {
+              "blank": ""
+            },
+            "帮我寄这封信吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "商店里有好几",
+            {
+              "blank": ""
+            },
+            "冰箱，价格都不一样。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不要",
+            {
+              "blank": ""
+            },
+            "听广告，要自己看看东西怎么样。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件大衣",
+            {
+              "blank": ""
+            },
+            "太贵了，我们去别的店看看吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "夏天到了，这台空调的",
+            {
+              "blank": ""
+            },
+            "效果怎么样？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "按照这个方法做，",
+            {
+              "blank": ""
+            },
+            "很好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我没带银行卡，只能付",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她",
+            {
+              "blank": ""
+            },
+            "我们去她家参加聚会。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "桌上放着一串新鲜的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "墙上挂着一幅很有名的",
+            {
+              "blank": ""
+            },
+            "作品。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在报纸上看到了这家家具店的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个菜的",
+            {
+              "blank": ""
+            },
+            "有点儿咸，请少放盐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "便宜是这个商店最大的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "照片很好看，",
+            {
+              "blank": ""
+            },
+            "的东西可能没有那么好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件事很重要，请你认真",
+            {
+              "blank": ""
+            },
+            "一下再回答。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "选择家具的",
+            {
+              "blank": ""
+            },
+            "每个人都不一样。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服的",
+            {
+              "blank": ""
+            },
+            "有点儿奇怪，我不喜欢。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家商店的顾客有不同",
+            {
+              "blank": ""
+            },
+            "的人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "买太多用不着的东西就是",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末我喜欢去市中心",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我喜欢水果，",
+            {
+              "blank": ""
+            },
+            "喜欢葡萄。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的新书",
+            {
+              "blank": ""
+            },
+            "了很多读者的欢迎。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "人都不能回答这个问题。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈给我",
+            {
+              "blank": ""
+            },
+            "来了一箱水果。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "家具（搬新家以后，我们买了一些新家具，有床、桌子和椅子。 After moving to the new home, we bought some new furniture, including a bed, a table and chairs.）",
+            "沙发（客人来了，请他们坐在沙发上吧。 The guests are here; please ask them to sit on the sofa.）",
+            "打折（这双鞋正在打折，比原来便宜五十块。 This pair of shoes is on sale and is fifty yuan cheaper than before.）",
+            "价格（两家店的价格差不多，但是这家的东西更好。 The prices at the two shops are about the same, but this one’s goods are better.）",
+            "质量（这件衣服虽然便宜，质量却很好，穿了两年还像新的。 Although this piece of clothing is cheap, its quality is very good; after two years it still looks new.）",
+            "肯定（他答应了的事肯定会做到。 He will certainly do what he promised.）",
+            "流行（这首歌在年轻人中非常流行。 This song is very popular among young people.）",
+            "顺便（你去邮局的时候，顺便帮我寄这封信吧。 When you go to the post office, please post this letter for me while you’re there.）",
+            "台（商店里有好几台冰箱，价格都不一样。 There are several fridges in the shop, all at different prices.）",
+            "光（不要光听广告，要自己看看东西怎么样。 Don’t just listen to advertisements; look at how the goods are yourself.）",
+            "实在（这件大衣实在太贵了，我们去别的店看看吧。 This coat is really too expensive; let’s go and look at other shops.）",
+            "制冷（夏天到了，这台空调的制冷效果怎么样？ Summer is here; how well does this air conditioner cool?）",
+            "效果（按照这个方法做，效果很好。 Doing it this way works very well.）",
+            "现金（我没带银行卡，只能付现金。 I didn’t bring my bank card, so I can only pay cash.）",
+            "邀请（她邀请我们去她家参加聚会。 She invited us to her home for a gathering.）",
+            "葡萄（桌上放着一串新鲜的葡萄。 There is a bunch of fresh grapes on the table.）",
+            "艺术（墙上挂着一幅很有名的艺术作品。 A very famous work of art hangs on the wall.）",
+            "广告（我在报纸上看到了这家家具店的广告。 I saw this furniture shop’s advertisement in the newspaper.）",
+            "味道（这个菜的味道有点儿咸，请少放盐。 This dish tastes a bit salty; please use less salt.）",
+            "优点（便宜是这个商店最大的优点。 Being cheap is this shop’s biggest advantage.）",
+            "实际（照片很好看，实际的东西可能没有那么好。 The photo looks good, but the actual item may not be that good.）",
+            "考虑（这件事很重要，请你认真考虑一下再回答。 This matter is important; please consider it carefully before answering.）",
+            "标准（选择家具的标准每个人都不一样。 Everyone’s standards for choosing furniture are different.）",
+            "样子（这件衣服的样子有点儿奇怪，我不喜欢。 This piece of clothing looks a bit strange; I don’t like it.）",
+            "年龄（这家商店的顾客有不同年龄的人。 This shop’s customers include people of different ages.）",
+            "浪费（买太多用不着的东西就是浪费。 Buying too many things you don’t need is a waste.）",
+            "购物（周末我喜欢去市中心购物。 At weekends I like to go shopping in the city centre.）",
+            "尤其（我喜欢水果，尤其喜欢葡萄。 I like fruit, especially grapes.）",
+            "受到（他的新书受到了很多读者的欢迎。 His new book has been welcomed by many readers.）",
+            "任何（任何人都不能回答这个问题。 Nobody can answer this question.）",
+            "寄（妈妈给我寄来了一箱水果。 Mum sent me a box of fruit.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “When buying furniture, you shouldn’t only look at the price; you should also consider the quality.”",
+        "Translate into Chinese: “This shop is offering discounts at the weekend, so it’s certainly cheaper than usual.”",
+        "Translate into Chinese: “When you go to the supermarket, please buy a bunch of grapes for me on the way.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这台空调制冷效果很好，可是价格实在太高了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "广告上的样子很漂亮，但是实际质量不一定好。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们家买了一（　）新电视。"
+          },
+          " A. 台　B. 份　C. 条"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "买东西不能（　）看广告，要看实际的质量。"
+          },
+          " A. 光　B. 顺便　C. 尤其"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这家小店不能刷卡，只能付（　）。"
+          },
+          " A. 现金　B. 价格　C. 广告"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他喜欢运动，（　）喜欢游泳。"
+          },
+          " A. 尤其　B. 实在　C. 任何"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这种新手机（　）了很多年轻人的欢迎。"
+          },
+          " A. 受到　B. 邀请　C. 考虑"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "价格"
+          },
+          " and ",
+          {
+            "zh": "质量"
+          },
+          " when shopping, in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我买了一个新电脑。"
+          },
+          " Write a more precise sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "买家具的时候，不能光看价格，还要考虑质量。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "这家商店周末打折，所以肯定比平时便宜。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "你去超市的时候，请顺便帮我买一串葡萄。"
+          },
+          "This air conditioner cools very well, but the price is really too high.",
+          "The appearance in the advertisement is beautiful, but the actual quality is not necessarily good.",
+          "A. 台 — “Our family bought a new television.”",
+          "A. 光 — “When shopping, you can’t just look at advertisements; you have to look at the actual quality.”",
+          "A. 现金 — “This small shop doesn’t accept cards; you can only pay cash.”",
+          "A. 尤其 — “He likes sports, especially swimming.”",
+          "A. 受到 — “This new phone has been welcomed by many young people.”",
+          "价格 is how much money something costs. 质量 is how good something is. A low price does not always mean poor quality, and a high price does not always mean good quality.",
+          {
+            "lang": "zh-Hans",
+            "content": "我买了一台新电脑。（电脑是机器，量词一般用“台”，不用“个”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "听说你要买新",
+            {
+              "blank": "（1）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "对，我想买一个",
+            {
+              "blank": "（2）"
+            },
+            "。网上有很多",
+            {
+              "blank": "（3）"
+            },
+            "，说得很便宜。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "别",
+            {
+              "blank": "（4）"
+            },
+            "看广告。有的东西看起来便宜，",
+            {
+              "blank": "（5）"
+            },
+            "不一定好。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "你说得对。我要先",
+            {
+              "blank": "（6）"
+            },
+            "一下家里的大小，再决定买什么样的。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "对。买东西要看",
+            {
+              "blank": "（7）"
+            },
+            "需要，只买对的，不买贵的。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "那我们周末一起去",
+            {
+              "blank": "（8）"
+            },
+            "吧，你顺便帮我看看。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "好啊。周末很多商店",
+            {
+              "blank": "（9）"
+            },
+            "，价格会低一些。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "太好了！我还想",
+            {
+              "blank": "（10）"
+            },
+            "一箱水果给妈妈，到时候一起去邮局。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "家具 · 沙发 · 广告 · 光 · 质量 · 考虑 · 实际 · 购物 · 打折 · 寄"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小丽建议小云买东西的时候注意什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）家具　（2）沙发　（3）广告　（4）光　（5）质量　（6）考虑　（7）实际　（8）购物　（9）打折　（10）寄"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小丽建议小云不要光看广告，要看实际质量和家里的实际需要，只买对的，不买贵的。"
+          },
+          "Xiaoli suggests that Xiaoyun shouldn’t just look at advertisements, but should look at the actual quality and the home’s actual needs, and buy what’s right, not what’s expensive."
+        ]
+      }
+    }
+  ]
+}

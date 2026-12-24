@@ -1,0 +1,1481 @@
+{
+  "schemaVersion": 2,
+  "id": "04",
+  "title": "不要太着急赚钱 (Don't Be in Too Much of a Hurry to Make Money)",
+  "words": [
+    {
+      "hanzi": "提",
+      "pinyin": "tí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to mention, to bring up; to carry (in the hand), to lift",
+      "shortMeaning": "to mention",
+      "usage": [
+        [
+          "To mention or bring up a topic: ",
+          {
+            "pattern": "提 + topic"
+          },
+          ", e.g. 提到这件事 (mention this matter), 别提了 (don’t mention it)."
+        ],
+        "Common combinations: 提出问题 (raise a question), 提出建议 (put forward a suggestion), 提醒 (remind).",
+        "Also to carry in the hand or lift: 提着一个包 (carrying a bag), 提水 (carry water)."
+      ],
+      "examples": [
+        {
+          "zh": "开会的时候，他提出了一个很好的建议。",
+          "pinyin": "Kāihuì de shíhou, tā tíchū le yí ge hěn hǎo de jiànyì.",
+          "en": "During the meeting, he put forward a very good suggestion."
+        },
+        {
+          "zh": "她手里提着一个大包，看起来很重。",
+          "pinyin": "Tā shǒu lǐ tí zhe yí ge dà bāo, kàn qǐlái hěn zhòng.",
+          "en": "She was carrying a big bag in her hand, and it looked very heavy."
+        }
+      ]
+    },
+    {
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to think (mistakenly), to assume",
+      "shortMeaning": "to think (mistakenly)",
+      "usage": [
+        "Used when what someone thought turns out to be wrong: 我以为今天是星期六，原来是星期五.",
+        "Often followed by a clause, and often contrasted with 原来 or 其实 (as it turns out).",
+        "以为 is a mistaken belief; 认为 is a considered opinion that the speaker thinks is correct."
+      ],
+      "examples": [
+        {
+          "zh": "我以为这家店今天不开门，原来只是晚开了一个小时。",
+          "pinyin": "Wǒ yǐwéi zhè jiā diàn jīntiān bù kāimén, yuánlái zhǐshì wǎn kāi le yí ge xiǎoshí.",
+          "en": "I thought this shop was closed today, but it turned out it just opened an hour late."
+        },
+        {
+          "zh": "他以为赚钱很容易，工作以后才知道并不容易。",
+          "pinyin": "Tā yǐwéi zhuànqián hěn róngyì, gōngzuò yǐhòu cái zhīdào bìng bù róngyì.",
+          "en": "He thought making money was easy, and only after starting work did he realise it wasn’t easy at all."
+        }
+      ]
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for portions, copies, jobs, gifts and documents",
+      "shortMeaning": "portion / copy (measure word)",
+      "usage": [
+        "Used for一份工作 (a job), 一份报纸 (a newspaper), 一份礼物 (a gift), 一份文件 (a document).",
+        "Also for portions of food: 一份米饭 (a portion of rice).",
+        "份 can also mean a share or part: 这份责任 (this share of responsibility)."
+      ],
+      "examples": [
+        {
+          "zh": "毕业以后，他很快找到了一份不错的工作。",
+          "pinyin": "Bìyè yǐhòu, tā hěn kuài zhǎodào le yí fèn búcuò de gōngzuò.",
+          "en": "After graduating, he quickly found a pretty good job."
+        },
+        {
+          "zh": "请给我一份菜单，我想看看有什么菜。",
+          "pinyin": "Qǐng gěi wǒ yí fèn càidān, wǒ xiǎng kànkan yǒu shénme cài.",
+          "en": "Please give me a menu; I’d like to see what dishes there are."
+        }
+      ]
+    },
+    {
+      "hanzi": "完全",
+      "pinyin": "wánquán",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "completely, entirely; complete",
+      "shortMeaning": "completely",
+      "usage": [
+        "As an adverb before a verb or adjective: 完全同意 (completely agree), 完全不同 (completely different).",
+        "Often in the negative: 完全不懂 (don’t understand at all), 完全没有 (none at all).",
+        "As an adjective: 完全的了解 (complete understanding). More formal than 全."
+      ],
+      "examples": [
+        {
+          "zh": "我完全同意你的看法，赚钱不应该比健康更重要。",
+          "pinyin": "Wǒ wánquán tóngyì nǐ de kànfǎ, zhuànqián bù yīnggāi bǐ jiànkāng gèng zhòngyào.",
+          "en": "I completely agree with you that making money shouldn’t be more important than health."
+        },
+        {
+          "zh": "这两个计划完全不同，我们需要再讨论一下。",
+          "pinyin": "Zhè liǎng ge jìhuà wánquán bùtóng, wǒmen xūyào zài tǎolùn yíxià.",
+          "en": "These two plans are completely different; we need to discuss them again."
+        }
+      ]
+    },
+    {
+      "hanzi": "赚",
+      "pinyin": "zhuàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to earn, to make (money); to make a profit",
+      "shortMeaning": "to earn",
+      "usage": [
+        [
+          {
+            "pattern": "赚钱"
+          },
+          " means to earn or make money. Also 赚工资 (earn wages)."
+        ],
+        "Can take the amount earned: 他一个月赚五千块 (he earns five thousand yuan a month).",
+        "The opposite is 赔 (to lose money). 赚 is about money; 获得 is to obtain something in general."
+      ],
+      "examples": [
+        {
+          "zh": "年轻人不要太着急赚钱，先积累经验也很重要。",
+          "pinyin": "Niánqīngrén búyào tài zháojí zhuànqián, xiān jīlěi jīngyàn yě hěn zhòngyào.",
+          "en": "Young people shouldn’t be in too much of a hurry to make money; building up experience first is also important."
+        },
+        {
+          "zh": "他做小生意，每个月能赚一些钱补贴家用。",
+          "pinyin": "Tā zuò xiǎo shēngyi, měi ge yuè néng zhuàn yìxiē qián bǔtiē jiāyòng.",
+          "en": "He runs a small business and can earn some money each month to help with household expenses."
+        }
+      ]
+    },
+    {
+      "hanzi": "调查",
+      "pinyin": "diàochá",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to investigate, to survey; investigation, survey",
+      "shortMeaning": "to investigate / survey",
+      "usage": [
+        [
+          {
+            "pattern": "调查 + object"
+          },
+          ": 调查原因 (investigate the cause), 调查市场 (survey the market)."
+        ],
+        "As a noun: 做调查 (do a survey), 调查结果 (survey results). Measure word 项 or 次.",
+        "问卷调查 is a questionnaire survey."
+      ],
+      "examples": [
+        {
+          "zh": "开始做生意以前，最好先调查一下市场。",
+          "pinyin": "Kāishǐ zuò shēngyi yǐqián, zuìhǎo xiān diàochá yíxià shìchǎng.",
+          "en": "Before starting a business, it’s best to survey the market first."
+        },
+        {
+          "zh": "这次调查发现，很多年轻人工作压力很大。",
+          "pinyin": "Zhè cì diàochá fāxiàn, hěn duō niánqīngrén gōngzuò yālì hěn dà.",
+          "en": "This survey found that many young people are under a lot of pressure at work."
+        }
+      ]
+    },
+    {
+      "hanzi": "原来",
+      "pinyin": "yuánlái",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "original; originally; as it turns out",
+      "shortMeaning": "originally / as it turns out",
+      "usage": [
+        "As an adjective, original: 原来的计划 (the original plan), 原来的地方 (the original place).",
+        "As an adverb, originally: 我原来住在北京 (I originally lived in Beijing).",
+        "Also “as it turns out”, when you discover the truth: 原来你也在这里！ (So you’re here too!)"
+      ],
+      "examples": [
+        {
+          "zh": "我还以为他在公司，原来他已经回家了。",
+          "pinyin": "Wǒ hái yǐwéi tā zài gōngsī, yuánlái tā yǐjīng huí jiā le.",
+          "en": "I thought he was still at the company, but it turned out he had already gone home."
+        },
+        {
+          "zh": "我们还是按照原来的计划出发吧。",
+          "pinyin": "Wǒmen háishi ànzhào yuánlái de jìhuà chūfā ba.",
+          "en": "Let’s still set off according to the original plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "plan; to plan",
+      "shortMeaning": "plan",
+      "usage": [
+        "As a noun: 做计划 (make a plan), 改变计划 (change a plan). Measure word 个.",
+        [
+          "As a verb: ",
+          {
+            "pattern": "计划 + verb"
+          },
+          ": 我们计划明年开一家小店."
+        ],
+        "计划 is a plan for the future; 打算 is a more casual “intend to”."
+      ],
+      "examples": [
+        {
+          "zh": "做事情以前先做好计划，成功的机会会更大。",
+          "pinyin": "Zuò shìqing yǐqián xiān zuò hǎo jìhuà, chénggōng de jīhuì huì gèng dà.",
+          "en": "If you make a good plan before doing something, the chance of success will be greater."
+        },
+        {
+          "zh": "他们计划用三年时间积累开店的经验。",
+          "pinyin": "Tāmen jìhuà yòng sān nián shíjiān jīlěi kāi diàn de jīngyàn.",
+          "en": "They plan to spend three years building up experience of running a shop."
+        }
+      ]
+    },
+    {
+      "hanzi": "提前",
+      "pinyin": "tíqián",
+      "pos": [
+        "verb",
+        "adverb"
+      ],
+      "meaning": "to bring forward, to do in advance; ahead of time",
+      "shortMeaning": "in advance",
+      "usage": [
+        "To do something earlier than planned or before the time: 提前出发 (set off ahead of time), 提前告诉我 (tell me in advance).",
+        [
+          {
+            "pattern": "提前 + time period"
+          },
+          ": 会议提前了半个小时 (the meeting was brought forward by half an hour)."
+        ],
+        "提前 is earlier than expected or planned; 准时 is exactly on time."
+      ],
+      "examples": [
+        {
+          "zh": "如果你不能来，请提前告诉我。",
+          "pinyin": "Rúguǒ nǐ bù néng lái, qǐng tíqián gàosu wǒ.",
+          "en": "If you can’t come, please tell me in advance."
+        },
+        {
+          "zh": "为了不迟到，我们提前二十分钟出门了。",
+          "pinyin": "Wèile bù chídào, wǒmen tíqián èrshí fēnzhōng chūmén le.",
+          "en": "To avoid being late, we left twenty minutes early."
+        }
+      ]
+    },
+    {
+      "hanzi": "保证",
+      "pinyin": "bǎozhèng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to guarantee, to assure; guarantee",
+      "shortMeaning": "to guarantee",
+      "usage": [
+        [
+          {
+            "pattern": "保证 + clause"
+          },
+          ": 我保证按时完成 (I guarantee I’ll finish on time)."
+        ],
+        "As a noun: 质量保证 (quality guarantee). 保证书 is a written guarantee.",
+        "保证 is promising that something will happen; 保证 can also mean making sure: 保证安全 (ensure safety)."
+      ],
+      "examples": [
+        {
+          "zh": "我保证会按时把报告交给你。",
+          "pinyin": "Wǒ bǎozhèng huì ànshí bǎ bàogào jiāo gěi nǐ.",
+          "en": "I guarantee I will hand the report in to you on time."
+        },
+        {
+          "zh": "这家商店保证商品的质量，顾客都很放心。",
+          "pinyin": "Zhè jiā shāngdiàn bǎozhèng shāngpǐn de zhìliàng, gùkè dōu hěn fàngxīn.",
+          "en": "This shop guarantees the quality of its goods, so customers feel at ease."
+        }
+      ]
+    },
+    {
+      "hanzi": "提醒",
+      "pinyin": "tíxǐng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to remind, to warn",
+      "shortMeaning": "to remind",
+      "usage": [
+        [
+          {
+            "pattern": "提醒 + person + clause/verb"
+          },
+          ": 请提醒我明天开会."
+        ],
+        "Often used when someone might forget: 谢谢你提醒我 (thanks for reminding me).",
+        "提醒 is to remind; 告诉 is simply to tell."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈提醒我出门以前要带上钥匙。",
+          "pinyin": "Māma tíxǐng wǒ chūmén yǐqián yào dài shàng yàoshi.",
+          "en": "Mum reminded me to take my keys before going out."
+        },
+        {
+          "zh": "如果不是你提醒，我就忘了今天要交报告。",
+          "pinyin": "Rúguǒ bú shì nǐ tíxǐng, wǒ jiù wàng le jīntiān yào jiāo bàogào.",
+          "en": "If you hadn’t reminded me, I would have forgotten that the report is due today."
+        }
+      ]
+    },
+    {
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "messy, disorderly; confused; recklessly, randomly",
+      "shortMeaning": "messy / disorderly",
+      "usage": [
+        "Messy or disorderly: 房间很乱 (the room is messy), 桌子上很乱.",
+        "Confused in the mind: 心里很乱 (feel confused/upset).",
+        "As an adverb, carelessly or randomly: 乱花钱 (spend money recklessly), 乱说 (talk nonsense)."
+      ],
+      "examples": [
+        {
+          "zh": "他的桌子上很乱，找一份文件要很长时间。",
+          "pinyin": "Tā de zhuōzi shàng hěn luàn, zhǎo yí fèn wénjiàn yào hěn cháng shíjiān.",
+          "en": "His desk is very messy, and it takes a long time to find a document."
+        },
+        {
+          "zh": "刚开始工作的时候，不要乱花钱，要学会计划。",
+          "pinyin": "Gāng kāishǐ gōngzuò de shíhou, búyào luàn huā qián, yào xuéhuì jìhuà.",
+          "en": "When you first start working, don’t spend money carelessly; learn to plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "生意",
+      "pinyin": "shēngyi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "business, trade",
+      "shortMeaning": "business",
+      "usage": [
+        "Buying and selling: 做生意 (do business), 生意很好 (business is good).",
+        "Measure word 笔: 一笔生意 (a business deal).",
+        "生意 is commercial business; 事情 is a matter or affair in general."
+      ],
+      "examples": [
+        {
+          "zh": "他父母做了二十年生意，经验非常丰富。",
+          "pinyin": "Tā fùmǔ zuò le èrshí nián shēngyi, jīngyàn fēicháng fēngfù.",
+          "en": "His parents have been in business for twenty years and have very rich experience."
+        },
+        {
+          "zh": "最近这家小店的生意越来越好了。",
+          "pinyin": "Zuìjìn zhè jiā xiǎo diàn de shēngyi yuèláiyuè hǎo le.",
+          "en": "Recently business at this small shop has been getting better and better."
+        }
+      ]
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to talk, to discuss, to chat",
+      "shortMeaning": "to talk / to discuss",
+      "usage": [
+        [
+          {
+            "pattern": "谈 + topic"
+          },
+          " or ",
+          {
+            "pattern": "和/跟 + person + 谈"
+          },
+          ": 谈生意 (discuss business), 跟经理谈谈."
+        ],
+        "Can be reduplicated: 谈谈 (have a chat).",
+        "谈 is often about discussing something; 说 is the general “to say/speak”. 谈话 is a conversation."
+      ],
+      "examples": [
+        {
+          "zh": "我们明天和客户谈一谈合作的事情。",
+          "pinyin": "Wǒmen míngtiān hé kèhù tán yi tán hézuò de shìqing.",
+          "en": "Tomorrow we’ll talk with the client about the cooperation."
+        },
+        {
+          "zh": "有问题可以跟我谈，不要一个人着急。",
+          "pinyin": "Yǒu wèntí kěyǐ gēn wǒ tán, búyào yí ge rén zháojí.",
+          "en": "If there’s a problem, you can talk to me; don’t worry about it alone."
+        }
+      ]
+    },
+    {
+      "hanzi": "并",
+      "pinyin": "bìng",
+      "pos": [
+        "adverb",
+        "conjunction"
+      ],
+      "meaning": "and (formal, linking verbs); (not) at all (before a negative)",
+      "shortMeaning": "and / (not) at all",
+      "usage": [
+        "As a conjunction in formal writing, linking two verbs or clauses: 讨论并通过了计划 (discussed and passed the plan).",
+        "Before a negative, it stresses the negation: 并不容易 (not easy at all), 并没有 (did not at all).",
+        "并 as “and” is more formal than 和 and usually connects actions, not nouns."
+      ],
+      "examples": [
+        {
+          "zh": "赚钱并不像他以为的那么容易。",
+          "pinyin": "Zhuànqián bìng bú xiàng tā yǐwéi de nàme róngyì.",
+          "en": "Making money is not at all as easy as he thought."
+        },
+        {
+          "zh": "会议讨论并通过了明年的工作计划。",
+          "pinyin": "Huìyì tǎolùn bìng tōngguò le míngnián de gōngzuò jìhuà.",
+          "en": "The meeting discussed and approved next year’s work plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "积累",
+      "pinyin": "jīlěi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to accumulate, to build up (gradually)",
+      "shortMeaning": "to accumulate",
+      "usage": [
+        [
+          {
+            "pattern": "积累 + noun"
+          },
+          ": 积累经验 (build up experience), 积累知识 (accumulate knowledge), 积累财富 (accumulate wealth)."
+        ],
+        "Suggests gradual accumulation over time.",
+        "积累 is usually for abstract things like experience and knowledge, not usually for physical objects."
+      ],
+      "examples": [
+        {
+          "zh": "刚毕业的时候，最好先积累工作经验。",
+          "pinyin": "Gāng bìyè de shíhou, zuìhǎo xiān jīlěi gōngzuò jīngyàn.",
+          "en": "When you have just graduated, it’s best to build up work experience first."
+        },
+        {
+          "zh": "他通过阅读积累了很多有用的知识。",
+          "pinyin": "Tā tōngguò yuèdú jīlěi le hěn duō yǒuyòng de zhīshi.",
+          "en": "He has built up a lot of useful knowledge through reading."
+        }
+      ]
+    },
+    {
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "experience (knowledge gained from doing)",
+      "shortMeaning": "experience",
+      "usage": [
+        "Knowledge from doing things: 工作经验 (work experience), 经验丰富 (experienced).",
+        "Common combinations: 积累经验 (accumulate experience), 交流经验 (exchange experience).",
+        "Measure word for a piece of experience is often not needed; 经验 is usually uncountable. 经历 is an experience you went through."
+      ],
+      "examples": [
+        {
+          "zh": "这份工作不需要经验，公司会提供培训。",
+          "pinyin": "Zhè fèn gōngzuò bù xūyào jīngyàn, gōngsī huì tígōng péixùn.",
+          "en": "This job doesn’t require experience; the company will provide training."
+        },
+        {
+          "zh": "老王经验丰富，遇到问题总能找到好方法。",
+          "pinyin": "Lǎo Wáng jīngyàn fēngfù, yùdào wèntí zǒng néng zhǎodào hǎo fāngfǎ.",
+          "en": "Old Wang is very experienced and can always find a good method when he runs into problems."
+        }
+      ]
+    },
+    {
+      "hanzi": "一切",
+      "pinyin": "yíqiè",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "everything, all",
+      "shortMeaning": "everything",
+      "usage": [
+        "Refers to all things: 一切顺利 (everything goes smoothly), 一切都好 (everything is fine).",
+        "Can come before a noun: 一切问题 (all problems), 一切办法 (every means).",
+        "一切 is more formal than 所有的东西 and often stands alone."
+      ],
+      "examples": [
+        {
+          "zh": "祝你在新的工作中一切顺利！",
+          "pinyin": "Zhù nǐ zài xīn de gōngzuò zhōng yíqiè shùnlì!",
+          "en": "Wish you every success in your new job!"
+        },
+        {
+          "zh": "只要按照计划去做，一切都会慢慢好起来。",
+          "pinyin": "Zhǐyào ànzhào jìhuà qù zuò, yíqiè dōu huì mànmàn hǎo qǐlái.",
+          "en": "As long as you follow the plan, everything will gradually get better."
+        }
+      ]
+    },
+    {
+      "hanzi": "按照",
+      "pinyin": "ànzhào",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "according to, in accordance with",
+      "shortMeaning": "according to",
+      "usage": [
+        [
+          {
+            "pattern": "按照 + noun/plan/requirement + verb"
+          },
+          ": 按照计划 (according to the plan), 按照要求 (according to the requirements)."
+        ],
+        "The phrase usually comes before the verb.",
+        "按照 is close to 根据; 按照 stresses following a rule or plan, 根据 stresses the basis of a judgment."
+      ],
+      "examples": [
+        {
+          "zh": "请按照说明书上的方法使用这台机器。",
+          "pinyin": "Qǐng ànzhào shuōmíngshū shàng de fāngfǎ shǐyòng zhè tái jīqì.",
+          "en": "Please use this machine according to the method in the instructions."
+        },
+        {
+          "zh": "我们按照计划提前完成了任务。",
+          "pinyin": "Wǒmen ànzhào jìhuà tíqián wánchéng le rènwu.",
+          "en": "We finished the task ahead of schedule according to the plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "pos": [
+        "verb",
+        "adjective",
+        "noun"
+      ],
+      "meaning": "to succeed; successful; success",
+      "shortMeaning": "success",
+      "usage": [
+        [
+          "As a verb: 他成功了 (he succeeded). ",
+          {
+            "pattern": "成功 + verb"
+          },
+          ": 成功找到工作 (successfully find a job)."
+        ],
+        "As an adjective: 成功的商人 (a successful businessman).",
+        "As a noun: 成功需要时间和努力 (success takes time and effort)."
+      ],
+      "examples": [
+        {
+          "zh": "经过几年的努力，他的生意终于成功了。",
+          "pinyin": "Jīngguò jǐ nián de nǔlì, tā de shēngyi zhōngyú chénggōng le.",
+          "en": "After several years of hard work, his business finally succeeded."
+        },
+        {
+          "zh": "成功不是一天就能得到的，需要慢慢积累经验。",
+          "pinyin": "Chénggōng bú shì yì tiān jiù néng dédào de, xūyào mànmàn jīlěi jīngyàn.",
+          "en": "Success isn’t something you can get in a day; you need to build up experience gradually."
+        }
+      ]
+    },
+    {
+      "hanzi": "顺利",
+      "pinyin": "shùnlì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "smooth, without difficulty, going well",
+      "shortMeaning": "smoothly",
+      "usage": [
+        "Describes something that goes without problems: 工作顺利 (work goes smoothly), 一切顺利.",
+        "Often used as an adverb with 地: 顺利地完成 (finish smoothly).",
+        "Common wish: 祝你一切顺利！"
+      ],
+      "examples": [
+        {
+          "zh": "面试进行得很顺利，他觉得很有希望。",
+          "pinyin": "Miànshì jìnxíng de hěn shùnlì, tā juéde hěn yǒu xīwàng.",
+          "en": "The interview went very smoothly, and he felt quite hopeful."
+        },
+        {
+          "zh": "祝你们的生意顺利，越做越好！",
+          "pinyin": "Zhù nǐmen de shēngyi shùnlì, yuè zuò yuè hǎo!",
+          "en": "Wish your business every success and that it gets better and better!"
+        }
+      ]
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to thank, to be grateful (somewhat formal)",
+      "shortMeaning": "to thank",
+      "usage": [
+        [
+          {
+            "pattern": "感谢 + person + (的帮助)"
+          },
+          ": 感谢大家的支持."
+        ],
+        "More formal than 谢谢. Common in speeches, letters and messages.",
+        "可以 + 感谢: 非常感谢 (thank you very much)."
+      ],
+      "examples": [
+        {
+          "zh": "非常感谢你提醒我，不然我就迟到了。",
+          "pinyin": "Fēicháng gǎnxiè nǐ tíxǐng wǒ, bùrán wǒ jiù chídào le.",
+          "en": "Thank you very much for reminding me; otherwise I would have been late."
+        },
+        {
+          "zh": "我想感谢所有帮助过我的同事。",
+          "pinyin": "Wǒ xiǎng gǎnxiè suǒyǒu bāngzhù guo wǒ de tóngshì.",
+          "en": "I’d like to thank all the colleagues who have helped me."
+        }
+      ]
+    },
+    {
+      "hanzi": "消息",
+      "pinyin": "xiāoxi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "news, information, message",
+      "shortMeaning": "news",
+      "usage": [
+        "News or information: 好消息 (good news), 得到消息 (get news). Measure word 条 or 个.",
+        "Also a message: 给我发个消息 (send me a message).",
+        "消息 is a piece of news; 新闻 is news reports in the media."
+      ],
+      "examples": [
+        {
+          "zh": "听到他找到工作的消息，大家都为他高兴。",
+          "pinyin": "Tīngdào tā zhǎodào gōngzuò de xiāoxi, dàjiā dōu wèi tā gāoxìng.",
+          "en": "Hearing the news that he had found a job, everyone was happy for him."
+        },
+        {
+          "zh": "如果有新的消息，请马上告诉我。",
+          "pinyin": "Rúguǒ yǒu xīn de xiāoxi, qǐng mǎshàng gàosu wǒ.",
+          "en": "If there’s any new information, please tell me right away."
+        }
+      ]
+    },
+    {
+      "hanzi": "按时",
+      "pinyin": "ànshí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "on time, on schedule",
+      "shortMeaning": "on time",
+      "usage": [
+        "Doing something at the scheduled time: 按时完成 (finish on time), 按时上班 (go to work on time).",
+        "Often used for regular or required times: 按时吃药 (take medicine on schedule).",
+        "按时 stresses following a schedule; 准时 stresses being exactly punctual."
+      ],
+      "examples": [
+        {
+          "zh": "请按时交作业，不要等到最后一天。",
+          "pinyin": "Qǐng ànshí jiāo zuòyè, búyào děng dào zuìhòu yì tiān.",
+          "en": "Please hand in your homework on time; don’t wait until the last day."
+        },
+        {
+          "zh": "他每天都按时上班，工作非常认真。",
+          "pinyin": "Tā měitiān dōu ànshí shàngbān, gōngzuò fēicháng rènzhēn.",
+          "en": "He goes to work on time every day and is very conscientious."
+        }
+      ]
+    },
+    {
+      "hanzi": "奖金",
+      "pinyin": "jiǎngjīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bonus, prize money, award money",
+      "shortMeaning": "bonus",
+      "usage": [
+        "Extra money given as a reward: 发奖金 (pay a bonus), 年终奖金 (year-end bonus).",
+        "Measure word 笔.",
+        "奖金 is extra reward money; 工资 is regular wages."
+      ],
+      "examples": [
+        {
+          "zh": "因为工作做得好，公司年底给了他一笔奖金。",
+          "pinyin": "Yīnwèi gōngzuò zuò de hǎo, gōngsī niándǐ gěi le tā yì bǐ jiǎngjīn.",
+          "en": "Because he did his work well, the company gave him a bonus at the end of the year."
+        },
+        {
+          "zh": "如果这个月的生意很好，大家都能拿到奖金。",
+          "pinyin": "Rúguǒ zhège yuè de shēngyi hěn hǎo, dàjiā dōu néng nádào jiǎngjīn.",
+          "en": "If business is good this month, everyone can get a bonus."
+        }
+      ]
+    },
+    {
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "wages, salary, pay",
+      "shortMeaning": "wages / salary",
+      "usage": [
+        "Regular pay for work: 发工资 (pay wages), 涨工资 (get a pay rise).",
+        "Measure word is not usually used; people say 一个月的工资.",
+        "工资 is regular pay; 收入 is all income, including other sources."
+      ],
+      "examples": [
+        {
+          "zh": "他刚开始工作，工资不高，但是能学到很多东西。",
+          "pinyin": "Tā gāng kāishǐ gōngzuò, gōngzī bù gāo, dànshì néng xuédào hěn duō dōngxi.",
+          "en": "He has just started working; the pay isn’t high, but he can learn a lot."
+        },
+        {
+          "zh": "公司每个月十号按时发工资。",
+          "pinyin": "Gōngsī měi ge yuè shí hào ànshí fā gōngzī.",
+          "en": "The company pays wages on time on the tenth of every month."
+        }
+      ]
+    },
+    {
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "method, way, approach",
+      "shortMeaning": "method",
+      "usage": [
+        "A way of doing something: 学习方法 (study method), 解决问题的方法.",
+        "Measure word 个 or 种: 一个好方法.",
+        "方法 is close to 办法; 办法 often means a solution to a problem."
+      ],
+      "examples": [
+        {
+          "zh": "老师教了我们一个记住生词的好方法。",
+          "pinyin": "Lǎoshī jiāo le wǒmen yí ge jì zhù shēngcí de hǎo fāngfǎ.",
+          "en": "The teacher taught us a good method for remembering new words."
+        },
+        {
+          "zh": "如果你觉得这个方法不合适，我们可以换一个。",
+          "pinyin": "Rúguǒ nǐ juéde zhège fāngfǎ bù héshì, wǒmen kěyǐ huàn yí ge.",
+          "en": "If you think this method isn’t suitable, we can change to another one."
+        }
+      ]
+    },
+    {
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "knowledge",
+      "shortMeaning": "knowledge",
+      "usage": [
+        "Knowledge: 学习知识 (learn knowledge), 知识丰富 (knowledgeable).",
+        "Common combinations: 积累知识 (accumulate knowledge), 专业知识 (professional knowledge).",
+        "知识 is knowledge; 经验 is experience gained by doing."
+      ],
+      "examples": [
+        {
+          "zh": "工作以后，他发现学校里学的知识很有用。",
+          "pinyin": "Gōngzuò yǐhòu, tā fāxiàn xuéxiào lǐ xué de zhīshi hěn yǒuyòng.",
+          "en": "After starting work, he found the knowledge he had learned at school very useful."
+        },
+        {
+          "zh": "读书是积累知识的一个好方法。",
+          "pinyin": "Dúshū shì jīlěi zhīshi de yí ge hǎo fāngfǎ.",
+          "en": "Reading is a good way to build up knowledge."
+        }
+      ]
+    },
+    {
+      "hanzi": "不得不",
+      "pinyin": "bùdébù",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "have to, cannot but, be forced to",
+      "shortMeaning": "have to",
+      "usage": [
+        [
+          {
+            "pattern": "不得不 + verb"
+          },
+          ": 因为下雨，我们不得不改变计划."
+        ],
+        "Shows that there is no other choice, often because of circumstances.",
+        "Stronger than 必须; it often expresses unwillingness."
+      ],
+      "examples": [
+        {
+          "zh": "因为生病，他不得不请假在家休息。",
+          "pinyin": "Yīnwèi shēngbìng, tā bùdébù qǐngjià zài jiā xiūxi.",
+          "en": "Because he was ill, he had to take leave and rest at home."
+        },
+        {
+          "zh": "时间不够了，我们不得不提前结束会议。",
+          "pinyin": "Shíjiān bú gòu le, wǒmen bùdébù tíqián jiéshù huìyì.",
+          "en": "There wasn’t enough time, so we had to end the meeting early."
+        }
+      ]
+    },
+    {
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "pos": [
+        "adverb",
+        "conjunction"
+      ],
+      "meaning": "even, even to the extent that",
+      "shortMeaning": "even",
+      "usage": [
+        "Introduces an extreme case: 他很忙，甚至周末也要工作.",
+        [
+          "Often ",
+          {
+            "pattern": "甚至 + extreme example"
+          },
+          ", sometimes followed by 都/也."
+        ],
+        "甚至 goes further than the previous statement."
+      ],
+      "examples": [
+        {
+          "zh": "他工作太忙，甚至没有时间吃饭。",
+          "pinyin": "Tā gōngzuò tài máng, shènzhì méiyǒu shíjiān chīfàn.",
+          "en": "He is so busy with work that he doesn’t even have time to eat."
+        },
+        {
+          "zh": "为了积累经验，她甚至愿意先不要工资。",
+          "pinyin": "Wèile jīlěi jīngyàn, tā shènzhì yuànyì xiān bú yào gōngzī.",
+          "en": "In order to gain experience, she was even willing to go without pay at first."
+        }
+      ]
+    },
+    {
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "responsibility, duty",
+      "shortMeaning": "responsibility",
+      "usage": [
+        "Responsibility: 有责任 (have a responsibility), 负责任 (be responsible). Measure word is not usually needed.",
+        "Common combinations: 承担责任 (take responsibility), 责任心 (sense of responsibility).",
+        "责任 is a duty or responsibility; 负责 is the verb “to be responsible for”."
+      ],
+      "examples": [
+        {
+          "zh": "作为经理，他觉得自己有责任帮助新员工。",
+          "pinyin": "Zuòwéi jīnglǐ, tā juéde zìjǐ yǒu zérèn bāngzhù xīn yuángōng.",
+          "en": "As the manager, he feels he has a responsibility to help new employees."
+        },
+        {
+          "zh": "做错了事要勇于承担责任。",
+          "pinyin": "Zuò cuò le shì yào yǒngyú chéngdān zérèn.",
+          "en": "When you do something wrong, you should be brave enough to take responsibility."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "提 · 以为 · 份 · 完全 · 赚 · 调查 · 原来 · 计划 · 提前 · 保证 · 提醒 · 乱 · 生意 · 谈 · 并 · 积累 · 经验 · 一切 · 按照 · 成功 · 顺利 · 感谢 · 消息 · 按时 · 奖金 · 工资 · 方法 · 知识 · 不得不 · 甚至 · 责任"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "开会的时候，请不要",
+            {
+              "blank": ""
+            },
+            "这件事，大家还不知道。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "今天是星期天，结果商店都开门了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他刚找到一",
+            {
+              "blank": ""
+            },
+            "新工作，每天都很开心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "同意你的意见，这个计划很好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "刚毕业不要太着急",
+            {
+              "blank": ""
+            },
+            "钱，先学本领。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "做生意以前，他先",
+            {
+              "blank": ""
+            },
+            "了附近的市场。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "他已经回家了，我还以为他在公司。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们",
+            {
+              "blank": ""
+            },
+            "明年去中国旅行，现在开始存钱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "为了不迟到，我们",
+            {
+              "blank": ""
+            },
+            "二十分钟到了车站。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "以后不再迟到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "我下午三点给客户打电话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "房间里太",
+            {
+              "blank": ""
+            },
+            "了，我们一起收拾一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的小店",
+            {
+              "blank": ""
+            },
+            "很好，每天都有很多顾客。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我想和你",
+            {
+              "blank": ""
+            },
+            "谈明年的工作计划。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个问题",
+            {
+              "blank": ""
+            },
+            "不难，你再想想就能解决。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "年轻人应该多",
+            {
+              "blank": ""
+            },
+            "工作经验。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她有五年的教学",
+            {
+              "blank": ""
+            },
+            "，上课很有办法。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "祝你旅途",
+            {
+              "blank": ""
+            },
+            "顺利，早点儿回来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "老师的要求完成这份作业。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只要坚持努力，你一定会",
+            {
+              "blank": ""
+            },
+            "的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次旅行很",
+            {
+              "blank": ""
+            },
+            "，没有遇到任何问题。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我要",
+            {
+              "blank": ""
+            },
+            "你对我的帮助。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你听说了吗？公司要给我们发奖金，这真是个好",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他每天都",
+            {
+              "blank": ""
+            },
+            "吃药，身体好多了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个月大家都很努力，经理决定给每个人发",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的",
+            {
+              "blank": ""
+            },
+            "虽然不高，但是工作很稳定。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你有没有好的",
+            {
+              "blank": ""
+            },
+            "能让我更快记住这些词？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本书里有很多有用的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "雨太大了，我们",
+            {
+              "blank": ""
+            },
+            "取消了比赛。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他太累了，",
+            {
+              "blank": ""
+            },
+            "在公共汽车上睡着了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "保护环境是每个人的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "提（开会的时候，请不要提这件事，大家还不知道。 During the meeting, please don’t mention this matter; the others don’t know yet.）",
+            "以为（我以为今天是星期天，结果商店都开门了。 I thought today was Sunday, but the shops were all open.）",
+            "份（他刚找到一份新工作，每天都很开心。 He has just found a new job and is very happy every day.）",
+            "完全（我完全同意你的意见，这个计划很好。 I completely agree with your opinion; this plan is very good.）",
+            "赚（刚毕业不要太着急赚钱，先学本领。 When you have just graduated, don’t be in too much of a hurry to make money; learn skills first.）",
+            "调查（做生意以前，他先调查了附近的市场。 Before doing business, he first surveyed the nearby market.）",
+            "原来（原来他已经回家了，我还以为他在公司。 It turns out he has already gone home; I thought he was still at the company.）",
+            "计划（我们计划明年去中国旅行，现在开始存钱。 We plan to travel to China next year and are starting to save money now.）",
+            "提前（为了不迟到，我们提前二十分钟到了车站。 So as not to be late, we arrived at the station twenty minutes early.）",
+            "保证（我保证以后不再迟到了。 I promise I won’t be late again.）",
+            "提醒（请提醒我下午三点给客户打电话。 Please remind me to call the client at three in the afternoon.）",
+            "乱（房间里太乱了，我们一起收拾一下吧。 The room is too messy; let’s tidy it up together.）",
+            "生意（他的小店生意很好，每天都有很多顾客。 His small shop is doing good business, and there are many customers every day.）",
+            "谈（我想和你谈谈明年的工作计划。 I’d like to talk with you about next year’s work plan.）",
+            "并（这个问题并不难，你再想想就能解决。 This problem is not difficult at all; think again and you can solve it.）",
+            "积累（年轻人应该多积累工作经验。 Young people should build up more work experience.）",
+            "经验（她有五年的教学经验，上课很有办法。 She has five years of teaching experience and has good methods in class.）",
+            "一切（祝你旅途一切顺利，早点儿回来。 Wish you a smooth journey and a safe return soon.）",
+            "按照（请按照老师的要求完成这份作业。 Please finish this homework according to the teacher’s requirements.）",
+            "成功（只要坚持努力，你一定会成功的。 As long as you keep working hard, you will surely succeed.）",
+            "顺利（这次旅行很顺利，没有遇到任何问题。 This trip went very smoothly, and we didn’t run into any problems.）",
+            "感谢（我要感谢你对我的帮助。 I want to thank you for your help.）",
+            "消息（你听说了吗？公司要给我们发奖金，这真是个好消息。 Have you heard? The company is going to give us a bonus; that’s really good news.）",
+            "按时（他每天都按时吃药，身体好多了。 He takes his medicine on time every day, and he feels much better.）",
+            "奖金（这个月大家都很努力，经理决定给每个人发奖金。 Everyone worked hard this month, and the manager decided to give each person a bonus.）",
+            "工资（他的工资虽然不高，但是工作很稳定。 His salary isn’t high, but the job is very stable.）",
+            "方法（你有没有好的方法能让我更快记住这些词？ Do you have a good method that can help me remember these words faster?）",
+            "知识（这本书里有很多有用的知识。 There is a lot of useful knowledge in this book.）",
+            "不得不（雨太大了，我们不得不取消了比赛。 The rain was too heavy, so we had to cancel the match.）",
+            "甚至（他太累了，甚至在公共汽车上睡着了。 He was so tired that he even fell asleep on the bus.）",
+            "责任（保护环境是每个人的责任。 Protecting the environment is everyone’s responsibility.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I thought making money was easy, but it turned out not to be easy at all.”",
+        "Translate into Chinese: “Young people should first build up experience and not be in too much of a hurry to make money.”",
+        "Translate into Chinese: “If you can’t come, please tell me in advance.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请按照原来的计划，按时完成这份工作。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "因为下雨，我们不得不把比赛提前结束了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我（　）他今天不来了，原来他只是路上堵车。"
+          },
+          " A. 认为　B. 以为　C. 保证"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他刚毕业，找到了一（　）很好的工作。"
+          },
+          " A. 份　B. 台　C. 条"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "做生意以前，最好先（　）一下顾客的需要。"
+          },
+          " A. 调查　B. 提醒　C. 感谢"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个问题（　）不像你想的那么简单。"
+          },
+          " A. 并　B. 甚至　C. 一切"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "妈妈（　）我出门要带伞，因为可能会下雨。"
+          },
+          " A. 提醒　B. 积累　C. 顺利"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "以为"
+          },
+          " and ",
+          {
+            "zh": "认为"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "请按照根据计划完成任务。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          {
+            "lang": "zh-Hans",
+            "content": "我以为赚钱很容易，原来并不容易。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "年轻人应该先积累经验，不要太着急赚钱。"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "如果你不能来，请提前告诉我。"
+          },
+          "Please finish this work on time according to the original plan.",
+          "Because of the rain, we had to end the match early.",
+          "B. 以为 — “I thought he wasn’t coming today, but it turned out he was just stuck in traffic.”",
+          "A. 份 — “He has just graduated and found a very good job.”",
+          "A. 调查 — “Before doing business, it’s best to look into customers’ needs first.”",
+          "A. 并 — “This problem is not at all as simple as you think.”",
+          "A. 提醒 — “Mum reminded me to take an umbrella when I go out, because it might rain.”",
+          "以为 is used when someone believes something that turns out to be wrong (我以为今天是星期六). 认为 is used for an opinion the speaker considers correct (我认为这个计划很好).",
+          {
+            "lang": "zh-Hans",
+            "content": "请按照计划完成任务。（“按照”和“根据”意思相近，不能连在一起用。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小林",
+          "text": [
+            "你听说了吗？小周刚毕业就想自己做",
+            {
+              "blank": "（1）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "阿明",
+          "text": [
+            "听说了。我",
+            {
+              "blank": "（2）"
+            },
+            "他会先找一份工作，积累一些",
+            {
+              "blank": "（3）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "是啊。他",
+            {
+              "blank": "（4）"
+            },
+            "以为开店很容易，后来做了",
+            {
+              "blank": "（5）"
+            },
+            "，才发现并不简单。"
+          ]
+        },
+        {
+          "speaker": "阿明",
+          "text": [
+            "赚钱需要时间。年轻人不要太着急，应该先把知识和经验",
+            {
+              "blank": "（6）"
+            },
+            "起来。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "他爸爸也",
+            {
+              "blank": "（7）"
+            },
+            "他，要",
+            {
+              "blank": "（8）"
+            },
+            "计划一步一步去做。"
+          ]
+        },
+        {
+          "speaker": "阿明",
+          "text": [
+            "对。如果什么都想得太急，事情反而会变",
+            {
+              "blank": "（9）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": "不过他现在改变了主意，决定先去一家公司工作。"
+        },
+        {
+          "speaker": "阿明",
+          "text": [
+            "这是个好",
+            {
+              "blank": "（10）"
+            },
+            "。祝他以后一切顺利！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "生意 · 以为 · 经验 · 原来 · 调查 · 积累 · 提醒 · 按照 · 乱 · 消息"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小周后来决定怎么做？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）生意　（2）以为　（3）经验　（4）原来　（5）调查　（6）积累　（7）提醒　（8）按照　（9）乱　（10）消息"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小周后来改变了主意，决定先去一家公司工作，积累经验。"
+          },
+          "Later Xiao Zhou changed his mind and decided to work at a company first to build up experience."
+        ]
+      }
+    }
+  ]
+}
