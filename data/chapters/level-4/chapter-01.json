@@ -1148,6 +1148,83 @@
       ]
     }
   ],
+  "dialogues": [
+    {
+      "title": "Dialogue 1: 刚认识的时候 (When we first met)",
+      "lines": [
+        {
+          "zh": "林娜：你们俩是怎么认识的？",
+          "pinyin": "Lín Nà: Nǐmen liǎ shì zěnme rènshi de?",
+          "en": "Lin Na: How did you two meet?"
+        },
+        {
+          "zh": "陈安：他学法律，我们是在图书馆认识的。他给我的印象很深。",
+          "pinyin": "Chén Ān: Tā xué fǎlǜ, wǒmen shì zài túshūguǎn rènshi de. Tā gěi wǒ de yìnxiàng hěn shēn.",
+          "en": "Chen An: He studies law. We met in the library. He made a deep impression on me."
+        },
+        {
+          "zh": "林娜：你们刚认识的时候，是什么吸引了你？",
+          "pinyin": "Lín Nà: Nǐmen gāng rènshi de shíhou, shì shénme xīyǐn le nǐ?",
+          "en": "Lin Na: When you had just met, what attracted you?"
+        },
+        {
+          "zh": "陈安：他不仅很幽默，性格也很好。熟悉以后，我更喜欢他了。",
+          "pinyin": "Chén Ān: Tā bùjǐn hěn yōumò, xìnggé yě hěn hǎo. Shúxī yǐhòu, wǒ gèng xǐhuan tā le.",
+          "en": "Chen An: He's not only humorous, he also has a good personality. After I got to know him, I liked him even more."
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 2: 共同的爱好 (Shared interests)",
+      "lines": [
+        {
+          "zh": "林娜：你别开玩笑，你们真的要结婚了吗？",
+          "pinyin": "Lín Nà: Nǐ bié kāi wánxiào, nǐmen zhēn de yào jiéhūn le ma?",
+          "en": "Lin Na: Don't joke. Are you really getting married?"
+        },
+        {
+          "zh": "陈安：我从来不开这种玩笑。我们有很多共同的爱好，他很适合我。",
+          "pinyin": "Chén Ān: Wǒ cónglái bù kāi zhè zhǒng wánxiào. Wǒmen yǒu hěn duō gòngtóng de àihào, tā hěn shìhé wǒ.",
+          "en": "Chen An: I never joke about things like this. We have a lot of interests in common, and he's a good match for me."
+        },
+        {
+          "zh": "林娜：最好的爱情就是两个人互相理解。",
+          "pinyin": "Lín Nà: Zuì hǎo de àiqíng jiù shì liǎng ge rén hùxiāng lǐjiě.",
+          "en": "Lin Na: The best kind of love is when two people understand each other."
+        },
+        {
+          "zh": "陈安：对，我希望我们以后的生活会很幸福。他的脾气也很好。",
+          "pinyin": "Chén Ān: Duì, wǒ xīwàng wǒmen yǐhòu de shēnghuó huì hěn xìngfú. Tā de píqi yě hěn hǎo.",
+          "en": "Chen An: Yes. I hope our life together will be happy. He has a good temper, too."
+        }
+      ]
+    },
+    {
+      "title": "Dialogue 3: 什么是浪漫 (What is romance)",
+      "lines": [
+        {
+          "zh": "周明：你觉得什么是浪漫？",
+          "pinyin": "Zhōu Míng: Nǐ juéde shénme shì làngmàn?",
+          "en": "Zhou Ming: What do you think romance is?"
+        },
+        {
+          "zh": "陈安：即使他晚上加班，我们回家的时候看到天上的星星很亮，我也会很感动。",
+          "pinyin": "Chén Ān: Jíshǐ tā wǎnshang jiābān, wǒmen huí jiā de shíhou kàndào tiānshang de xīngxing hěn liàng, wǒ yě huì hěn gǎndòng.",
+          "en": "Chen An: Even if he works overtime at night, when we see how bright the stars are on the way home, I feel moved."
+        },
+        {
+          "zh": "周明：我真羡慕你们。",
+          "pinyin": "Zhōu Míng: Wǒ zhēn xiànmù nǐmen.",
+          "en": "Zhou Ming: I really envy you two."
+        },
+        {
+          "zh": "陈安：只有浪漫是不够的。接受对方的缺点，生活自然会幸福，这就是我们幸福的原因。",
+          "pinyin": "Chén Ān: Zhǐ yǒu làngmàn shì bú gòu de. Jiēshòu duìfāng de quēdiǎn, shēnghuó zìrán huì xìngfú, zhè jiù shì wǒmen xìngfú de yuányīn.",
+          "en": "Chen An: Romance alone isn't enough. If you accept each other's shortcomings, life will naturally be happy. That's why we're happy."
+        }
+      ]
+    }
+  ],
   "exercises": [
     {
       "id": "A",
