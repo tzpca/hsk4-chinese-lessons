@@ -1,0 +1,1556 @@
+{
+  "schemaVersion": 2,
+  "id": "20",
+  "title": "路上的风景 (Scenery Along the Way)",
+  "words": [
+    {
+      "hanzi": "加油站",
+      "pinyin": "jiāyóuzhàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "petrol station, gas station",
+      "shortMeaning": "gas station",
+      "usage": [
+        [
+          "Measure word 个 or 家: ",
+          {
+            "pattern": "一个加油站"
+          },
+          "。"
+        ],
+        "加油 is to fill up with petrol (and also “keep going / cheer up!”).",
+        "站 means station, as in 火车站 and 地铁站."
+      ],
+      "examples": [
+        {
+          "zh": "车快没油了，我们得找个加油站加油。",
+          "pinyin": "Chē kuài méi yóu le, wǒmen děi zhǎo ge jiāyóuzhàn jiāyóu.",
+          "en": "The car is almost out of petrol; we need to find a gas station to fill up."
+        },
+        {
+          "zh": "高速公路旁边每隔一段路就有一个加油站。",
+          "pinyin": "Gāosù gōnglù pángbiān měi gé yí duàn lù jiù yǒu yí ge jiāyóuzhàn.",
+          "en": "Along the highway there is a gas station every stretch of the road."
+        }
+      ]
+    },
+    {
+      "hanzi": "航班",
+      "pinyin": "hángbān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "scheduled flight, flight",
+      "shortMeaning": "flight",
+      "usage": [
+        [
+          "Measure word 个 or 趟: ",
+          {
+            "pattern": "一个航班"
+          },
+          ", 航班号 (flight number)."
+        ],
+        "Common combinations: 航班推迟 (flight delayed), 取消航班 (cancel a flight).",
+        "航班 is a scheduled flight; 飞机 is the aeroplane itself."
+      ],
+      "examples": [
+        {
+          "zh": "请问，去上海的航班几点起飞？",
+          "pinyin": "Qǐngwèn, qù Shànghǎi de hángbān jǐ diǎn qǐfēi?",
+          "en": "Excuse me, what time does the flight to Shanghai take off?"
+        },
+        {
+          "zh": "因为下大雪，今天的很多航班都推迟了。",
+          "pinyin": "Yīnwèi xià dàxuě, jīntiān de hěn duō hángbān dōu tuīchí le.",
+          "en": "Because of heavy snow, many flights today have been delayed."
+        }
+      ]
+    },
+    {
+      "hanzi": "推迟",
+      "pinyin": "tuīchí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to postpone, to delay, to put off",
+      "shortMeaning": "to postpone / delay",
+      "usage": [
+        [
+          "To move to a later time: ",
+          {
+            "pattern": "推迟 + noun"
+          },
+          ", or ",
+          {
+            "pattern": "推迟到 + time"
+          },
+          "。"
+        ],
+        "Common combinations: 推迟起飞, 推迟会议。",
+        "推迟 is the opposite of 提前 (bring forward)."
+      ],
+      "examples": [
+        {
+          "zh": "因为天气原因，航班推迟了两个小时。",
+          "pinyin": "Yīnwèi tiānqì yuányīn, hángbān tuīchí le liǎng ge xiǎoshí.",
+          "en": "Because of the weather, the flight was delayed by two hours."
+        },
+        {
+          "zh": "原定明天的会议推迟到下星期一了。",
+          "pinyin": "Yuándìng míngtiān de huìyì tuīchí dào xià xīngqīyī le.",
+          "en": "The meeting originally scheduled for tomorrow has been postponed to next Monday."
+        }
+      ]
+    },
+    {
+      "hanzi": "高速公路",
+      "pinyin": "gāosùgōnglù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "highway, expressway, motorway",
+      "shortMeaning": "highway",
+      "usage": [
+        [
+          "Measure word 条: ",
+          {
+            "pattern": "一条高速公路"
+          },
+          "。"
+        ],
+        "Often shortened to 高速: 上高速 (get on the highway).",
+        "高速 means high-speed and 公路 means public road."
+      ],
+      "examples": [
+        {
+          "zh": "走高速公路去机场，半个小时就能到。",
+          "pinyin": "Zǒu gāosù gōnglù qù jīchǎng, bàn ge xiǎoshí jiù néng dào.",
+          "en": "Taking the highway to the airport, you can get there in half an hour."
+        },
+        {
+          "zh": "在高速公路上开车，一定要注意速度和安全。",
+          "pinyin": "Zài gāosù gōnglù shàng kāichē, yídìng yào zhùyì sùdù hé ānquán.",
+          "en": "When driving on the highway, you must pay attention to speed and safety."
+        }
+      ]
+    },
+    {
+      "hanzi": "登机牌",
+      "pinyin": "dēngjīpái",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "boarding pass",
+      "shortMeaning": "boarding pass",
+      "usage": [
+        [
+          "Measure word 张: ",
+          {
+            "pattern": "一张登机牌"
+          },
+          "。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "换登机牌"
+          },
+          " (collect a boarding pass), 出示登机牌。"
+        ],
+        "登机 means to board a plane and 牌 is a card or pass."
+      ],
+      "examples": [
+        {
+          "zh": "请带上护照，去柜台换登机牌。",
+          "pinyin": "Qǐng dài shàng hùzhào, qù guìtái huàn dēngjīpái.",
+          "en": "Please bring your passport and go to the counter to get your boarding pass."
+        },
+        {
+          "zh": "登机牌上写着登机口和座位号码。",
+          "pinyin": "Dēngjīpái shàng xiě zhe dēngjīkǒu hé zuòwèi hàomǎ.",
+          "en": "The boarding gate and seat number are written on the boarding pass."
+        }
+      ]
+    },
+    {
+      "hanzi": "首都",
+      "pinyin": "shǒudū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "capital (city)",
+      "shortMeaning": "capital city",
+      "usage": [
+        [
+          "The capital city of a country: ",
+          {
+            "pattern": "国家的首都"
+          },
+          "。"
+        ],
+        "Also in 北京首都国际机场 (Beijing Capital International Airport).",
+        "首 means first or head and 都 means capital city."
+      ],
+      "examples": [
+        {
+          "zh": "北京是中国的首都，有很多著名的景点。",
+          "pinyin": "Běijīng shì Zhōngguó de shǒudū, yǒu hěn duō zhùmíng de jǐngdiǎn.",
+          "en": "Beijing is the capital of China and has many famous scenic spots."
+        },
+        {
+          "zh": "这次旅行我们打算先去游览这个国家的首都。",
+          "pinyin": "Zhè cì lǚxíng wǒmen dǎsuàn xiān qù yóulǎn zhège guójiā de shǒudū.",
+          "en": "On this trip we plan to tour the country’s capital first."
+        }
+      ]
+    },
+    {
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to travel, to go on a journey; trip, journey",
+      "shortMeaning": "to travel / trip",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "去旅行"
+          },
+          ", 旅行回来。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "一次旅行"
+          },
+          ", 旅行社 (travel agency)."
+        ],
+        "旅行 focuses on the journey itself; 旅游 emphasizes sightseeing for pleasure."
+      ],
+      "examples": [
+        {
+          "zh": "放暑假以后，我想和朋友一起去云南旅行。",
+          "pinyin": "Fàng shǔjià yǐhòu, wǒ xiǎng hé péngyou yìqǐ qù Yúnnán lǚxíng.",
+          "en": "After summer vacation starts, I want to travel to Yunnan with friends."
+        },
+        {
+          "zh": "这次旅行虽然很累，但是我们看到了很多美丽的风景。",
+          "pinyin": "Zhè cì lǚxíng suīrán hěn lèi, dànshì wǒmen kàndào le hěn duō měilì de fēngjǐng.",
+          "en": "Although this trip was tiring, we saw a lot of beautiful scenery."
+        }
+      ]
+    },
+    {
+      "hanzi": "怪",
+      "pinyin": "guài",
+      "pos": [
+        "adjective",
+        "verb",
+        "adverb"
+      ],
+      "meaning": "strange, odd; to blame; quite, rather",
+      "shortMeaning": "strange / to blame",
+      "usage": [
+        [
+          "To blame: ",
+          {
+            "pattern": "怪 + person"
+          },
+          ", e.g. 这件事不能怪你, 怪不得 (no wonder)."
+        ],
+        "Strange (adjective): 奇怪, 怪事。 Colloquial adverb “rather”: 怪冷的 (quite cold).",
+        "In everyday speech, 奇怪 is more common than 怪 alone for “strange”."
+      ],
+      "examples": [
+        {
+          "zh": "别怪他了，他也不是故意的。",
+          "pinyin": "Bié guài tā le, tā yě bú shì gùyì de.",
+          "en": "Don’t blame him; he didn’t do it on purpose either."
+        },
+        {
+          "zh": "今天的天气怪冷的，多穿点儿衣服吧。",
+          "pinyin": "Jīntiān de tiānqì guài lěng de, duō chuān diǎnr yīfu ba.",
+          "en": "The weather is quite cold today; put on some more clothes."
+        }
+      ]
+    },
+    {
+      "hanzi": "可怜",
+      "pinyin": "kělián",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "pitiful, poor, pathetic; to pity",
+      "shortMeaning": "pitiful / poor",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "很可怜"
+          },
+          ", 真可怜。"
+        ],
+        "As a verb: 可怜他 (take pity on him).",
+        "可怜 describes someone deserving pity; 同情 is the feeling of sympathy."
+      ],
+      "examples": [
+        {
+          "zh": "那只迷路的小狗在雨里发抖，真可怜。",
+          "pinyin": "Nà zhī mílù de xiǎogǒu zài yǔ lǐ fādǒu, zhēn kělián.",
+          "en": "That lost puppy is shivering in the rain; how pitiful."
+        },
+        {
+          "zh": "他丢了护照和钱包，真是太可怜了。",
+          "pinyin": "Tā diū le hùzhào hé qiánbāo, zhēn shì tài kělián le.",
+          "en": "He lost his passport and wallet; that’s really pitiful."
+        }
+      ]
+    },
+    {
+      "hanzi": "对面",
+      "pinyin": "duìmiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "opposite, across from, the opposite side",
+      "shortMeaning": "opposite / across from",
+      "usage": [
+        [
+          "Position word: ",
+          {
+            "pattern": "在 + place + (的) 对面"
+          },
+          ", e.g. 酒店对面。"
+        ],
+        "Can also stand before a noun: 对面的餐厅 (the restaurant across the street).",
+        "对面 is directly across from; 旁边 is next to."
+      ],
+      "examples": [
+        {
+          "zh": "邮局就在我们酒店的对面，过马路就到。",
+          "pinyin": "Yóujú jiù zài wǒmen jiǔdiàn de duìmiàn, guò mǎlù jiù dào.",
+          "en": "The post office is right across from our hotel; just cross the road."
+        },
+        {
+          "zh": "她坐在我的对面，我们一边喝茶一边聊天。",
+          "pinyin": "Tā zuò zài wǒ de duìmiàn, wǒmen yìbiān hē chá yìbiān liáotiān.",
+          "en": "She sat opposite me, and we chatted while drinking tea."
+        }
+      ]
+    },
+    {
+      "hanzi": "烤鸭",
+      "pinyin": "kǎoyā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "roast duck",
+      "shortMeaning": "roast duck",
+      "usage": [
+        [
+          "Measure word 只: ",
+          {
+            "pattern": "一只烤鸭"
+          },
+          ", 北京烤鸭 (Beijing roast duck)."
+        ],
+        "烤 means to roast or bake, and 鸭 is duck.",
+        "One of Beijing’s most famous traditional dishes."
+      ],
+      "examples": [
+        {
+          "zh": "来北京旅行，一定要尝一尝北京烤鸭。",
+          "pinyin": "Lái Běijīng lǚxíng, yídìng yào cháng yi cháng Běijīng kǎoyā.",
+          "en": "When you come to Beijing to travel, you must try Beijing roast duck."
+        },
+        {
+          "zh": "这家餐厅的烤鸭皮脆肉香，非常有名。",
+          "pinyin": "Zhè jiā cāntīng de kǎoyā pí cuì ròu xiāng, fēicháng yǒumíng.",
+          "en": "The roast duck at this restaurant has crispy skin and fragrant meat, and is very famous."
+        }
+      ]
+    },
+    {
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to congratulate; congratulations",
+      "shortMeaning": "to congratulate",
+      "usage": [
+        [
+          "To congratulate someone: ",
+          {
+            "pattern": "祝贺 + person + (event)"
+          },
+          ", e.g. 祝贺你毕业！"
+        ],
+        "As a noun: 表示祝贺 (express congratulations).",
+        "祝贺 is for achievements that have already happened; 祝 is for good wishes for the future."
+      ],
+      "examples": [
+        {
+          "zh": "祝贺你通过了这次考试！",
+          "pinyin": "Zhùhè nǐ tōngguò le zhè cì kǎoshì!",
+          "en": "Congratulations on passing this exam!"
+        },
+        {
+          "zh": "大家纷纷举起杯子，向他表示祝贺。",
+          "pinyin": "Dàjiā fēnfēn jǔ qǐ bēizi, xiàng tā biǎoshì zhùhè.",
+          "en": "Everyone raised their glasses to offer him congratulations."
+        }
+      ]
+    },
+    {
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "qualified, up to standard, passing",
+      "shortMeaning": "qualified / up to standard",
+      "usage": [
+        [
+          "Meeting a standard: ",
+          {
+            "pattern": "合格"
+          },
+          ", 不合格, 一名合格的老师。"
+        ],
+        "Used for people, exams or products.",
+        "合格 means meeting the required standard; 优秀 means outstanding."
+      ],
+      "examples": [
+        {
+          "zh": "这批产品的质量全部合格。",
+          "pinyin": "Zhè pī chǎnpǐn de zhìliàng quánbù hégé.",
+          "en": "The quality of this batch of products is all up to standard."
+        },
+        {
+          "zh": "经过努力，他终于成为了一名合格的导游。",
+          "pinyin": "Jīngguò nǔlì, tā zhōngyú chéngwéi le yì míng hégé de dǎoyóu.",
+          "en": "Through hard work, he finally became a qualified tour guide."
+        }
+      ]
+    },
+    {
+      "hanzi": "干杯",
+      "pinyin": "gānbēi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to drink a toast, cheers! (lit. dry the cup)",
+      "shortMeaning": "cheers / toast",
+      "usage": [
+        [
+          "Used directly when toasting: ",
+          {
+            "pattern": "干杯！"
+          },
+          ", 为友谊干杯！"
+        ],
+        "A verb-object word: 干 here is gān (1st tone, dry/empty).",
+        "Note the tone contrast with 干 gàn (to work, Chapter 17)."
+      ],
+      "examples": [
+        {
+          "zh": "来，让我们为这次愉快的旅行干杯！",
+          "pinyin": "Lái, ràng wǒmen wèi zhè cì yúkuài de lǚxíng gānbēi!",
+          "en": "Come, let’s drink a toast to this pleasant trip!"
+        },
+        {
+          "zh": "为了祝贺他毕业，朋友们举起酒杯一起干杯。",
+          "pinyin": "Wèile zhùhè tā bìyè, péngyoumen jǔ qǐ jiǔbēi yìqǐ gānbēi.",
+          "en": "To congratulate him on graduating, his friends raised their glasses and toasted together."
+        }
+      ]
+    },
+    {
+      "hanzi": "民族",
+      "pinyin": "mínzú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ethnic group, nationality, people",
+      "shortMeaning": "ethnic group",
+      "usage": [
+        [
+          "An ethnic group: ",
+          {
+            "pattern": "少数民族"
+          },
+          " (ethnic minority), 民族服装, 民族音乐。"
+        ],
+        "Measure word 个: 五十六个民族。",
+        "民族 is an ethnic group or people; 国籍 is legal citizenship of a country."
+      ],
+      "examples": [
+        {
+          "zh": "中国是一个多民族的国家，有五十六个民族。",
+          "pinyin": "Zhōngguó shì yí ge duō mínzú de guójiā, yǒu wǔshíliù ge mínzú.",
+          "en": "China is a multi-ethnic country with fifty-six ethnic groups."
+        },
+        {
+          "zh": "在云南旅行时，我们欣赏了很多民族舞蹈。",
+          "pinyin": "Zài Yúnnán lǚxíng shí, wǒmen xīnshǎng le hěn duō mínzú wǔdǎo.",
+          "en": "While travelling in Yunnan, we enjoyed many folk dances."
+        }
+      ]
+    },
+    {
+      "hanzi": "打扮",
+      "pinyin": "dǎban",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to dress up, to make up; style of dress",
+      "shortMeaning": "to dress up",
+      "usage": [
+        [
+          "To dress up: ",
+          {
+            "pattern": "打扮得很漂亮"
+          },
+          ", 打扮一下。"
+        ],
+        "As a noun, style of dress: 她的打扮很时尚。",
+        "The second syllable is neutral: dǎban."
+      ],
+      "examples": [
+        {
+          "zh": "今天是节日的晚会，她打扮得非常漂亮。",
+          "pinyin": "Jīntiān shì jiérì de wǎnhuì, tā dǎban de fēicháng piàoliang.",
+          "en": "Today is the festival party, and she dressed up very beautifully."
+        },
+        {
+          "zh": "她出门前只简单打扮了一下。",
+          "pinyin": "Tā chūmén qián zhǐ jiǎndān dǎban le yíxià.",
+          "en": "She only dressed up simply before going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "笑话",
+      "pinyin": "xiàohua",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "joke; to laugh at, to make fun of",
+      "shortMeaning": "joke / to laugh at",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "讲笑话"
+          },
+          " (tell a joke), 一个笑话。 Measure word 个."
+        ],
+        [
+          "As a verb: ",
+          {
+            "pattern": "笑话 + person"
+          },
+          " (make fun of someone)."
+        ],
+        "The second syllable is neutral: xiàohua."
+      ],
+      "examples": [
+        {
+          "zh": "导游讲了一个有趣的笑话，大家都笑了。",
+          "pinyin": "Dǎoyóu jiǎng le yí ge yǒuqù de xiàohua, dàjiā dōu xiào le.",
+          "en": "The tour guide told a funny joke, and everyone laughed."
+        },
+        {
+          "zh": "别人说错话的时候，不应该笑话他。",
+          "pinyin": "Biérén shuō cuò huà de shíhou, bù yīnggāi xiàohua tā.",
+          "en": "When someone says something wrong, you shouldn’t laugh at them."
+        }
+      ]
+    },
+    {
+      "hanzi": "存",
+      "pinyin": "cún",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to deposit, to save, to store, to check (luggage); to exist",
+      "shortMeaning": "to deposit / store",
+      "usage": [
+        [
+          "To save money or store items: ",
+          {
+            "pattern": "存钱"
+          },
+          ", 存行李 (check/store luggage), 保存。"
+        ],
+        "To exist: 存在 (exist).",
+        "存钱 (deposit money) is the opposite of 取钱 (withdraw money)."
+      ],
+      "examples": [
+        {
+          "zh": "我去银行存了一点儿钱。",
+          "pinyin": "Wǒ qù yínháng cún le yìdiǎnr qián.",
+          "en": "I went to the bank to deposit a little money."
+        },
+        {
+          "zh": "我们可以先把大箱子存在酒店里，再去逛街。",
+          "pinyin": "Wǒmen kěyǐ xiān bǎ dà xiāngzi cún zài jiǔdiàn lǐ, zài qù guàngjiē.",
+          "en": "We can store our big suitcases at the hotel first and then go shopping."
+        }
+      ]
+    },
+    {
+      "hanzi": "钥匙",
+      "pinyin": "yàoshi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "key",
+      "shortMeaning": "key",
+      "usage": [
+        [
+          "Measure word 把: ",
+          {
+            "pattern": "一把钥匙"
+          },
+          "。"
+        ],
+        "Common combinations: 房门钥匙, 车钥匙, 拿钥匙。",
+        "The second syllable is neutral: yàoshi."
+      ],
+      "examples": [
+        {
+          "zh": "出门前别忘了带钥匙。",
+          "pinyin": "Chūmén qián bié wàng le dài yàoshi.",
+          "en": "Don’t forget to take your keys before going out."
+        },
+        {
+          "zh": "我找了半天，终于在包里找到了那把钥匙。",
+          "pinyin": "Wǒ zhǎo le bàntiān, zhōngyú zài bāo lǐ zhǎodào le nà bǎ yàoshi.",
+          "en": "I searched for a long time and finally found that key in my bag."
+        }
+      ]
+    },
+    {
+      "hanzi": "究竟",
+      "pinyin": "jiūjìng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "actually, on earth, after all (used in questions for emphasis)",
+      "shortMeaning": "on earth / actually",
+      "usage": [
+        [
+          "In questions, to ask for the real answer: ",
+          {
+            "pattern": "究竟 + question word"
+          },
+          ", e.g. 究竟怎么了？"
+        ],
+        "More formal than 到底.",
+        "Unlike 到底, 究竟 is normally only used in questions or clauses with a question word."
+      ],
+      "examples": [
+        {
+          "zh": "航班为什么推迟了，你究竟知道不知道？",
+          "pinyin": "Hángbān wèishénme tuīchí le, nǐ jiūjìng zhīdào bu zhīdào?",
+          "en": "Do you actually know why the flight was delayed?"
+        },
+        {
+          "zh": "这件事究竟是怎么发生的，我们需要调查清楚。",
+          "pinyin": "Zhè jiàn shì jiūjìng shì zěnme fāshēng de, wǒmen xūyào diàochá qīngchu.",
+          "en": "We need to investigate clearly how on earth this happened."
+        }
+      ]
+    },
+    {
+      "hanzi": "棵",
+      "pinyin": "kē",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for trees and plants",
+      "shortMeaning": "mw for trees / plants",
+      "usage": [
+        [
+          "Counts trees, flowers and plants: ",
+          {
+            "pattern": "一棵树"
+          },
+          ", 两棵草, 一棵白菜。"
+        ],
+        "Always used before a plant noun.",
+        "棵 counts whole plants; 朵 counts flowers; 片 counts leaves."
+      ],
+      "examples": [
+        {
+          "zh": "路边种着一排高大的树，每一棵都很绿。",
+          "pinyin": "Lùbiān zhòng zhe yì pái gāodà de shù, měi yì kē dōu hěn lǜ.",
+          "en": "A row of tall trees is planted by the road, and every single one is very green."
+        },
+        {
+          "zh": "院子里有一棵一百多年的老树。",
+          "pinyin": "Yuànzi lǐ yǒu yì kē yìbǎi duō nián de lǎoshù.",
+          "en": "There is an old tree over a hundred years old in the courtyard."
+        }
+      ]
+    },
+    {
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "soup, broth",
+      "shortMeaning": "soup",
+      "usage": [
+        [
+          "Measure word 碗: ",
+          {
+            "pattern": "一碗汤"
+          },
+          ", 喝汤, 做汤。"
+        ],
+        "Common combinations: 鸡蛋汤 (egg soup), 酸辣汤 (hot and sour soup).",
+        "In Chinese meals, 汤 is often served at the end or alongside dishes."
+      ],
+      "examples": [
+        {
+          "zh": "这碗西红柿鸡蛋汤味道非常鲜美。",
+          "pinyin": "Zhè wǎn xīhóngshì jīdàntāng wèidao fēicháng xiānměi.",
+          "en": "This bowl of tomato and egg soup tastes very delicious."
+        },
+        {
+          "zh": "天气这么冷，喝一碗热汤真暖和。",
+          "pinyin": "Tiānqì zhème lěng, hē yì wǎn rètāng zhēn nuǎnhuo.",
+          "en": "In such cold weather, drinking a bowl of hot soup feels really warm."
+        }
+      ]
+    },
+    {
+      "hanzi": "对话",
+      "pinyin": "duìhuà",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "dialogue, conversation; to have a dialogue",
+      "shortMeaning": "dialogue",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "一段对话"
+          },
+          ", 练习对话。 Measure word 段."
+        ],
+        "As a verb: 直接对话 (have a direct dialogue).",
+        "对话 is a dialogue or exchange; 聊天 is casual chatting."
+      ],
+      "examples": [
+        {
+          "zh": "请大家听录音，然后练习这段对话。",
+          "pinyin": "Qǐng dàjiā tīng lùyīn, ránhòu liànxí zhè duàn duìhuà.",
+          "en": "Please listen to the recording, and then practise this dialogue."
+        },
+        {
+          "zh": "这本书里有很多实用的日常对话。",
+          "pinyin": "Zhè běn shū lǐ yǒu hěn duō shíyòng de rìcháng duìhuà.",
+          "en": "There are many practical everyday dialogues in this book."
+        }
+      ]
+    },
+    {
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Mandarin, Standard Chinese (Putonghua)",
+      "shortMeaning": "Mandarin Chinese",
+      "usage": [
+        [
+          "Standard spoken Chinese: ",
+          {
+            "pattern": "说普通话"
+          },
+          ", 普通话很标准。"
+        ],
+        "Literally 普通 (common) + 话 (speech).",
+        "普通话 is the standard spoken language; 方言 is a local dialect."
+      ],
+      "examples": [
+        {
+          "zh": "她的普通话说得非常标准，也很流利。",
+          "pinyin": "Tā de pǔtōnghuà shuō de fēicháng biāozhǔn, yě hěn liúlì.",
+          "en": "She speaks very standard and fluent Mandarin."
+        },
+        {
+          "zh": "在中国旅行时，会说普通话会方便很多。",
+          "pinyin": "Zài Zhōngguó lǚxíng shí, huì shuō pǔtōnghuà huì fāngbiàn hěn duō.",
+          "en": "When travelling in China, being able to speak Mandarin makes things much more convenient."
+        }
+      ]
+    },
+    {
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "snack, local street food, refreshments",
+      "shortMeaning": "snack / street food",
+      "usage": [
+        [
+          "Local specialties and street food: ",
+          {
+            "pattern": "当地小吃"
+          },
+          ", 特色小吃, 小吃街。"
+        ],
+        "Measure word 种: 各种小吃。",
+        "小吃 is local snacks or small dishes; 零食 is packaged snacks like biscuits."
+      ],
+      "examples": [
+        {
+          "zh": "这条小吃街上有各种各样的当地美食。",
+          "pinyin": "Zhè tiáo xiǎochījiē shàng yǒu gèzhǒng gèyàng de dāngdì měishí.",
+          "en": "On this snack street there are all kinds of local delicacies."
+        },
+        {
+          "zh": "每到一个新城市，我都喜欢尝尝当地的小吃。",
+          "pinyin": "Měi dào yí ge xīn chéngshì, wǒ dōu xǐhuan chángchang dāngdì de xiǎochī.",
+          "en": "Whenever I arrive in a new city, I like trying the local snacks."
+        }
+      ]
+    },
+    {
+      "hanzi": "收拾",
+      "pinyin": "shōushi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to tidy up, to pack, to put in order",
+      "shortMeaning": "to pack / tidy up",
+      "usage": [
+        [
+          "To pack or tidy: ",
+          {
+            "pattern": "收拾行李"
+          },
+          " (pack luggage), 收拾房间, 收拾桌子。"
+        ],
+        "Often 收拾好 (finish packing/tidying).",
+        "The second syllable is neutral: shōushi. 收拾 is colloquial; 整理 is slightly more formal."
+      ],
+      "examples": [
+        {
+          "zh": "明天早上就要出发了，我得赶紧收拾行李。",
+          "pinyin": "Míngtiān zǎoshang jiù yào chūfā le, wǒ děi gǎnjǐn shōushi xíngli.",
+          "en": "We are setting out tomorrow morning, so I have to hurry and pack my luggage."
+        },
+        {
+          "zh": "吃完饭以后，孩子们主动帮妈妈收拾桌子。",
+          "pinyin": "Chī wán fàn yǐhòu, háizimen zhǔdòng bāng māma shōushi zhuōzi.",
+          "en": "After dinner, the children took the initiative to help Mum clear the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to set out, to start off, to depart",
+      "shortMeaning": "to set out / depart",
+      "usage": [
+        [
+          "To start a journey: ",
+          {
+            "pattern": "从 + place + 出发"
+          },
+          ", 准备出发, 准时出发。"
+        ],
+        "Not followed directly by a destination; say 出发去北京.",
+        "出发 is to set off; 到达 is to arrive."
+      ],
+      "examples": [
+        {
+          "zh": "我们明天早上七点从学校门口出发。",
+          "pinyin": "Wǒmen míngtiān zǎoshang qī diǎn cóng xuéxiào ménkǒu chūfā.",
+          "en": "We will set out from the school gate at seven tomorrow morning."
+        },
+        {
+          "zh": "行李都收拾好了，现在可以出发了。",
+          "pinyin": "Xíngli dōu shōushi hǎo le, xiànzài kěyǐ chūfā le.",
+          "en": "All the luggage is packed; we can set out now."
+        }
+      ]
+    },
+    {
+      "hanzi": "辣",
+      "pinyin": "là",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "spicy, hot (in taste)",
+      "shortMeaning": "spicy / hot",
+      "usage": [
+        [
+          "Spicy in flavour: ",
+          {
+            "pattern": "很辣"
+          },
+          ", 辣椒 (chilli), 酸辣汤。"
+        ],
+        "Used for food taste, not temperature.",
+        "辣 is spicy; 热 is hot in temperature; 甜 is sweet."
+      ],
+      "examples": [
+        {
+          "zh": "四川菜通常比较辣，我非常喜欢吃。",
+          "pinyin": "Sìchuāncài tōngcháng bǐjiào là, wǒ fēicháng xǐhuan chī.",
+          "en": "Sichuan food is usually quite spicy, and I like eating it very much."
+        },
+        {
+          "zh": "我不太能吃辣，这道菜请少放一点儿辣椒。",
+          "pinyin": "Wǒ bú tài néng chī là, zhè dào cài qǐng shǎo fàng yìdiǎnr làjiāo.",
+          "en": "I can’t eat spicy food very well; please put a little less chilli in this dish."
+        }
+      ]
+    },
+    {
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "fragrant, sweet-smelling; appetizing, delicious",
+      "shortMeaning": "fragrant / appetizing",
+      "usage": [
+        [
+          "Good smell of food or flowers: ",
+          {
+            "pattern": "很香"
+          },
+          ", 真香, 花很香。"
+        ],
+        "Also sleeping soundly: 睡得很香 (sleep soundly).",
+        "香 is pleasant-smelling; 臭 is foul-smelling."
+      ],
+      "examples": [
+        {
+          "zh": "厨房里飘来阵阵香味，今天的菜一定很香。",
+          "pinyin": "Chúfáng lǐ piāo lái zhènzhèn xiāngwèi, jīntiān de cài yídìng hěn xiāng.",
+          "en": "Waves of fragrance are drifting from the kitchen; today’s dishes must be very appetizing."
+        },
+        {
+          "zh": "院子里的桂花开了，远远就能闻到，非常香。",
+          "pinyin": "Yuànzi lǐ de guìhuā kāi le, yuǎnyuǎn jiù néng wéndào, fēicháng xiāng.",
+          "en": "The osmanthus flowers in the courtyard have bloomed; you can smell them from afar, so fragrant."
+        }
+      ]
+    },
+    {
+      "hanzi": "酸",
+      "pinyin": "suān",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sour, tart; sore, aching (of muscles)",
+      "shortMeaning": "sour / sore",
+      "usage": [
+        [
+          "Sour in taste: ",
+          {
+            "pattern": "很酸"
+          },
+          ", 酸奶 (yoghurt), 酸甜 (sweet and sour)."
+        ],
+        "Aching of muscles: 腿酸, 胳膊有点儿酸。",
+        "酸 is sour; 甜 is sweet; 苦 is bitter; 辣 is spicy; 咸 is salty."
+      ],
+      "examples": [
+        {
+          "zh": "这个橘子还没熟，吃起来有点儿酸。",
+          "pinyin": "Zhège júzi hái méi shú, chī qǐlái yǒudiǎnr suān.",
+          "en": "This tangerine isn’t ripe yet; it tastes a bit sour."
+        },
+        {
+          "zh": "爬了一天山，我的两条腿酸极了。",
+          "pinyin": "Pá le yì tiān shān, wǒ de liǎng tiáo tuǐ suān jí le.",
+          "en": "After climbing the mountain all day, my legs are terribly sore."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "加油站 · 航班 · 推迟 · 高速公路 · 登机牌 · 首都 · 旅行 · 怪 · 可怜 · 对面 · 烤鸭 · 祝贺 · 合格 · 干杯 · 民族 · 打扮 · 笑话 · 存 · 钥匙 · 究竟 · 棵 · 汤 · 对话 · 普通话 · 小吃 · 收拾 · 出发 · 辣 · 香 · 酸"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "车快没油了，我们得找个",
+            {
+              "blank": ""
+            },
+            "加油。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，去上海的",
+            {
+              "blank": ""
+            },
+            "几点起飞？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "原定明天的会议",
+            {
+              "blank": ""
+            },
+            "到下星期一了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "走",
+            {
+              "blank": ""
+            },
+            "去机场，半个小时就能到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请带上护照，去柜台换",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "北京是中国的",
+            {
+              "blank": ""
+            },
+            "，有很多著名的景点。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "放暑假以后，我想和朋友一起去云南",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "他了，他也不是故意的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那只迷路的小狗在雨里发抖，真",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "邮局就在我们酒店的",
+            {
+              "blank": ""
+            },
+            "，过马路就到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "来北京旅行，一定要尝一尝北京",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "你通过了这次考试！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "经过努力，他终于成为了一名",
+            {
+              "blank": ""
+            },
+            "的导游。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "来，让我们为这次愉快的旅行",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "中国有很多少数",
+            {
+              "blank": ""
+            },
+            "，文化非常丰富。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天是节日的晚会，她",
+            {
+              "blank": ""
+            },
+            "得非常漂亮。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "导游讲了一个有趣的",
+            {
+              "blank": ""
+            },
+            "，大家都笑了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们可以先把大箱子",
+            {
+              "blank": ""
+            },
+            "在酒店里，再去逛街。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "出门前别忘了带房门",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件事",
+            {
+              "blank": ""
+            },
+            "是怎么发生的，我们需要调查清楚。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "院子里有一",
+            {
+              "blank": ""
+            },
+            "一百多年的老树。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天气这么冷，喝一碗热",
+            {
+              "blank": ""
+            },
+            "真暖和。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请大家听录音，然后练习这段",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她的",
+            {
+              "blank": ""
+            },
+            "说得非常标准，也很流利。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每到一个新城市，我都喜欢尝尝当地的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天早上就要出发了，我得赶紧",
+            {
+              "blank": ""
+            },
+            "行李。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "行李都收拾好了，现在可以",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "四川菜通常比较",
+            {
+              "blank": ""
+            },
+            "，我非常喜欢吃。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "院子里的桂花开了，远远就能闻到，非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个橘子还没熟，吃起来有点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "加油站（……找个加油站加油。 …find a gas station to fill up.）",
+            "航班（……去上海的航班几点起飞？ …what time does the flight to Shanghai take off?）",
+            "推迟（……推迟到下星期一了。 …postponed to next Monday.）",
+            "高速公路（走高速公路去机场…… Taking the highway to the airport…）",
+            "登机牌（……去柜台换登机牌。 …go to the counter to get your boarding pass.）",
+            "首都（北京是中国的首都…… Beijing is the capital of China…）",
+            "旅行（……去云南旅行。 …travel to Yunnan.）",
+            "怪（别怪他了…… Don’t blame him…）",
+            "可怜（……真可怜。 …how pitiful.）",
+            "对面（……就在我们酒店的对面…… …is right across from our hotel…）",
+            "烤鸭（……尝一尝北京烤鸭。 …try Beijing roast duck.）",
+            "祝贺（祝贺你通过了这次考试！ Congratulations on passing this exam!）",
+            "合格（……成为了一名合格的导游。 …became a qualified tour guide.）",
+            "干杯（……为这次愉快的旅行干杯！ …drink a toast to this pleasant trip!）",
+            "民族（中国有很多少数民族…… China has many ethnic minorities…）",
+            "打扮（……她打扮得非常漂亮。 …she dressed up very beautifully.）",
+            "笑话（……讲了一个有趣的笑话…… …told a funny joke…）",
+            "存（……把大箱子存在酒店里…… …store our big suitcases at the hotel…）",
+            "钥匙（……别忘了带房门钥匙。 …don’t forget to take your house key.）",
+            "究竟（这件事究竟是怎么发生的…… How on earth this happened…）",
+            "棵（……有一棵一百多年的老树。 …there is an old tree over a hundred years old.）",
+            "汤（……喝一碗热汤真暖和。 …drinking a bowl of hot soup feels really warm.）",
+            "对话（……练习这段对话。 …practise this dialogue.）",
+            "普通话（她的普通话说得非常标准…… She speaks very standard and fluent Mandarin…）",
+            "小吃（……尝尝当地的小吃。 …trying the local snacks.）",
+            "收拾（……赶紧收拾行李。 …hurry and pack my luggage.）",
+            "出发（……现在可以出发了。 …we can set out now.）",
+            "辣（四川菜通常比较辣…… Sichuan food is usually quite spicy…）",
+            "香（……远远就能闻到，非常香。 …you can smell them from afar, so fragrant.）",
+            "酸（……吃起来有点儿酸。 …it tastes a bit sour.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Because of the weather, the flight was delayed by two hours.”",
+        "Translate into Chinese: “Please bring your passport and go to the counter to get your boarding pass.”",
+        "Translate into Chinese: “We will set out from the school gate at seven tomorrow morning.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "邮局就在我们酒店的对面，过马路就到。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "每到一个新城市，我都喜欢尝尝当地的小吃。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "院子里有一（　）一百多年的老树。"
+          },
+          " A. 棵　B. 条　C. 座"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件事（　）是怎么发生的，我们需要调查清楚。"
+          },
+          " A. 究竟　B. 合格　C. 可怜"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天早上就要出发了，我得赶紧（　）行李。"
+          },
+          " A. 收拾　B. 打扮　C. 祝贺"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "别（　）他了，他也不是故意的。"
+          },
+          " A. 怪　B. 存　C. 干杯"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个橘子还没熟，吃起来有点儿（　）。"
+          },
+          " A. 酸　B. 辣　C. 香"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "究竟"
+          },
+          " and ",
+          {
+            "zh": "到底"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "经过努力，他究竟完成了这个任务。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "因为天气原因，航班推迟了两个小时。",
+          "请带上护照，去柜台换登机牌。",
+          "我们明天早上七点从学校门口出发。",
+          "The post office is right across from our hotel; just cross the road.",
+          "Whenever I arrive in a new city, I like trying the local snacks.",
+          "A. 棵 — “There is an old tree over a hundred years old in the courtyard.”",
+          "A. 究竟 — “We need to investigate clearly how on earth this happened.”",
+          "A. 收拾 — “We are setting out tomorrow morning, so I have to hurry and pack my luggage.”",
+          "A. 怪 — “Don’t blame him; he didn’t do it on purpose either.”",
+          "A. 酸 — “This tangerine isn’t ripe yet; it tastes a bit sour.”",
+          "Both mean “on earth / actually” in questions (这件事究竟／到底是怎么发生的？). 究竟 is more formal and is normally only used in questions, whereas 到底 can also be used in statements to mean “in the end, after all” (他到底还是来了).",
+          {
+            "lang": "zh-Hans",
+            "content": "经过努力，他到底还是完成了这个任务。（“究竟”一般只用于疑问句，陈述句里表示“终于、还是”要用“到底”，常和“还是”连用。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "行李都",
+            {
+              "blank": "（1）"
+            },
+            "好了吗？我们几点",
+            {
+              "blank": "（2）"
+            },
+            "去机场？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "都弄好了。刚才我收到消息，因为天气原因，去北京的",
+            {
+              "blank": "（3）"
+            },
+            "被",
+            {
+              "blank": "（4）"
+            },
+            "了一个小时。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "那我们时间还很充足。走",
+            {
+              "blank": "（5）"
+            },
+            "去机场，半个小时就到了。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好。不过车快没油了，我们得先去附近的",
+            {
+              "blank": "（6）"
+            },
+            "加一下油。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "没问题。对了，房门",
+            {
+              "blank": "（7）"
+            },
+            "你带了吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "带了！到了机场，我们直接去柜台换",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "太期待这次北京",
+            {
+              "blank": "（9）"
+            },
+            "了！到了以后，我们第一顿就去吃北京",
+            {
+              "blank": "（10）"
+            },
+            "吧！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": "好啊，一言为定！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "收拾 · 出发 · 航班 · 推迟 · 高速公路 · 加油站 · 钥匙 · 登机牌 · 旅行 · 烤鸭"
+        },
+        ". Then answer: ",
+        {
+          "zh": "去北京的航班怎么了？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）收拾　（2）出发　（3）航班　（4）推迟　（5）高速公路　（6）加油站　（7）钥匙　（8）登机牌　（9）旅行　（10）烤鸭"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为天气原因，去北京的航班被推迟了一个小时。"
+          },
+          "Because of the weather, the flight to Beijing was delayed by one hour."
+        ]
+      }
+    }
+  ]
+}

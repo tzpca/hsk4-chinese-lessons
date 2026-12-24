@@ -36,7 +36,7 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1 content
 │       │   ├── chapter-02.json # Level 4 Chapter 2 content
-│       │   ├── chapter-03.json … chapter-16.json # Level 4 Chapters 3 to 16 content
+│       │   ├── chapter-03.json … chapter-20.json # Level 4 Chapters 3 to 20 content
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01
@@ -86,7 +86,7 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 - "Next chapter →" (only if a next chapter exists in the same level) → `lesson.html?level=<levelId>&chapter=<nextId>`
 - "Back to top ↑" at the end, linking to `#top`
 
-On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 16 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The word menu offers a "Practice exercises ↓" link only when the chapter has exercises.
+On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 20 today), only "All Level 4 chapters" and "Back to top ↑" appear. Previous/next never cross levels. Word anchors are `id="w1"`, `"w2"`, … by position; the exercises anchor is `id="exercises"`. The word menu offers a "Practice exercises ↓" link only when the chapter has exercises.
 
 ## Levels and URLs
 
@@ -115,7 +115,7 @@ Each word card on the lesson page ends with a collapsible `<details class="strok
 
 ## Word menu for large chapters
 
-Each lesson page starts with an "In this chapter" word menu, rendered by `renderToc()` in `assets/lesson.js`. Level 4 Chapters 1 to 16 follow textbook Lessons 1 to 16 and hold 29 to 33 words each, so the earlier two-column numbered list (one column on phones) grew too tall to scan, especially on phones. The menu is now a compact chip grid inside a collapsible panel.
+Each lesson page starts with an "In this chapter" word menu, rendered by `renderToc()` in `assets/lesson.js`. Level 4 Chapters 1 to 20 follow textbook Lessons 1 to 20 and hold 29 to 33 words each, so the earlier two-column numbered list (one column on phones) grew too tall to scan, especially on phones. The menu is now a compact chip grid inside a collapsible panel.
 
 - **Structure**: `<details class="toc" open>` with a `<summary>` holding `<strong>In this chapter</strong>` and a right-aligned count `<span class="toc-count">32 words</span>`. It is open by default; readers can collapse it to jump straight to the word cards. Native `<details>` needs no JavaScript.
 - Inside, `<nav aria-label="Words in this chapter">` holds `<ol class="toc-grid">` with one chip per word, then `<p class="toc-foot"><a href="#exercises">Practice exercises ↓</a></p>` (only when the chapter has exercises).
@@ -435,7 +435,7 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - **Entry points**: each lesson page links to its chapter deck ("Flash cards for this chapter", styled as a secondary button) under the "In this chapter" word menu and in the bottom `.lesson-nav`, after "Next chapter →" (or after "All <label> chapters" when there is no next) and before "Back to top ↑". The home page shows a "Flash cards · <level label>" panel under the level heading block, before the chapter list, with "Flagged words (N)" and "Review all <level label> words (M)". Chapter cards on the home page have no flash card links. The panel is hidden when the level has no chapters, on the unknown-level state and on the load-error state.
 - **Deck chooser**: three toggle buttons (`aria-pressed`) in a `role="group"` labelled "Deck": "Chapter <N> words" (or "Chapter words" until a chapter is in context), "Flagged words (N)" (updated live) and "All <level label> words (M)". A native `<select>` labelled "Chapter" lists the level's chapters as "Chapter N · <title>"; choosing one opens that chapter deck, and pressing the chapter option opens the deck of the chapter currently shown in the select. Opened from the chapter list, the select shows the first chapter. Switching decks starts the new deck at its first card, front side.
 - **Card and flipping**: the front shows only the `hanzi` (large, centred, `lang="zh-Hans"`) and the hint "Tap to show the answer". The back reuses the lesson word-card markup and classes: `hanzi`, `.word-head .pinyin`, `.pos` badges, "Meaning:", "Usage & patterns" with the usage list, "Example sentences" with each example's `zh`, `.py` and `en`, and a muted "Chapter N" source line; there is no stroke-practice panel. The flip control is a `div` with `role="button"` and `tabindex="0"` rather than a `<button>`, because the back contains block content (headings, lists, paragraphs, divs) that is not valid inside a button. Its accessible name is the hanzi plus "Show answer" (front) or "Show front" (back). Tapping the card, pressing Enter or Space while it is focused, or pressing the separate "Show answer" / "Show front" button flips it; switching is instant. A click that ends a text selection on the back does not flip. Every transition to another card shows the front (characters only): the top or bottom Previous / Next buttons, Left/Right arrow keys, a left/right swipe, switching decks or choosing a chapter, unflagging the current card in the flagged deck, and a cross-tab `storage` event when the word displayed at the current position changes to a different word (if the same word stays displayed, its side is kept). Left/Right arrow keys move to the previous/next card when focus is inside the flash card area and not in the chapter select.
-- **Deck contents and order**: a chapter deck lists the chapter's `words[]` in file order. The level review deck lists every word of every published chapter of the level, chapters in manifest order and words in file order (Level 4: 498 distinct words from 499 entries, because 省 is listed in both Chapter 13 and Chapter 14). The flagged deck is the same level-wide order filtered to flagged words.
+- **Deck contents and order**: a chapter deck lists the chapter's `words[]` in file order. The level review deck lists every word of every published chapter of the level, chapters in manifest order and words in file order (Level 4: 622 distinct words from 623 entries, because 省 is listed in both Chapter 13 and Chapter 14). The flagged deck is the same level-wide order filtered to flagged words.
 - **Flag identity and storage**: a flag identifies a word in a level: key `<levelId>:<hanzi>` with `hanzi` trimmed (for example `4:份`). Repeated occurrences of the same `hanzi` in a level share one flag; in the level-wide decks a repeated `hanzi` appears only once (first occurrence), while a chapter deck shows each entry as listed. Flags are stored in `localStorage["chinese-lessons.flags"]` as a JSON object mapping keys to `true`; unflagging removes the key. Missing, unreadable or malformed values mean no flags. If storage is unavailable, flags work for the current page visit only. A `storage` event for this key refreshes the flag button, counts and flagged deck in other open tabs. The flag helpers live in `common.js` because the home-page panel also counts flagged words.
 - **Flag control**: "☆ Flag for review" / "★ Flagged for review" (`aria-pressed`), shown on both sides of the card at the top right, outside the flip control.
 - **Unflagging**: in the flagged deck, unflagging removes the card and shows the following card, front side up; if it was the last card, the new last card is shown; if the deck becomes empty, the empty state is shown. In the chapter and review decks the card stays. A polite live region announces "Removed from flagged words."
@@ -456,9 +456,30 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - *Boundary-prefix rule*: a multi-character learning word that starts at a segment boundary and ends inside the next segment, for example 一切都 (一切), 从来没 (从来), 最好的 (最好), 百分之十 (百分之).
 - *Audited split table*: a fixed list of whole segment strings in which a fused learning word keeps its meaning, for example 一份 → 份, 不够 → 够, 交给 → 交, 留下 → 留, 一台 → 台, 并不 → 并, 做生意 → 生意, 好消息 → 消息.
 - *Separable 开玩笑*: when a segment `开` or `开个` and a later segment `玩笑` occur in the same text, the 开 and 玩笑 are linked to 开玩笑.
+- *Context guards*: after the matches are sorted, a filter removes single-character links where the character is a different word, a grammatical particle or part of a name (see below). It only removes links and never adds any; the fallback is unchanged.
 - *Fallback*: without `Intl.Segmenter`, plain left-to-right longest match over learning words of two or more characters; no single-character word is linked. This can add a few cross-boundary matches (可以为 → 以为, 聚聚会 → 聚会, 苹果汁 → 果汁).
 
 **Audit summary.** Across the 1,835 linkable text units of Level 4 Chapters 1 to 7 the chosen algorithm gives 3,313 matches, 557 of them single-character words, plus 6 separable parts. Compounds with their own meaning stay unlinked, for example 漂亮, 明亮, 身份证, 刚才, 年轻, 内容, 阳台, 而且, 而是, 满意, 手指 and 提高, as do the cross-boundary substrings 以为 in 可以为, 聚会 in 聚聚会 and 果汁 in 苹果汁.
+
+**Context guards (Chapters 1 to 20 audit).** An audit of every single-character link across Level 4 Chapters 1 to 20 found 90 false links in 7 words. `isBlockedSingle` removes them:
+
+| Word (card) | Removed links | Context |
+|---|---|---|
+| 得 dé "to get" (Chapter 9) | 66 | the structural particle de (写得不好, 感动得哭了, also after an exercise blank) and the modal děi "must" (我得走了) |
+| 干 gàn "to do" (Chapter 17) | 6 | gān "dry": 皮肤干, 有点儿干, 太干, 比较干 |
+| 刚 gāng "just" (Chapter 1) | 5 | the name 小刚 |
+| 云 yún "cloud" (Chapter 17) | 5 | the name 小云 |
+| 擦 cā "to wipe" (Chapter 7) | 3 | 橡皮擦 "eraser" |
+| 火 huǒ "fire" (Chapter 18) | 3 | 火车 "train" |
+| 空 kōng "empty" (Chapter 14) | 2 | kòng "blank": 两空, 在空里 |
+
+- **得**: a single 得 is kept only when it is cited alone (no Chinese character directly before or after it, as in a usage note or an answer label) or when the next character is 到, 了, 第 or 奖 (得到, 得了, 得第一名, 得奖). Every other 得 that touches a Chinese character is dropped. If a later chapter uses 得 dé before another noun, add that character to `DE_GET_NEXT`.
+- **Names**: 刚 and 云 are dropped when the character before them is 小. Add other names whose second character is a single-character word to `NAME_FORMS`.
+- **干 / 擦**: dropped when the character before them is 肤, 儿, 太 or 较 (干) or 皮 (擦). A future 很干 would need 很 added to `SKIP_LEFT` for 干.
+- **火**: dropped when the next character is 车.
+- **空**: dropped inside the forms 两空 and 在空里.
+- **Kept**: the valid links 接着干, 空座位, 是空的, 用火, 很火, 擦干净, 我刚, 的云, and 之 inside 百分之 (百分之 is its own dictionary word, so it is matched whole). Standalone citations of another reading in usage notes, such as 干 gān in the 干杯 note, stay linked because the card explains the other reading.
+- **Result**: across all 20 chapters the guards remove exactly these 90 links (9,636 links before, 9,546 after) and add none. The Playwright suite checks the false-positive contexts and the surviving valid links.
 
 **DOM scope.** Linked: Chapter 1 dialogue titles and Chinese lines (including text inside `mark.study-word`), usage notes, example `.zh` sentences, exercise titles, notes, items, Exercise C dialogue lines, and answer keys. Not linked: word-card heads and meanings, the lesson head and subtitle, the word menu, stroke practice, pinyin, English lines, blanks, speaker labels (Exercise C `<b>` prefixes and dialogue text up to the first `：` or `:`), navigation, header and footer.
 
@@ -573,3 +594,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add Level 4 Chapters 8 to 10 from textbook Lessons 8 to 10 (29, 31 and 30 words; 309 words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 10) and previous/next update from the manifest, with no code changes. Flash card tests now use the deduplicated level word count computed from the data instead of a hard-coded 219. |
 | 2026-12-24 | Add Level 4 Chapters 11 to 13 from textbook Lessons 11 to 13 (30, 33 and 33 words; 405 words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 13) and previous/next update from the manifest, with no code or test changes. |
 | 2026-12-24 | Add Level 4 Chapters 14 to 16 from textbook Lessons 14 to 16 (32, 31 and 31 words; 499 entries and 498 distinct words in Level 4, because 省 is listed in both Chapter 13 and Chapter 14) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 16) and previous/next update from the manifest, with no code or test changes. Both 省 entries are kept as listed; the level-wide flash card decks and the landing panel count show 省 once, and the popover dictionary uses the Chapter 13 entry. |
+| 2026-12-24 | Add Level 4 Chapters 17 to 20 from textbook Lessons 17 to 20 (30, 32, 32 and 30 words; 623 entries and 622 distinct words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 20) and previous/next update from the manifest. Add context guards to word-popover.js that remove 90 false single-character links across 得, 干, 刚, 云, 擦, 火 and 空 found by the Chapters 1 to 20 audit, and add Playwright checks for those contexts, the surviving valid links and all 20 chapters. |
