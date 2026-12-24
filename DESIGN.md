@@ -163,6 +163,7 @@ Notation: required unless marked optional. "RichText" is defined below.
   "id": "01",                        // must equal the manifest id within its level and the filename number
   "title": "简单的爱情 (Simple Love)",
   "words": [ Word, ... ],            // 1+
+  "dialogues": [ Dialogue, ... ],    // optional; omit or [] = no Dialogues section
   "exercises": [ Exercise, ... ]     // optional; omit or [] = no exercises section and no TOC "Practice exercises" entry
 }
 ```
@@ -380,6 +381,32 @@ All segment text is plain text; characters such as `&`, `<`, curly quotes ’ �
 
 Optional bold target word in a future example: `"zh": ["请帮我", { "b": "安排" }, "一下明天的会议。"]`
 
+**Dialogue** (chapter-level `dialogues`)
+
+```jsonc
+{
+  "title": "Dialogue 1: 刚认识的时候 (When we first met)",
+  "lines": [
+    {
+      "zh": "林娜：你们俩是怎么认识的？",       // Chinese, including the speaker prefix
+      "pinyin": "Lín Nà: Nǐmen liǎ shì zěnme rènshi de?",
+      "en": "Lin Na: How did you two meet?"
+    }
+  ]
+}
+```
+
+## Dialogues section
+
+A chapter file may carry an optional top-level `dialogues` array, placed between `words` and `exercises`. When it is a non-empty array, `lesson.js` renders a **Dialogues** section (`section.dialogues`, `h2#dialogues` "Dialogues") after the word cards and before Practice Exercises. Currently only Level 4 Chapter 1 has dialogues (three dialogues of four lines each); other chapters are unchanged.
+
+- Each dialogue is an `article.dialogue-block` with its `title` as an `h3`. Each line is a `div.dialogue-line` with three paragraphs in order: `p.zh` (`lang="zh-Hans"`), `p.py` and `p.en`. Speaker prefixes are kept exactly as written in the JSON.
+- A short legend under the heading says "Highlighted words are this chapter's study words."
+- **Highlighting**: the chapter's study words (`words[].hanzi`) are wrapped in `<mark class="study-word">` (light warm background, bold) in the Chinese and pinyin of dialogue titles and lines. English is never highlighted, and neither is the speaker prefix before the colon (`：` in Chinese, `:` in pinyin and titles). The text itself is not changed; the marks are DOM nodes built with `document.createElement`, never `innerHTML`.
+- **Chinese matching**: scan left to right and prefer the longest study word at each position.
+- **Pinyin matching**: the line is split into whitespace/punctuation-separated tokens. Starting at each token, consecutive tokens separated only by spaces are joined and compared (case-insensitively) with each study word's `pinyin`, longest first, so `Zuì hǎo`, `Shúxī` and `Jíshǐ` match. Only whole tokens match, so a study word never matches inside a longer pinyin word. `bú gòu` highlights `gòu`.
+- **Separable 开玩笑**: in `我从来不开这种玩笑`, `开` and `玩笑` are highlighted separately; in pinyin, `kāi wánxiào` is highlighted as a whole when contiguous, and `kāi` and `wánxiào` separately when other words come between them.
+
 ## Conventions
 
 - **Level IDs**: the level number as a string (`"4"`); URL `?level=4`; folder `data/chapters/level-4/`.
@@ -461,3 +488,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-23 | Ask search engines not to index the site: `noindex, nofollow` meta on every HTML page plus a root `robots.txt`. |
 | 2026-12-24 | Regenerate Level 4 Chapters 1 and 2 from textbook Lessons 1 and 2 (32 and 30 words); replace the numbered word list with a compact, collapsible chip grid that stays scannable on phones. |
 | 2026-12-24 | Add Level 4 Chapters 3 to 7 from textbook Lessons 3 to 7 (31, 31, 31, 31 and 33 words) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 7) and previous/next update from the manifest, with no code changes. |
+| 2026-12-24 | Add an optional chapter-level `dialogues` array rendered as a "Dialogues" section between the word cards and Practice Exercises, with the chapter's study words highlighted in the Chinese and pinyin; only Level 4 Chapter 1 has dialogues. |

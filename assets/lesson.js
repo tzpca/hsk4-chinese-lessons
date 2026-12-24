@@ -184,6 +184,175 @@
     return div;
   }
 
+  /* Optional chapter "dialogues" section (Level 4 Chapter 1 only today).
+     Study words (words[].hanzi) are highlighted in the Chinese and pinyin of dialogue
+     titles and lines, never in English or in the speaker prefix before the colon. */
+  function hasDialogues(chapter) {
+    return Array.isArray(chapter.dialogues) && chapter.dialogues.length > 0;
+  }
+
+  function textAfterColon(text, colon) {
+    var k = text.indexOf(colon);
+    return k === -1 ? 0 : k + 1;
+  }
+
+  var SEPARABLE = { "开玩笑": { zhHead: "开", zhTail: "玩笑", pyHead: "kāi", pyTail: "wánxiào" } };
+
+  /* Chinese: longest study-word match first; 开玩笑 is also matched when split (开 … 玩笑). */
+  function zhStudyRanges(text, start, words) {
+    var ranges = [];
+    var sep = SEPARABLE["开玩笑"];
+    var hasSep = words.indexOf("开玩笑") !== -1;
+    var body = text.slice(start);
+    var i = start;
+    while (i < text.length) {
+      var hit = null;
+      for (var w = 0; w < words.length; w++) {
+        if (words[w] && text.startsWith(words[w], i) && (!hit || words[w].length > hit.length)) hit = words[w];
+      }
+      if (hit) {
+        ranges.push([i, i + hit.length]);
+        i += hit.length;
+        continue;
+      }
+      if (hasSep && text[i] === sep.zhHead && body.indexOf(sep.zhTail) !== -1 &&
+          text.indexOf(sep.zhTail, i + 1) !== -1) {
+        ranges.push([i, i + 1]);
+        i += 1;
+        continue;
+      }
+      if (hasSep && text.startsWith(sep.zhTail, i) && text[i - 1] !== sep.zhHead &&
+          body.indexOf(sep.zhHead) !== -1) {
+        ranges.push([i, i + sep.zhTail.length]);
+        i += sep.zhTail.length;
+        continue;
+      }
+      i += 1;
+    }
+    return ranges;
+  }
+
+  var PINYIN_LETTERS = "a-zA-ZüÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹ";
+
+  function normPinyin(s) {
+    return String(s).toLowerCase().replace(/v/g, "ü");
+  }
+
+  function pinyinTokens(text) {
+    var re = new RegExp("[" + PINYIN_LETTERS + "]+", "g");
+    var out = [];
+    var m;
+    while ((m = re.exec(text))) out.push({ s: normPinyin(m[0]), a: m.index, b: m.index + m[0].length });
+    return out;
+  }
+
+  /* Concatenated pinyin of tokens k..k+n-1 if only spaces separate them, else null. */
+  function joinTokens(text, tokens, k, n) {
+    var out = "";
+    for (var j = k; j < k + n; j++) {
+      if (j > k && !/^ *$/.test(text.slice(tokens[j - 1].b, tokens[j].a))) return null;
+      out += tokens[j].s;
+    }
+    return out;
+  }
+
+  /* Number of tokens starting at k whose joined pinyin equals target (whole tokens only), else 0. */
+  function matchTokens(text, tokens, k, target) {
+    for (var n = 1; k + n <= tokens.length; n++) {
+      var joined = joinTokens(text, tokens, k, n);
+      if (joined === null) break;
+      if (joined === target) return n;
+      if (joined.length >= target.length) break;
+    }
+    return 0;
+  }
+
+  function pyStudyRanges(text, start, study) {
+    var tokens = pinyinTokens(text).filter(function (t) { return t.a >= start; });
+    var ranges = [];
+    var k = 0;
+    while (k < tokens.length) {
+      var hit = 0;
+      var label = null;
+      for (var s = 0; s < study.length && !hit; s++) {
+        var n = matchTokens(text, tokens, k, study[s].py);
+        if (n) { hit = n; label = study[s].hanzi; }
+      }
+      if (hit) {
+        ranges.push([tokens[k].a, tokens[k + hit - 1].b]);
+        k += hit;
+      } else {
+        k += 1;
+      }
+    }
+    /* Separable 开玩笑: highlight kāi and wánxiào on their own when both appear in the line. */
+    var sep = SEPARABLE["开玩笑"];
+    if (study.some(function (s) { return s.hanzi === "开玩笑"; })) {
+      var covered = function (i) { return ranges.some(function (r) { return i >= r[0] && i < r[1]; }); };
+      var tails = [];
+      tokens.forEach(function (t, j) {
+        var n = matchTokens(text, tokens, j, sep.pyTail);
+        if (n && !covered(t.a)) tails.push([j, n]);
+      });
+      if (tails.length) {
+        tokens.forEach(function (t) {
+          if (!covered(t.a) && t.s === sep.pyHead) ranges.push([t.a, t.b]);
+        });
+        tails.forEach(function (pair) {
+          ranges.push([tokens[pair[0]].a, tokens[pair[0] + pair[1] - 1].b]);
+        });
+      }
+      ranges.sort(function (x, y) { return x[0] - y[0]; });
+    }
+    return ranges;
+  }
+
+  function appendHighlighted(parent, text, ranges) {
+    var p = 0;
+    ranges.forEach(function (r) {
+      if (r[0] > p) parent.appendChild(document.createTextNode(text.slice(p, r[0])));
+      parent.appendChild(el("mark", { class: "study-word" }, text.slice(r[0], r[1])));
+      p = r[1];
+    });
+    if (p < text.length) parent.appendChild(document.createTextNode(text.slice(p)));
+    return parent;
+  }
+
+  function renderDialogues(chapter) {
+    var words = chapter.words.map(function (w) { return String(w.hanzi || ""); })
+      .filter(Boolean).sort(function (a, b) { return b.length - a.length; });
+    var study = chapter.words.map(function (w) {
+      return { hanzi: String(w.hanzi || ""), py: normPinyin(w.pinyin || "").replace(/\s+/g, "") };
+    }).filter(function (s) { return s.hanzi && s.py; })
+      .sort(function (a, b) { return b.py.length - a.py.length; });
+
+    function zhEl(tag, attrs, text, colon) {
+      var node = el(tag, attrs);
+      return appendHighlighted(node, text, zhStudyRanges(text, textAfterColon(text, colon), words));
+    }
+    function pyEl(text) {
+      var node = el("p", { class: "py" });
+      return appendHighlighted(node, text, pyStudyRanges(text, textAfterColon(text, ":"), study));
+    }
+
+    return el("section", { class: "dialogues", id: "dialogues" },
+      el("h2", null, "Dialogues"),
+      el("p", { class: "dialogues-legend" }, "Highlighted words are this chapter's study words."),
+      chapter.dialogues.map(function (d) {
+        d = d && typeof d === "object" ? d : {};
+        var lines = Array.isArray(d.lines) ? d.lines : [];
+        return el("article", { class: "dialogue-block" },
+          zhEl("h3", null, String(d.title || ""), ":"),
+          lines.map(function (line) {
+            line = line && typeof line === "object" ? line : {};
+            return el("div", { class: "dialogue-line" },
+              zhEl("p", { class: "zh", lang: "zh-Hans" }, String(line.zh || ""), "："),
+              pyEl(String(line.pinyin || "")),
+              el("p", { class: "en" }, String(line.en || "")));
+          }));
+      }));
+  }
+
   function hasExercises(chapter) {
     return Array.isArray(chapter.exercises) && chapter.exercises.length > 0;
   }
@@ -245,6 +414,7 @@
     frag.appendChild(renderHead(chapter, id, level));
     frag.appendChild(renderToc(chapter));
     chapter.words.forEach(function (w, i) { frag.appendChild(renderWord(w, i, chapter.words.length)); });
+    if (hasDialogues(chapter)) frag.appendChild(renderDialogues(chapter));
     if (hasExercises(chapter)) frag.appendChild(renderExercises(chapter));
     frag.appendChild(renderNav(level, entries, index));
     main.replaceChildren(frag);
