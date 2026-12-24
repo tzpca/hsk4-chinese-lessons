@@ -1,5 +1,5 @@
 import { test, expect, open, swipe } from "./helpers.js";
-import { chapterById, chapters, findWord, levelWordCount, lessonPath } from "./data.js";
+import { chapterById, chapters, findWord, levelUniqueWordCount, levelWordCount, lessonPath } from "./data.js";
 
 const FLAGS = "chinese-lessons.flags";
 const flags = (page) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) || "{}"), FLAGS);
@@ -39,14 +39,14 @@ test.describe("Flash cards", () => {
     const panel = page.locator("#flash-panel");
     await expect(panel.locator("h3")).toHaveText("Flash cards · Level 4");
     await expect(panel.getByRole("link", { name: "Flagged words (0)" })).toHaveAttribute("href", "flashcards.html?level=4&deck=flagged");
-    await expect(panel.getByRole("link", { name: "Review all Level 4 words (" + levelWordCount() + ")" })).toHaveAttribute("href", "flashcards.html?level=4&deck=all");
+    await expect(panel.getByRole("link", { name: "Review all Level 4 words (" + levelUniqueWordCount() + ")" })).toHaveAttribute("href", "flashcards.html?level=4&deck=all");
     await expect(page.locator("#chapter-list .chapter-card a[href*='flashcards']")).toHaveCount(0);
     await panel.getByRole("link", { name: /Flagged words/ }).click();
     await expect(page).toHaveURL(/deck=flagged/);
     await open(page, "index.html?level=4", "#flash-panel");
     await page.locator("#flash-panel").getByRole("link", { name: /Review all/ }).click();
     await expect(page).toHaveURL(/deck=all/);
-    await expect(topPos(page)).toHaveText("Card 1 of " + levelWordCount());
+    await expect(topPos(page)).toHaveText("Card 1 of " + levelUniqueWordCount());
   });
 
   test("chapter deck starts at card 1 with the chapter word count", async ({ page }) => {
@@ -66,8 +66,9 @@ test.describe("Flash cards", () => {
 
   test("all-words deck contains every word of the level", async ({ page }) => {
     await open(page, "flashcards.html?level=4&deck=all", ".flash-card");
-    await expect(topPos(page)).toHaveText("Card 1 of " + levelWordCount());
-    expect(levelWordCount()).toBe(219);
+    await expect(topPos(page)).toHaveText("Card 1 of " + levelUniqueWordCount());
+    // The level-wide deck deduplicates by hanzi; the sum of chapter word counts is checked separately.
+    expect(levelUniqueWordCount()).toBeLessThanOrEqual(levelWordCount());
   });
 
   test("deck chooser and chapter select switch decks from card 1 on the front", async ({ page }) => {
@@ -76,7 +77,7 @@ test.describe("Flash cards", () => {
     await flipToBack(page);
     await page.locator('.deck-btn[data-deck="all"]').click();
     await expect(page).toHaveURL(/deck=all/);
-    await expect(topPos(page)).toHaveText("Card 1 of " + levelWordCount());
+    await expect(topPos(page)).toHaveText("Card 1 of " + levelUniqueWordCount());
     await expectFront(page);
     await expect(page.locator('.deck-btn[data-deck="all"]')).toHaveAttribute("aria-pressed", "true");
 

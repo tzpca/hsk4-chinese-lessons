@@ -1,0 +1,1587 @@
+{
+  "schemaVersion": 2,
+  "id": "10",
+  "title": "幸福的标准 (The Standard of Happiness)",
+  "words": [
+    {
+      "hanzi": "礼拜天",
+      "pinyin": "lǐbàitiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Sunday",
+      "shortMeaning": "Sunday",
+      "usage": [
+        "A colloquial word for Sunday. 星期天 and 星期日 mean the same thing and are more common in writing.",
+        [
+          "Used as a time word: ",
+          {
+            "pattern": "礼拜天 + clause"
+          },
+          ", e.g. 礼拜天我们去公园。"
+        ],
+        "礼拜天 is Sunday only. Monday to Saturday are 星期一 to 星期六, or colloquially 礼拜一 to 礼拜六."
+      ],
+      "examples": [
+        {
+          "zh": "这个礼拜天你有空儿吗？我们一起去打球吧。",
+          "pinyin": "Zhège lǐbàitiān nǐ yǒu kòngr ma? Wǒmen yìqǐ qù dǎ qiú ba.",
+          "en": "Are you free this Sunday? Let’s go and play ball together."
+        },
+        {
+          "zh": "礼拜天商店里人很多，最好早点儿去。",
+          "pinyin": "Lǐbàitiān shāngdiàn lǐ rén hěn duō, zuìhǎo zǎodiǎnr qù.",
+          "en": "Shops are crowded on Sundays, so it’s best to go a bit earlier."
+        }
+      ]
+    },
+    {
+      "hanzi": "空儿",
+      "pinyin": "kòngr",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "free time, spare time",
+      "shortMeaning": "free time",
+      "usage": [
+        [
+          "Colloquial, especially in northern speech: ",
+          {
+            "pattern": "有空儿"
+          },
+          " (have free time), ",
+          {
+            "pattern": "没空儿"
+          },
+          " (have no free time)."
+        ],
+        "The 儿 is an erhua ending, written kòngr. The reading is kòng, not kōng.",
+        "空儿 means spare time; 空 (kōng) means empty, and 时间 is time in general. 有空 is the more neutral form of 有空儿."
+      ],
+      "examples": [
+        {
+          "zh": "明天我有空儿，我们一起去看电影吧。",
+          "pinyin": "Míngtiān wǒ yǒu kòngr, wǒmen yìqǐ qù kàn diànyǐng ba.",
+          "en": "I’m free tomorrow; let’s go and see a film together."
+        },
+        {
+          "zh": "最近工作太忙，我一点儿空儿也没有。",
+          "pinyin": "Zuìjìn gōngzuò tài máng, wǒ yìdiǎnr kòngr yě méiyǒu.",
+          "en": "Work has been too busy recently, and I don’t have any free time at all."
+        }
+      ]
+    },
+    {
+      "hanzi": "母亲",
+      "pinyin": "mǔqīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mother (more formal than 妈妈)",
+      "shortMeaning": "mother",
+      "usage": [
+        "A more formal or written word for mother. In conversation people usually say 妈妈 or 妈.",
+        "Common combinations: 我的母亲, 母亲节 (Mother’s Day).",
+        "母亲 is formal; 妈妈 is affectionate and everyday. 父亲 is the matching formal word for father."
+      ],
+      "examples": [
+        {
+          "zh": "我的母亲是一位老师，她对学生非常耐心。",
+          "pinyin": "Wǒ de mǔqīn shì yí wèi lǎoshī, tā duì xuéshēng fēicháng nàixīn.",
+          "en": "My mother is a teacher, and she is very patient with her students."
+        },
+        {
+          "zh": "母亲节那天，我给母亲打了一个电话。",
+          "pinyin": "Mǔqīnjié nà tiān, wǒ gěi mǔqīn dǎ le yí ge diànhuà.",
+          "en": "On Mother’s Day, I phoned my mother."
+        }
+      ]
+    },
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "pos": [
+        "conjunction",
+        "adverb"
+      ],
+      "meaning": "but, however; only, merely",
+      "shortMeaning": "but / however",
+      "usage": [
+        [
+          "As a conjunction, a mild “but”: ",
+          {
+            "pattern": "……，不过……"
+          },
+          ", e.g. 我想去，不过今天太忙了。"
+        ],
+        [
+          "As an adverb, “only”: 他不过是个孩子 (he is only a child)."
+        ],
+        "不过 is milder than 但是. The first syllable is bú before the fourth tone guò."
+      ],
+      "examples": [
+        {
+          "zh": "这件衣服很好看，不过有点儿贵。",
+          "pinyin": "Zhè jiàn yīfu hěn hǎokàn, búguò yǒudiǎnr guì.",
+          "en": "This piece of clothing looks nice, but it is a bit expensive."
+        },
+        {
+          "zh": "他不过休息了一会儿，就又开始工作了。",
+          "pinyin": "Tā búguò xiūxi le yíhuìr, jiù yòu kāishǐ gōngzuò le.",
+          "en": "He only rested for a little while, and then started working again."
+        }
+      ]
+    },
+    {
+      "hanzi": "永远",
+      "pinyin": "yǒngyuǎn",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "forever, always",
+      "shortMeaning": "forever",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "永远 + verb"
+          },
+          ", e.g. 永远记得 (remember forever), 永远不要放弃."
+        ],
+        [
+          "Often in promises or wishes: 我会永远支持你。"
+        ],
+        "永远 means for all time; 一直 means continuously over a period, not necessarily forever."
+      ],
+      "examples": [
+        {
+          "zh": "我会永远记得你对我的帮助。",
+          "pinyin": "Wǒ huì yǒngyuǎn jìde nǐ duì wǒ de bāngzhù.",
+          "en": "I will always remember the help you gave me."
+        },
+        {
+          "zh": "不管遇到什么困难，永远都不要放弃希望。",
+          "pinyin": "Bùguǎn yùdào shénme kùnnan, yǒngyuǎn dōu búyào fàngqì xīwàng.",
+          "en": "No matter what difficulties you meet, never give up hope."
+        }
+      ]
+    },
+    {
+      "hanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "direction, orientation",
+      "shortMeaning": "direction",
+      "usage": [
+        [
+          "A direction in space: ",
+          {
+            "pattern": "往……方向"
+          },
+          " (in the direction of…), 方向错了."
+        ],
+        [
+          "Also a direction in life or work: 发展方向 (direction of development), 人生方向."
+        ],
+        "方向 is the direction; 方面 is an aspect or side of something."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我走错方向了，请问地铁站在哪里？",
+          "pinyin": "Duìbuqǐ, wǒ zǒu cuò fāngxiàng le, qǐngwèn dìtiězhàn zài nǎli?",
+          "en": "Sorry, I’ve gone in the wrong direction. Where is the subway station?"
+        },
+        {
+          "zh": "毕业以后，他找到了自己喜欢的发展方向。",
+          "pinyin": "Bìyè yǐhòu, tā zhǎodào le zìjǐ xǐhuan de fāzhǎn fāngxiàng.",
+          "en": "After graduating, he found a direction of development that he liked."
+        }
+      ]
+    },
+    {
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "outstanding, excellent",
+      "shortMeaning": "outstanding",
+      "usage": [
+        [
+          "Describes people, work or results of high quality: ",
+          {
+            "pattern": "优秀的学生"
+          },
+          ", 成绩优秀."
+        ],
+        "Often used in praise or formal evaluation.",
+        "优秀 is stronger than 好 and usually means better than most. It is close to 出色."
+      ],
+      "examples": [
+        {
+          "zh": "她是我们班最优秀的学生之一。",
+          "pinyin": "Tā shì wǒmen bān zuì yōuxiù de xuéshēng zhī yī.",
+          "en": "She is one of the most outstanding students in our class."
+        },
+        {
+          "zh": "因为工作优秀，他得到了公司的奖金。",
+          "pinyin": "Yīnwèi gōngzuò yōuxiù, tā dédào le gōngsī de jiǎngjīn.",
+          "en": "Because his work was outstanding, he received a bonus from the company."
+        }
+      ]
+    },
+    {
+      "hanzi": "硕士",
+      "pinyin": "shuòshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "master’s degree; holder of a master’s degree",
+      "shortMeaning": "master’s degree",
+      "usage": [
+        [
+          "Common combinations: ",
+          {
+            "pattern": "硕士学位"
+          },
+          " (master’s degree), 读硕士 (study for a master’s), 硕士研究生."
+        ],
+        "Measure word 个 or 位 for a person: 一位硕士.",
+        "硕士 is above 学士 (bachelor) and below 博士 (doctor). 硕士 can mean the degree or the person who holds it."
+      ],
+      "examples": [
+        {
+          "zh": "她大学毕业以后，又去读了硕士。",
+          "pinyin": "Tā dàxué bìyè yǐhòu, yòu qù dú le shuòshì.",
+          "en": "After graduating from university, she went on to study for a master’s degree."
+        },
+        {
+          "zh": "这个工作要求有硕士学位，他正好符合条件。",
+          "pinyin": "Zhège gōngzuò yāoqiú yǒu shuòshì xuéwèi, tā zhènghǎo fúhé tiáojiàn.",
+          "en": "This job requires a master’s degree, and he happens to meet the requirement."
+        }
+      ]
+    },
+    {
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to translate, to interpret; translation; translator, interpreter",
+      "shortMeaning": "to translate / translator",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "把 A 翻译成 B"
+          },
+          ", e.g. 把这篇文章翻译成英文。"
+        ],
+        [
+          "As a noun, the person or the translated text: 他是一名翻译, 这个翻译很准确."
+        ],
+        "翻译 covers both written translation and spoken interpreting. The person can also be called 翻译员 or 译者, but 翻译 is the usual word."
+      ],
+      "examples": [
+        {
+          "zh": "请把这句话翻译成中文。",
+          "pinyin": "Qǐng bǎ zhè jù huà fānyì chéng Zhōngwén.",
+          "en": "Please translate this sentence into Chinese."
+        },
+        {
+          "zh": "她是一名翻译，会说好几种语言。",
+          "pinyin": "Tā shì yì míng fānyì, huì shuō hǎo jǐ zhǒng yǔyán.",
+          "en": "She is a translator and can speak several languages."
+        }
+      ]
+    },
+    {
+      "hanzi": "确实",
+      "pinyin": "quèshí",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "indeed, really; true, reliable",
+      "shortMeaning": "indeed",
+      "usage": [
+        [
+          "As an adverb, confirming that something is true: ",
+          {
+            "pattern": "确实 + verb/adjective"
+          },
+          ", e.g. 他确实来过。"
+        ],
+        [
+          "As an adjective: 确实的消息 (reliable news)."
+        ],
+        "确实 stresses that something is really so; 实在 can mean “really” or “honest”."
+      ],
+      "examples": [
+        {
+          "zh": "这部电影确实很好看，我已经看了两遍。",
+          "pinyin": "Zhè bù diànyǐng quèshí hěn hǎokàn, wǒ yǐjīng kàn le liǎng biàn.",
+          "en": "This film is indeed very good; I have already watched it twice."
+        },
+        {
+          "zh": "他说的确实是真的，我可以证明。",
+          "pinyin": "Tā shuō de quèshí shì zhēn de, wǒ kěyǐ zhèngmíng.",
+          "en": "What he said is indeed true, and I can prove it."
+        }
+      ]
+    },
+    {
+      "hanzi": "兴奋",
+      "pinyin": "xīngfèn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "excited, elated",
+      "shortMeaning": "excited",
+      "usage": [
+        [
+          "Describes a lively, excited feeling: ",
+          {
+            "pattern": "很兴奋"
+          },
+          ", ",
+          {
+            "pattern": "兴奋地 + verb"
+          },
+          ", 兴奋得睡不着."
+        ],
+        "Often used for good news or an upcoming event.",
+        "兴奋 is excited and energised; 激动 is emotionally stirred, sometimes to the point of tears. 高兴 is simply happy."
+      ],
+      "examples": [
+        {
+          "zh": "听到明天要去旅行，孩子们兴奋得睡不着。",
+          "pinyin": "Tīngdào míngtiān yào qù lǚxíng, háizimen xīngfèn de shuì bu zháo.",
+          "en": "When they heard they would travel tomorrow, the children were so excited that they couldn’t sleep."
+        },
+        {
+          "zh": "比赛赢了，大家兴奋地跳了起来。",
+          "pinyin": "Bǐsài yíng le, dàjiā xīngfèn de tiào le qǐlái.",
+          "en": "The match was won, and everyone jumped up excitedly."
+        }
+      ]
+    },
+    {
+      "hanzi": "拉",
+      "pinyin": "lā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pull, to draw; to play (a bowed instrument)",
+      "shortMeaning": "to pull",
+      "usage": [
+        [
+          "To pull: ",
+          {
+            "pattern": "拉 + noun"
+          },
+          ", e.g. 拉门 (pull the door), 拉住 (hold on by pulling)."
+        ],
+        "Also “to play” a bowed string instrument: 拉小提琴 (play the violin), 拉二胡 (play the erhu).",
+        "拉 is the opposite of 推 (to push). Other readings, such as lá “to cut”, are rare; in this lesson 拉 is read lā."
+      ],
+      "examples": [
+        {
+          "zh": "请拉一下门，门有点儿重。",
+          "pinyin": "Qǐng lā yíxià mén, mén yǒudiǎnr zhòng.",
+          "en": "Please pull the door; it’s a bit heavy."
+        },
+        {
+          "zh": "孩子拉着妈妈的手，慢慢地过马路。",
+          "pinyin": "Háizi lā zhe māma de shǒu, mànmàn de guò mǎlù.",
+          "en": "The child held his mother’s hand and slowly crossed the road."
+        }
+      ]
+    },
+    {
+      "hanzi": "建议",
+      "pinyin": "jiànyì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to suggest, to propose; suggestion, proposal",
+      "shortMeaning": "to suggest / suggestion",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "建议 + clause"
+          },
+          ", e.g. 我建议你早点儿休息。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "提建议"
+          },
+          " (make a suggestion), 接受建议. Measure word 条 or 个."
+        ],
+        "建议 is a suggestion, not an order. 意见 is an opinion, which may be a complaint."
+      ],
+      "examples": [
+        {
+          "zh": "医生建议他多运动，少吃甜的东西。",
+          "pinyin": "Yīshēng jiànyì tā duō yùndòng, shǎo chī tián de dōngxi.",
+          "en": "The doctor suggested that he exercise more and eat fewer sweet things."
+        },
+        {
+          "zh": "谢谢你的建议，我会认真考虑的。",
+          "pinyin": "Xièxie nǐ de jiànyì, wǒ huì rènzhēn kǎolǜ de.",
+          "en": "Thank you for your suggestion; I’ll consider it carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "职业",
+      "pinyin": "zhíyè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "occupation, profession, career",
+      "shortMeaning": "occupation",
+      "usage": [
+        [
+          "A person’s job or profession: ",
+          {
+            "pattern": "选择职业"
+          },
+          " (choose a career), 职业运动员 (professional athlete)."
+        ],
+        "Measure word 个 or 种.",
+        "职业 is the kind of work a person does; 工作 is a job or work in general. 专业 is one’s field of study."
+      ],
+      "examples": [
+        {
+          "zh": "你将来想做什么职业？",
+          "pinyin": "Nǐ jiānglái xiǎng zuò shénme zhíyè?",
+          "en": "What occupation would you like to have in the future?"
+        },
+        {
+          "zh": "老师是一个很受人尊重的职业。",
+          "pinyin": "Lǎoshī shì yí ge hěn shòu rén zūnzhòng de zhíyè.",
+          "en": "Teaching is a very respected profession."
+        }
+      ]
+    },
+    {
+      "hanzi": "关键",
+      "pinyin": "guānjiàn",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "key, crux; crucial, key",
+      "shortMeaning": "key / crucial",
+      "usage": [
+        [
+          "As a noun, the crucial point: ",
+          {
+            "pattern": "关键是……"
+          },
+          " (the key is…)."
+        ],
+        [
+          "As an adjective: ",
+          {
+            "pattern": "关键的问题"
+          },
+          " (the key question), 关键时刻 (the critical moment)."
+        ],
+        "关键 is the decisive point; 重要 means important in general, not necessarily decisive."
+      ],
+      "examples": [
+        {
+          "zh": "学好中文的关键是多听多说。",
+          "pinyin": "Xué hǎo Zhōngwén de guānjiàn shì duō tīng duō shuō.",
+          "en": "The key to learning Chinese well is to listen and speak more."
+        },
+        {
+          "zh": "在关键的时候，朋友帮助了我。",
+          "pinyin": "Zài guānjiàn de shíhou, péngyou bāngzhù le wǒ.",
+          "en": "At the crucial moment, my friend helped me."
+        }
+      ]
+    },
+    {
+      "hanzi": "将来",
+      "pinyin": "jiānglái",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "the future, in the future",
+      "shortMeaning": "the future",
+      "usage": [
+        [
+          "A time noun, often at the start of a sentence or before the verb: ",
+          {
+            "pattern": "将来 + clause"
+          },
+          ", e.g. 将来我想当翻译。"
+        ],
+        [
+          "Can be followed by 的: 将来的生活 (future life)."
+        ],
+        "将来 is the future, often one’s own future. 未来 is similar but often broader or more formal. 以后 can mean later, not necessarily the distant future."
+      ],
+      "examples": [
+        {
+          "zh": "将来我想成为一名优秀的翻译。",
+          "pinyin": "Jiānglái wǒ xiǎng chéngwéi yì míng yōuxiù de fānyì.",
+          "en": "In the future I want to become an outstanding translator."
+        },
+        {
+          "zh": "现在努力学习，将来才能找到好工作。",
+          "pinyin": "Xiànzài nǔlì xuéxí, jiānglái cái néng zhǎodào hǎo gōngzuò.",
+          "en": "Only by studying hard now can you find a good job in the future."
+        }
+      ]
+    },
+    {
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to develop, to grow; development",
+      "shortMeaning": "to develop / development",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "发展 + noun"
+          },
+          ", e.g. 发展经济 (develop the economy), 城市发展得很快."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "经济的发展"
+          },
+          " (economic development), 发展方向."
+        ],
+        "发展 is growth or progress over time; 发生 means “to happen”."
+      ],
+      "examples": [
+        {
+          "zh": "这几年这个城市发展得很快。",
+          "pinyin": "Zhè jǐ nián zhège chéngshì fāzhǎn de hěn kuài.",
+          "en": "This city has developed very quickly in recent years."
+        },
+        {
+          "zh": "科技的发展改变了我们的生活。",
+          "pinyin": "Kējì de fāzhǎn gǎibiàn le wǒmen de shēnghuó.",
+          "en": "The development of technology has changed our lives."
+        }
+      ]
+    },
+    {
+      "hanzi": "躺",
+      "pinyin": "tǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lie, to recline",
+      "shortMeaning": "to lie down",
+      "usage": [
+        [
+          "To lie down: ",
+          {
+            "pattern": "躺在 + place"
+          },
+          ", e.g. 躺在床上 (lie on the bed), 躺下 (lie down)."
+        ],
+        [
+          "Often with 着 for a continuing state: 他躺着看书。"
+        ],
+        "躺 is to lie down; 睡 is to sleep. You can 躺着 but not be asleep."
+      ],
+      "examples": [
+        {
+          "zh": "他累了，躺在沙发上休息了一会儿。",
+          "pinyin": "Tā lèi le, tǎng zài shāfā shàng xiūxi le yíhuìr.",
+          "en": "He was tired and lay on the sofa to rest for a while."
+        },
+        {
+          "zh": "医生让他在床上躺几天，好好休息。",
+          "pinyin": "Yīshēng ràng tā zài chuáng shàng tǎng jǐ tiān, hǎohāo xiūxi.",
+          "en": "The doctor told him to lie in bed for a few days and rest well."
+        }
+      ]
+    },
+    {
+      "hanzi": "困",
+      "pinyin": "kùn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sleepy",
+      "shortMeaning": "sleepy",
+      "usage": [
+        [
+          "Feeling sleepy: ",
+          {
+            "pattern": "很困"
+          },
+          ", ",
+          {
+            "pattern": "困了"
+          },
+          " (getting sleepy)."
+        ],
+        "Often because of being tired or not sleeping enough.",
+        "困 here is “sleepy”, not the 困 in 困难 (difficulty). 累 is tired in the body; 困 is wanting to sleep."
+      ],
+      "examples": [
+        {
+          "zh": "我昨晚睡得太晚，今天上课的时候很困。",
+          "pinyin": "Wǒ zuówǎn shuì de tài wǎn, jīntiān shàngkè de shíhou hěn kùn.",
+          "en": "I went to bed too late last night, and I was very sleepy in class today."
+        },
+        {
+          "zh": "如果你困了，就早点儿去睡吧。",
+          "pinyin": "Rúguǒ nǐ kùn le, jiù zǎodiǎnr qù shuì ba.",
+          "en": "If you’re sleepy, go to bed a bit earlier."
+        }
+      ]
+    },
+    {
+      "hanzi": "经济",
+      "pinyin": "jīngjì",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "economy; economical, thrifty",
+      "shortMeaning": "economy",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "经济发展"
+          },
+          " (economic development), 经济条件 (financial conditions)."
+        ],
+        [
+          "As an adjective, “economical”: 这个办法很经济 (this method is economical)."
+        ],
+        "经济 as an adjective means saving money or resources; 便宜 means cheap."
+      ],
+      "examples": [
+        {
+          "zh": "这个国家的经济发展得很快。",
+          "pinyin": "Zhège guójiā de jīngjì fāzhǎn de hěn kuài.",
+          "en": "This country’s economy is developing very quickly."
+        },
+        {
+          "zh": "坐火车比坐飞机经济得多。",
+          "pinyin": "Zuò huǒchē bǐ zuò fēijī jīngjì de duō.",
+          "en": "Taking the train is much more economical than flying."
+        }
+      ]
+    },
+    {
+      "hanzi": "条件",
+      "pinyin": "tiáojiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "condition, requirement, terms",
+      "shortMeaning": "condition",
+      "usage": [
+        [
+          "A condition or requirement: ",
+          {
+            "pattern": "符合条件"
+          },
+          " (meet the conditions), 工作条件 (working conditions)."
+        ],
+        [
+          "Also living or material conditions: 生活条件, 经济条件."
+        ],
+        "条件 is a condition or requirement; 情况 is a situation."
+      ],
+      "examples": [
+        {
+          "zh": "他的条件符合这个工作的要求。",
+          "pinyin": "Tā de tiáojiàn fúhé zhège gōngzuò de yāoqiú.",
+          "en": "His qualifications meet the requirements of this job."
+        },
+        {
+          "zh": "现在的生活条件比以前好多了。",
+          "pinyin": "Xiànzài de shēnghuó tiáojiàn bǐ yǐqián hǎo duō le.",
+          "en": "Living conditions now are much better than before."
+        }
+      ]
+    },
+    {
+      "hanzi": "富",
+      "pinyin": "fù",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "rich, wealthy",
+      "shortMeaning": "rich",
+      "usage": [
+        "Rich, wealthy: 很富, 富人 (rich people). In everyday speech 有钱 or 富有 is more common than 富 alone.",
+        "Also in compounds: 富有 (wealthy), 丰富 (rich, abundant).",
+        "富 is the opposite of 穷 (poor)."
+      ],
+      "examples": [
+        {
+          "zh": "他家很富，但是他生活很简单。",
+          "pinyin": "Tā jiā hěn fù, dànshì tā shēnghuó hěn jiǎndān.",
+          "en": "His family is very rich, but he lives very simply."
+        },
+        {
+          "zh": "有的人很富，可是并不快乐。",
+          "pinyin": "Yǒude rén hěn fù, kěshì bìng bú kuàilè.",
+          "en": "Some people are very rich, but they are not happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "穷",
+      "pinyin": "qióng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "poor, impoverished",
+      "shortMeaning": "poor",
+      "usage": [
+        [
+          "Having little money: ",
+          {
+            "pattern": "很穷"
+          },
+          ", 穷人 (poor people)."
+        ],
+        [
+          "Often contrasted with 富: 不管穷还是富……"
+        ],
+        "穷 is poor in money; 困难 can mean hardship but is not the same as being poor."
+      ],
+      "examples": [
+        {
+          "zh": "他小时候家里很穷，所以学习特别努力。",
+          "pinyin": "Tā xiǎoshíhou jiā lǐ hěn qióng, suǒyǐ xuéxí tèbié nǔlì.",
+          "en": "His family was very poor when he was young, so he studied especially hard."
+        },
+        {
+          "zh": "穷并不一定不幸福，关键是怎么看待生活。",
+          "pinyin": "Qióng bìng bù yídìng bú xìngfú, guānjiàn shì zěnme kàndài shēnghuó.",
+          "en": "Being poor does not necessarily mean being unhappy; the key is how you look at life."
+        }
+      ]
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": [
+        "verb",
+        "particle"
+      ],
+      "meaning": "to wait; and so on, etc.",
+      "shortMeaning": "to wait / etc.",
+      "usage": [
+        [
+          "To wait: ",
+          {
+            "pattern": "等 + person/thing"
+          },
+          ", e.g. 等我一下 (wait for me a moment), 等车."
+        ],
+        [
+          "After a list, “and so on”: ",
+          {
+            "pattern": "……等"
+          },
+          ", e.g. 苹果、香蕉等水果."
+        ],
+        "等 as “wait” is a verb. 等等 also means “and so on”."
+      ],
+      "examples": [
+        {
+          "zh": "请在门口等我，我马上就下来。",
+          "pinyin": "Qǐng zài ménkǒu děng wǒ, wǒ mǎshàng jiù xiàlái.",
+          "en": "Please wait for me at the door; I’ll come down right away."
+        },
+        {
+          "zh": "桌子上放着苹果、香蕉、糖等东西。",
+          "pinyin": "Zhuōzi shàng fàng zhe píngguǒ, xiāngjiāo, táng děng dōngxi.",
+          "en": "On the table there are apples, bananas, sweets and so on."
+        }
+      ]
+    },
+    {
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "pos": [
+        "preposition",
+        "conjunction"
+      ],
+      "meaning": "due to, because of, owing to",
+      "shortMeaning": "due to",
+      "usage": [
+        [
+          "Introduces a cause: ",
+          {
+            "pattern": "由于 + cause，……"
+          },
+          ", e.g. 由于下雨，比赛推迟了。"
+        ],
+        [
+          "Can be followed by 的 and a noun: 由于天气的原因."
+        ],
+        "由于 is more formal than 因为. It is often used in writing."
+      ],
+      "examples": [
+        {
+          "zh": "由于堵车，他上班迟到了。",
+          "pinyin": "Yóuyú dǔchē, tā shàngbān chídào le.",
+          "en": "Because of a traffic jam, he was late for work."
+        },
+        {
+          "zh": "由于准备得很充分，她考试考得很好。",
+          "pinyin": "Yóuyú zhǔnbèi de hěn chōngfèn, tā kǎoshì kǎo de hěn hǎo.",
+          "en": "Because she had prepared thoroughly, she did very well in the exam."
+        }
+      ]
+    },
+    {
+      "hanzi": "比如",
+      "pinyin": "bǐrú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "for example, such as",
+      "shortMeaning": "for example",
+      "usage": [
+        [
+          "Introduces an example: ",
+          {
+            "pattern": "比如 + example"
+          },
+          ", e.g. 我喜欢运动，比如打球、游泳。"
+        ],
+        [
+          "Often followed by ",
+          {
+            "pattern": "说"
+          },
+          ": 比如说 (for example)."
+        ],
+        "比如 is similar to 例如. 比如 is more common in speech; 例如 is more common in writing."
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢吃水果，比如苹果和香蕉。",
+          "pinyin": "Wǒ xǐhuan chī shuǐguǒ, bǐrú píngguǒ hé xiāngjiāo.",
+          "en": "I like eating fruit, for example apples and bananas."
+        },
+        {
+          "zh": "有很多方法可以放松，比如说听音乐、散步。",
+          "pinyin": "Yǒu hěn duō fāngfǎ kěyǐ fàngsōng, bǐrú shuō tīng yīnyuè, sànbù.",
+          "en": "There are many ways to relax, for example listening to music and taking walks."
+        }
+      ]
+    },
+    {
+      "hanzi": "橡皮",
+      "pinyin": "xiàngpí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "eraser; rubber",
+      "shortMeaning": "eraser / rubber",
+      "usage": [
+        [
+          "Most often an eraser: ",
+          {
+            "pattern": "一块橡皮"
+          },
+          " (an eraser), 用橡皮擦掉."
+        ],
+        "Also the material rubber: 橡皮筋 (rubber band).",
+        "As stationery, 橡皮 is an eraser; 橡皮擦 is also common."
+      ],
+      "examples": [
+        {
+          "zh": "我的橡皮不见了，你有吗？",
+          "pinyin": "Wǒ de xiàngpí bú jiàn le, nǐ yǒu ma?",
+          "en": "My eraser is missing. Do you have one?"
+        },
+        {
+          "zh": "写错了字，用橡皮擦掉就可以了。",
+          "pinyin": "Xiě cuò le zì, yòng xiàngpí cā diào jiù kěyǐ le.",
+          "en": "If you write a character wrong, you can erase it with an eraser."
+        }
+      ]
+    },
+    {
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sugar; sweets, candy",
+      "shortMeaning": "sugar / candy",
+      "usage": [
+        [
+          "Sugar: ",
+          {
+            "pattern": "放糖"
+          },
+          " (add sugar), 白糖 (white sugar)."
+        ],
+        [
+          "Sweets: 一块糖 (a sweet), 吃糖."
+        ],
+        "糖 can mean sugar or a sweet. Context shows which: 咖啡里放糖 is sugar; 孩子爱吃糖 is sweets."
+      ],
+      "examples": [
+        {
+          "zh": "咖啡里请不要放糖，我不喜欢甜的。",
+          "pinyin": "Kāfēi lǐ qǐng búyào fàng táng, wǒ bù xǐhuan tián de.",
+          "en": "Please don’t put sugar in the coffee; I don’t like sweet things."
+        },
+        {
+          "zh": "孩子们都喜欢吃糖，但是吃太多对牙不好。",
+          "pinyin": "Háizimen dōu xǐhuan chī táng, dànshì chī tài duō duì yá bù hǎo.",
+          "en": "Children all like eating sweets, but eating too many is bad for the teeth."
+        }
+      ]
+    },
+    {
+      "hanzi": "低",
+      "pinyin": "dī",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "low; to lower",
+      "shortMeaning": "low",
+      "usage": [
+        [
+          "Low in height, level, price or voice: ",
+          {
+            "pattern": "很低"
+          },
+          ", 价格低, 声音低."
+        ],
+        [
+          "As a verb, “to lower”: 低头 (lower one’s head)."
+        ],
+        "低 is the opposite of 高 (high). 矮 is short in height for people or objects."
+      ],
+      "examples": [
+        {
+          "zh": "这双鞋的价格比那双低一些。",
+          "pinyin": "Zhè shuāng xié de jiàgé bǐ nà shuāng dī yìxiē.",
+          "en": "The price of this pair of shoes is a bit lower than that pair."
+        },
+        {
+          "zh": "请把声音放低一点儿，孩子正在睡觉。",
+          "pinyin": "Qǐng bǎ shēngyīn fàng dī yìdiǎnr, háizi zhèngzài shuìjiào.",
+          "en": "Please lower your voice a little; the child is sleeping."
+        }
+      ]
+    },
+    {
+      "hanzi": "答案",
+      "pinyin": "dá'àn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "answer, solution (to a question)",
+      "shortMeaning": "answer",
+      "usage": [
+        [
+          "The answer to a question or problem: ",
+          {
+            "pattern": "正确的答案"
+          },
+          " (the correct answer), 找答案."
+        ],
+        "Measure word 个.",
+        "答案 is the answer itself; 回答 is the act of answering. The apostrophe in dá'àn separates the syllables dá and àn."
+      ],
+      "examples": [
+        {
+          "zh": "这道题的答案是什么？",
+          "pinyin": "Zhè dào tí de dá'àn shì shénme?",
+          "en": "What is the answer to this question?"
+        },
+        {
+          "zh": "他想了很久，终于找到了答案。",
+          "pinyin": "Tā xiǎng le hěn jiǔ, zhōngyú zhǎodào le dá'àn.",
+          "en": "He thought for a long time and finally found the answer."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "礼拜天 · 空儿 · 母亲 · 不过 · 永远 · 方向 · 优秀 · 硕士 · 翻译 · 确实 · 兴奋 · 拉 · 建议 · 职业 · 关键 · 将来 · 发展 · 躺 · 困 · 经济 · 条件 · 富 · 穷 · 等 · 由于 · 比如 · 橡皮 · 糖 · 低 · 答案"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个",
+            {
+              "blank": ""
+            },
+            "你有空儿吗？我们一起去打球吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天我有",
+            {
+              "blank": ""
+            },
+            "，我们一起去看电影吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "是一位老师，她对学生非常耐心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服很好看，",
+            {
+              "blank": ""
+            },
+            "有点儿贵。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我会",
+            {
+              "blank": ""
+            },
+            "记得你对我的帮助。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对不起，我走错",
+            {
+              "blank": ""
+            },
+            "了，请问地铁站在哪里？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她是我们班最",
+            {
+              "blank": ""
+            },
+            "的学生之一。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她大学毕业以后，又去读了",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把这句话",
+            {
+              "blank": ""
+            },
+            "成中文。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这部电影",
+            {
+              "blank": ""
+            },
+            "很好看，我已经看了两遍。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到明天要去旅行，孩子们",
+            {
+              "blank": ""
+            },
+            "得睡不着。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "一下门，门有点儿重。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "医生",
+            {
+              "blank": ""
+            },
+            "他多运动，少吃甜的东西。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你将来想做什么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学好中文的",
+            {
+              "blank": ""
+            },
+            "是多听多说。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "我想成为一名优秀的翻译。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这几年这个城市",
+            {
+              "blank": ""
+            },
+            "得很快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他累了，",
+            {
+              "blank": ""
+            },
+            "在沙发上休息了一会儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我昨晚睡得太晚，今天上课的时候很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个国家的",
+            {
+              "blank": ""
+            },
+            "发展得很快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他的",
+            {
+              "blank": ""
+            },
+            "符合这个工作的要求。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他家很",
+            {
+              "blank": ""
+            },
+            "，但是他生活很简单。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他小时候家里很",
+            {
+              "blank": ""
+            },
+            "，所以学习特别努力。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请在门口",
+            {
+              "blank": ""
+            },
+            "我，我马上就下来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "堵车，他上班迟到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我喜欢吃水果，",
+            {
+              "blank": ""
+            },
+            "苹果和香蕉。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "不见了，你有吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "咖啡里请不要放",
+            {
+              "blank": ""
+            },
+            "，我不喜欢甜的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双鞋的价格比那双",
+            {
+              "blank": ""
+            },
+            "一些。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这道题的",
+            {
+              "blank": ""
+            },
+            "是什么？"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "礼拜天（这个礼拜天你有空儿吗？…… Are you free this Sunday?…）",
+            "空儿（明天我有空儿…… I’m free tomorrow…）",
+            "母亲（我的母亲是一位老师…… My mother is a teacher…）",
+            "不过（……不过有点儿贵。 …but it is a bit expensive.）",
+            "永远（我会永远记得…… I will always remember…）",
+            "方向（……我走错方向了…… …I’ve gone in the wrong direction…）",
+            "优秀（她是我们班最优秀的学生之一。 She is one of the most outstanding students in our class.）",
+            "硕士（……又去读了硕士。 …she went on to study for a master’s degree.）",
+            "翻译（请把这句话翻译成中文。 Please translate this sentence into Chinese.）",
+            "确实（这部电影确实很好看…… This film is indeed very good…）",
+            "兴奋（……孩子们兴奋得睡不着。 …the children were so excited that they couldn’t sleep.）",
+            "拉（请拉一下门…… Please pull the door…）",
+            "建议（医生建议他多运动…… The doctor suggested that he exercise more…）",
+            "职业（你将来想做什么职业？ What occupation would you like to have in the future?）",
+            "关键（学好中文的关键是多听多说。 The key to learning Chinese well is to listen and speak more.）",
+            "将来（将来我想成为一名优秀的翻译。 In the future I want to become an outstanding translator.）",
+            "发展（……这个城市发展得很快。 …this city has developed very quickly.）",
+            "躺（……躺在沙发上休息了一会儿。 …lay on the sofa to rest for a while.）",
+            "困（……今天上课的时候很困。 …I was very sleepy in class today.）",
+            "经济（这个国家的经济发展得很快。 This country’s economy is developing very quickly.）",
+            "条件（他的条件符合这个工作的要求。 His qualifications meet the requirements of this job.）",
+            "富（他家很富…… His family is very rich…）",
+            "穷（他小时候家里很穷…… His family was very poor when he was young…）",
+            "等（请在门口等我…… Please wait for me at the door…）",
+            "由于（由于堵车…… Because of a traffic jam…）",
+            "比如（……比如苹果和香蕉。 …for example apples and bananas.）",
+            "橡皮（我的橡皮不见了…… My eraser is missing…）",
+            "糖（咖啡里请不要放糖…… Please don’t put sugar in the coffee…）",
+            "低（……比那双低一些。 …a bit lower than that pair.）",
+            "答案（这道题的答案是什么？ What is the answer to this question?）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I’m free this Sunday. I suggest we go and see a film together.”",
+        "Translate into Chinese: “In the future I want to be a translator, but the key is to study hard now.”",
+        "Translate into Chinese: “Because of the traffic jam, he was late, but he still arrived before the meeting.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "医生建议他多运动，少吃甜的东西。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "他小时候家里很穷，所以学习特别努力。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天我有（　），我们一起去吃饭吧。"
+          },
+          " A. 空儿　B. 糖　C. 橡皮"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件衣服很好看，（　）有点儿贵。"
+          },
+          " A. 不过　B. 由于　C. 比如"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请把这篇文章（　）成英文。"
+          },
+          " A. 翻译　B. 发展　C. 建议"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我昨晚没睡好，现在很（　），想躺一会儿。"
+          },
+          " A. 困　B. 低　C. 富"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "幸福的（　）是什么？每个人的想法都不一样。"
+          },
+          " A. 答案　B. 方向　C. 条件"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "将来"
+          },
+          " and ",
+          {
+            "zh": "以后"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "由于下雨，所以比赛推迟了。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "这个礼拜天我有空儿，我建议我们一起去看电影。",
+          "将来我想当翻译，不过关键是现在要努力学习。",
+          "由于堵车，他迟到了，不过他还是在会议以前到了。",
+          "The doctor suggested that he exercise more and eat fewer sweet things.",
+          "His family was very poor when he was young, so he studied especially hard.",
+          "A. 空儿 — “I’m free tomorrow; let’s go and eat together.”",
+          "A. 不过 — “This piece of clothing looks nice, but it is a bit expensive.”",
+          "A. 翻译 — “Please translate this article into English.”",
+          "A. 困 — “I didn’t sleep well last night and I’m very sleepy now; I want to lie down for a while.”",
+          "A. 答案 — “What is the answer to happiness? Everyone thinks differently.”",
+          "将来 refers to the future, often a fairly distant future (将来我想当医生). 以后 means “later” or “after that” and can be soon or far (下课以后我们去吃饭).",
+          {
+            "lang": "zh-Hans",
+            "content": "由于下雨，比赛推迟了。（“由于”已经表示原因，后面一般不再用“所以”。也可以说：因为下雨，所以比赛推迟了。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小云",
+          "text": [
+            "妈，这个",
+            {
+              "blank": "（1）"
+            },
+            "你有",
+            {
+              "blank": "（2）"
+            },
+            "吗？我想和你聊聊我",
+            {
+              "blank": "（3）"
+            },
+            "的打算。"
+          ]
+        },
+        {
+          "speaker": "母亲",
+          "text": "有空儿。你想做什么？"
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "我想读",
+            {
+              "blank": "（4）"
+            },
+            "，以后当一名",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "母亲",
+          "text": [
+            "这个想法很好。",
+            {
+              "blank": "（6）"
+            },
+            "，读书很辛苦，你要有准备。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": "我知道。我觉得幸福的标准不是钱多钱少。"
+        },
+        {
+          "speaker": "母亲",
+          "text": [
+            "对。有的人很",
+            {
+              "blank": "（7）"
+            },
+            "，但是",
+            {
+              "blank": "（8）"
+            },
+            "不快乐；有的人生活",
+            {
+              "blank": "（9）"
+            },
+            "一般，但是很满足。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "所以我想做自己喜欢的",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "母亲",
+          "text": "好，妈妈支持你。累了就休息一会儿，别太累。"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "礼拜天 · 空儿 · 将来 · 硕士 · 翻译 · 不过 · 富 · 确实 · 条件 · 职业"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小云将来想做什么？她觉得幸福的标准是什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）礼拜天　（2）空儿　（3）将来　（4）硕士　（5）翻译　（6）不过　（7）富　（8）确实　（9）条件　（10）职业"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小云将来想读硕士，以后当一名翻译。她觉得幸福的标准不是钱多钱少，而是做自己喜欢的职业。"
+          },
+          "In the future Xiaoyun wants to study for a master’s degree and become a translator. She thinks the standard of happiness is not how much money one has, but doing a job one likes."
+        ]
+      }
+    }
+  ]
+}
