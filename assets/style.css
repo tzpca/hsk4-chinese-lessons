@@ -282,7 +282,7 @@ section.word, section.exercises, section.dialogues, details.toc, #top { scroll-m
 .flash-card-top { display: flex; justify-content: flex-end; padding: 12px 16px 0; }
 .flag-btn { font: inherit; font-size: 0.9rem; font-weight: 600; min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); cursor: pointer; max-width: 100%; }
 .flag-btn[aria-pressed="true"] { background: #fde8c8; border-color: #d9a441; color: var(--ink); }
-.flash-card { display: block; cursor: pointer; padding: 8px 28px 26px; border-radius: 0 0 var(--radius) var(--radius); }
+.flash-card { display: block; touch-action: pan-y; cursor: pointer; padding: 8px 28px 26px; border-radius: 0 0 var(--radius) var(--radius); }
 .flash-card.is-front { min-height: 260px; display: flex; }
 .flash-front { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; padding: 16px 0; }
 .flash-hanzi { font-size: 4.5rem; font-weight: 600; line-height: 1.2; letter-spacing: 0.04em; overflow-wrap: anywhere; }
@@ -290,6 +290,8 @@ section.word, section.exercises, section.dialogues, details.toc, #top { scroll-m
 .flash-back .word-head { padding-right: 0; }
 .flash-source { color: var(--muted); font-size: 0.9rem; margin: 20px 0 0; }
 
+#flash-stage { scroll-margin-top: 120px; }
+.flash-controls-top { margin: 0 0 12px; }
 .flash-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 12px; }
 .flash-btn { font: inherit; font-size: 0.95rem; font-weight: 600; min-height: 44px; padding: 6px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--ink); cursor: pointer; }
 .flash-btn.flash-flip { background: var(--accent); border-color: var(--accent); color: #fff; }
