@@ -166,7 +166,41 @@
       }
     }
     matches.sort(function (a, b) { return a.start - b.start; });
+    matches = matches.filter(function (m) { return !isBlockedSingle(text, m); });
     return matches;
+  }
+
+  /* Context guards for single-character words: drop links where the character is a
+     different word, a grammatical particle, or part of a name. */
+  var HAN = /[\u3400-\u9fff]/;
+  var DE_GET_NEXT = "到了第奖";                 // 得 dé: 得到, 得了, 得第一名, 得奖
+  var NAME_FORMS = ["小刚", "小云"];           // character names used in Exercise C
+  var SKIP_LEFT = { "干": "肤儿太较", "擦": "皮" }; // 皮肤干/有点儿干/太干/比较干 (gān); 橡皮擦
+  var SKIP_RIGHT = { "火": "车" };             // 火车
+  var SKIP_FORMS = { "空": ["两空", "在空里"] }; // kòng "blank"
+
+  function isBlockedSingle(text, m) {
+    if (m.end - m.start !== 1) return false;
+    var w = m.word;
+    var prev = m.start > 0 ? text.charAt(m.start - 1) : "";
+    var next = text.charAt(m.end);
+    if (w === "得") {
+      if (!HAN.test(prev) && !HAN.test(next)) return false; // cited alone or answer label
+      if (next && DE_GET_NEXT.indexOf(next) !== -1) return false;
+      return true;                                         // particle de, modal děi
+    }
+    for (var i = 0; i < NAME_FORMS.length; i++) {
+      if (NAME_FORMS[i].charAt(1) === w && prev === NAME_FORMS[i].charAt(0)) return true;
+    }
+    if (SKIP_LEFT[w] && prev && SKIP_LEFT[w].indexOf(prev) !== -1) return true;
+    if (SKIP_RIGHT[w] && next && SKIP_RIGHT[w].indexOf(next) !== -1) return true;
+    var forms = SKIP_FORMS[w] || [];
+    for (var f = 0; f < forms.length; f++) {
+      for (var k = forms[f].indexOf(w); k !== -1; k = forms[f].indexOf(w, k + 1)) {
+        if (m.start - k >= 0 && text.substr(m.start - k, forms[f].length) === forms[f]) return true;
+      }
+    }
+    return false;
   }
 
   /* Fallback without Intl.Segmenter: plain longest match, multi-character words only. */

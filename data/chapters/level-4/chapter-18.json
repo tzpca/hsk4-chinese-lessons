@@ -1,0 +1,1653 @@
+{
+  "schemaVersion": 2,
+  "id": "18",
+  "title": "科技与世界 (Technology and the World)",
+  "words": [
+    {
+      "hanzi": "降落",
+      "pinyin": "jiàngluò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to descend, to land (of an aircraft)",
+      "shortMeaning": "to land / descend",
+      "usage": [
+        [
+          "Of a plane landing: ",
+          {
+            "pattern": "飞机降落"
+          },
+          ", 安全降落。"
+        ],
+        "Opposite: 起飞 (to take off).",
+        "降落 is used for aircraft or falling objects; 下降 is for numbers or temperature going down."
+      ],
+      "examples": [
+        {
+          "zh": "飞机已经安全降落在北京机场了。",
+          "pinyin": "Fēijī yǐjīng ānquán jiàngluò zài Běijīng jīchǎng le.",
+          "en": "The plane has already landed safely at Beijing Airport."
+        },
+        {
+          "zh": "因为天气不好，这架飞机推迟了降落时间。",
+          "pinyin": "Yīnwèi tiānqì bù hǎo, zhè jià fēijī tuīchí le jiàngluò shíjiān.",
+          "en": "Because of bad weather, this plane delayed its landing time."
+        }
+      ]
+    },
+    {
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "pos": [
+        "noun",
+        "adjective"
+      ],
+      "meaning": "fire, flame; popular, thriving; angry",
+      "shortMeaning": "fire / popular",
+      "usage": [
+        [
+          "Fire: ",
+          {
+            "pattern": "着火"
+          },
+          " (catch fire), 小心火。 Measure word 团 or 把."
+        ],
+        [
+          "Popular (informal): ",
+          {
+            "pattern": "很火"
+          },
+          ", 这家店最近很火。"
+        ],
+        "Also anger: 发火 (lose one’s temper). 火车 is a train."
+      ],
+      "examples": [
+        {
+          "zh": "在森林里一定不要随便用火，非常危险。",
+          "pinyin": "Zài sēnlín lǐ yídìng búyào suíbiàn yòng huǒ, fēicháng wēixiǎn.",
+          "en": "In the forest you must never use fire carelessly; it is very dangerous."
+        },
+        {
+          "zh": "这个新网站最近在年轻人中很火。",
+          "pinyin": "Zhège xīn wǎngzhàn zuìjìn zài niánqīngrén zhōng hěn huǒ.",
+          "en": "This new website has been very popular among young people recently."
+        }
+      ]
+    },
+    {
+      "hanzi": "作者",
+      "pinyin": "zuòzhě",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "author, writer",
+      "shortMeaning": "author",
+      "usage": [
+        [
+          "The person who wrote a book or article: ",
+          {
+            "pattern": "这本书的作者"
+          },
+          "。 Measure word 个 or 位."
+        ],
+        "Common combination: 作者简介 (author’s bio).",
+        "作者 is the author of a specific work; 作家 is a writer by profession."
+      ],
+      "examples": [
+        {
+          "zh": "你知道这本书的作者是谁吗？",
+          "pinyin": "Nǐ zhīdào zhè běn shū de zuòzhě shì shéi ma?",
+          "en": "Do you know who the author of this book is?"
+        },
+        {
+          "zh": "这篇文章的作者用简单的语言介绍了复杂的科技知识。",
+          "pinyin": "Zhè piān wénzhāng de zuòzhě yòng jiǎndān de yǔyán jièshào le fùzá de kējì zhīshi.",
+          "en": "The author of this article introduced complex scientific and technological knowledge in simple language."
+        }
+      ]
+    },
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "traffic, transport, communications",
+      "shortMeaning": "traffic / transport",
+      "usage": [
+        [
+          "Transport and traffic: ",
+          {
+            "pattern": "交通方便"
+          },
+          ", 公共交通 (public transport)."
+        ],
+        "Common combinations: 交通规则 (traffic rules), 交通事故。",
+        "交通 covers roads, vehicles and transit systems; 堵车 is a traffic jam."
+      ],
+      "examples": [
+        {
+          "zh": "这里离地铁站很近，交通非常方便。",
+          "pinyin": "Zhèlǐ lí dìtiězhàn hěn jìn, jiāotōng fēicháng fāngbiàn.",
+          "en": "This place is very close to the subway station, so transport is very convenient."
+        },
+        {
+          "zh": "大家都要遵守交通规则，注意安全。",
+          "pinyin": "Dàjiā dōu yào zūnshǒu jiāotōng guīzé, zhùyì ānquán.",
+          "en": "Everyone should obey traffic rules and pay attention to safety."
+        }
+      ]
+    },
+    {
+      "hanzi": "技术",
+      "pinyin": "jìshù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "technology, technique, skill",
+      "shortMeaning": "technology / technique",
+      "usage": [
+        [
+          "Technology or technical skill: ",
+          {
+            "pattern": "科学技术"
+          },
+          ", 互联网技术, 技术很高。"
+        ],
+        "Measure word 项 or 种: 一项新技术。",
+        "技术 is technology or technique; 科技 is science and technology."
+      ],
+      "examples": [
+        {
+          "zh": "随着互联网技术的发展，人们联系更方便了。",
+          "pinyin": "Suízhe hùliánwǎng jìshù de fāzhǎn, rénmen liánxì gèng fāngbiàn le.",
+          "en": "With the development of Internet technology, it is easier for people to stay in touch."
+        },
+        {
+          "zh": "这项新技术大大提高了工作的速度。",
+          "pinyin": "Zhè xiàng xīn jìshù dàdà tígāo le gōngzuò de sùdù.",
+          "en": "This new technology has greatly increased the speed of work."
+        }
+      ]
+    },
+    {
+      "hanzi": "是否",
+      "pinyin": "shìfǒu",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "whether (or not)",
+      "shortMeaning": "whether (or not)",
+      "usage": [
+        [
+          "Before a verb or adjective: ",
+          {
+            "pattern": "是否 + verb/adjective"
+          },
+          ", e.g. 是否同意。"
+        ],
+        "Formal equivalent of 是不是.",
+        "是否 is common in written Chinese and formal notices; 是不是 is used in everyday speech."
+      ],
+      "examples": [
+        {
+          "zh": "请确认你的地址和电话号码是否正确。",
+          "pinyin": "Qǐng quèrèn nǐ de dìzhǐ hé diànhuà hàomǎ shìfǒu zhèngquè.",
+          "en": "Please confirm whether your address and phone number are correct."
+        },
+        {
+          "zh": "我还不知道明天是否会下雨。",
+          "pinyin": "Wǒ hái bù zhīdào míngtiān shìfǒu huì xià yǔ.",
+          "en": "I still don’t know whether it will rain tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "秒",
+      "pinyin": "miǎo",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "second (unit of time)",
+      "shortMeaning": "second (time)",
+      "usage": [
+        [
+          "Unit of time (1/60 of a minute): ",
+          {
+            "pattern": "number + 秒"
+          },
+          ", e.g. 十秒, 三十秒钟。"
+        ],
+        "Also 秒针 (second hand of a clock).",
+        "秒 is a second; 分钟 is a minute; 小时 is an hour."
+      ],
+      "examples": [
+        {
+          "zh": "一分钟有六十秒。",
+          "pinyin": "Yì fēnzhōng yǒu liùshí miǎo.",
+          "en": "There are sixty seconds in a minute."
+        },
+        {
+          "zh": "用手机付款，几秒钟就可以完成。",
+          "pinyin": "Yòng shǒujī fùkuǎn, jǐ miǎozhōng jiù kěyǐ wánchéng.",
+          "en": "Paying by mobile phone can be completed in just a few seconds."
+        }
+      ]
+    },
+    {
+      "hanzi": "方式",
+      "pinyin": "fāngshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "way, manner, style, method",
+      "shortMeaning": "way / manner",
+      "usage": [
+        [
+          "A way of doing or living: ",
+          {
+            "pattern": "生活方式"
+          },
+          ", 付款方式, 联系方式。"
+        ],
+        "Measure word 种: 一种方式。",
+        "方式 is a way or style of doing something; 方法 is a concrete method for solving a problem."
+      ],
+      "examples": [
+        {
+          "zh": "互联网改变了人们的生活方式。",
+          "pinyin": "Hùliánwǎng gǎibiàn le rénmen de shēnghuó fāngshì.",
+          "en": "The Internet has changed people’s way of life."
+        },
+        {
+          "zh": "这家商店支持多种付款方式。",
+          "pinyin": "Zhè jiā shāngdiàn zhīchí duō zhǒng fùkuǎn fāngshì.",
+          "en": "This shop supports multiple payment methods."
+        }
+      ]
+    },
+    {
+      "hanzi": "受不了",
+      "pinyin": "shòubuliǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "cannot stand, cannot bear, unbearable",
+      "shortMeaning": "cannot bear",
+      "usage": [
+        [
+          "Cannot endure something: ",
+          {
+            "pattern": "受不了 + noun"
+          },
+          ", or ",
+          {
+            "pattern": "……得受不了"
+          },
+          "。"
+        ],
+        "The negative potential form of 受 (endure); 不 is neutral in tone.",
+        "受不了 is colloquial and strong; 忍不住 means “cannot help (doing something)”."
+      ],
+      "examples": [
+        {
+          "zh": "今天的天气热得让人受不了。",
+          "pinyin": "Jīntiān de tiānqì rè de ràng rén shòu bu liǎo.",
+          "en": "Today’s weather is unbearably hot."
+        },
+        {
+          "zh": "楼上太吵了，我真受不了。",
+          "pinyin": "Lóushàng tài chǎo le, wǒ zhēn shòu bu liǎo.",
+          "en": "It’s too noisy upstairs; I really can’t stand it."
+        }
+      ]
+    },
+    {
+      "hanzi": "日记",
+      "pinyin": "rìjì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "diary, journal",
+      "shortMeaning": "diary",
+      "usage": [
+        [
+          "Measure word 篇 for an entry, 本 for a diary book: ",
+          {
+            "pattern": "写日记"
+          },
+          ", 一篇日记。"
+        ],
+        "Common combination: 记日记 (keep a diary).",
+        "日 is day and 记 is record. 笔记本 is a notebook."
+      ],
+      "examples": [
+        {
+          "zh": "她养成了每天晚上写日记的习惯。",
+          "pinyin": "Tā yǎngchéng le měi tiān wǎnshang xiě rìjì de xíguàn.",
+          "en": "She has formed the habit of writing in her diary every evening."
+        },
+        {
+          "zh": "用中文写日记，可以帮助提高写作能力。",
+          "pinyin": "Yòng Zhōngwén xiě rìjì, kěyǐ bāngzhù tígāo xiězuò nénglì.",
+          "en": "Keeping a diary in Chinese can help improve writing ability."
+        }
+      ]
+    },
+    {
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "safe, secure; safety, security",
+      "shortMeaning": "safe / safety",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "很安全"
+          },
+          ", 安全降落。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "注意安全"
+          },
+          ", 交通安全, 网络安全。"
+        ],
+        "安全 is the opposite of 危险 (dangerous)."
+      ],
+      "examples": [
+        {
+          "zh": "在网上付款的时候，一定要注意安全。",
+          "pinyin": "Zài wǎngshàng fùkuǎn de shíhou, yídìng yào zhùyì ānquán.",
+          "en": "When paying online, you must pay attention to security."
+        },
+        {
+          "zh": "这条路修好以后，开车比以前安全多了。",
+          "pinyin": "Zhè tiáo lù xiū hǎo yǐhòu, kāichē bǐ yǐqián ānquán duō le.",
+          "en": "After this road was repaired, driving is much safer than before."
+        }
+      ]
+    },
+    {
+      "hanzi": "密码",
+      "pinyin": "mìmǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "password, passcode, PIN",
+      "shortMeaning": "password",
+      "usage": [
+        [
+          "A secret code: ",
+          {
+            "pattern": "输入密码"
+          },
+          " (enter a password), 忘记密码, 设置密码。"
+        ],
+        "Measure word 个.",
+        "密 means secret and 码 means code. 号码 is a public number such as a phone number."
+      ],
+      "examples": [
+        {
+          "zh": "为了保护账号安全，密码不要设得太简单。",
+          "pinyin": "Wèile bǎohù zhànghào ānquán, mìmǎ búyào shè de tài jiǎndān.",
+          "en": "To protect account security, don’t set your password too simply."
+        },
+        {
+          "zh": "我忘了这个网站的密码，进不去了。",
+          "pinyin": "Wǒ wàng le zhège wǎngzhàn de mìmǎ, jìn bu qù le.",
+          "en": "I forgot my password for this website and can’t log in."
+        }
+      ]
+    },
+    {
+      "hanzi": "允许",
+      "pinyin": "yǔnxǔ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to permit, to allow",
+      "shortMeaning": "to allow / permit",
+      "usage": [
+        [
+          "To allow someone to do something: ",
+          {
+            "pattern": "允许 + person + verb"
+          },
+          ", e.g. 不允许抽烟。"
+        ],
+        "Often in rules or notices: 这里不允许停车。",
+        "允许 is more formal than 让; 禁止 is the opposite (to forbid)."
+      ],
+      "examples": [
+        {
+          "zh": "图书馆里不允许大声说话。",
+          "pinyin": "Túshūguǎn lǐ bù yǔnxǔ dàshēng shuōhuà.",
+          "en": "Talking loudly is not allowed in the library."
+        },
+        {
+          "zh": "如果时间允许，我想去参观一下博物馆。",
+          "pinyin": "Rúguǒ shíjiān yǔnxǔ, wǒ xiǎng qù cānguān yíxià bówùguǎn.",
+          "en": "If time permits, I would like to visit the museum."
+        }
+      ]
+    },
+    {
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "measure word for mountains, bridges, tall buildings, cities; seat",
+      "shortMeaning": "mw for bridges / mountains",
+      "usage": [
+        [
+          "Measure word for large, fixed structures or mountains: ",
+          {
+            "pattern": "一座桥"
+          },
+          ", 一座山, 一座城市。"
+        ],
+        "As a noun in 座位 (seat) and 让座 (give up one’s seat).",
+        "座 counts large fixed things; 栋 counts buildings; 条 counts roads and rivers."
+      ],
+      "examples": [
+        {
+          "zh": "这条河上新建了一座大桥。",
+          "pinyin": "Zhè tiáo hé shàng xīn jiàn le yí zuò dàqiáo.",
+          "en": "A new large bridge has been built over this river."
+        },
+        {
+          "zh": "这座城市的历史非常悠久。",
+          "pinyin": "Zhè zuò chéngshì de lìshǐ fēicháng yōujiǔ.",
+          "en": "This city has a very long history."
+        }
+      ]
+    },
+    {
+      "hanzi": "桥",
+      "pinyin": "qiáo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bridge",
+      "shortMeaning": "bridge",
+      "usage": [
+        [
+          "Measure word 座: ",
+          {
+            "pattern": "一座桥"
+          },
+          "。"
+        ],
+        "Common combinations: 过桥 (cross a bridge), 石桥 (stone bridge), 大桥。",
+        "桥 is a bridge; 路 is a road."
+      ],
+      "examples": [
+        {
+          "zh": "前面有一座桥，过了桥就到邮局了。",
+          "pinyin": "Qiánmiàn yǒu yí zuò qiáo, guò le qiáo jiù dào yóujú le.",
+          "en": "There is a bridge ahead; once you cross the bridge you will reach the post office."
+        },
+        {
+          "zh": "这座桥有几百年的历史，现在仍然很结实。",
+          "pinyin": "Zhè zuò qiáo yǒu jǐ bǎi nián de lìshǐ, xiànzài réngrán hěn jiēshi.",
+          "en": "This bridge has a history of several hundred years and is still very sturdy today."
+        }
+      ]
+    },
+    {
+      "hanzi": "危险",
+      "pinyin": "wēixiǎn",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "dangerous, risky; danger",
+      "shortMeaning": "dangerous / danger",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "很危险"
+          },
+          ", 危险的动作。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "有危险"
+          },
+          ", 遇到危险。"
+        ],
+        "危险 is the opposite of 安全 (safe)."
+      ],
+      "examples": [
+        {
+          "zh": "一边开车一边看手机非常危险。",
+          "pinyin": "Yìbiān kāichē yìbiān kàn shǒujī fēicháng wēixiǎn.",
+          "en": "Looking at your phone while driving is very dangerous."
+        },
+        {
+          "zh": "遇到危险的时候，要保持冷静，及时找警察帮忙。",
+          "pinyin": "Yùdào wēixiǎn de shíhou, yào bǎochí lěngjìng, jíshí zhǎo jǐngchá bāngmáng.",
+          "en": "When you encounter danger, stay calm and promptly ask the police for help."
+        }
+      ]
+    },
+    {
+      "hanzi": "接着",
+      "pinyin": "jiēzhe",
+      "pos": [
+        "adverb",
+        "verb"
+      ],
+      "meaning": "then, right after; to continue, to follow",
+      "shortMeaning": "then / to continue",
+      "usage": [
+        [
+          "Links two actions in sequence: ",
+          {
+            "pattern": "先……，接着……"
+          },
+          "。"
+        ],
+        "Also “to continue”: 接着说 (go on talking), 接着干。",
+        "The second syllable is neutral: jiēzhe. 接着 is close to 然后, but suggests the next action follows immediately."
+      ],
+      "examples": [
+        {
+          "zh": "他先吃完了早饭，接着就去上班了。",
+          "pinyin": "Tā xiān chī wán le zǎofàn, jiēzhe jiù qù shàngbān le.",
+          "en": "He finished breakfast first, and then went straight to work."
+        },
+        {
+          "zh": "休息五分钟以后，我们接着讨论下一个问题。",
+          "pinyin": "Xiūxi wǔ fēnzhōng yǐhòu, wǒmen jiēzhe tǎolùn xià yí ge wèntí.",
+          "en": "After a five-minute break, we will go on to discuss the next question."
+        }
+      ]
+    },
+    {
+      "hanzi": "警察",
+      "pinyin": "jǐngchá",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "police, police officer",
+      "shortMeaning": "police",
+      "usage": [
+        [
+          "Measure word 名 or 位: ",
+          {
+            "pattern": "一名警察"
+          },
+          ", 找警察帮忙。"
+        ],
+        "Common combinations: 交通警察 (traffic police), 警察局。",
+        "警察 can refer to an individual officer or the police in general."
+      ],
+      "examples": [
+        {
+          "zh": "迷路以后，他向路边的警察问路。",
+          "pinyin": "Mílù yǐhòu, tā xiàng lùbiān de jǐngchá wènlù.",
+          "en": "After getting lost, he asked a police officer by the road for directions."
+        },
+        {
+          "zh": "警察很快就抓住了那个小偷。",
+          "pinyin": "Jǐngchá hěn kuài jiù zhuā zhù le nàge xiǎotōu.",
+          "en": "The police quickly caught that thief."
+        }
+      ]
+    },
+    {
+      "hanzi": "抓",
+      "pinyin": "zhuā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to grab, to catch, to seize; to scratch",
+      "shortMeaning": "to grab / catch",
+      "usage": [
+        [
+          "To catch or arrest: ",
+          {
+            "pattern": "抓住"
+          },
+          ", 抓小偷。"
+        ],
+        [
+          "To seize a chance or time: ",
+          {
+            "pattern": "抓紧时间"
+          },
+          " (make the best of time), 抓住机会。"
+        ],
+        "抓 is to grab or catch firmly; 拿 is to take or hold."
+      ],
+      "examples": [
+        {
+          "zh": "我们要抓住这次难得的机会。",
+          "pinyin": "Wǒmen yào zhuā zhù zhè cì nándé de jīhuì.",
+          "en": "We should seize this rare opportunity."
+        },
+        {
+          "zh": "时间不多了，大家抓紧时间完成任务吧。",
+          "pinyin": "Shíjiān bù duō le, dàjiā zhuājǐn shíjiān wánchéng rènwu ba.",
+          "en": "There isn’t much time left; let’s hurry and finish the task."
+        }
+      ]
+    },
+    {
+      "hanzi": "咸",
+      "pinyin": "xián",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "salty",
+      "shortMeaning": "salty",
+      "usage": [
+        [
+          "Tasting of salt: ",
+          {
+            "pattern": "很咸"
+          },
+          ", 太咸了。"
+        ],
+        "Common combination: 咸菜 (pickled vegetables).",
+        "咸 is salty; 甜 is sweet; 辣 is spicy; 酸 is sour; 苦 is bitter."
+      ],
+      "examples": [
+        {
+          "zh": "这道菜盐放多了，吃起来有点儿咸。",
+          "pinyin": "Zhè dào cài yán fàng duō le, chī qǐlái yǒudiǎnr xián.",
+          "en": "Too much salt was put in this dish; it tastes a bit salty."
+        },
+        {
+          "zh": "少吃太咸的食物，对身体健康有好处。",
+          "pinyin": "Shǎo chī tài xián de shíwù, duì shēntǐ jiànkāng yǒu hǎochu.",
+          "en": "Eating less overly salty food is good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "矿泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mineral water",
+      "shortMeaning": "mineral water",
+      "usage": [
+        [
+          "Measure word 瓶 or 箱: ",
+          {
+            "pattern": "一瓶矿泉水"
+          },
+          "。"
+        ],
+        "Literally 矿泉 (mineral spring) + 水 (water).",
+        "矿泉水 is bottled mineral water; 白开水 is boiled water."
+      ],
+      "examples": [
+        {
+          "zh": "爬山的时候，别忘了带两瓶矿泉水。",
+          "pinyin": "Páshān de shíhou, bié wàng le dài liǎng píng kuàngquánshuǐ.",
+          "en": "When hiking, don’t forget to bring two bottles of mineral water."
+        },
+        {
+          "zh": "请问，这瓶矿泉水多少钱？",
+          "pinyin": "Qǐngwèn, zhè píng kuàngquánshuǐ duōshao qián?",
+          "en": "Excuse me, how much is this bottle of mineral water?"
+        }
+      ]
+    },
+    {
+      "hanzi": "付款",
+      "pinyin": "fùkuǎn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pay, to make a payment",
+      "shortMeaning": "to pay",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "付款"
+          },
+          ", 用手机付款, 网上付款。"
+        ],
+        "Common combination: 付款方式 (payment method).",
+        "付款 is more formal than 付钱, and is common in shops and online."
+      ],
+      "examples": [
+        {
+          "zh": "现在很多人在超市里直接用手机付款。",
+          "pinyin": "Xiànzài hěn duō rén zài chāoshì lǐ zhíjiē yòng shǒujī fùkuǎn.",
+          "en": "Nowadays many people pay directly with their mobile phones in the supermarket."
+        },
+        {
+          "zh": "请问这里可以用银行卡付款吗？",
+          "pinyin": "Qǐngwèn zhèlǐ kěyǐ yòng yínhángkǎ fùkuǎn ma?",
+          "en": "Excuse me, can I pay by bank card here?"
+        }
+      ]
+    },
+    {
+      "hanzi": "举",
+      "pinyin": "jǔ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lift, to raise, to hold up; to cite",
+      "shortMeaning": "to raise / lift",
+      "usage": [
+        [
+          "To raise a hand or object: ",
+          {
+            "pattern": "举手"
+          },
+          " (raise one’s hand), 举起来。"
+        ],
+        [
+          "To give an example: ",
+          {
+            "pattern": "举例子"
+          },
+          " (give an example)."
+        ],
+        "举 is to raise up high; 抬 is to lift something heavy, often with two people."
+      ],
+      "examples": [
+        {
+          "zh": "有问题的同学请举手。",
+          "pinyin": "Yǒu wèntí de tóngxué qǐng jǔshǒu.",
+          "en": "Students who have a question, please raise your hands."
+        },
+        {
+          "zh": "老师举了一个简单的例子，大家马上就听懂了。",
+          "pinyin": "Lǎoshī jǔ le yí ge jiǎndān de lìzi, dàjiā mǎshàng jiù tīng dǒng le.",
+          "en": "The teacher gave a simple example, and everyone understood right away."
+        }
+      ]
+    },
+    {
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to get lost, to lose one’s way",
+      "shortMeaning": "to get lost",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "迷路了"
+          },
+          ", 在森林里迷路。"
+        ],
+        "Can be separated: 迷了路。",
+        "迷 means to lose one’s way and 路 is road."
+      ],
+      "examples": [
+        {
+          "zh": "我第一次来这座城市，不小心迷路了。",
+          "pinyin": "Wǒ dì-yī cì lái zhè zuò chéngshì, bù xiǎoxīn mílù le.",
+          "en": "It was my first time in this city, and I accidentally got lost."
+        },
+        {
+          "zh": "有了手机地图，出门就不容易迷路了。",
+          "pinyin": "Yǒu le shǒujī dìtú, chūmén jiù bù róngyì mílù le.",
+          "en": "With a mobile map, it’s not easy to get lost when going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "地址",
+      "pinyin": "dìzhǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "address (postal or web)",
+      "shortMeaning": "address",
+      "usage": [
+        [
+          "A street or online address: ",
+          {
+            "pattern": "家庭地址"
+          },
+          ", 写地址, 网站地址。"
+        ],
+        "Measure word 个.",
+        "地址 is a specific address; 地点 is a general place or venue."
+      ],
+      "examples": [
+        {
+          "zh": "请在信封上写清楚收信人的地址。",
+          "pinyin": "Qǐng zài xìnfēng shàng xiě qīngchu shōuxìnrén de dìzhǐ.",
+          "en": "Please write the recipient’s address clearly on the envelope."
+        },
+        {
+          "zh": "你能把你家的地址发给我吗？",
+          "pinyin": "Nǐ néng bǎ nǐ jiā de dìzhǐ fā gěi wǒ ma?",
+          "en": "Can you send me your home address?"
+        }
+      ]
+    },
+    {
+      "hanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "place, location, venue, site",
+      "shortMeaning": "place / venue",
+      "usage": [
+        [
+          "A venue or meeting spot: ",
+          {
+            "pattern": "见面地点"
+          },
+          ", 考试地点, 时间和地点。"
+        ],
+        "Measure word 个.",
+        "地点 is a location or venue for an event; 地址 is a postal or street address."
+      ],
+      "examples": [
+        {
+          "zh": "明天开会的时间和地点都已经确定了。",
+          "pinyin": "Míngtiān kāihuì de shíjiān hé dìdiǎn dōu yǐjīng quèdìng le.",
+          "en": "Both the time and the venue for tomorrow’s meeting have been confirmed."
+        },
+        {
+          "zh": "我们把见面的地点定在地铁站入口吧。",
+          "pinyin": "Wǒmen bǎ jiànmiàn de dìdiǎn dìng zài dìtiězhàn rùkǒu ba.",
+          "en": "Let’s set the meeting place at the subway station entrance."
+        }
+      ]
+    },
+    {
+      "hanzi": "世纪",
+      "pinyin": "shìjì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "century",
+      "shortMeaning": "century",
+      "usage": [
+        [
+          "A period of 100 years: ",
+          {
+            "pattern": "二十一世纪"
+          },
+          ", 上个世纪 (last century)."
+        ],
+        "Measure word 个.",
+        "世纪 is a century; 年代 is a decade."
+      ],
+      "examples": [
+        {
+          "zh": "二十一世纪是信息科技快速发展的时代。",
+          "pinyin": "Èrshíyī shìjì shì xìnxī kējì kuàisù fāzhǎn de shídài.",
+          "en": "The twenty-first century is an era of rapid development in information technology."
+        },
+        {
+          "zh": "这座桥是上个世纪建造的。",
+          "pinyin": "Zhè zuò qiáo shì shàng ge shìjì jiànzào de.",
+          "en": "This bridge was built in the last century."
+        }
+      ]
+    },
+    {
+      "hanzi": "邮局",
+      "pinyin": "yóujú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "post office",
+      "shortMeaning": "post office",
+      "usage": [
+        [
+          "A place to send letters and parcels: ",
+          {
+            "pattern": "去邮局"
+          },
+          ", 在邮局寄信。"
+        ],
+        "Measure word 家 or 个.",
+        "邮 is mail and 局 is office or bureau."
+      ],
+      "examples": [
+        {
+          "zh": "我下午要去邮局给朋友寄一本书。",
+          "pinyin": "Wǒ xiàwǔ yào qù yóujú gěi péngyou jì yì běn shū.",
+          "en": "This afternoon I’m going to the post office to mail a book to a friend."
+        },
+        {
+          "zh": "请问，这附近有邮局吗？",
+          "pinyin": "Qǐngwèn, zhè fùjìn yǒu yóujú ma?",
+          "en": "Excuse me, is there a post office nearby?"
+        }
+      ]
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to receive, to accept; to collect; to put away",
+      "shortMeaning": "to receive / collect",
+      "usage": [
+        [
+          "To receive: ",
+          {
+            "pattern": "收到"
+          },
+          " (receive), 收信, 收邮件。"
+        ],
+        [
+          "To charge or put away: ",
+          {
+            "pattern": "收费"
+          },
+          " (charge a fee), 把东西收起来。"
+        ],
+        "收 is to receive; 寄 or 发 is to send."
+      ],
+      "examples": [
+        {
+          "zh": "我昨天收到了你寄来的明信片。",
+          "pinyin": "Wǒ zuótiān shōudào le nǐ jì lái de míngxìnpiàn.",
+          "en": "Yesterday I received the postcard you mailed."
+        },
+        {
+          "zh": "快要下雨了，赶紧把外面的衣服收进来吧。",
+          "pinyin": "Kuài yào xià yǔ le, gǎnjǐn bǎ wàimiàn de yīfu shōu jìnlái ba.",
+          "en": "It’s about to rain; hurry and bring the clothes in from outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "信封",
+      "pinyin": "xìnfēng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "envelope",
+      "shortMeaning": "envelope",
+      "usage": [
+        [
+          "Measure word 个: ",
+          {
+            "pattern": "一个信封"
+          },
+          "。"
+        ],
+        "Common combinations: 把信放进信封里, 在信封上写地址。",
+        "信 is a letter and 封 is to seal."
+      ],
+      "examples": [
+        {
+          "zh": "她把写好的信放进了信封里。",
+          "pinyin": "Tā bǎ xiě hǎo de xìn fàng jìn le xìnfēng lǐ.",
+          "en": "She put the finished letter into the envelope."
+        },
+        {
+          "zh": "我在邮局买了几个信封和几张邮票。",
+          "pinyin": "Wǒ zài yóujú mǎi le jǐ ge xìnfēng hé jǐ zhāng yóupiào.",
+          "en": "I bought several envelopes and stamps at the post office."
+        }
+      ]
+    },
+    {
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "website",
+      "shortMeaning": "website",
+      "usage": [
+        [
+          "Measure word 个: ",
+          {
+            "pattern": "一个网站"
+          },
+          "。"
+        ],
+        "Common combinations: 购物网站 (shopping website), 新闻网站。",
+        "网站 is a website; 互联网 is the Internet."
+      ],
+      "examples": [
+        {
+          "zh": "这个学习中文的网站有很多有用的资料。",
+          "pinyin": "Zhège xuéxí Zhōngwén de wǎngzhàn yǒu hěn duō yǒuyòng de zīliào.",
+          "en": "This Chinese-learning website has a lot of useful materials."
+        },
+        {
+          "zh": "你可以在这个网站上直接买火车票。",
+          "pinyin": "Nǐ kěyǐ zài zhège wǎngzhàn shàng zhíjiē mǎi huǒchēpiào.",
+          "en": "You can buy train tickets directly on this website."
+        }
+      ]
+    },
+    {
+      "hanzi": "信息",
+      "pinyin": "xìnxī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "information, message, news",
+      "shortMeaning": "information / message",
+      "usage": [
+        [
+          "Information: ",
+          {
+            "pattern": "个人信息"
+          },
+          " (personal information), 查信息。"
+        ],
+        [
+          "A text message: ",
+          {
+            "pattern": "发信息"
+          },
+          ", 收信息。 Measure word 条."
+        ],
+        "信息 is information or a message; 消息 is news or tidings."
+      ],
+      "examples": [
+        {
+          "zh": "请不要在网上随便透露个人信息。",
+          "pinyin": "Qǐng búyào zài wǎngshàng suíbiàn tòulù gèrén xìnxī.",
+          "en": "Please don’t casually reveal personal information online."
+        },
+        {
+          "zh": "到了机场以后，记得给我发一条信息。",
+          "pinyin": "Dào le jīchǎng yǐhòu, jìde gěi wǒ fā yì tiáo xìnxī.",
+          "en": "After you arrive at the airport, remember to send me a message."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "降落 · 火 · 作者 · 交通 · 技术 · 是否 · 秒 · 方式 · 受不了 · 日记 · 安全 · 密码 · 允许 · 座 · 桥 · 危险 · 接着 · 警察 · 抓 · 咸 · 矿泉水 · 付款 · 举 · 迷路 · 地址 · 地点 · 世纪 · 邮局 · 收 · 信封 · 网站 · 信息"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "飞机已经安全",
+            {
+              "blank": ""
+            },
+            "在北京机场了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "在森林里一定不要随便用",
+            {
+              "blank": ""
+            },
+            "，非常危险。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你知道这本书的",
+            {
+              "blank": ""
+            },
+            "是谁吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这里离地铁站很近，",
+            {
+              "blank": ""
+            },
+            "非常方便。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这项新",
+            {
+              "blank": ""
+            },
+            "大大提高了工作的速度。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请确认你的地址和电话号码",
+            {
+              "blank": ""
+            },
+            "正确。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一分钟有六十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "互联网改变了人们的生活",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "楼上太吵了，我真",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她养成了每天晚上写",
+            {
+              "blank": ""
+            },
+            "的习惯。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "在网上付款的时候，一定要注意",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我忘了这个网站的",
+            {
+              "blank": ""
+            },
+            "，进不去了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "图书馆里不",
+            {
+              "blank": ""
+            },
+            "大声说话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这条河上新建了一",
+            {
+              "blank": ""
+            },
+            "大桥。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "前面有一座",
+            {
+              "blank": ""
+            },
+            "，过了就到邮局了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一边开车一边看手机非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他先吃完了早饭，",
+            {
+              "blank": ""
+            },
+            "就去上班了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "迷路以后，他向路边的",
+            {
+              "blank": ""
+            },
+            "问路。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们要",
+            {
+              "blank": ""
+            },
+            "住这次难得的机会。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这道菜盐放多了，吃起来有点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爬山的时候，别忘了带两瓶",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现在很多人在超市里直接用手机",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "有问题的同学请",
+            {
+              "blank": ""
+            },
+            "手。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我第一次来这座城市，不小心",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请在信封上写清楚收信人的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天开会的时间和",
+            {
+              "blank": ""
+            },
+            "都已经确定了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "二十一",
+            {
+              "blank": ""
+            },
+            "是信息科技快速发展的时代。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我下午要去",
+            {
+              "blank": ""
+            },
+            "给朋友寄一本书。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我昨天",
+            {
+              "blank": ""
+            },
+            "到了你寄来的明信片。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她把写好的信放进了",
+            {
+              "blank": ""
+            },
+            "里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你可以在这个",
+            {
+              "blank": ""
+            },
+            "上直接买火车票。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "到了机场以后，记得给我发一条",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "降落（飞机已经安全降落在北京机场了。 The plane has already landed safely at Beijing Airport.）",
+            "火（……不要随便用火…… …never use fire carelessly…）",
+            "作者（……这本书的作者是谁吗？ …who the author of this book is?）",
+            "交通（……交通非常方便。 …transport is very convenient.）",
+            "技术（这项新技术…… This new technology…）",
+            "是否（……是否正确。 …whether they are correct.）",
+            "秒（一分钟有六十秒。 There are sixty seconds in a minute.）",
+            "方式（……人们的生活方式。 …people’s way of life.）",
+            "受不了（……我真受不了。 …I really can’t stand it.）",
+            "日记（……每天晚上写日记的习惯。 …the habit of writing in her diary every evening.）",
+            "安全（……一定要注意安全。 …you must pay attention to security.）",
+            "密码（……忘了这个网站的密码…… …forgot my password for this website…）",
+            "允许（图书馆里不允许大声说话。 Talking loudly is not allowed in the library.）",
+            "座（……新建了一座大桥。 …a new large bridge has been built.）",
+            "桥（前面有一座桥…… There is a bridge ahead…）",
+            "危险（……非常危险。 …is very dangerous.）",
+            "接着（……接着就去上班了。 …and then went straight to work.）",
+            "警察（……向路边的警察问路。 …asked a police officer by the road for directions.）",
+            "抓（我们要抓住这次难得的机会。 We should seize this rare opportunity.）",
+            "咸（……吃起来有点儿咸。 …it tastes a bit salty.）",
+            "矿泉水（……带两瓶矿泉水。 …bring two bottles of mineral water.）",
+            "付款（……直接用手机付款。 …pay directly with their mobile phones.）",
+            "举（有问题的同学请举手。 Students who have a question, please raise your hands.）",
+            "迷路（……不小心迷路了。 …I accidentally got lost.）",
+            "地址（……写清楚收信人的地址。 …write the recipient’s address clearly.）",
+            "地点（……时间和地点都已经确定了。 …both the time and the venue have been confirmed.）",
+            "世纪（二十一世纪…… The twenty-first century…）",
+            "邮局（……去邮局给朋友寄一本书。 …go to the post office to mail a book to a friend.）",
+            "收（我昨天收到了你寄来的明信片。 Yesterday I received the postcard you mailed.）",
+            "信封（……放进了信封里。 …put it into the envelope.）",
+            "网站（……在这个网站上直接买火车票。 …buy train tickets directly on this website.）",
+            "信息（……给我发一条信息。 …send me a message.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “The Internet has changed people’s way of life.”",
+        "Translate into Chinese: “Talking loudly is not allowed in the library.”",
+        "Translate into Chinese: “Please write the recipient’s address clearly on the envelope.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "飞机已经安全降落在北京机场了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "有了手机地图，出门就不容易迷路了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请确认你的地址和电话号码（　）正确。"
+          },
+          " A. 是否　B. 接着　C. 受不了"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这条河上新建了一（　）大桥。"
+          },
+          " A. 座　B. 秒　C. 世纪"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天开会的时间和（　）都已经确定了。"
+          },
+          " A. 地点　B. 地址　C. 信息"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "在网上（　）的时候，一定要注意安全。"
+          },
+          " A. 付款　B. 迷路　C. 降落"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我忘了这个网站的（　），进不去了。"
+          },
+          " A. 密码　B. 信封　C. 日记"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "地址"
+          },
+          " and ",
+          {
+            "zh": "地点"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "请在信封上写清楚你的地点。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "互联网改变了人们的生活方式。",
+          "图书馆里不允许大声说话。",
+          "请在信封上写清楚收信人的地址。",
+          "The plane has already landed safely at Beijing Airport.",
+          "With a mobile map, it’s not easy to get lost when going out.",
+          "A. 是否 — “Please confirm whether your address and phone number are correct.”",
+          "A. 座 — “A new large bridge has been built over this river.”",
+          "A. 地点 — “Both the time and the venue for tomorrow’s meeting have been confirmed.”",
+          "A. 付款 — “When paying online, you must pay attention to security.”",
+          "A. 密码 — “I forgot my password for this website and can’t log in.”",
+          "地址 is a specific postal, street or web address (家庭地址, 在信封上写地址). 地点 is a general place or venue for an event or meeting (开会的时间和地点).",
+          {
+            "lang": "zh-Hans",
+            "content": "请在信封上写清楚你的地址。（信封上要写具体的“地址”，不用“地点”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小刚",
+          "text": [
+            "我刚才在这个购物",
+            {
+              "blank": "（1）"
+            },
+            "上买了一本书，几",
+            {
+              "blank": "（2）"
+            },
+            "就完成了",
+            {
+              "blank": "（3）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "现在的互联网",
+            {
+              "blank": "（4）"
+            },
+            "真是太方便了！不过在网上买东西要注意",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "对，我每次都会仔细检查",
+            {
+              "blank": "（6）"
+            },
+            "有没有写错，也不随便告诉别人我的",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "这样很好。对了，你下午不是还要去",
+            {
+              "blank": "（8）"
+            },
+            "寄一封信吗？"
+          ]
+        },
+        {
+          "speaker": "小刚",
+          "text": [
+            "是啊，我先把信放进",
+            {
+              "blank": "（9）"
+            },
+            "里，",
+            {
+              "blank": "（10）"
+            },
+            "就出门去寄。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": "好，那你路上小心。"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "网站 · 秒 · 付款 · 技术 · 安全 · 地址 · 密码 · 邮局 · 信封 · 接着"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小刚下午打算去做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）网站　（2）秒　（3）付款　（4）技术　（5）安全　（6）地址　（7）密码　（8）邮局　（9）信封　（10）接着"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他打算先把信放进信封里，接着出门去邮局寄信。"
+          },
+          "He plans to put the letter into an envelope first and then go out to the post office to mail it."
+        ]
+      }
+    }
+  ]
+}

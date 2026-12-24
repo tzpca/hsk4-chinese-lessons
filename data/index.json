@@ -31,7 +31,11 @@
         { "id": "13", "file": "chapters/level-4/chapter-13.json" },
         { "id": "14", "file": "chapters/level-4/chapter-14.json" },
         { "id": "15", "file": "chapters/level-4/chapter-15.json" },
-        { "id": "16", "file": "chapters/level-4/chapter-16.json" }
+        { "id": "16", "file": "chapters/level-4/chapter-16.json" },
+        { "id": "17", "file": "chapters/level-4/chapter-17.json" },
+        { "id": "18", "file": "chapters/level-4/chapter-18.json" },
+        { "id": "19", "file": "chapters/level-4/chapter-19.json" },
+        { "id": "20", "file": "chapters/level-4/chapter-20.json" }
       ]
     }
   ]

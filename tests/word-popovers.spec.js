@@ -423,6 +423,79 @@ test.describe("Word popover matching accuracy", () => {
     expect(prefixes).toEqual([]);
   });
 
+  // Context guards (20-chapter audit): no .word-ref for `word` may overlap any occurrence of `form`.
+  async function assertNotLinkedInside(page, form, word) {
+    let seen = 0;
+    const bad = [];
+    for (const c of chaptersIds()) {
+      await open(page, lessonPath(c), ".word-ref");
+      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
+      for (const occ of occurrences(await scopedTexts(page), form)) {
+        seen++;
+        const at = occ.start + form.indexOf(word);
+        if (occ.unit.refs.some((r) => r.start < at + word.length && r.end > at && r.word === word)) {
+          bad.push("ch" + c + ": " + occ.unit.text.slice(Math.max(0, occ.start - 6), occ.end + 6));
+        }
+      }
+    }
+    expect(seen, form + " occurs in lesson text").toBeGreaterThan(0);
+    expect(bad).toEqual([]);
+  }
+
+  async function countLinks(page, word, predicate) {
+    let n = 0;
+    for (const c of chaptersIds()) {
+      await open(page, lessonPath(c), ".word-ref");
+      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
+      for (const unit of await scopedTexts(page)) {
+        for (const r of unit.refs) if (r.word === word && predicate(unit.text, r)) n++;
+      }
+    }
+    return n;
+  }
+
+  for (const [form, word] of [
+    ["感动得", "得"], ["写得", "得"], ["考得", "得"], ["发展得", "得"], ["排列得", "得"],
+    ["我们得", "得"], ["我得", "得"], ["）得", "得"], ["（　）得", "得"],
+    ["皮肤干", "干"], ["太干", "干"], ["比较干", "干"], ["有点儿干", "干"],
+    ["小刚", "刚"], ["小云", "云"],
+    ["橡皮擦", "擦"], ["火车", "火"], ["两空", "空"], ["在空里", "空"],
+    ["百分之", "之"]
+  ]) {
+    test(word + " is not linked inside " + form, async ({ page }) => {
+      await assertNotLinkedInside(page, form, word);
+    });
+  }
+
+  test("得 dé stays linked when cited alone or before 第", async ({ page }) => {
+    const han = /[\u3400-\u9fff]/;
+    const alone = await countLinks(page, "得", (t, r) => !han.test(t[r.start - 1] || "") && !han.test(t[r.end] || ""));
+    const beforeDi = await countLinks(page, "得", (t, r) => t[r.end] === "第");
+    expect(alone).toBeGreaterThanOrEqual(3);
+    expect(beforeDi).toBeGreaterThanOrEqual(1);
+  });
+
+  test("valid single-character links survive the context guards", async ({ page }) => {
+    test.setTimeout(90_000); // visits all 20 lesson pages
+    const forms = [["接着干", "干"], ["空座位", "空"], ["很火", "火"], ["擦干净", "擦"], ["我刚", "刚"], ["巧克力糖", "糖"]];
+    const hits = forms.map(() => 0);
+    // Collect each chapter once, then check every form against the collected text.
+    for (const c of chaptersIds()) {
+      await open(page, lessonPath(c), ".word-ref");
+      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
+      const units = await scopedTexts(page);
+      forms.forEach(([form, word], i) => {
+        for (const occ of occurrences(units, form)) {
+          const at = occ.start + form.indexOf(word);
+          if (occ.unit.refs.some((r) => r.start === at && r.word === word)) hits[i]++;
+        }
+      });
+    }
+    forms.forEach(([form, word], i) => {
+      expect(hits[i], form + " still links " + word).toBeGreaterThan(0);
+    });
+  });
+
   test("study-word highlights stay and buttons inside them open popovers", async ({ page }) => {
     await open(page, lessonPath("01"), ".word-ref");
     expect(await page.locator("mark.study-word").count()).toBeGreaterThan(0);

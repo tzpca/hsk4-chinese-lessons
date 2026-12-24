@@ -1,0 +1,1642 @@
+{
+  "schemaVersion": 2,
+  "id": "19",
+  "title": "生活的味道 (The Flavour of Life)",
+  "words": [
+    {
+      "hanzi": "学期",
+      "pinyin": "xuéqī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "semester, school term",
+      "shortMeaning": "semester",
+      "usage": [
+        [
+          "A school term: ",
+          {
+            "pattern": "这学期"
+          },
+          ", 新学期, 下学期。 Measure word 个."
+        ],
+        "Common combinations: 一个学期, 学期结束。",
+        "学 is study and 期 is a period of time. 假期 is a holiday."
+      ],
+      "examples": [
+        {
+          "zh": "这学期我们学习了很多新的中文词语。",
+          "pinyin": "Zhè xuéqī wǒmen xuéxí le hěn duō xīn de Zhōngwén cíyǔ.",
+          "en": "This semester we have learned many new Chinese words."
+        },
+        {
+          "zh": "新学期开始了，同学们都很高兴。",
+          "pinyin": "Xīn xuéqī kāishǐ le, tóngxuémen dōu hěn gāoxìng.",
+          "en": "The new semester has begun, and the classmates are all very happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be born",
+      "shortMeaning": "to be born",
+      "usage": [
+        [
+          "Often with 是……的 for time or place: ",
+          {
+            "pattern": "是在 + place/year + 出生的"
+          },
+          "。"
+        ],
+        "Common combinations: 出生日期 (date of birth), 出生地。",
+        "出生 is to be born; 长大 is to grow up."
+      ],
+      "examples": [
+        {
+          "zh": "我是一九九八年在上海出生的。",
+          "pinyin": "Wǒ shì yījiǔjiǔbā nián zài Shànghǎi chūshēng de.",
+          "en": "I was born in Shanghai in 1998."
+        },
+        {
+          "zh": "请在表格上填写你的姓名和出生日期。",
+          "pinyin": "Qǐng zài biǎogé shàng tiánxiě nǐ de xìngmíng hé chūshēng rìqī.",
+          "en": "Please fill in your name and date of birth on the form."
+        }
+      ]
+    },
+    {
+      "hanzi": "性别",
+      "pinyin": "xìngbié",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "gender, sex",
+      "shortMeaning": "gender",
+      "usage": [
+        [
+          "A standard field on forms: ",
+          {
+            "pattern": "填写性别"
+          },
+          ", 男 / 女。"
+        ],
+        "Not normally counted with a measure word.",
+        "性别 is gender; 国籍 is nationality; 年龄 is age."
+      ],
+      "examples": [
+        {
+          "zh": "填表格的时候，别忘了写上性别和国籍。",
+          "pinyin": "Tián biǎogé de shíhou, bié wàng le xiě shàng xìngbié hé guójí.",
+          "en": "When filling in the form, don’t forget to write down your gender and nationality."
+        },
+        {
+          "zh": "这项工作对性别没有要求。",
+          "pinyin": "Zhè xiàng gōngzuò duì xìngbié méiyǒu yāoqiú.",
+          "en": "This job has no requirement regarding gender."
+        }
+      ]
+    },
+    {
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to apologize, to say sorry",
+      "shortMeaning": "to apologize",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "向 + person + 道歉"
+          },
+          ", e.g. 向朋友道歉。"
+        ],
+        "Can be separated: 道个歉 (make an apology).",
+        "道歉 is to apologize; 原谅 is to forgive."
+      ],
+      "examples": [
+        {
+          "zh": "做错了事，应该主动向别人道歉。",
+          "pinyin": "Zuò cuò le shì, yīnggāi zhǔdòng xiàng biérén dàoqiàn.",
+          "en": "When you do something wrong, you should take the initiative to apologize to others."
+        },
+        {
+          "zh": "他已经因为迟到的事向老师道歉了。",
+          "pinyin": "Tā yǐjīng yīnwèi chídào de shì xiàng lǎoshī dàoqiàn le.",
+          "en": "He has already apologized to the teacher for being late."
+        }
+      ]
+    },
+    {
+      "hanzi": "打印",
+      "pinyin": "dǎyìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to print, to print out",
+      "shortMeaning": "to print",
+      "usage": [
+        [
+          "To print from a computer: ",
+          {
+            "pattern": "打印 + noun"
+          },
+          ", e.g. 打印文件, 打印照片。"
+        ],
+        "Common combination: 打印机 (printer).",
+        "打印 is to print from a digital file; 复印 is to photocopy a paper document."
+      ],
+      "examples": [
+        {
+          "zh": "请帮我把这份表格打印出来。",
+          "pinyin": "Qǐng bāng wǒ bǎ zhè fèn biǎogé dǎyìn chūlái.",
+          "en": "Please help me print out this form."
+        },
+        {
+          "zh": "学校的图书馆里有打印机，可以打印资料。",
+          "pinyin": "Xuéxiào de túshūguǎn lǐ yǒu dǎyìnjī, kěyǐ dǎyìn zīliào.",
+          "en": "There is a printer in the school library where you can print materials."
+        }
+      ]
+    },
+    {
+      "hanzi": "复印",
+      "pinyin": "fùyìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to photocopy, to xerox",
+      "shortMeaning": "to photocopy",
+      "usage": [
+        [
+          "To copy a paper document: ",
+          {
+            "pattern": "复印 + noun"
+          },
+          ", e.g. 复印护照, 复印一份。"
+        ],
+        "Common combinations: 复印机 (photocopier), 复印件 (photocopy).",
+        "复印 copies an existing paper page; 打印 prints from a computer."
+      ],
+      "examples": [
+        {
+          "zh": "办签证以前，请先把护照复印两份。",
+          "pinyin": "Bàn qiānzhèng yǐqián, qǐng xiān bǎ hùzhào fùyìn liǎng fèn.",
+          "en": "Before applying for a visa, please make two photocopies of your passport first."
+        },
+        {
+          "zh": "请问，哪里可以复印文件？",
+          "pinyin": "Qǐngwèn, nǎli kěyǐ fùyìn wénjiàn?",
+          "en": "Excuse me, where can I photocopy documents?"
+        }
+      ]
+    },
+    {
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dumpling, jiaozi",
+      "shortMeaning": "dumpling",
+      "usage": [
+        [
+          "Common combinations: ",
+          {
+            "pattern": "包饺子"
+          },
+          " (make dumplings), 吃饺子, 一盘饺子。"
+        ],
+        "Measure word 个 for one dumpling, 盘 or 碗 for a serving.",
+        "The second syllable is neutral: jiǎozi. 饺子 is a dumpling; 包子 is a steamed stuffed bun."
+      ],
+      "examples": [
+        {
+          "zh": "春节的时候，北方人习惯全家一起包饺子。",
+          "pinyin": "Chūnjié de shíhou, běifāngrén xíguàn quán jiā yìqǐ bāo jiǎozi.",
+          "en": "During the Spring Festival, people in northern China are used to making dumplings together as a family."
+        },
+        {
+          "zh": "这家餐厅的饺子味道非常好。",
+          "pinyin": "Zhè jiā cāntīng de jiǎozi wèidao fēicháng hǎo.",
+          "en": "The dumplings at this restaurant taste very good."
+        }
+      ]
+    },
+    {
+      "hanzi": "刀",
+      "pinyin": "dāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "knife, blade",
+      "shortMeaning": "knife",
+      "usage": [
+        [
+          "Measure word 把: ",
+          {
+            "pattern": "一把刀"
+          },
+          "。"
+        ],
+        "Common combinations: 菜刀 (kitchen knife), 水果刀 (fruit knife), 刀叉 (knife and fork).",
+        "刀 is a knife; 勺子 is a spoon; 筷子 is chopsticks."
+      ],
+      "examples": [
+        {
+          "zh": "厨房里有一把新买的水果刀。",
+          "pinyin": "Chúfáng lǐ yǒu yì bǎ xīn mǎi de shuǐguǒdāo.",
+          "en": "There is a newly bought fruit knife in the kitchen."
+        },
+        {
+          "zh": "用刀切菜的时候，一定要小心手。",
+          "pinyin": "Yòng dāo qiē cài de shíhou, yídìng yào xiǎoxīn shǒu.",
+          "en": "When cutting vegetables with a knife, be sure to watch your hands."
+        }
+      ]
+    },
+    {
+      "hanzi": "破",
+      "pinyin": "pò",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "broken, torn, worn-out; to break, to split",
+      "shortMeaning": "broken / torn",
+      "usage": [
+        [
+          "Torn or broken: ",
+          {
+            "pattern": "破了"
+          },
+          ", 袋子破了, 打破 (break)."
+        ],
+        "Worn-out: 一件破衣服。",
+        "破 describes something torn, cracked or broken; 坏 means out of order or spoiled."
+      ],
+      "examples": [
+        {
+          "zh": "不小心把杯子掉在地上，摔破了。",
+          "pinyin": "Bù xiǎoxīn bǎ bēizi diào zài dìshang, shuāi pò le.",
+          "en": "I accidentally dropped the cup on the floor and broke it."
+        },
+        {
+          "zh": "这个纸袋破了一个洞，东西快掉出来了。",
+          "pinyin": "Zhège zhǐdài pò le yí ge dòng, dōngxi kuài diào chūlái le.",
+          "en": "This paper bag has a tear in it, and the things are about to fall out."
+        }
+      ]
+    },
+    {
+      "hanzi": "脱",
+      "pinyin": "tuō",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take off (clothes, shoes); to shed (hair, skin)",
+      "shortMeaning": "to take off",
+      "usage": [
+        [
+          "To take off clothing: ",
+          {
+            "pattern": "脱 + clothes/shoes"
+          },
+          ", e.g. 脱外套, 脱鞋。"
+        ],
+        "Also “to shed” (hair or skin): 脱发 (lose hair).",
+        "脱 is the opposite of 穿 (put on clothes/shoes). For glasses or hats, use 摘 (take off)."
+      ],
+      "examples": [
+        {
+          "zh": "屋里很暖和，请把外套脱了吧。",
+          "pinyin": "Wū lǐ hěn nuǎnhuo, qǐng bǎ wàitào tuō le ba.",
+          "en": "It’s very warm inside; please take off your coat."
+        },
+        {
+          "zh": "进屋以前，请先在门口脱鞋。",
+          "pinyin": "Jìn wū yǐqián, qǐng xiān zài ménkǒu tuō xié.",
+          "en": "Before entering the room, please take off your shoes at the door first."
+        }
+      ]
+    },
+    {
+      "hanzi": "理发",
+      "pinyin": "lǐfà",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to have a haircut, to cut hair",
+      "shortMeaning": "get a haircut",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "去理发"
+          },
+          ", 理发店 (barbershop / hair salon)."
+        ],
+        "Can be separated: 理了个发。",
+        "发 here is fà (4th tone, hair), not fā (1st tone, send)."
+      ],
+      "examples": [
+        {
+          "zh": "我的头发太长了，周末想去理发。",
+          "pinyin": "Wǒ de tóufa tài cháng le, zhōumò xiǎng qù lǐfà.",
+          "en": "My hair is too long; I want to get a haircut at the weekend."
+        },
+        {
+          "zh": "学校对面新开了一家理发店。",
+          "pinyin": "Xuéxiào duìmiàn xīn kāi le yì jiā lǐfàdiàn.",
+          "en": "A new barbershop has just opened across from the school."
+        }
+      ]
+    },
+    {
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "steamed stuffed bun, baozi",
+      "shortMeaning": "steamed bun",
+      "usage": [
+        [
+          "Measure word 个: ",
+          {
+            "pattern": "一个包子"
+          },
+          ", 吃包子, 肉包子 (meat bun)."
+        ],
+        "A common Chinese breakfast food.",
+        "The second syllable is neutral: bāozi. 包子 is a steamed stuffed bun; 饺子 is a dumpling."
+      ],
+      "examples": [
+        {
+          "zh": "今天早上我吃了两个热乎乎的包子。",
+          "pinyin": "Jīntiān zǎoshang wǒ chī le liǎng ge rèhūhū de bāozi.",
+          "en": "This morning I ate two piping hot steamed buns."
+        },
+        {
+          "zh": "奶奶做的菜包子又香又好吃。",
+          "pinyin": "Nǎinai zuò de cài bāozi yòu xiāng yòu hǎochī.",
+          "en": "The vegetable buns Grandma makes are fragrant and delicious."
+        }
+      ]
+    },
+    {
+      "hanzi": "零钱",
+      "pinyin": "língqián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "small change, loose change",
+      "shortMeaning": "small change",
+      "usage": [
+        [
+          "Coins or small bills: ",
+          {
+            "pattern": "带零钱"
+          },
+          ", 换零钱 (change money into small bills), 找零钱。"
+        ],
+        "Often with 一点儿 or 一些: 一点儿零钱。",
+        "零 means fractional or odd, and 钱 is money."
+      ],
+      "examples": [
+        {
+          "zh": "坐公共汽车以前，最好准备一点儿零钱。",
+          "pinyin": "Zuò gōnggòng qìchē yǐqián, zuìhǎo zhǔnbèi yìdiǎnr língqián.",
+          "en": "Before taking the bus, it’s best to prepare a little small change."
+        },
+        {
+          "zh": "请问，您能帮我换一些零钱吗？",
+          "pinyin": "Qǐngwèn, nín néng bāng wǒ huàn yìxiē língqián ma?",
+          "en": "Excuse me, could you help me change this into small bills?"
+        }
+      ]
+    },
+    {
+      "hanzi": "打招呼",
+      "pinyin": "dǎzhāohu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to greet, to say hello; to notify in advance",
+      "shortMeaning": "to say hello / greet",
+      "usage": [
+        [
+          "To greet someone: ",
+          {
+            "pattern": "和/跟 + person + 打招呼"
+          },
+          ", e.g. 跟老师打招呼。"
+        ],
+        "Also to let someone know in advance: 提前打招呼。",
+        "The third syllable is neutral: dǎzhāohu."
+      ],
+      "examples": [
+        {
+          "zh": "见到认识的人，要主动和他们打招呼。",
+          "pinyin": "Jiàndào rènshi de rén, yào zhǔdòng hé tāmen dǎ zhāohu.",
+          "en": "When you see people you know, take the initiative to say hello to them."
+        },
+        {
+          "zh": "他没打招呼就离开了，大家都不知道他去了哪里。",
+          "pinyin": "Tā méi dǎ zhāohu jiù líkāi le, dàjiā dōu bù zhīdào tā qù le nǎli.",
+          "en": "He left without saying anything, and no one knew where he had gone."
+        }
+      ]
+    },
+    {
+      "hanzi": "戴",
+      "pinyin": "dài",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wear, to put on (glasses, hat, watch, jewellery)",
+      "shortMeaning": "to wear (accessories)",
+      "usage": [
+        [
+          "For accessories worn on the head, face, neck or wrist: ",
+          {
+            "pattern": "戴眼镜"
+          },
+          ", 戴帽子, 戴手表。"
+        ],
+        "Often with 着 for a state: 戴着眼镜。",
+        "戴 is for accessories; 穿 is for clothes and shoes."
+      ],
+      "examples": [
+        {
+          "zh": "那位戴眼镜的老师教我们汉语语法。",
+          "pinyin": "Nà wèi dài yǎnjìng de lǎoshī jiāo wǒmen Hànyǔ yǔfǎ.",
+          "en": "That teacher wearing glasses teaches us Chinese grammar."
+        },
+        {
+          "zh": "外面风大，出门记得戴上帽子。",
+          "pinyin": "Wàimiàn fēng dà, chūmén jìde dài shàng màozi.",
+          "en": "It’s windy outside; remember to put on a hat when you go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "glasses, spectacles",
+      "shortMeaning": "glasses",
+      "usage": [
+        [
+          "Measure word 副: ",
+          {
+            "pattern": "一副眼镜"
+          },
+          "。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "戴眼镜"
+          },
+          ", 太阳镜 (sunglasses)."
+        ],
+        "眼镜 (yǎnjìng, 4th tone) is glasses; 眼睛 (yǎnjing, neutral tone) is eyes."
+      ],
+      "examples": [
+        {
+          "zh": "他每天看电脑的时间太长，最近开始戴眼镜了。",
+          "pinyin": "Tā měi tiān kàn diànnǎo de shíjiān tài cháng, zuìjìn kāishǐ dài yǎnjìng le.",
+          "en": "He spends too much time looking at the computer every day and recently started wearing glasses."
+        },
+        {
+          "zh": "我买了一副新眼镜，戴起来很舒服。",
+          "pinyin": "Wǒ mǎi le yí fù xīn yǎnjìng, dài qǐlái hěn shūfu.",
+          "en": "I bought a new pair of glasses, and they feel very comfortable to wear."
+        }
+      ]
+    },
+    {
+      "hanzi": "舞蹈",
+      "pinyin": "wǔdǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dance, dancing (as an art form)",
+      "shortMeaning": "dance",
+      "usage": [
+        [
+          "Dance as an art or performance: ",
+          {
+            "pattern": "学舞蹈"
+          },
+          ", 舞蹈表演. To dance, say 跳舞, not 跳舞蹈."
+        ],
+        "Common combinations: 民族舞蹈 (folk dance), 舞蹈演员。",
+        "舞蹈 is the art form (noun); 跳舞 is the action “to dance” (verb)."
+      ],
+      "examples": [
+        {
+          "zh": "她从小喜欢舞蹈，现在是一名舞蹈演员。",
+          "pinyin": "Tā cóngxiǎo xǐhuan wǔdǎo, xiànzài shì yì míng wǔdǎo yǎnyuán.",
+          "en": "She has loved dance since childhood and is now a dancer."
+        },
+        {
+          "zh": "今晚的民族舞蹈表演非常精彩。",
+          "pinyin": "Jīnwǎn de mínzú wǔdǎo biǎoyǎn fēicháng jīngcǎi.",
+          "en": "Tonight’s folk dance performance was brilliant."
+        }
+      ]
+    },
+    {
+      "hanzi": "国籍",
+      "pinyin": "guójí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "nationality, citizenship",
+      "shortMeaning": "nationality",
+      "usage": [
+        [
+          "Legal citizenship: ",
+          {
+            "pattern": "中国国籍"
+          },
+          ", 填写国籍。"
+        ],
+        "Common on passports, visa forms and registration sheets.",
+        "国籍 is citizenship of a country; 民族 is ethnic group."
+      ],
+      "examples": [
+        {
+          "zh": "我们班的同学来自不同国家，有不同的国籍。",
+          "pinyin": "Wǒmen bān de tóngxué láizì bùtóng guójiā, yǒu bùtóng de guójí.",
+          "en": "The classmates in our class come from different countries and have different nationalities."
+        },
+        {
+          "zh": "办签证时，表格上必须写清楚国籍。",
+          "pinyin": "Bàn qiānzhèng shí, biǎogé shàng bìxū xiě qīngchu guójí.",
+          "en": "When applying for a visa, you must write your nationality clearly on the form."
+        }
+      ]
+    },
+    {
+      "hanzi": "抬",
+      "pinyin": "tái",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to lift, to carry together; to raise (one’s head)",
+      "shortMeaning": "to lift / raise",
+      "usage": [
+        [
+          "To lift or carry something heavy, often with two people: ",
+          {
+            "pattern": "抬桌子"
+          },
+          ", 一起抬。"
+        ],
+        [
+          "To raise one’s head: ",
+          {
+            "pattern": "抬头"
+          },
+          "。"
+        ],
+        "抬 is to lift up or carry together; 举 is to hold high in the air."
+      ],
+      "examples": [
+        {
+          "zh": "这张桌子太重了，我们俩一起抬吧。",
+          "pinyin": "Zhè zhāng zhuōzi tài zhòng le, wǒmen liǎ yìqǐ tái ba.",
+          "en": "This table is too heavy; let’s lift it together."
+        },
+        {
+          "zh": "他抬起头看了看表，发现已经十二点了。",
+          "pinyin": "Tā tái qǐ tóu kàn le kàn biǎo, fāxiàn yǐjīng shí'èr diǎn le.",
+          "en": "He raised his head to look at his watch and found it was already twelve o’clock."
+        }
+      ]
+    },
+    {
+      "hanzi": "胳膊",
+      "pinyin": "gēbo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "arm",
+      "shortMeaning": "arm",
+      "usage": [
+        [
+          "Measure word 只 or 条: ",
+          {
+            "pattern": "一只胳膊"
+          },
+          ", 两条胳膊。"
+        ],
+        "Common combinations: 胳膊疼, 举起胳膊。",
+        "The second syllable is neutral: gēbo. 胳膊 is the arm; 手 is the hand; 腿 is the leg."
+      ],
+      "examples": [
+        {
+          "zh": "昨天打羽毛球时间太长，今天胳膊有点儿酸。",
+          "pinyin": "Zuótiān dǎ yǔmáoqiú shíjiān tài cháng, jīntiān gēbo yǒudiǎnr suān.",
+          "en": "I played badminton for too long yesterday, and my arm is a bit sore today."
+        },
+        {
+          "zh": "他不小心摔倒了，把胳膊弄伤了。",
+          "pinyin": "Tā bù xiǎoxīn shuāidǎo le, bǎ gēbo nòng shāng le.",
+          "en": "He accidentally fell down and hurt his arm."
+        }
+      ]
+    },
+    {
+      "hanzi": "转",
+      "pinyin": "zhuǎn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to turn, to change direction; to transfer, to pass on",
+      "shortMeaning": "to turn / transfer",
+      "usage": [
+        [
+          "To turn in direction: ",
+          {
+            "pattern": "向左转"
+          },
+          " (turn left), 转身 (turn around)."
+        ],
+        "To transfer or forward: 转车 (change buses/trains), 转告 (pass on a message).",
+        "The reading zhuàn means “to spin, revolve” or “to stroll around” (转一转). This card teaches zhuǎn."
+      ],
+      "examples": [
+        {
+          "zh": "往前走一百米，在路口向右转就到了。",
+          "pinyin": "Wǎng qián zǒu yìbǎi mǐ, zài lùkǒu xiàng yòu zhuǎn jiù dào le.",
+          "en": "Walk forward a hundred metres, turn right at the crossroads, and you’re there."
+        },
+        {
+          "zh": "去机场需要坐地铁，在市中心转二号线。",
+          "pinyin": "Qù jīchǎng xūyào zuò dìtiě, zài shìzhōngxīn zhuǎn èrhàoxiàn.",
+          "en": "To go to the airport you need to take the subway and transfer to Line 2 downtown."
+        }
+      ]
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to rent, to hire, to lease",
+      "shortMeaning": "to rent",
+      "usage": [
+        [
+          "To rent a home, car or item: ",
+          {
+            "pattern": "租房子"
+          },
+          ", 租车, 出租 (rent out)."
+        ],
+        "Also 房租 (rent, noun).",
+        "租 is to rent; 买 is to buy; 借 is to borrow for free."
+      ],
+      "examples": [
+        {
+          "zh": "我在学校附近租了一套小房子。",
+          "pinyin": "Wǒ zài xuéxiào fùjìn zū le yí tào xiǎo fángzi.",
+          "en": "I rented a small apartment near the school."
+        },
+        {
+          "zh": "去旅游的时候，我们打算租一辆车。",
+          "pinyin": "Qù lǚyóu de shíhou, wǒmen dǎsuàn zū yí liàng chē.",
+          "en": "When we go travelling, we plan to rent a car."
+        }
+      ]
+    },
+    {
+      "hanzi": "吵",
+      "pinyin": "chǎo",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "noisy; to quarrel, to argue",
+      "shortMeaning": "noisy / to quarrel",
+      "usage": [
+        [
+          "As an adjective, noisy: ",
+          {
+            "pattern": "很吵"
+          },
+          ", 太吵了。"
+        ],
+        [
+          "As a verb, to quarrel: ",
+          {
+            "pattern": "吵架"
+          },
+          " (have an argument), 吵起来。"
+        ],
+        "吵 as “noisy” is the opposite of 安静 (quiet)."
+      ],
+      "examples": [
+        {
+          "zh": "外面正在修路，声音太吵了，我睡不着。",
+          "pinyin": "Wàimiàn zhèngzài xiūlù, shēngyīn tài chǎo le, wǒ shuì bu zháo.",
+          "en": "They are repairing the road outside; it’s too noisy and I can’t sleep."
+        },
+        {
+          "zh": "遇到不同意见要好好商量，不要吵架。",
+          "pinyin": "Yùdào bùtóng yìjiàn yào hǎohǎo shāngliang, búyào chǎojià.",
+          "en": "When you have different opinions, talk them over calmly and don’t quarrel."
+        }
+      ]
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "kitchen",
+      "shortMeaning": "kitchen",
+      "usage": [
+        [
+          "The room for cooking. Measure word 个 or 间: ",
+          {
+            "pattern": "一个厨房"
+          },
+          "。"
+        ],
+        "Common combinations: 在厨房做饭, 厨房很干净。",
+        "厨房 is the kitchen; 客厅 is the living room; 卧室 is the bedroom."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈正在厨房里给我们包饺子。",
+          "pinyin": "Māma zhèngzài chúfáng lǐ gěi wǒmen bāo jiǎozi.",
+          "en": "Mum is making dumplings for us in the kitchen."
+        },
+        {
+          "zh": "这套房子的厨房虽然不大，但是很干净。",
+          "pinyin": "Zhè tào fángzi de chúfáng suīrán bú dà, dànshì hěn gānjìng.",
+          "en": "Although the kitchen of this apartment isn’t big, it is very clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "房东",
+      "pinyin": "fángdōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "landlord, landlady",
+      "shortMeaning": "landlord",
+      "usage": [
+        [
+          "The owner of a rented house or flat. Measure word 个 or 位."
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "给房东交房租"
+          },
+          ", 联系房东。"
+        ],
+        "房 is house and 东 here means host or owner."
+      ],
+      "examples": [
+        {
+          "zh": "我们的房东很友好，房子有问题他马上就来修。",
+          "pinyin": "Wǒmen de fángdōng hěn yǒuhǎo, fángzi yǒu wèntí tā mǎshàng jiù lái xiū.",
+          "en": "Our landlord is very friendly; whenever there is a problem with the flat, he comes to fix it right away."
+        },
+        {
+          "zh": "我给房东打电话，可是电话一直占线。",
+          "pinyin": "Wǒ gěi fángdōng dǎ diànhuà, kěshì diànhuà yìzhí zhànxiàn.",
+          "en": "I called the landlord, but the line was busy the whole time."
+        }
+      ]
+    },
+    {
+      "hanzi": "占线",
+      "pinyin": "zhànxiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "the (phone) line is busy",
+      "shortMeaning": "line is busy",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "电话占线"
+          },
+          ", 一直占线。"
+        ],
+        "Used specifically for phone lines.",
+        "占 means to occupy and 线 is a line."
+      ],
+      "examples": [
+        {
+          "zh": "我打了好几次电话，可是一直占线。",
+          "pinyin": "Wǒ dǎ le hǎo jǐ cì diànhuà, kěshì yìzhí zhànxiàn.",
+          "en": "I called several times, but the line was busy the whole time."
+        },
+        {
+          "zh": "客服电话现在占线，请稍后再打。",
+          "pinyin": "Kèfú diànhuà xiànzài zhànxiàn, qǐng shāohòu zài dǎ.",
+          "en": "The customer service line is busy right now; please call again later."
+        }
+      ]
+    },
+    {
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "kung fu, martial arts; skill; time and effort",
+      "shortMeaning": "kung fu / skill",
+      "usage": [
+        [
+          "Chinese martial arts: ",
+          {
+            "pattern": "中国功夫"
+          },
+          ", 练功夫。"
+        ],
+        "Also time or effort spent: 下功夫 (put in effort).",
+        "The second syllable is neutral: gōngfu."
+      ],
+      "examples": [
+        {
+          "zh": "很多外国朋友对中国功夫非常感兴趣。",
+          "pinyin": "Hěn duō wàiguó péngyou duì Zhōngguó gōngfu fēicháng gǎn xìngqù.",
+          "en": "Many foreign friends are very interested in Chinese kung fu."
+        },
+        {
+          "zh": "要想学好中文，必须多下功夫练习。",
+          "pinyin": "Yào xiǎng xué hǎo Zhōngwén, bìxū duō xià gōngfu liànxí.",
+          "en": "If you want to learn Chinese well, you must put in a lot of effort to practise."
+        }
+      ]
+    },
+    {
+      "hanzi": "乒乓球",
+      "pinyin": "pīngpāngqiú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "table tennis, ping-pong",
+      "shortMeaning": "table tennis",
+      "usage": [
+        [
+          "Verb 打: ",
+          {
+            "pattern": "打乒乓球"
+          },
+          " (play table tennis)."
+        ],
+        "Measure word 个 for a ball, 场 for a match.",
+        "乒乓 imitates the sound of the ball bouncing. 羽毛球 is badminton."
+      ],
+      "examples": [
+        {
+          "zh": "下课以后，同学们常常一起去打乒乓球。",
+          "pinyin": "Xiàkè yǐhòu, tóngxuémen chángcháng yìqǐ qù dǎ pīngpāngqiú.",
+          "en": "After class, classmates often go to play table tennis together."
+        },
+        {
+          "zh": "他打乒乓球很厉害，得过学校比赛的第一名。",
+          "pinyin": "Tā dǎ pīngpāngqiú hěn lìhai, dé guo xuéxiào bǐsài de dì-yī míng.",
+          "en": "He is very good at table tennis and has won first place in the school competition."
+        }
+      ]
+    },
+    {
+      "hanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "badminton; shuttlecock",
+      "shortMeaning": "badminton",
+      "usage": [
+        [
+          "Verb 打: ",
+          {
+            "pattern": "打羽毛球"
+          },
+          " (play badminton)."
+        ],
+        "Measure word 个 for a shuttlecock, 场 for a match.",
+        "羽毛 means feather and 球 is ball."
+      ],
+      "examples": [
+        {
+          "zh": "周末我喜欢和朋友一起去体育馆打羽毛球。",
+          "pinyin": "Zhōumò wǒ xǐhuan hé péngyou yìqǐ qù tǐyùguǎn dǎ yǔmáoqiú.",
+          "en": "On weekends I like going to the gym with friends to play badminton."
+        },
+        {
+          "zh": "今天风太大了，不适合在外面打羽毛球。",
+          "pinyin": "Jīntiān fēng tài dà le, bú shìhé zài wàimiàn dǎ yǔmáoqiú.",
+          "en": "It’s too windy today; it’s not suitable for playing badminton outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "场",
+      "pinyin": "chǎng",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "measure word for performances, matches or films; open ground, field",
+      "shortMeaning": "mw for shows / field",
+      "usage": [
+        [
+          "Measure word for events: ",
+          {
+            "pattern": "一场比赛"
+          },
+          ", 一场演出, 一场电影。"
+        ],
+        "As a noun in places: 机场 (airport), 操场 (playground), 广场 (square).",
+        "The reading cháng is used as a measure word for rain, snow or illness (一场雨). This card teaches chǎng."
+      ],
+      "examples": [
+        {
+          "zh": "星期天下午有一场精彩的羽毛球比赛。",
+          "pinyin": "Xīngqītiān xiàwǔ yǒu yì chǎng jīngcǎi de yǔmáoqiú bǐsài.",
+          "en": "There is an exciting badminton match on Sunday afternoon."
+        },
+        {
+          "zh": "晚饭以后，很多人喜欢在广场上散步。",
+          "pinyin": "Wǎnfàn yǐhòu, hěn duō rén xǐhuan zài guǎngchǎng shàng sànbù.",
+          "en": "After dinner, many people like taking a walk in the square."
+        }
+      ]
+    },
+    {
+      "hanzi": "禁止",
+      "pinyin": "jìnzhǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to prohibit, to forbid, to ban",
+      "shortMeaning": "to forbid / ban",
+      "usage": [
+        [
+          "Common on public signs: ",
+          {
+            "pattern": "禁止 + verb"
+          },
+          ", e.g. 禁止吸烟 (no smoking), 禁止停车。"
+        ],
+        "Formal and strict.",
+        "禁止 is to forbid; 允许 is to allow."
+      ],
+      "examples": [
+        {
+          "zh": "这里写着“禁止停车”，我们把车停到别处吧。",
+          "pinyin": "Zhèlǐ xiě zhe \"jìnzhǐ tíng chē\", wǒmen bǎ chē tíng dào biéchù ba.",
+          "en": "It says “No Parking” here; let’s park the car somewhere else."
+        },
+        {
+          "zh": "博物馆里禁止拍照，请把相机收起来。",
+          "pinyin": "Bówùguǎn lǐ jìnzhǐ pāizhào, qǐng bǎ xiàngjī shōu qǐlái.",
+          "en": "Taking photos is prohibited in the museum; please put your camera away."
+        }
+      ]
+    },
+    {
+      "hanzi": "座位",
+      "pinyin": "zuòwèi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "seat",
+      "shortMeaning": "seat",
+      "usage": [
+        [
+          "Measure word 个: ",
+          {
+            "pattern": "一个座位"
+          },
+          "。"
+        ],
+        [
+          "Common combinations: ",
+          {
+            "pattern": "找座位"
+          },
+          ", 让座位 (give up one’s seat), 座位号。"
+        ],
+        "座位 is a seat; 位置 is a position or location more generally."
+      ],
+      "examples": [
+        {
+          "zh": "公共汽车上人太多，已经没有空座位了。",
+          "pinyin": "Gōnggòng qìchē shàng rén tài duō, yǐjīng méiyǒu kōng zuòwèi le.",
+          "en": "There are too many people on the bus; there are no empty seats left."
+        },
+        {
+          "zh": "请大家按照票上的号码找到自己的座位。",
+          "pinyin": "Qǐng dàjiā ànzhào piào shàng de hàomǎ zhǎodào zìjǐ de zuòwèi.",
+          "en": "Please find your own seats according to the numbers on your tickets."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "学期 · 出生 · 性别 · 道歉 · 打印 · 复印 · 饺子 · 刀 · 破 · 脱 · 理发 · 包子 · 零钱 · 打招呼 · 戴 · 眼镜 · 舞蹈 · 国籍 · 抬 · 胳膊 · 转 · 租 · 吵 · 厨房 · 房东 · 占线 · 功夫 · 乒乓球 · 羽毛球 · 场 · 禁止 · 座位"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这",
+            {
+              "blank": ""
+            },
+            "我们学习了很多新的中文词语。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我是一九九八年在上海",
+            {
+              "blank": ""
+            },
+            "的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这项工作对",
+            {
+              "blank": ""
+            },
+            "没有要求，男女都可以报名。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "做错了事，应该主动向别人",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请帮我把这份电子表格",
+            {
+              "blank": ""
+            },
+            "出来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "办签证以前，请先把护照",
+            {
+              "blank": ""
+            },
+            "两份。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春节的时候，北方人习惯全家一起包",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "用",
+            {
+              "blank": ""
+            },
+            "切菜的时候，一定要小心手。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个纸袋",
+            {
+              "blank": ""
+            },
+            "了一个洞，东西快掉出来了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "屋里很暖和，请把外套",
+            {
+              "blank": ""
+            },
+            "了吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的头发太长了，周末想去",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天早上我在早餐店买了两个热乎乎的肉",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "坐公共汽车以前，最好准备一点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "见到认识的人，要主动和他们",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面风大，出门记得",
+            {
+              "blank": ""
+            },
+            "上帽子。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我买了一副新",
+            {
+              "blank": ""
+            },
+            "，戴起来很舒服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她从小喜欢",
+            {
+              "blank": ""
+            },
+            "，现在是一名舞者。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们班的同学来自不同国家，有不同的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这张桌子太重了，我们俩一起",
+            {
+              "blank": ""
+            },
+            "吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他不小心摔倒了，把",
+            {
+              "blank": ""
+            },
+            "弄伤了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "往前走一百米，在路口向右",
+            {
+              "blank": ""
+            },
+            "就到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在学校附近",
+            {
+              "blank": ""
+            },
+            "了一套小房子。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面正在修路，声音太",
+            {
+              "blank": ""
+            },
+            "了，我睡不着。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈正在",
+            {
+              "blank": ""
+            },
+            "里给我们做晚饭。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们的",
+            {
+              "blank": ""
+            },
+            "很友好，房子有问题他马上就来修。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我打了好几次电话，可是一直",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "很多外国朋友对中国",
+            {
+              "blank": ""
+            },
+            "非常感兴趣。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "中国人非常喜欢打",
+            {
+              "blank": ""
+            },
+            "，它是中国的国球。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天风太大了，不适合在外面打",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "星期天下午有一",
+            {
+              "blank": ""
+            },
+            "精彩的比赛。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "博物馆里",
+            {
+              "blank": ""
+            },
+            "拍照，请把相机收起来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "公共汽车上人太多，已经没有空",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "学期（这学期我们学习了…… This semester we have learned…）",
+            "出生（……在上海出生的。 …was born in Shanghai.）",
+            "性别（这项工作对性别没有要求…… This job has no requirement regarding gender…）",
+            "道歉（……主动向别人道歉。 …take the initiative to apologize to others.）",
+            "打印（……把这份电子表格打印出来。 …print out this digital form.）",
+            "复印（……把护照复印两份。 …make two photocopies of your passport.）",
+            "饺子（……全家一起包饺子。 …making dumplings together as a family.）",
+            "刀（用刀切菜的时候…… When cutting vegetables with a knife…）",
+            "破（这个纸袋破了一个洞…… This paper bag has a tear in it…）",
+            "脱（……把外套脱了吧。 …take off your coat.）",
+            "理发（……周末想去理发。 …want to get a haircut at the weekend.）",
+            "包子（……买了两个热乎乎的肉包子。 …bought two piping hot meat buns.）",
+            "零钱（……准备一点儿零钱。 …prepare a little small change.）",
+            "打招呼（……主动和他们打招呼。 …take the initiative to say hello to them.）",
+            "戴（……记得戴上帽子。 …remember to put on a hat.）",
+            "眼镜（我买了一副新眼镜…… I bought a new pair of glasses…）",
+            "舞蹈（她从小喜欢舞蹈…… She has loved dance since childhood…）",
+            "国籍（……有不同的国籍。 …have different nationalities.）",
+            "抬（……我们俩一起抬吧。 …let’s lift it together.）",
+            "胳膊（……把胳膊弄伤了。 …hurt his arm.）",
+            "转（……在路口向右转就到了。 …turn right at the crossroads and you’re there.）",
+            "租（……租了一套小房子。 …rented a small apartment.）",
+            "吵（……声音太吵了…… …it’s too noisy…）",
+            "厨房（妈妈正在厨房里给我们做晚饭。 Mum is making dinner for us in the kitchen.）",
+            "房东（我们的房东很友好…… Our landlord is very friendly…）",
+            "占线（……可是一直占线。 …but the line was busy the whole time.）",
+            "功夫（……对中国功夫非常感兴趣。 …very interested in Chinese kung fu.）",
+            "乒乓球（中国人非常喜欢打乒乓球…… Chinese people love playing table tennis…）",
+            "羽毛球（……不适合在外面打羽毛球。 …not suitable for playing badminton outside.）",
+            "场（……有一场精彩的比赛。 …there is an exciting match.）",
+            "禁止（博物馆里禁止拍照…… Taking photos is prohibited in the museum…）",
+            "座位（……已经没有空座位了。 …there are no empty seats left.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “When you do something wrong, you should take the initiative to apologize to others.”",
+        "Translate into Chinese: “Before entering the room, please take off your shoes at the door first.”",
+        "Translate into Chinese: “Taking photos is prohibited in the museum; please put your camera away.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "办签证以前，请先把护照复印两份。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我打了好几次电话，可是一直占线。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "那位（　）眼镜的老师教我们汉语语法。"
+          },
+          " A. 戴　B. 脱　C. 抬"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请帮我把这份电子表格（　）出来。"
+          },
+          " A. 打印　B. 道歉　C. 理发"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "星期天下午有一（　）精彩的羽毛球比赛。"
+          },
+          " A. 场　B. 把　C. 副"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这张桌子太重了，我们俩一起（　）吧。"
+          },
+          " A. 抬　B. 转　C. 租"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我在学校附近（　）了一套小房子。"
+          },
+          " A. 租　B. 吵　C. 破"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "打印"
+          },
+          " and ",
+          {
+            "zh": "复印"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他今天穿了一副新眼镜。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "做错了事，应该主动向别人道歉。",
+          "进屋以前，请先在门口脱鞋。",
+          "博物馆里禁止拍照，请把相机收起来。",
+          "Before applying for a visa, please make two photocopies of your passport first.",
+          "I called several times, but the line was busy the whole time.",
+          "A. 戴 — “That teacher wearing glasses teaches us Chinese grammar.”",
+          "A. 打印 — “Please help me print out this digital form.”",
+          "A. 场 — “There is an exciting badminton match on Sunday afternoon.”",
+          "A. 抬 — “This table is too heavy; let’s lift it together.”",
+          "A. 租 — “I rented a small apartment near the school.”",
+          "打印 means to print a digital document or photo from a computer (打印表格). 复印 means to photocopy an existing paper document (复印护照).",
+          {
+            "lang": "zh-Hans",
+            "content": "他今天戴了一副新眼镜。（眼镜、帽子、手表等配饰要用“戴”，不用“穿”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "新",
+            {
+              "blank": "（1）"
+            },
+            "开始了，你住的地方找好了吗？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "找好了，我在学校附近",
+            {
+              "blank": "（2）"
+            },
+            "了一套房子，",
+            {
+              "blank": "（3）"
+            },
+            "很干净，可以自己做饭。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "太好了！你的",
+            {
+              "blank": "（4）"
+            },
+            "人怎么样？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "很友好。昨天我给他打电话，一开始一直",
+            {
+              "blank": "（5）"
+            },
+            "，后来他主动打回来向我",
+            {
+              "blank": "（6）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": "附近安静吗？"
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "很安静，一点儿也不",
+            {
+              "blank": "（7）"
+            },
+            "。对了，周末体育馆有一",
+            {
+              "blank": "（8）"
+            },
+            "羽毛球比赛，你想去看吗？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "想去！不过我们得早点儿去，不然可能没有好",
+            {
+              "blank": "（9）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "没问题。记得",
+            {
+              "blank": "（10）"
+            },
+            "上眼镜，这样看得更清楚。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "学期 · 租 · 厨房 · 房东 · 占线 · 道歉 · 吵 · 场 · 座位 · 戴"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张租的房子怎么样？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）学期　（2）租　（3）厨房　（4）房东　（5）占线　（6）道歉　（7）吵　（8）场　（9）座位　（10）戴"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "房子在学校附近，厨房很干净，附近很安静，房东也很友好。"
+          },
+          "The apartment is near the school, the kitchen is very clean, the neighbourhood is very quiet, and the landlord is also very friendly."
+        ]
+      }
+    }
+  ]
+}

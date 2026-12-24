@@ -1,0 +1,1560 @@
+{
+  "schemaVersion": 2,
+  "id": "17",
+  "title": "人与自然 (People and Nature)",
+  "words": [
+    {
+      "hanzi": "凉快",
+      "pinyin": "liángkuai",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "pleasantly cool (of weather or a place); to cool off",
+      "shortMeaning": "pleasantly cool",
+      "usage": [
+        [
+          "Pleasantly cool: ",
+          {
+            "pattern": "很凉快"
+          },
+          ", 天气凉快了。"
+        ],
+        "As a verb, to cool down: 到树下凉快一会儿。",
+        "The second syllable is neutral: liángkuai. 凉快 is pleasantly cool; 冷 is uncomfortably cold."
+      ],
+      "examples": [
+        {
+          "zh": "秋天到了，天气变得很凉快。",
+          "pinyin": "Qiūtiān dào le, tiānqì biàn de hěn liángkuai.",
+          "en": "Autumn has arrived, and the weather has become pleasantly cool."
+        },
+        {
+          "zh": "夏天晚上在公园里散步，非常凉快。",
+          "pinyin": "Xiàtiān wǎnshang zài gōngyuán lǐ sànbù, fēicháng liángkuai.",
+          "en": "Taking a walk in the park on a summer evening is very cool and pleasant."
+        }
+      ]
+    },
+    {
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "lively, bustling, noisy with excitement",
+      "shortMeaning": "lively / bustling",
+      "usage": [
+        [
+          "Describes a lively place or scene: ",
+          {
+            "pattern": "很热闹"
+          },
+          ", 热闹的大街。"
+        ],
+        "Common combination: 看热闹 (watch the fun or commotion).",
+        "The second syllable is neutral: rènao. 热闹 is lively and bustling; 安静 is quiet."
+      ],
+      "examples": [
+        {
+          "zh": "春节的时候，大街上非常热闹。",
+          "pinyin": "Chūnjié de shíhou, dàjiē shàng fēicháng rènao.",
+          "en": "During the Spring Festival, the streets are very bustling."
+        },
+        {
+          "zh": "周末动物园里人很多，特别热闹。",
+          "pinyin": "Zhōumò dòngwùyuán lǐ rén hěn duō, tèbié rènao.",
+          "en": "On weekends there are many people in the zoo, and it is especially lively."
+        }
+      ]
+    },
+    {
+      "hanzi": "云",
+      "pinyin": "yún",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cloud",
+      "shortMeaning": "cloud",
+      "usage": [
+        [
+          "Measure words 朵 or 片: ",
+          {
+            "pattern": "一朵云"
+          },
+          ", 一片白云。"
+        ],
+        "Common combinations: 白云 (white cloud), 乌云 (dark cloud), 多云 (cloudy).",
+        "云 is a cloud; 天空 is the sky."
+      ],
+      "examples": [
+        {
+          "zh": "蓝蓝的天空中飘着几朵白云。",
+          "pinyin": "Lánlán de tiānkōng zhōng piāo zhe jǐ duǒ báiyún.",
+          "en": "Several white clouds are floating in the blue sky."
+        },
+        {
+          "zh": "天上的云越来越厚，看来要下雨了。",
+          "pinyin": "Tiānshàng de yún yuèláiyuè hòu, kànlái yào xià yǔ le.",
+          "en": "The clouds in the sky are getting thicker and thicker; it looks like it is going to rain."
+        }
+      ]
+    },
+    {
+      "hanzi": "广播",
+      "pinyin": "guǎngbō",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "broadcast, radio; to broadcast",
+      "shortMeaning": "broadcast / radio",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "听广播"
+          },
+          " (listen to the radio), 广播节目。"
+        ],
+        "As a verb: 广播天气预报 (broadcast the weather forecast).",
+        "广播 is radio or a public announcement; 电视 is television."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷每天早上都一边喝茶一边听广播。",
+          "pinyin": "Yéye měi tiān zǎoshang dōu yìbiān hē chá yìbiān tīng guǎngbō.",
+          "en": "Every morning Grandpa listens to the radio while drinking tea."
+        },
+        {
+          "zh": "刚才的广播通知说，火车还有十分钟就开了。",
+          "pinyin": "Gāngcái de guǎngbō tōngzhī shuō, huǒchē hái yǒu shí fēnzhōng jiù kāi le.",
+          "en": "The announcement just now said that the train will depart in ten minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "pos": [
+        "verb",
+        "preposition"
+      ],
+      "meaning": "to shine, to illuminate; to take (a photo); according to",
+      "shortMeaning": "to shine / take a photo",
+      "usage": [
+        [
+          "To shine: ",
+          {
+            "pattern": "阳光照在……上"
+          },
+          ", 太阳照着大地。"
+        ],
+        [
+          "To take a photo or look in a mirror: ",
+          {
+            "pattern": "照相"
+          },
+          ", 照镜子。"
+        ],
+        "As a preposition, “according to”: 照你说的办 (do as you said)."
+      ],
+      "examples": [
+        {
+          "zh": "早上的阳光照在湖面上，非常美丽。",
+          "pinyin": "Zǎoshang de yángguāng zhào zài húmiàn shàng, fēicháng měilì.",
+          "en": "The morning sunlight shines on the surface of the lake, looking very beautiful."
+        },
+        {
+          "zh": "这里的风景真美，我们一起照张相吧。",
+          "pinyin": "Zhèlǐ de fēngjǐng zhēn měi, wǒmen yìqǐ zhào zhāng xiàng ba.",
+          "en": "The scenery here is really beautiful; let’s take a photo together."
+        }
+      ]
+    },
+    {
+      "hanzi": "倒",
+      "pinyin": "dǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to fall, to topple, to collapse",
+      "shortMeaning": "to fall / collapse",
+      "usage": [
+        [
+          "To fall over: ",
+          {
+            "pattern": "倒了"
+          },
+          ", 摔倒 (fall down), 刮倒 (blown down)."
+        ],
+        "Used for trees, walls, buildings or people falling down.",
+        "The reading dào means “to pour” (倒茶) or “upside down / to reverse” (倒车). This card teaches dǎo."
+      ],
+      "examples": [
+        {
+          "zh": "昨晚风太大，路边的一棵大树被刮倒了。",
+          "pinyin": "Zuówǎn fēng tài dà, lùbiān de yì kē dàshù bèi guā dǎo le.",
+          "en": "The wind was so strong last night that a big tree by the road was blown down."
+        },
+        {
+          "zh": "地上太滑了，走路要小心，别摔倒。",
+          "pinyin": "Dìshang tài huá le, zǒulù yào xiǎoxīn, bié shuāidǎo.",
+          "en": "The ground is too slippery; be careful when walking so you don’t fall down."
+        }
+      ]
+    },
+    {
+      "hanzi": "毛",
+      "pinyin": "máo",
+      "pos": [
+        "noun",
+        "measure word"
+      ],
+      "meaning": "hair, fur, feather; one tenth of a yuan (jiao)",
+      "shortMeaning": "hair / fur / dime",
+      "usage": [
+        [
+          "Animal fur or feathers: ",
+          {
+            "pattern": "毛很软"
+          },
+          ", 羊毛 (wool), 羽毛。"
+        ],
+        "As a measure word for money in speech: 一毛钱 (10 fen, same as 一角).",
+        "毛 is fur, feathers or body hair; 头发 is the hair on a person’s head."
+      ],
+      "examples": [
+        {
+          "zh": "这只小猫的毛又白又软，非常可爱。",
+          "pinyin": "Zhè zhī xiǎomāo de máo yòu bái yòu ruǎn, fēicháng kě'ài.",
+          "en": "This kitten’s fur is white and soft, and it is very cute."
+        },
+        {
+          "zh": "这支笔只要五毛钱，很便宜。",
+          "pinyin": "Zhè zhī bǐ zhǐyào wǔ máo qián, hěn piányi.",
+          "en": "This pen only costs fifty fen; it’s very cheap."
+        }
+      ]
+    },
+    {
+      "hanzi": "抱",
+      "pinyin": "bào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hold in one’s arms, to hug, to embrace",
+      "shortMeaning": "to hold / hug",
+      "usage": [
+        [
+          "To hold or hug: ",
+          {
+            "pattern": "抱 + person/thing"
+          },
+          ", e.g. 抱孩子, 抱着小猫。"
+        ],
+        "Often reduplicated: 抱一抱 (give a hug).",
+        "抱 is to hold in the arms; 拿 is to hold in the hand."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈抱着孩子在公园里看花。",
+          "pinyin": "Māma bào zhe háizi zài gōngyuán lǐ kàn huā.",
+          "en": "The mother is holding her child in her arms while looking at flowers in the park."
+        },
+        {
+          "zh": "她高兴地跑过来，紧紧地抱住了朋友。",
+          "pinyin": "Tā gāoxìng de pǎo guòlái, jǐnjǐn de bào zhù le péngyou.",
+          "en": "She ran over happily and hugged her friend tightly."
+        }
+      ]
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to do, to work",
+      "shortMeaning": "to do / work",
+      "usage": [
+        [
+          "To do or work, colloquial: ",
+          {
+            "pattern": "干什么"
+          },
+          " (do what), 干活 (do work)."
+        ],
+        "Common combinations: 干得好 (well done), 能干 (capable).",
+        "The reading gān means “dry” (干净, 饼干) or “empty” (干杯). This card teaches gàn."
+      ],
+      "examples": [
+        {
+          "zh": "周末你打算干什么？",
+          "pinyin": "Zhōumò nǐ dǎsuàn gàn shénme?",
+          "en": "What do you plan to do this weekend?"
+        },
+        {
+          "zh": "他很能干，什么工作都能做好。",
+          "pinyin": "Tā hěn nénggàn, shénme gōngzuò dōu néng zuò hǎo.",
+          "en": "He is very capable and can do any job well."
+        }
+      ]
+    },
+    {
+      "hanzi": "严格",
+      "pinyin": "yángé",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "strict, rigorous, stringent",
+      "shortMeaning": "strict",
+      "usage": [
+        [
+          "Strict with someone: ",
+          {
+            "pattern": "对……很严格"
+          },
+          ", e.g. 老师对学生很严格。"
+        ],
+        [
+          "As an adverb with 地: ",
+          {
+            "pattern": "严格地 + verb"
+          },
+          ", e.g. 严格按照规定。"
+        ],
+        "严格 is strict in standards or rules; 严肃 is serious in manner."
+      ],
+      "examples": [
+        {
+          "zh": "王老师对学生的要求非常严格。",
+          "pinyin": "Wáng lǎoshī duì xuésheng de yāoqiú fēicháng yángé.",
+          "en": "Teacher Wang’s requirements for students are very strict."
+        },
+        {
+          "zh": "我们要严格遵守公园的规定，保护自然环境。",
+          "pinyin": "Wǒmen yào yángé zūnshǒu gōngyuán de guīdìng, bǎohù zìrán huánjìng.",
+          "en": "We must strictly follow the park’s rules and protect the natural environment."
+        }
+      ]
+    },
+    {
+      "hanzi": "难受",
+      "pinyin": "nánshòu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "to feel unwell, uncomfortable; unhappy, distressed",
+      "shortMeaning": "unwell / upset",
+      "usage": [
+        [
+          "Physical discomfort: ",
+          {
+            "pattern": "很难受"
+          },
+          ", 肚子难受。"
+        ],
+        "Emotional pain: 心里很难受 (feel very upset).",
+        "难受 can be physical or emotional; 伤心 is specifically sad."
+      ],
+      "examples": [
+        {
+          "zh": "我今天感冒了，头疼得很难受。",
+          "pinyin": "Wǒ jīntiān gǎnmào le, tóuténg de hěn nánshòu.",
+          "en": "I have a cold today, and my headache makes me feel terrible."
+        },
+        {
+          "zh": "听到这个坏消息，他心里非常难受。",
+          "pinyin": "Tīngdào zhège huài xiāoxi, tā xīnli fēicháng nánshòu.",
+          "en": "Hearing this bad news, he felt very upset."
+        }
+      ]
+    },
+    {
+      "hanzi": "趟",
+      "pinyin": "tàng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for trips, journeys or scheduled transport runs",
+      "shortMeaning": "trip (measure word)",
+      "usage": [
+        [
+          "Counts round trips or visits: ",
+          {
+            "pattern": "去一趟"
+          },
+          ", 跑了两趟。"
+        ],
+        "Also counts train or flight runs: 这趟火车 (this train).",
+        "The rare reading tāng means “to wade”. 趟 is for trips; 次 is for general times."
+      ],
+      "examples": [
+        {
+          "zh": "下个星期我要去北京出差一趟。",
+          "pinyin": "Xià ge xīngqī wǒ yào qù Běijīng chūchāi yí tàng.",
+          "en": "Next week I have to make a business trip to Beijing."
+        },
+        {
+          "zh": "这趟火车晚上八点到上海。",
+          "pinyin": "Zhè tàng huǒchē wǎnshang bā diǎn dào Shànghǎi.",
+          "en": "This train arrives in Shanghai at eight in the evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "放暑假",
+      "pinyin": "fàngshǔjià",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to have summer vacation, to be on summer holiday",
+      "shortMeaning": "have summer vacation",
+      "usage": [
+        [
+          "A verb-object phrase: ",
+          {
+            "pattern": "放暑假"
+          },
+          ", 放暑假了 (summer holiday has started)."
+        ],
+        "暑假 is the summer holiday; 放 means to release from school.",
+        "Opposite season: 放寒假 (have winter vacation)."
+      ],
+      "examples": [
+        {
+          "zh": "学校七月初放暑假，九月初开学。",
+          "pinyin": "Xuéxiào qī yuè chū fàng shǔjià, jiǔ yuè chū kāixué.",
+          "en": "School starts summer vacation in early July and reopens in early September."
+        },
+        {
+          "zh": "放暑假以后，我想去海边玩几天。",
+          "pinyin": "Fàng shǔjià yǐhòu, wǒ xiǎng qù hǎibiān wán jǐ tiān.",
+          "en": "After summer vacation begins, I want to go to the seaside for a few days."
+        }
+      ]
+    },
+    {
+      "hanzi": "老虎",
+      "pinyin": "lǎohǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tiger",
+      "shortMeaning": "tiger",
+      "usage": [
+        [
+          "Measure word 只: ",
+          {
+            "pattern": "一只老虎"
+          },
+          "。"
+        ],
+        "Common combinations: 动物园里的老虎, 保护老虎。",
+        "老 here is a prefix, not “old”. 虎 alone is used in compounds such as 虎年 (Year of the Tiger)."
+      ],
+      "examples": [
+        {
+          "zh": "动物园里有一只非常强壮的老虎。",
+          "pinyin": "Dòngwùyuán lǐ yǒu yì zhī fēicháng qiángzhuàng de lǎohǔ.",
+          "en": "There is a very strong tiger in the zoo."
+        },
+        {
+          "zh": "老虎生活在森林里，现在数量越来越少了。",
+          "pinyin": "Lǎohǔ shēnghuó zài sēnlín lǐ, xiànzài shùliàng yuèláiyuè shǎo le.",
+          "en": "Tigers live in the forest, and their numbers are getting smaller and smaller now."
+        }
+      ]
+    },
+    {
+      "hanzi": "入口",
+      "pinyin": "rùkǒu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "entrance, entry",
+      "shortMeaning": "entrance",
+      "usage": [
+        [
+          "A place where you enter: ",
+          {
+            "pattern": "公园入口"
+          },
+          ", 地铁入口。 Measure word 个."
+        ],
+        "Common combination: 在入口处 (at the entrance).",
+        "入口 is the entrance; 出口 is the exit."
+      ],
+      "examples": [
+        {
+          "zh": "我们在公园入口处见面吧。",
+          "pinyin": "Wǒmen zài gōngyuán rùkǒu chù jiànmiàn ba.",
+          "en": "Let’s meet at the park entrance."
+        },
+        {
+          "zh": "前面就是地铁站的入口，走两分钟就到。",
+          "pinyin": "Qiánmiàn jiùshì dìtiězhàn de rùkǒu, zǒu liǎng fēnzhōng jiù dào.",
+          "en": "The entrance to the subway station is right ahead; it’s a two-minute walk."
+        }
+      ]
+    },
+    {
+      "hanzi": "排队",
+      "pinyin": "páiduì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to line up, to queue",
+      "shortMeaning": "to line up / queue",
+      "usage": [
+        [
+          "A verb-object word: ",
+          {
+            "pattern": "排队"
+          },
+          ", 排队买票, 排长队 (stand in a long queue)."
+        ],
+        "Can be separated: 排了半个小时的队。",
+        "排队 is to stand in a line; 排列 is to arrange things in order."
+      ],
+      "examples": [
+        {
+          "zh": "入口处有很多人正在排队买票。",
+          "pinyin": "Rùkǒu chù yǒu hěn duō rén zhèngzài páiduì mǎi piào.",
+          "en": "Many people are lining up at the entrance to buy tickets."
+        },
+        {
+          "zh": "上公共汽车的时候，请大家按顺序排队。",
+          "pinyin": "Shàng gōnggòng qìchē de shíhou, qǐng dàjiā àn shùnxù páiduì.",
+          "en": "When getting on the bus, please line up in order."
+        }
+      ]
+    },
+    {
+      "hanzi": "活泼",
+      "pinyin": "huópo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "lively, vivacious, active",
+      "shortMeaning": "lively",
+      "usage": [
+        [
+          "Describes children, young people or animals: ",
+          {
+            "pattern": "很活泼"
+          },
+          ", 活泼可爱。"
+        ],
+        "Also describes a lively style of writing or speech.",
+        "The second syllable is neutral: huópo. 活泼 is lively in personality; 热闹 is lively of a place."
+      ],
+      "examples": [
+        {
+          "zh": "这个小女孩非常活泼，喜欢唱歌跳舞。",
+          "pinyin": "Zhège xiǎo nǚhái fēicháng huópo, xǐhuan chànggē tiàowǔ.",
+          "en": "This little girl is very lively and loves singing and dancing."
+        },
+        {
+          "zh": "树上的小猴子跳来跳去，十分活泼。",
+          "pinyin": "Shù shàng de xiǎo hóuzi tiào lái tiào qù, shífēn huópo.",
+          "en": "The little monkeys in the trees are jumping about, very lively."
+        }
+      ]
+    },
+    {
+      "hanzi": "亚洲",
+      "pinyin": "Yàzhōu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Asia",
+      "shortMeaning": "Asia",
+      "usage": [
+        [
+          "The continent of Asia: ",
+          {
+            "pattern": "亚洲国家"
+          },
+          ", 在亚洲。"
+        ],
+        "Proper noun; capitalized in pinyin as Yàzhōu.",
+        "Other continents also end in 洲: 欧洲 (Europe), 非洲 (Africa)."
+      ],
+      "examples": [
+        {
+          "zh": "中国位于亚洲的东部。",
+          "pinyin": "Zhōngguó wèiyú Yàzhōu de dōngbù.",
+          "en": "China is located in the eastern part of Asia."
+        },
+        {
+          "zh": "亚洲是世界上面积最大的大洲。",
+          "pinyin": "Yàzhōu shì shìjiè shàng miànjī zuì dà de dàzhōu.",
+          "en": "Asia is the largest continent in the world by area."
+        }
+      ]
+    },
+    {
+      "hanzi": "社会",
+      "pinyin": "shèhuì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "society",
+      "shortMeaning": "society",
+      "usage": [
+        [
+          "Human society: ",
+          {
+            "pattern": "社会发展"
+          },
+          ", 社会问题, 现代社会。"
+        ],
+        "Common combination: 走进社会 (enter society, start working life).",
+        "社会 is society; 世界 is the world."
+      ],
+      "examples": [
+        {
+          "zh": "随着社会的发展，人们越来越重视环境保护。",
+          "pinyin": "Suízhe shèhuì de fāzhǎn, rénmen yuèláiyuè zhòngshì huánjìng bǎohù.",
+          "en": "With the development of society, people attach more and more importance to environmental protection."
+        },
+        {
+          "zh": "大学毕业以后，他就要正式走进社会了。",
+          "pinyin": "Dàxué bìyè yǐhòu, tā jiù yào zhèngshì zǒu jìn shèhuì le.",
+          "en": "After graduating from university, he will officially enter society."
+        }
+      ]
+    },
+    {
+      "hanzi": "竞争",
+      "pinyin": "jìngzhēng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to compete; competition",
+      "shortMeaning": "to compete / competition",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "和……竞争"
+          },
+          ", 互相竞争。"
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "竞争很激烈"
+          },
+          " (competition is fierce), 社会竞争。"
+        ],
+        "竞争 is competition in business, nature or society; 比赛 is an organized match or contest."
+      ],
+      "examples": [
+        {
+          "zh": "现代社会竞争很激烈，我们需要不断学习。",
+          "pinyin": "Xiàndài shèhuì jìngzhēng hěn jīliè, wǒmen xūyào búduàn xuéxí.",
+          "en": "Competition in modern society is very fierce, so we need to keep learning."
+        },
+        {
+          "zh": "自然界里，动物之间也存在着竞争。",
+          "pinyin": "Zìránjiè lǐ, dòngwù zhījiān yě cúnzài zhe jìngzhēng.",
+          "en": "In the natural world, competition also exists among animals."
+        }
+      ]
+    },
+    {
+      "hanzi": "森林",
+      "pinyin": "sēnlín",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "forest",
+      "shortMeaning": "forest",
+      "usage": [
+        [
+          "Measure word 片: ",
+          {
+            "pattern": "一片森林"
+          },
+          "。"
+        ],
+        "Common combinations: 热带森林 (tropical forest), 保护森林。",
+        "森林 is a large forest; 树林 is a smaller woods."
+      ],
+      "examples": [
+        {
+          "zh": "这片森林里生活着许多野生动物。",
+          "pinyin": "Zhè piàn sēnlín lǐ shēnghuó zhe xǔduō yěshēng dòngwù.",
+          "en": "Many wild animals live in this forest."
+        },
+        {
+          "zh": "保护森林对地球的气候非常重要。",
+          "pinyin": "Bǎohù sēnlín duì dìqiú de qìhòu fēicháng zhòngyào.",
+          "en": "Protecting forests is very important for the Earth’s climate."
+        }
+      ]
+    },
+    {
+      "hanzi": "剩",
+      "pinyin": "shèng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to remain, to be left over",
+      "shortMeaning": "to be left over",
+      "usage": [
+        [
+          "What is left over: ",
+          {
+            "pattern": "剩下 + noun"
+          },
+          ", e.g. 剩下一半, 剩饭。"
+        ],
+        "Often with 只: 只剩三天了 (only three days are left).",
+        "剩 focuses on what remains; 留 means to keep or stay."
+      ],
+      "examples": [
+        {
+          "zh": "离放暑假只剩两个星期了。",
+          "pinyin": "Lí fàng shǔjià zhǐ shèng liǎng ge xīngqī le.",
+          "en": "There are only two weeks left until summer vacation."
+        },
+        {
+          "zh": "今天的菜太多了，剩下了不少。",
+          "pinyin": "Jīntiān de cài tài duō le, shèng xià le bù shǎo.",
+          "en": "There was too much food today, and quite a lot was left over."
+        }
+      ]
+    },
+    {
+      "hanzi": "暖和",
+      "pinyin": "nuǎnhuo",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "warm, nicely warm; to warm up",
+      "shortMeaning": "warm",
+      "usage": [
+        [
+          "Warm of weather, rooms or clothes: ",
+          {
+            "pattern": "很暖和"
+          },
+          ", 房间里很暖和。"
+        ],
+        "As a verb: 喝杯热茶暖和一下。",
+        "The second syllable is neutral: nuǎnhuo. 暖和 is everyday and colloquial; 温暖 is more formal."
+      ],
+      "examples": [
+        {
+          "zh": "外边很冷，快进屋暖和一下吧。",
+          "pinyin": "Wàibian hěn lěng, kuài jìn wū nuǎnhuo yíxià ba.",
+          "en": "It’s very cold outside; come inside quickly and warm up."
+        },
+        {
+          "zh": "今天的阳光很好，晒着太阳觉得很暖和。",
+          "pinyin": "Jīntiān de yángguāng hěn hǎo, shài zhe tàiyáng juéde hěn nuǎnhuo.",
+          "en": "The sunshine is lovely today; sitting in the sun feels very warm."
+        }
+      ]
+    },
+    {
+      "hanzi": "海洋",
+      "pinyin": "hǎiyáng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ocean, sea",
+      "shortMeaning": "ocean",
+      "usage": [
+        [
+          "The oceans in general: ",
+          {
+            "pattern": "海洋生物"
+          },
+          " (marine life), 保护海洋。"
+        ],
+        "More formal and broader than 海.",
+        "海洋 is the ocean; 森林 is the forest."
+      ],
+      "examples": [
+        {
+          "zh": "海洋占了地球表面的大部分面积。",
+          "pinyin": "Hǎiyáng zhàn le dìqiú biǎomiàn de dà bùfen miànjī.",
+          "en": "Oceans cover most of the Earth’s surface."
+        },
+        {
+          "zh": "我们要减少塑料垃圾，保护海洋环境。",
+          "pinyin": "Wǒmen yào jiǎnshǎo sùliào lājī, bǎohù hǎiyáng huánjìng.",
+          "en": "We should reduce plastic waste and protect the ocean environment."
+        }
+      ]
+    },
+    {
+      "hanzi": "底",
+      "pinyin": "dǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bottom, base; end (of a year or month)",
+      "shortMeaning": "bottom / end",
+      "usage": [
+        [
+          "The bottom of something: ",
+          {
+            "pattern": "海底"
+          },
+          " (seabed), 箱子底。"
+        ],
+        [
+          "The end of a period of time: ",
+          {
+            "pattern": "年底"
+          },
+          " (end of the year), 月底。"
+        ],
+        "底 is the bottom or end; 顶 is the top."
+      ],
+      "examples": [
+        {
+          "zh": "海洋底部的世界非常神奇。",
+          "pinyin": "Hǎiyáng dǐbù de shìjiè fēicháng shénqí.",
+          "en": "The world at the bottom of the ocean is very magical."
+        },
+        {
+          "zh": "我打算年底回老家看望父母。",
+          "pinyin": "Wǒ dǎsuàn niándǐ huí lǎojiā kànwàng fùmǔ.",
+          "en": "I plan to go back to my hometown at the end of the year to visit my parents."
+        }
+      ]
+    },
+    {
+      "hanzi": "美人鱼",
+      "pinyin": "měirényú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mermaid",
+      "shortMeaning": "mermaid",
+      "usage": [
+        [
+          "A mythical sea creature. Measure word 条 or 个: ",
+          {
+            "pattern": "一条美人鱼"
+          },
+          "。"
+        ],
+        "Literally 美人 (beauty) + 鱼 (fish).",
+        "Common in fairy tales: 美人鱼的故事。"
+      ],
+      "examples": [
+        {
+          "zh": "孩子们都很喜欢听美人鱼的故事。",
+          "pinyin": "Háizimen dōu hěn xǐhuan tīng měirényú de gùshi.",
+          "en": "Children all love listening to stories about mermaids."
+        },
+        {
+          "zh": "传说美人鱼生活在深深的海洋里。",
+          "pinyin": "Chuánshuō měirényú shēnghuó zài shēnshēn de hǎiyáng lǐ.",
+          "en": "Legend has it that mermaids live deep in the ocean."
+        }
+      ]
+    },
+    {
+      "hanzi": "公里",
+      "pinyin": "gōnglǐ",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "kilometre, kilometer",
+      "shortMeaning": "kilometre",
+      "usage": [
+        [
+          "A unit of distance (1,000 metres): ",
+          {
+            "pattern": "number + 公里"
+          },
+          ", e.g. 五公里。"
+        ],
+        "Often with 离 or 有: 离这里有十公里。",
+        "一公里 equals 两里 (two Chinese li). 米 is a metre."
+      ],
+      "examples": [
+        {
+          "zh": "从我家到公园大约有三公里。",
+          "pinyin": "Cóng wǒ jiā dào gōngyuán dàyuē yǒu sān gōnglǐ.",
+          "en": "It is about three kilometres from my home to the park."
+        },
+        {
+          "zh": "他每天早上坚持跑五公里。",
+          "pinyin": "Tā měi tiān zǎoshang jiānchí pǎo wǔ gōnglǐ.",
+          "en": "He keeps running five kilometres every morning."
+        }
+      ]
+    },
+    {
+      "hanzi": "仍然",
+      "pinyin": "réngrán",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "still, yet, as before",
+      "shortMeaning": "still",
+      "usage": [
+        [
+          "Before a verb or adjective: ",
+          {
+            "pattern": "仍然 + verb/adjective"
+          },
+          ", e.g. 仍然坚持。"
+        ],
+        "Shows that a state has not changed.",
+        "仍然 is more formal than 还, and common in writing."
+      ],
+      "examples": [
+        {
+          "zh": "虽然已经过去很多年了，我仍然记得那件事。",
+          "pinyin": "Suīrán yǐjīng guòqù hěn duō nián le, wǒ réngrán jìde nà jiàn shì.",
+          "en": "Although many years have passed, I still remember that matter."
+        },
+        {
+          "zh": "雨下得很大，他仍然准时到了学校。",
+          "pinyin": "Yǔ xià de hěn dà, tā réngrán zhǔnshí dào le xuéxiào.",
+          "en": "It was raining heavily, yet he still arrived at school on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "排列",
+      "pinyin": "páiliè",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to arrange, to put in order, to line up",
+      "shortMeaning": "to arrange in order",
+      "usage": [
+        [
+          "To arrange in order: ",
+          {
+            "pattern": "按顺序排列"
+          },
+          ", 排列得很整齐。"
+        ],
+        "Often used for books, seats, names or numbers.",
+        "排列 is to arrange items in order; 排队 is for people to stand in a queue."
+      ],
+      "examples": [
+        {
+          "zh": "书架上的书排列得非常整齐。",
+          "pinyin": "Shūjià shàng de shū páiliè de fēicháng zhěngqí.",
+          "en": "The books on the bookshelf are arranged very neatly."
+        },
+        {
+          "zh": "请把这些名字按照字母顺序排列。",
+          "pinyin": "Qǐng bǎ zhèxiē míngzi ànzhào zìmǔ shùnxù páiliè.",
+          "en": "Please arrange these names in alphabetical order."
+        }
+      ]
+    },
+    {
+      "hanzi": "梦",
+      "pinyin": "mèng",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "dream; to dream",
+      "shortMeaning": "dream",
+      "usage": [
+        [
+          "A dream while sleeping: ",
+          {
+            "pattern": "做梦"
+          },
+          " (have a dream), 一个美梦。 Measure word 个."
+        ],
+        "As a verb: 梦见 (dream of).",
+        "梦 is a dream in sleep; 梦想 is a dream or aspiration in life."
+      ],
+      "examples": [
+        {
+          "zh": "昨晚我做了一个奇怪的梦。",
+          "pinyin": "Zuówǎn wǒ zuò le yí ge qíguài de mèng.",
+          "en": "Last night I had a strange dream."
+        },
+        {
+          "zh": "我梦见自己在森林里看到了一只老虎。",
+          "pinyin": "Wǒ mèngjiàn zìjǐ zài sēnlín lǐ kàndào le yì zhī lǎohǔ.",
+          "en": "I dreamt that I saw a tiger in the forest."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "凉快 · 热闹 · 云 · 广播 · 照 · 倒 · 毛 · 抱 · 干 · 严格 · 难受 · 趟 · 放暑假 · 老虎 · 入口 · 排队 · 活泼 · 亚洲 · 社会 · 竞争 · 森林 · 剩 · 暖和 · 海洋 · 底 · 美人鱼 · 公里 · 仍然 · 排列 · 梦"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "秋天到了，天气变得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春节的时候，大街上非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天上的",
+            {
+              "blank": ""
+            },
+            "越来越厚，看来要下雨了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爷爷每天早上都一边喝茶一边听",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早上的阳光",
+            {
+              "blank": ""
+            },
+            "在湖面上，非常美丽。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨晚风太大，路边的一棵大树被刮",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这只小猫的",
+            {
+              "blank": ""
+            },
+            "又白又软，非常可爱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈",
+            {
+              "blank": ""
+            },
+            "着孩子在公园里看花。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末你打算",
+            {
+              "blank": ""
+            },
+            "什么？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王老师对学生的要求非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我今天感冒了，头疼得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下个星期我要去北京出差一",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学校七月初",
+            {
+              "blank": ""
+            },
+            "，九月初开学。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "动物园里有一只非常强壮的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们在公园",
+            {
+              "blank": ""
+            },
+            "处见面吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "上公共汽车的时候，请大家按顺序",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个小女孩非常",
+            {
+              "blank": ""
+            },
+            "，喜欢唱歌跳舞。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "中国位于",
+            {
+              "blank": ""
+            },
+            "的东部。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "随着",
+            {
+              "blank": ""
+            },
+            "的发展，人们越来越重视环境保护。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现代社会",
+            {
+              "blank": ""
+            },
+            "很激烈，我们需要不断学习。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这片",
+            {
+              "blank": ""
+            },
+            "里生活着许多野生动物。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "离放暑假只",
+            {
+              "blank": ""
+            },
+            "两个星期了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外边很冷，快进屋",
+            {
+              "blank": ""
+            },
+            "一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "占了地球表面的大部分面积。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我打算年",
+            {
+              "blank": ""
+            },
+            "回老家看望父母。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "孩子们都很喜欢听",
+            {
+              "blank": ""
+            },
+            "的故事。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他每天早上坚持跑五",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "虽然已经过去很多年了，我",
+            {
+              "blank": ""
+            },
+            "记得那件事。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "书架上的书",
+            {
+              "blank": ""
+            },
+            "得非常整齐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨晚我做了一个奇怪的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "凉快（……天气变得很凉快。 …the weather has become pleasantly cool.）",
+            "热闹（……大街上非常热闹。 …the streets are very bustling.）",
+            "云（天上的云越来越厚…… The clouds in the sky are getting thicker and thicker…）",
+            "广播（……一边喝茶一边听广播。 …listens to the radio while drinking tea.）",
+            "照（早上的阳光照在湖面上…… The morning sunlight shines on the surface of the lake…）",
+            "倒（……一棵大树被刮倒了。 …a big tree was blown down.）",
+            "毛（这只小猫的毛又白又软…… This kitten’s fur is white and soft…）",
+            "抱（妈妈抱着孩子在公园里看花。 The mother is holding her child in her arms while looking at flowers in the park.）",
+            "干（周末你打算干什么？ What do you plan to do this weekend?）",
+            "严格（……要求非常严格。 …requirements are very strict.）",
+            "难受（……头疼得很难受。 …my headache makes me feel terrible.）",
+            "趟（……去北京出差一趟。 …make a business trip to Beijing.）",
+            "放暑假（学校七月初放暑假…… School starts summer vacation in early July…）",
+            "老虎（……一只非常强壮的老虎。 …a very strong tiger.）",
+            "入口（我们在公园入口处见面吧。 Let’s meet at the park entrance.）",
+            "排队（……请大家按顺序排队。 …please line up in order.）",
+            "活泼（这个小女孩非常活泼…… This little girl is very lively…）",
+            "亚洲（中国位于亚洲的东部。 China is located in the eastern part of Asia.）",
+            "社会（随着社会的发展…… With the development of society…）",
+            "竞争（现代社会竞争很激烈…… Competition in modern society is very fierce…）",
+            "森林（这片森林里生活着许多野生动物。 Many wild animals live in this forest.）",
+            "剩（离放暑假只剩两个星期了。 There are only two weeks left until summer vacation.）",
+            "暖和（……快进屋暖和一下吧。 …come inside quickly and warm up.）",
+            "海洋（海洋占了地球表面的大部分面积。 Oceans cover most of the Earth’s surface.）",
+            "底（我打算年底回老家看望父母。 I plan to go back to my hometown at the end of the year to visit my parents.）",
+            "美人鱼（……喜欢听美人鱼的故事。 …love listening to stories about mermaids.）",
+            "公里（……坚持跑五公里。 …keeps running five kilometres.）",
+            "仍然（……我仍然记得那件事。 …I still remember that matter.）",
+            "排列（书架上的书排列得非常整齐。 The books on the bookshelf are arranged very neatly.）",
+            "梦（昨晚我做了一个奇怪的梦。 Last night I had a strange dream.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Autumn has arrived, and the weather has become pleasantly cool.”",
+        "Translate into Chinese: “Protecting forests is very important for the Earth’s climate.”",
+        "Translate into Chinese: “Although many years have passed, I still remember that matter.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们在公园入口处见面吧。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "离放暑假只剩两个星期了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "下个星期我要去北京出差一（　）。"
+          },
+          " A. 趟　B. 公里　C. 底"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "上公共汽车的时候，请大家按顺序（　）。"
+          },
+          " A. 排队　B. 排列　C. 竞争"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "书架上的书（　）得非常整齐。"
+          },
+          " A. 排列　B. 排队　C. 广播"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个小女孩非常（　），喜欢唱歌跳舞。"
+          },
+          " A. 活泼　B. 严格　C. 难受"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "雨下得很大，他（　）准时到了学校。"
+          },
+          " A. 仍然　B. 热闹　C. 凉快"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "排队"
+          },
+          " and ",
+          {
+            "zh": "排列"
+          },
+          " in one or two sentences."
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我们在公园入口处排列买票。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "秋天到了，天气变得很凉快。",
+          "保护森林对地球的气候非常重要。",
+          "虽然已经过去很多年了，我仍然记得那件事。",
+          "Let’s meet at the park entrance.",
+          "There are only two weeks left until summer vacation.",
+          "A. 趟 — “Next week I have to make a business trip to Beijing.”",
+          "A. 排队 — “When getting on the bus, please line up in order.”",
+          "A. 排列 — “The books on the bookshelf are arranged very neatly.”",
+          "A. 活泼 — “This little girl is very lively and loves singing and dancing.”",
+          "A. 仍然 — “It was raining heavily, yet he still arrived at school on time.”",
+          "排队 means for people to stand in a line or queue (排队买票). 排列 means to arrange things in a certain order (按顺序排列).",
+          {
+            "lang": "zh-Hans",
+            "content": "我们在公园入口处排队买票。（人站成一排买票要用“排队”，不用“排列”。）"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小云",
+          "text": [
+            "下周就要",
+            {
+              "blank": "（1）"
+            },
+            "了，你打算去哪里玩？"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "我想去海边玩一",
+            {
+              "blank": "（2）"
+            },
+            "，看看辽阔的",
+            {
+              "blank": "（3）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "好主意！夏天海边吹着风，一定很",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "对。不过周末游客很多，海滩上会非常",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "那你们去海边公园的时候，在",
+            {
+              "blank": "（6）"
+            },
+            "处买票可能要",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "没关系，我们可以早点儿去。离出发只",
+            {
+              "blank": "（8）"
+            },
+            "五天了，我真高兴。"
+          ]
+        },
+        {
+          "speaker": "小云",
+          "text": [
+            "对了，",
+            {
+              "blank": "（9）"
+            },
+            "里的天气预报说，下周海边可能会下雨。"
+          ]
+        },
+        {
+          "speaker": "小林",
+          "text": [
+            "谢谢提醒！即使下雨，我",
+            {
+              "blank": "（10）"
+            },
+            "很期待这次旅行。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "放暑假 · 趟 · 海洋 · 凉快 · 热闹 · 入口 · 排队 · 剩 · 广播 · 仍然"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小林放暑假后打算去哪里玩？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）放暑假　（2）趟　（3）海洋　（4）凉快　（5）热闹　（6）入口　（7）排队　（8）剩　（9）广播　（10）仍然"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小林打算去海边玩一趟，看看海洋。"
+          },
+          "Xiaolin plans to take a trip to the seaside to see the ocean."
+        ]
+      }
+    }
+  ]
+}

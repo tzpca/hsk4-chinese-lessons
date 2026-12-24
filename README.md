@@ -110,7 +110,11 @@ The test files are committed and can be reached by URL on GitHub Pages, but noth
 │       │   ├── chapter-13.json # Level 4 Chapter 13: 喝着茶看京剧 (Drinking Tea and Watching Beijing Opera)
 │       │   ├── chapter-14.json # Level 4 Chapter 14: 保护地球母亲 (Protecting Mother Earth)
 │       │   ├── chapter-15.json # Level 4 Chapter 15: 教育孩子的艺术 (The Art of Educating Children)
-│       │   └── chapter-16.json # Level 4 Chapter 16: 生活可以更美好 (Life Can Be Better)
+│       │   ├── chapter-16.json # Level 4 Chapter 16: 生活可以更美好 (Life Can Be Better)
+│       │   ├── chapter-17.json # Level 4 Chapter 17: 人与自然 (People and Nature)
+│       │   ├── chapter-18.json # Level 4 Chapter 18: 科技与世界 (Technology and the World)
+│       │   ├── chapter-19.json # Level 4 Chapter 19: 生活的味道 (The Flavour of Life)
+│       │   └── chapter-20.json # Level 4 Chapter 20: 路上的风景 (Scenery Along the Way)
 │       └── _template.json      # Blank chapter template (JSON authoring aid; not linked)
 ├── lessons/
 │   └── chapter-01.html         # Redirect stub to ../lesson.html?level=4&chapter=01 (old links keep working)
@@ -188,5 +192,5 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 - Inline formatting (pattern highlights, blanks, bold, Chinese spans) uses the structured rich-text format described in [DESIGN.md](DESIGN.md); never put HTML in the JSON.
 - Stroke practice uses the characters in each word's `hanzi` field; nothing extra needs to be added to the JSON for new chapters.
 - Word popovers match lesson text against the published learning words of the current level, using the browser's word segmentation plus a small audited list of combined forms. When adding chapters, no data changes are needed; new words are picked up from the chapter files automatically.
-- Level 4 Chapters 1 to 16 follow textbook Lessons 1 to 16 and list every vocabulary item of those lessons (499 entries, 498 distinct words, because 省 is listed in both Chapter 13 and Chapter 14). For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
+- Level 4 Chapters 1 to 20 follow textbook Lessons 1 to 20 and list every vocabulary item of those lessons (623 entries, 622 distinct words, because 省 is listed in both Chapter 13 and Chapter 14). For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
 - The home page lists a level's chapters in the order of that level's "chapters" list in data/index.json. "Latest chapter" opens the last chapter in that list, and previous/next links follow the same order, so adding a chapter to the list updates all three.
