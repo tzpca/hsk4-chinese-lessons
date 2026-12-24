@@ -234,3 +234,22 @@ mark.study-word { background: #fde8c8; color: inherit; font-weight: 700; border-
   section.dialogues { padding: 20px 18px; }
   .dialogue-block { padding: 12px 14px; }
 }
+
+/* Sticky site header with the pinyin on/off toggle */
+.site-header { position: sticky; top: 0; z-index: 20; }
+.pinyin-toggle { margin-left: auto; font: inherit; font-size: 0.85rem; font-weight: 600; line-height: 1.2; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; cursor: pointer; white-space: nowrap; }
+.pinyin-toggle[aria-pressed="false"] { color: var(--ink); background: var(--accent-soft); border-color: var(--accent); }
+.pinyin-toggle:focus-visible { outline: 3px solid var(--pinyin); outline-offset: 2px; }
+.pinyin-toggle[hidden] { display: none; }
+.site-header .pinyin-toggle + nav a { margin-left: 12px; }
+
+/* Pinyin off: hide every pinyin display completely */
+html.pinyin-off .word-chips li small,
+html.pinyin-off .toc-py,
+html.pinyin-off .word-head .pinyin,
+html.pinyin-off .example .py,
+html.pinyin-off .dialogue-line .py,
+html.pinyin-off .exercise .py { display: none; }
+
+/* Keep anchor targets clear of the sticky header */
+section.word, section.exercises, section.dialogues, details.toc, #top { scroll-margin-top: 120px; }

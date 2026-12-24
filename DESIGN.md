@@ -25,7 +25,8 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │   ├── common.js               # Shared helpers: fetch JSON, levels, URLs, rich-text rendering, DOM builder
 │   ├── index.js                # Renders the home page (level selector + active level's chapters) from data/
 │   ├── lesson.js               # Renders one chapter from data/chapters/<level>/chapter-XX.json
-│   └── hanzi-practice.js       # Stroke order & writing practice panels (loads Hanzi Writer lazily)
+│   ├── hanzi-practice.js       # Stroke order & writing practice panels (loads Hanzi Writer lazily)
+│   └── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
@@ -407,6 +408,17 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - **Pinyin matching**: the line is split into whitespace/punctuation-separated tokens. Starting at each token, consecutive tokens separated only by spaces are joined and compared (case-insensitively) with each study word's `pinyin`, longest first, so `Zuì hǎo`, `Shúxī` and `Jíshǐ` match. Only whole tokens match, so a study word never matches inside a longer pinyin word. `bú gòu` highlights `gòu`.
 - **Separable 开玩笑**: in `我从来不开这种玩笑`, `开` and `玩笑` are highlighted separately; in pinyin, `kāi wánxiào` is highlighted as a whole when contiguous, and `kāi` and `wánxiào` separately when other words come between them.
 
+## Pinyin toggle
+
+`index.html` and `lesson.html` show a small `<button type="button" class="pinyin-toggle" id="pinyin-toggle">` in the site header, between the brand and the header navigation. It is labelled "Pinyin on" or "Pinyin off" and carries `aria-pressed` (`true` when pinyin is shown). The button is `hidden` in the HTML and revealed by `assets/pinyin-toggle.js`, so no inactive control appears without JavaScript.
+
+- **Sticky header**: `.site-header` is `position: sticky; top: 0`, so the control stays visible while scrolling. The header remains in the document flow and does not overlay content. Anchor targets (`section.word`, `section.exercises`, `section.dialogues`, `details.toc`) have `scroll-margin-top: 120px` so jumps to `#wN`, `#exercises` or `#dialogues` do not land under the header.
+- **Default and storage**: pinyin is on by default. The choice is stored in `localStorage` under `chinese-lessons.pinyin` (`"on"` or `"off"`) and shared by the home page and every chapter, including later visits. If storage is unavailable (blocked or full), the page defaults to on and the toggle still works for the current page. A `storage` event keeps other open tabs in sync.
+- **No flash**: `pinyin-toggle.js` is loaded in `<head>` without `defer`. It reads storage and adds `pinyin-off` to `<html>` before the body is parsed, so hidden pinyin is never painted and then removed.
+- **Hidden elements when off** (`display: none`, no blur, fade or placeholder): home-page word-chip pinyin (`.word-chips li small`), word-menu pinyin (`.toc-py`), word-card pinyin (`.word-head .pinyin`), example pinyin (`.example .py`), dialogue pinyin (`.dialogue-line .py`) and any `.py` line inside exercises. On phones the word-menu pinyin is already hidden by the existing `max-width: 600px` rule, and turning pinyin back on does not reveal it there.
+- **Accessible names**: while pinyin is off, the word-menu chip `aria-label` drops the pinyin (for example "1. 俩 — two (people)"). The original label is kept in `data-label-pinyin` on the link, and a `MutationObserver` re-applies the current state when lesson content is rendered.
+- **Not affected**: the English word "pinyin" in prose such as the home-page intro, and incidental pinyin written inside usage-note text, stay as written. No lesson JSON is changed.
+
 ## Conventions
 
 - **Level IDs**: the level number as a string (`"4"`); URL `?level=4`; folder `data/chapters/level-4/`.
@@ -489,3 +501,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Regenerate Level 4 Chapters 1 and 2 from textbook Lessons 1 and 2 (32 and 30 words); replace the numbered word list with a compact, collapsible chip grid that stays scannable on phones. |
 | 2026-12-24 | Add Level 4 Chapters 3 to 7 from textbook Lessons 3 to 7 (31, 31, 31, 31 and 33 words) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 7) and previous/next update from the manifest, with no code changes. |
 | 2026-12-24 | Add an optional chapter-level `dialogues` array rendered as a "Dialogues" section between the word cards and Practice Exercises, with the chapter's study words highlighted in the Chinese and pinyin; only Level 4 Chapter 1 has dialogues. |
+| 2026-12-24 | Add a sitewide Pinyin on/off toggle in a sticky site header, on by default, hiding all pinyin displays with `display: none` and remembering the choice in `localStorage` (`chinese-lessons.pinyin`). |
