@@ -285,7 +285,25 @@
       el("p", { class: "flash-position", "aria-live": top ? "polite" : null }, "Card " + (index + 1) + " of " + n),
       top ? null : el("button", { type: "button", class: "flash-btn flash-flip", "data-action": "flip" }, flipped ? "Show front" : "Show answer"),
       el("button", { type: "button", class: "flash-btn", "data-action": "next", disabled: last }, "Next →"),
+      top ? el("button", { type: "button", class: "flash-btn flash-fs-enter", "data-action": "fullscreen" }, "⛶ Full screen") : null,
       last ? el("p", { class: "flash-end" }, "End of deck") : null
+    );
+  }
+
+  /* Pinned bar shown only in full-screen mode (hidden with CSS otherwise). */
+  function renderFsBar() {
+    var n = cards.length;
+    var last = index >= n - 1;
+    var on = pinyinIsOn();
+    return el("div", { class: "flash-fs-bar", "data-controls": "fs", role: "group", "aria-label": "Full screen controls" },
+      el("button", { type: "button", class: "flash-btn", "data-action": "prev", disabled: index <= 0 }, "← Previous"),
+      el("p", { class: "flash-position" }, "Card " + (index + 1) + " of " + n),
+      el("button", { type: "button", class: "flash-btn", "data-action": "next", disabled: last }, "Next →"),
+      el("button", { type: "button", class: "pinyin-toggle flash-fs-pinyin", "data-action": "pinyin",
+        "aria-pressed": on ? "true" : "false" }, on ? "Pinyin on" : "Pinyin off"),
+      el("button", { type: "button", class: "flash-btn flash-fs-exit", "data-action": "exit-fullscreen",
+        "aria-label": "Exit full screen" },
+        el("span", { "aria-hidden": "true" }, "×"), " Exit")
     );
   }
 
@@ -318,6 +336,7 @@
     }
     if (index > cards.length - 1) index = cards.length - 1;
     if (index < 0) index = 0;
+    stage.appendChild(renderFsBar());
     stage.appendChild(renderControls("top"));
     stage.appendChild(renderCardArea(cards[index]));
     stage.appendChild(renderControls("bottom"));
@@ -360,6 +379,8 @@
   /* Re-render the chooser and stage in place, keeping focus when possible. */
   function rerender(focusSelector) {
     cards = buildDeck();
+    /* The deck became empty (or lost its cards) while in full-screen mode: leave it. */
+    if (fullscreen && !cards.length) leaveFullscreen();
     var chooser = main.querySelector(".deck-chooser");
     var stage = document.getElementById("flash-stage");
     var subtitle = document.getElementById("flash-subtitle");
@@ -367,6 +388,7 @@
     if (chooser) chooser.replaceWith(renderChooser());
     if (stage) stage.replaceWith(renderStage());
     setMeta();
+    syncFsPinyin();
     if (focusSelector) {
       var target = main.querySelector(focusSelector);
       if (target && !target.disabled) target.focus();
@@ -389,6 +411,7 @@
     index = 0;
     flipped = false;
     updateUrl();
+    if (fullscreen) leaveFullscreen();
     rerender(null);
   }
 
@@ -455,7 +478,12 @@
         if (card) card.focus({ preventScroll: true });
       }
     }
-    if (scrolledPast) revealStageIfScrolledPast();
+    if (fullscreen) {
+      var shownCard = main.querySelector(".flash-card");
+      if (shownCard) shownCard.scrollTop = 0;
+    } else if (scrolledPast) {
+      revealStageIfScrolledPast();
+    }
   }
 
   function toggleFlag() {
@@ -512,6 +540,9 @@
       if (a === "flip") flip(false);
       else if (a === "prev") move(-1, action.disabled ? null : actionSelector(action));
       else if (a === "next") move(1, action.disabled ? null : actionSelector(action));
+      else if (a === "fullscreen") enterFullscreen();
+      else if (a === "exit-fullscreen") exitFullscreen(true);
+      else if (a === "pinyin") toggleFsPinyin();
       return;
     }
 
@@ -595,13 +626,105 @@
 
   function onStorage(e) {
     if (!level) return;
-    if (e.key !== H.flagsKey && e.key !== null) return;
+    if (e.key !== H.flagsKey && e.key !== null) {
+      syncFsPinyin(); /* another tab may have changed the pinyin choice */
+      return;
+    }
     var before = cards[index] || null;
     var after = buildDeck();
     var shown = after[Math.min(index, after.length - 1)] || null;
     /* If the word displayed at the current position changes, the new card starts on the front. */
     if (!before || !shown || before.flagId !== shown.flagId || before.chapterId !== shown.chapterId) flipped = false;
     rerender(null);
+  }
+
+  /* ---------- full-screen mode ---------- */
+
+  var fullscreen = false;
+  var nativeFsEntered = false; /* true only once this page's own requestFullscreen succeeded */
+
+  function currentFullscreenElement() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+
+  function pinyinIsOn() {
+    return !document.documentElement.classList.contains("pinyin-off");
+  }
+
+  /* Copy the header toggle's state to the full-screen bar's Pinyin button. */
+  function syncFsPinyin() {
+    var header = document.getElementById("pinyin-toggle");
+    var btn = main.querySelector(".flash-fs-pinyin");
+    if (!header || !btn) return;
+    btn.setAttribute("aria-pressed", header.getAttribute("aria-pressed") === "false" ? "false" : "true");
+    btn.textContent = header.textContent;
+  }
+
+  /* The header button owns the pinyin state; it is hidden in full-screen mode but still clickable. */
+  function toggleFsPinyin() {
+    var header = document.getElementById("pinyin-toggle");
+    if (header) header.click();
+    syncFsPinyin();
+    var btn = main.querySelector(".flash-fs-pinyin");
+    if (btn) btn.focus();
+  }
+
+  function exitNativeFullscreen() {
+    if (currentFullscreenElement()) {
+      var ex = document.exitFullscreen || document.webkitExitFullscreen;
+      if (typeof ex === "function") {
+        try {
+          var p = ex.call(document);
+          if (p && p.catch) p.catch(function () {});
+        } catch (e) { /* ignore */ }
+      }
+    }
+    nativeFsEntered = false;
+  }
+
+  /* Clear full-screen state and classes (and native fullscreen) without rendering. */
+  function leaveFullscreen() {
+    fullscreen = false;
+    document.body.classList.remove("fc-fullscreen");
+    document.documentElement.classList.remove("fc-fullscreen");
+    exitNativeFullscreen();
+  }
+
+  function enterFullscreen() {
+    if (fullscreen || !cards.length) return;
+    fullscreen = true;
+    document.body.classList.add("fc-fullscreen");
+    document.documentElement.classList.add("fc-fullscreen");
+    rerender("[data-controls='fs'] [data-action='exit-fullscreen']");
+    announce("Full screen on.");
+    var root = document.documentElement;
+    var req = root.requestFullscreen || root.webkitRequestFullscreen;
+    if (typeof req === "function" && !currentFullscreenElement()) {
+      try {
+        var p = req.call(root);
+        if (p && typeof p.then === "function") {
+          p.then(function () { nativeFsEntered = !!currentFullscreenElement(); }).catch(function () { nativeFsEntered = false; });
+        } else {
+          nativeFsEntered = !!currentFullscreenElement();
+        }
+      } catch (e) { nativeFsEntered = false; }
+    }
+  }
+
+  function exitFullscreen(restoreFocus) {
+    if (!fullscreen) return;
+    leaveFullscreen();
+    rerender(restoreFocus === false ? null : ".flash-fs-enter");
+    announce("Full screen off.");
+  }
+
+  function onDocKeydown(e) {
+    if (e.key === "Escape" && fullscreen) exitFullscreen(true);
+  }
+
+  /* The user left native fullscreen through the browser UI or Escape. */
+  function onNativeFullscreenChange() {
+    if (fullscreen && nativeFsEntered && !currentFullscreenElement()) exitFullscreen(true);
   }
 
   /* ---------- start ---------- */
@@ -658,6 +781,9 @@
         main.addEventListener("change", onChange);
         main.addEventListener("keydown", onKeydown);
         window.addEventListener("storage", onStorage);
+        document.addEventListener("keydown", onDocKeydown);
+        document.addEventListener("fullscreenchange", onNativeFullscreenChange);
+        document.addEventListener("webkitfullscreenchange", onNativeFullscreenChange);
         main.addEventListener("touchstart", onTouchStart, { passive: true });
         main.addEventListener("touchend", onTouchEnd, { passive: true });
         main.addEventListener("touchcancel", onTouchCancel, { passive: true });

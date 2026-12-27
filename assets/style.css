@@ -344,3 +344,67 @@ html.pinyin-off .word-popover-pinyin { display: none; }
 /* Below the sticky header (z-index 20) so the Pinyin toggle stays usable while a sheet is open. */
 .word-popover-backdrop { position: fixed; inset: 0; z-index: 19; background: rgba(0,0,0,0.25); }
 .word-popover.is-sheet { left: 0; right: 0; bottom: 0; top: auto; width: auto; max-width: none; max-height: 70vh; border-radius: var(--radius) var(--radius) 0 0; border-bottom: 0; padding: 18px 20px; padding-bottom: max(16px, env(safe-area-inset-bottom)); box-shadow: 0 -6px 24px rgba(0,0,0,0.16); }
+
+/* Flash cards: full-screen mode */
+.flash-fs-bar { display: none; }
+.flash-fs-enter { white-space: nowrap; }
+
+body.fc-fullscreen { overflow: hidden; }
+html.fc-fullscreen { overflow: hidden; }
+body.fc-fullscreen .site-header,
+body.fc-fullscreen .site-footer,
+body.fc-fullscreen .flash-head,
+body.fc-fullscreen .deck-chooser,
+body.fc-fullscreen .flash-controls-top,
+body.fc-fullscreen .flash-controls-bottom,
+body.fc-fullscreen .flash-back-link { display: none; }
+
+body.fc-fullscreen main#content { max-width: none; margin: 0; padding: 0; }
+body.fc-fullscreen #flash-stage {
+  position: fixed; inset: 0; z-index: 1000;
+  display: flex; flex-direction: column;
+  height: 100vh; height: 100dvh;
+  background: var(--bg);
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  overflow: hidden;
+}
+body.fc-fullscreen .flash-fs-bar {
+  display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center; justify-content: center;
+  gap: 6px 8px; padding: 8px 12px;
+  background: var(--card); border-bottom: 1px solid var(--line);
+}
+body.fc-fullscreen .flash-fs-bar .flash-btn,
+body.fc-fullscreen .flash-fs-bar .pinyin-toggle { min-height: 44px; margin: 0; }
+body.fc-fullscreen .flash-fs-exit { margin-left: auto; }
+
+body.fc-fullscreen .flash-card-area {
+  flex: 1 1 auto; min-height: 0;
+  display: flex; flex-direction: column;
+  width: min(100% - 24px, 960px); margin: 12px auto;
+  overflow: hidden;
+}
+body.fc-fullscreen .flash-card-top { flex: 0 0 auto; }
+body.fc-fullscreen .flash-card { flex: 1 1 auto; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+body.fc-fullscreen .flash-card.is-front { min-height: 0; }
+body.fc-fullscreen .flash-front { min-height: 100%; }
+body.fc-fullscreen .flash-hanzi { font-size: clamp(4.5rem, 16vmin, 9rem); }
+body.fc-fullscreen .flash-back { max-width: 760px; margin: 0 auto; }
+
+@media (max-width: 600px) {
+  body.fc-fullscreen .flash-fs-bar { padding: 6px 8px; gap: 6px; }
+  body.fc-fullscreen .flash-fs-bar .flash-btn { padding: 6px 10px; }
+  body.fc-fullscreen .flash-card-area { width: calc(100% - 16px); margin: 8px auto; }
+  body.fc-fullscreen .flash-card { padding: 8px 14px 16px; }
+}
+@media (max-width: 360px) {
+  body.fc-fullscreen .flash-fs-bar .flash-position { font-size: 0.85rem; }
+}
+/* At 320 px wide the top bar's three existing items already fill the row, so below 361 px the
+   Full screen button shares the first row with Previous and Next, and the counter moves below. */
+@media (max-width: 360px) {
+  .flash-controls-top { display: grid; grid-template-columns: auto auto auto; justify-content: center; align-items: center; column-gap: 6px; margin-left: -12px; margin-right: -12px; }
+  .flash-controls-top .flash-btn { white-space: nowrap; }
+  .flash-controls-top .flash-position { grid-column: 1 / -1; grid-row: 2; justify-self: center; }
+  .flash-controls-top .flash-fs-enter { padding: 6px 6px; }
+  .flash-controls-top .flash-end { grid-column: 1 / -1; }
+}
