@@ -7,15 +7,15 @@ const l2Path = (id) => "lesson.html?level=2&chapter=" + id;
 const flags = (page) => page.evaluate(() => JSON.parse(localStorage.getItem("chinese-lessons.flags") || "{}"));
 
 test.describe("Level 2 landing page and switcher", () => {
-  test("Level 2 lists its chapters 01-05 in order", async ({ page }) => {
-    expect(l2.map((c) => c.id)).toEqual(["01", "02", "03", "04", "05"]);
-    expect(levelWordCount(L2)).toBe(70);
+  test("Level 2 lists its chapters 01-10 in order", async ({ page }) => {
+    expect(l2.map((c) => c.id)).toEqual(["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"]);
+    expect(levelWordCount(L2)).toBe(126);
     await open(page, "index.html?level=2", "#chapter-list .chapter-card");
     await expect(page.locator("#level-heading")).toHaveText("Level 2");
     await expect(page.locator("#chapter-list .chapter-card")).toHaveCount(l2.length);
     const titles = await page.locator("#chapter-list .chapter-card h2 a").allInnerTexts();
     l2.forEach((c, i) => expect(titles[i]).toContain("Chapter " + (i + 1) + " · " + c.title));
-    await expect(page.locator("#latest-chapter")).toHaveAttribute("href", "lesson.html?level=2&chapter=05");
+    await expect(page.locator("#latest-chapter")).toHaveAttribute("href", "lesson.html?level=2&chapter=10");
     await expect(page.locator("#flash-panel h3")).toHaveText("Flash cards · Level 2");
     await expect(page.locator("#flash-panel").getByRole("link", { name: "Review all Level 2 words (" + levelUniqueWordCount(L2) + ")" })).toHaveAttribute("href", "flashcards.html?level=2&deck=all");
   });
@@ -70,7 +70,7 @@ test.describe("Level 2 flash cards", () => {
     await expect(page.locator('.deck-btn[data-deck="all"]')).toHaveText("All Level 2 words (" + levelUniqueWordCount(L2) + ")");
     await page.locator('.deck-btn[data-deck="all"]').click();
     await expect(page.locator(".flash-controls-top .flash-position")).toHaveText("Card 1 of " + levelUniqueWordCount(L2));
-    expect(levelUniqueWordCount(L2)).toBe(70);
+    expect(levelUniqueWordCount(L2)).toBe(126);
   });
 
   test("Level 2 flags use 2: keys and stay separate from Level 4 flags", async ({ page }) => {

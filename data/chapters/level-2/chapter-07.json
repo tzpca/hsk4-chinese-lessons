@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 2,
+  "id": "07",
+  "title": "你家离公司远吗 (Is Your Home Far from Your Company?)",
+  "words": [
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "classroom",
+      "shortMeaning": "classroom",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "间"
+          },
+          " or ",
+          {
+            "pattern": "个"
+          },
+          ": 一间教室 (a classroom), 在教室里 (in the classroom)."
+        ],
+        "Common collocations: 进教室 (enter the classroom), 去教室上课 (go to the classroom for class).",
+        "Note the 4th-tone pronunciation of 教 here: jiàoshì (not jiāo)."
+      ],
+      "examples": [
+        {
+          "zh": "现在快上课了，同学们都在教室里等老师。",
+          "pinyin": "Xiànzài kuài shàngkè le, tóngxuémen dōu zài jiàoshì lǐ děng lǎoshī.",
+          "en": "Class is about to start, and the students are all waiting for the teacher in the classroom."
+        },
+        {
+          "zh": "我们的教室在三楼，又大又亮。",
+          "pinyin": "Wǒmen de jiàoshì zài sānlóu, yòu dà yòu liàng.",
+          "en": "Our classroom is on the third floor; it's big and bright."
+        }
+      ]
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "airport",
+      "shortMeaning": "airport",
+      "usage": [
+        [
+          "Short for 飞机场: ",
+          {
+            "pattern": "去机场"
+          },
+          " (go to the airport), 到机场 (arrive at the airport)."
+        ],
+        "Common phrases: 去机场接朋友 (go to the airport to pick up a friend), 机场离市区很远.",
+        "Used with 坐飞机 (take a plane)."
+      ],
+      "examples": [
+        {
+          "zh": "从我家到机场坐出租车要一个小时。",
+          "pinyin": "Cóng wǒ jiā dào jīchǎng zuò chūzūchē yào yí gè xiǎoshí.",
+          "en": "It takes an hour by taxi from my home to the airport."
+        },
+        {
+          "zh": "今天晚上八点，我要去机场接我的朋友。",
+          "pinyin": "Jīntiān wǎnshang bā diǎn, wǒ yào qù jīchǎng jiē wǒ de péngyou.",
+          "en": "At eight o'clock tonight, I'm going to the airport to pick up my friend."
+        }
+      ]
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "road, path, way",
+      "shortMeaning": "road, way",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          ": 一条路 (a road), 这条路很长 (this road is very long)."
+        ],
+        "Common phrases: 走路 (to walk), 路上 (on the way), 问路 (ask for directions).",
+        "Also used for bus route numbers: 坐102路公共汽车 (take bus No. 102)."
+      ],
+      "examples": [
+        {
+          "zh": "上班的时候路上车太多，开得很慢。",
+          "pinyin": "Shàngbān de shíhou lùshang chē tài duō, kāi de hěn màn.",
+          "en": "When going to work, there are too many cars on the road, so driving is very slow."
+        },
+        {
+          "zh": "学校前面这条路非常宽，两边都是树。",
+          "pinyin": "Xuéxiào qiánmiàn zhè tiáo lù fēicháng kuān, liǎngbiān dōu shì shù.",
+          "en": "This road in front of the school is very wide, with trees on both sides."
+        }
+      ]
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "to be away from (distance or time)",
+      "shortMeaning": "away from",
+      "usage": [
+        [
+          "Standard distance pattern: ",
+          {
+            "pattern": "A 离 B + 很远 / 很近 / 多远"
+          },
+          " (我家离公司很近)."
+        ],
+        "Also used for time remaining before an event: 离考试还有两天 (There are two days left until the exam).",
+        "Never add 有 or 是 between 离 B and the adjective: say 我家离学校很近, not 我家离学校是很近."
+      ],
+      "examples": [
+        {
+          "zh": "你家离公司远吗？每天怎么去上班？",
+          "pinyin": "Nǐ jiā lí gōngsī yuǎn ma? Měi tiān zěnme qù shàngbān?",
+          "en": "Is your home far from your company? How do you commute to work every day?"
+        },
+        {
+          "zh": "我家离学校不远，走路只要十分钟。",
+          "pinyin": "Wǒ jiā lí xuéxiào bù yuǎn, zǒulù zhǐ yào shí fēnzhōng.",
+          "en": "My home isn't far from school; it only takes ten minutes on foot."
+        }
+      ]
+    },
+    {
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "company, firm",
+      "shortMeaning": "company",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "家"
+          },
+          ": 一家公司 (one company), 这家公司很大."
+        ],
+        "Common collocations: 去公司 (go to the company), 在公司上班 (work at a company).",
+        "Used for businesses and offices in general."
+      ],
+      "examples": [
+        {
+          "zh": "爸爸在这家公司已经工作十年了。",
+          "pinyin": "Bàba zài zhè jiā gōngsī yǐjīng gōngzuò shí nián le.",
+          "en": "Dad has already worked at this company for ten years."
+        },
+        {
+          "zh": "我每天早上八点半到公司。",
+          "pinyin": "Wǒ měi tiān zǎoshang bā diǎn bàn dào gōngsī.",
+          "en": "I arrive at the company at 8:30 every morning."
+        }
+      ]
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "far, distant",
+      "shortMeaning": "far",
+      "usage": [
+        [
+          "Describes distance: ",
+          {
+            "pattern": "很远"
+          },
+          " (very far), 不远 (not far), 多远 (how far)."
+        ],
+        "Very often paired with 离: 机场离我家很远 (The airport is very far from my home).",
+        "Opposite is 近 (near, close; Ch 12)."
+      ],
+      "examples": [
+        {
+          "zh": "机场离我家很远，坐公共汽车要一个多小时。",
+          "pinyin": "Jīchǎng lí wǒ jiā hěn yuǎn, zuò gōnggòng qìchē yào yí gè duō xiǎoshí.",
+          "en": "The airport is very far from my home; it takes over an hour by bus."
+        },
+        {
+          "zh": "超市不远，就在前面那个路口旁边。",
+          "pinyin": "Chāoshì bù yuǎn, jiù zài qiánmiàn nàge lùkǒu pángbiān.",
+          "en": "The supermarket isn't far; it's right next to that intersection ahead."
+        }
+      ]
+    },
+    {
+      "hanzi": "公共汽车",
+      "pinyin": "gōnggòng qìchē",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bus",
+      "shortMeaning": "bus",
+      "usage": [
+        [
+          "Verb for taking a bus is ",
+          {
+            "pattern": "坐"
+          },
+          ": 坐公共汽车 (take the bus)."
+        ],
+        "Measure word is 辆: 一辆公共汽车 (a bus). In everyday speech, often shortened to 公交车.",
+        "Common phrase: 公共汽车站 (bus stop)."
+      ],
+      "examples": [
+        {
+          "zh": "我家离公司很远，我每天坐公共汽车去上班。",
+          "pinyin": "Wǒ jiā lí gōngsī hěn yuǎn, wǒ měi tiān zuò gōnggòng qìchē qù shàngbān.",
+          "en": "My home is far from the company, so I take the bus to work every day."
+        },
+        {
+          "zh": "这辆公共汽车去不去火车站？",
+          "pinyin": "Zhè liàng gōnggòng qìchē qù bu qù huǒchēzhàn?",
+          "en": "Does this bus go to the train station?"
+        }
+      ]
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hour",
+      "shortMeaning": "hour",
+      "usage": [
+        [
+          "Usually takes the measure word ",
+          {
+            "pattern": "个"
+          },
+          ": 一个小时 (one hour), 两个小时 (two hours), 半个小时 (half an hour)."
+        ],
+        "Always expresses a duration of time, never clock time (which uses 点, e.g., 两点 = 2 o'clock).",
+        "Common pattern: Verb + 了 + duration (走了半个小时, 学了两个小时)."
+      ],
+      "examples": [
+        {
+          "zh": "从北京坐飞机到上海大概要两个小时。",
+          "pinyin": "Cóng Běijīng zuò fēijī dào Shànghǎi dàgài yào liǎng gè xiǎoshí.",
+          "en": "Flying from Beijing to Shanghai takes about two hours."
+        },
+        {
+          "zh": "我每天晚上复习一个小时汉语。",
+          "pinyin": "Wǒ měi tiān wǎnshang fùxí yí gè xiǎoshí Hànyǔ.",
+          "en": "I review Chinese for an hour every evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "slow",
+      "shortMeaning": "slow",
+      "usage": [
+        [
+          "Describes slow speed: ",
+          {
+            "pattern": "很慢"
+          },
+          " (very slow), 走得很慢 (walk very slowly)."
+        ],
+        "Reduplicated as 慢慢 (slowly) before a verb: 慢慢走 (walk slowly), 慢慢吃 (take your time eating).",
+        "Opposite is 快 (fast, quick)."
+      ],
+      "examples": [
+        {
+          "zh": "下班的时候路上车很多，公共汽车开得很慢。",
+          "pinyin": "Xiàbān de shíhou lùshang chē hěn duō, gōnggòng qìchē kāi de hěn màn.",
+          "en": "After work there are lots of cars on the road, so the bus drives very slowly."
+        },
+        {
+          "zh": "不着急，时间还早，我们慢慢走吧。",
+          "pinyin": "Bù zháojí, shíjiān hái zǎo, wǒmen mànmàn zǒu ba.",
+          "en": "No rush—it's still early, so let's walk slowly."
+        }
+      ]
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "quick, fast; soon, about to",
+      "shortMeaning": "fast; soon",
+      "usage": [
+        [
+          "As an adjective, means 'fast / quick': ",
+          {
+            "pattern": "很快"
+          },
+          " (very fast), 坐地铁很快 (taking the subway is very fast)."
+        ],
+        [
+          "As an adverb before a verb, urges speed or means 'about to': ",
+          {
+            "pattern": "快走吧"
+          },
+          " (hurry up and go), ",
+          {
+            "pattern": "快到了"
+          },
+          " (almost there)."
+        ],
+        "Opposite is 慢 (slow)."
+      ],
+      "examples": [
+        {
+          "zh": "坐地铁去机场比坐公共汽车快多了。",
+          "pinyin": "Zuò dìtiě qù jīchǎng bǐ zuò gōnggòng qìchē kuài duō le.",
+          "en": "Taking the subway to the airport is much faster than taking the bus."
+        },
+        {
+          "zh": "已经七点半了，快起床吧，不然要迟到了！",
+          "pinyin": "Yǐjīng qī diǎn bàn le, kuài qǐchuáng ba, bùrán yào chídào le!",
+          "en": "It's already 7:30—hurry up and get up, or you'll be late!"
+        }
+      ]
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pass, to spend (time); to celebrate (a birthday/holiday)",
+      "shortMeaning": "to pass; to celebrate",
+      "usage": [
+        [
+          "To celebrate a birthday or holiday: ",
+          {
+            "pattern": "过生日"
+          },
+          " (celebrate a birthday), ",
+          {
+            "pattern": "过新年"
+          },
+          " (celebrate New Year)."
+        ],
+        [
+          "To pass time or cross a street: ",
+          {
+            "pattern": "时间过得真快"
+          },
+          " (Time flies!), 过马路 (cross the street)."
+        ],
+        "Note: as a neutral-tone particle (guo) after a verb, 过 also marks past experience (我去过北京)."
+      ],
+      "examples": [
+        {
+          "zh": "下星期天是爸爸的生日，我们准备回家给他过生日。",
+          "pinyin": "Xià xīngqītiān shì bàba de shēngrì, wǒmen zhǔnbèi huíjiā gěi tā guò shēngrì.",
+          "en": "Next Sunday is Dad's birthday; we plan to go home to celebrate his birthday."
+        },
+        {
+          "zh": "时间过得真快，很快就到年底了。",
+          "pinyin": "Shíjiān guò de zhēn kuài, hěn kuài jiù dào niándǐ le.",
+          "en": "Time passes so quickly—soon it's already the end of the year."
+        }
+      ]
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to walk; to leave",
+      "shortMeaning": "to walk; to leave",
+      "usage": [
+        [
+          "To walk: ",
+          {
+            "pattern": "走路"
+          },
+          " (walk), 往前走 (walk straight ahead), 走十分钟 (walk for ten minutes)."
+        ],
+        [
+          "Also means 'to leave / go': ",
+          {
+            "pattern": "我们走吧"
+          },
+          " (Let's go), 他已经走了 (He has already left)."
+        ],
+        "Common question for directions: 请问，去火车站怎么走?"
+      ],
+      "examples": [
+        {
+          "zh": "从这里走到地铁站大概要十分钟。",
+          "pinyin": "Cóng zhèlǐ zǒu dào dìtiězhàn dàgài yào shí fēnzhōng.",
+          "en": "Walking from here to the subway station takes about ten minutes."
+        },
+        {
+          "zh": "时间不早了，我们现在走吧。",
+          "pinyin": "Shíjiān bù zǎo le, wǒmen xiànzài zǒu ba.",
+          "en": "It's getting late; let's leave now."
+        }
+      ]
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to arrive, to reach; until, to",
+      "shortMeaning": "to arrive; to",
+      "usage": [
+        [
+          "As a main verb, means 'to arrive at': ",
+          {
+            "pattern": "到 + place"
+          },
+          " (到公司, 到北京, 我们到了)."
+        ],
+        [
+          "Paired with 从 for distance or time spans: ",
+          {
+            "pattern": "从 A 到 B"
+          },
+          " (从我家到学校, 从早上到晚上)."
+        ],
+        "Also used after verbs to show completion/reaching a target: 找到 (find), 看到 (see)."
+      ],
+      "examples": [
+        {
+          "zh": "你每天早上几点到公司？",
+          "pinyin": "Nǐ měi tiān zǎoshang jǐ diǎn dào gōngsī?",
+          "en": "What time do you arrive at the company every morning?"
+        },
+        {
+          "zh": "飞机晚上九点到北京，我去机场接你。",
+          "pinyin": "Fēijī wǎnshang jiǔ diǎn dào Běijīng, wǒ qù jīchǎng jiē nǐ.",
+          "en": "The plane arrives in Beijing at nine tonight; I'll go to the airport to pick you up."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "教室 · 机场 · 路 · 离 · 公司 · 远 · 公共汽车 · 小时 · 慢 · 快 · 过 · 走 · 到"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "快上课了，同学们都在",
+            {
+              "blank": ""
+            },
+            "里等老师。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天早上我要去",
+            {
+              "blank": ""
+            },
+            "坐飞机去上海。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学校前面这条",
+            {
+              "blank": ""
+            },
+            "很宽，两边种着很多树。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我家",
+            {
+              "blank": ""
+            },
+            "地铁站很近，非常方便。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我哥哥在一家大",
+            {
+              "blank": ""
+            },
+            "工作，每天都很忙。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "公园离这里不",
+            {
+              "blank": ""
+            },
+            "，走五分钟就到了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天早上我都在家门口坐",
+            {
+              "blank": ""
+            },
+            "去上班。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天晚上学习一个",
+            {
+              "blank": ""
+            },
+            "汉语。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "路上车太多，出租车开得太",
+            {
+              "blank": ""
+            },
+            "了，我们差点迟到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "坐地铁比坐公交车",
+            {
+              "blank": ""
+            },
+            "多了，只要二十分钟。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下星期天是爷爷的生日，全家人一起给他",
+            {
+              "blank": ""
+            },
+            "生日。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，去火车站怎么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从我家",
+            {
+              "blank": ""
+            },
+            "学校骑自行车要十五分钟。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "教室（……同学们都在教室里等老师。 …the students are waiting for the teacher in the classroom.）",
+            "机场（……去机场坐飞机去上海。 …go to the airport to fly to Shanghai.）",
+            "路（学校前面这条路很宽…… This road in front of the school is very wide…）",
+            "离（我家离地铁站很近…… My home is very close to the subway station…）",
+            "公司（我哥哥在一家大公司工作…… My older brother works at a big company…）",
+            "远（公园离这里不远…… The park isn't far from here…）",
+            "公共汽车（……坐公共汽车去上班。 …take the bus to work.）",
+            "小时（……学习一个小时汉语。 …study Chinese for one hour.）",
+            "慢（……出租车开得太慢了…… …the taxi drove too slowly…）",
+            "快（坐地铁比坐公交车快多了…… Taking the subway is much faster than taking the bus…）",
+            "过（……一起给他过生日。 …celebrate his birthday together.）",
+            "走（请问，去火车站怎么走？ Excuse me, how do I get to the train station?）",
+            "到（从我家到学校…… From my home to school…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Is your home far from your company?”",
+        "Translate into Chinese: “Taking the bus takes about one hour.”",
+        "Translate into Chinese: “What time do you arrive at the classroom?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "从我家走到学校只要十分钟。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "时间过得真快，下星期就到新年了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我家（　）机场非常远。"
+          },
+          " A. 离　B. 到　C. 走"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我每天学习两（　）小时汉语。"
+          },
+          " A. 个　B. 条　C. 辆"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "下星期六我们一起给妈妈（　）生日吧。"
+          },
+          " A. 过　B. 离　C. 慢"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "坐飞机比坐火车（　）得多。"
+          },
+          " A. 快　B. 远　C. 慢"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我每天学习两条小时汉语，三点半去教室。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你家离公司远吗？",
+          "坐公共汽车大概要一个小时。",
+          "你几点到教室？",
+          "Walking from my home to school only takes ten minutes.",
+          "Time flies—next week is already New Year.",
+          "A. 离（A 离 B + 很远 = A is very far from B）",
+          "A. 个（两个小时 = two hours）",
+          "A. 过（过生日 = celebrate a birthday）",
+          "A. 快（快得多 = much faster）",
+          "我每天学习两个小时汉语，三点半去教室。（小时 takes the measure word 个 after a number, not 条: 两个小时.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            "小王，你家",
+            {
+              "blank": "（1）"
+            },
+            {
+              "blank": "（2）"
+            },
+            {
+              "blank": "（3）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "不太近，我每天坐",
+            {
+              "blank": "（4）"
+            },
+            "去上班，路上要一个",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "早上",
+            {
+              "blank": "（6）"
+            },
+            "上车多吗？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "很多，开得很",
+            {
+              "blank": "（7）"
+            },
+            "。不过坐地铁挺",
+            {
+              "blank": "（8）"
+            },
+            "的，只要半个钟头就能",
+            {
+              "blank": "（9）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "对了，今天晚上我有事要去",
+            {
+              "blank": "（10）"
+            },
+            "接朋友，明天再聊吧！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "离 · 公司 · 远 · 公共汽车 · 小时 · 路 · 慢 · 快 · 到 · 机场"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王坐公共汽车上班要多长时间？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）离　（2）公司　（3）远　（4）公共汽车　（5）小时　（6）路　（7）慢　（8）快　（9）到　（10）机场"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王坐公共汽车去上班要一个小时。"
+          },
+          "It takes Xiao Wang one hour to go to work by bus."
+        ]
+      }
+    }
+  ]
+}

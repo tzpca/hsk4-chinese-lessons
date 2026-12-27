@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 2,
+  "id": "06",
+  "title": "你怎么不吃了 (Why Aren't You Eating Anymore?)",
+  "words": [
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "door, gate",
+      "shortMeaning": "door, gate",
+      "usage": [
+        [
+          "Common verb-object phrases: ",
+          {
+            "pattern": "开门"
+          },
+          " (open the door), 关门 (close the door), 出门 (go out)."
+        ],
+        "Often combined with 口 or 外: 门口 (at the doorway/entrance), 门外 (outside the door).",
+        "Measure word for doors is 扇 (一扇门) or 道."
+      ],
+      "examples": [
+        {
+          "zh": "外面风大，请你把门关上吧。",
+          "pinyin": "Wàimiàn fēng dà, qǐng nǐ bǎ mén guān shàng ba.",
+          "en": "It's windy outside; please close the door."
+        },
+        {
+          "zh": "我们在学校大门旁边等你。",
+          "pinyin": "Wǒmen zài xuéxiào dàmén pángbiān děng nǐ.",
+          "en": "We'll wait for you next to the main gate of the school."
+        }
+      ]
+    },
+    {
+      "hanzi": "外",
+      "pinyin": "wài",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "outside, outer",
+      "shortMeaning": "outside",
+      "usage": [
+        [
+          "Attached directly after a place noun: ",
+          {
+            "pattern": "门外"
+          },
+          " (outside the door), 窗外 (outside the window), 国外 (abroad)."
+        ],
+        "Standalone 'outside' usually uses the two-syllable word 外面 (Ch 5).",
+        "Opposite is 内 or 里 (inside)."
+      ],
+      "examples": [
+        {
+          "zh": "门外停着一辆黑色的自行车。",
+          "pinyin": "Mén wài tíng zhe yí liàng hēisè de zìxíngchē.",
+          "en": "A black bicycle is parked outside the door."
+        },
+        {
+          "zh": "窗外下雪了，整个公园都变白了。",
+          "pinyin": "Chuāng wài xiàxuě le, zhěnggè gōngyuán dōu biàn bái le.",
+          "en": "It's snowing outside the window, and the whole park has turned white."
+        }
+      ]
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bike, bicycle",
+      "shortMeaning": "bicycle",
+      "usage": [
+        [
+          "Verb for riding a bicycle is ",
+          {
+            "pattern": "骑"
+          },
+          ": 骑自行车 (to ride a bike)."
+        ],
+        "Measure word is 辆: 一辆自行车 (one bicycle), 一辆新自行车.",
+        "Literally 'self-moving vehicle' (自 + 行 + 车)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天骑自行车去学校，只要十五分钟。",
+          "pinyin": "Wǒ měi tiān qí zìxíngchē qù xuéxiào, zhǐ yào shíwǔ fēnzhōng.",
+          "en": "I ride a bicycle to school every day; it only takes fifteen minutes."
+        },
+        {
+          "zh": "门外那辆红色的自行车是我姐姐的。",
+          "pinyin": "Mén wài nà liàng hóngsè de zìxíngchē shì wǒ jiějie de.",
+          "en": "That red bicycle outside the door is my older sister's."
+        }
+      ]
+    },
+    {
+      "hanzi": "羊肉",
+      "pinyin": "yángròu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mutton, lamb",
+      "shortMeaning": "mutton, lamb",
+      "usage": [
+        [
+          "Literally 'sheep meat' (羊 + 肉): ",
+          {
+            "pattern": "吃羊肉"
+          },
+          " (eat mutton/lamb), 买羊肉 (buy mutton)."
+        ],
+        "Measured by weight: 一公斤羊肉 (one kilogram of mutton), 一斤羊肉 (500 g).",
+        "Compare with 牛肉 (beef), 猪肉 (pork), 鸡肉 (chicken)."
+      ],
+      "examples": [
+        {
+          "zh": "这家饭馆的羊肉做得非常好吃。",
+          "pinyin": "Zhè jiā fànguǎn de yángròu zuò de fēicháng hǎochī.",
+          "en": "The mutton at this restaurant is cooked deliciously."
+        },
+        {
+          "zh": "冬天吃一碗热乎乎的羊肉面条真舒服。",
+          "pinyin": "Dōngtiān chī yì wǎn rèhūhū de yángròu miàntiáo zhēn shūfu.",
+          "en": "Eating a steaming hot bowl of mutton noodles in winter feels wonderful."
+        }
+      ]
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "delicious, tasty",
+      "shortMeaning": "delicious",
+      "usage": [
+        [
+          "Describes food that tastes good: ",
+          {
+            "pattern": "很好吃"
+          },
+          " (very delicious), 真好吃！ (Really tasty!)."
+        ],
+        "Formed by 好 + verb: compare with 好喝 (good to drink) and 好看 (good-looking).",
+        "Negated with 不: 这个菜不太好吃 (This dish isn't very tasty)."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈做的面条真好吃，我吃了两大碗。",
+          "pinyin": "Māma zuò de miàntiáo zhēn hǎochī, wǒ chī le liǎng dà wǎn.",
+          "en": "The noodles Mum made are really delicious; I ate two big bowls."
+        },
+        {
+          "zh": "你觉得中国菜好吃不好吃？",
+          "pinyin": "Nǐ juéde Zhōngguó cài hǎochī bu hǎochī?",
+          "en": "Do you think Chinese food is delicious or not?"
+        }
+      ]
+    },
+    {
+      "hanzi": "面条",
+      "pinyin": "miàntiáo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "noodles",
+      "shortMeaning": "noodles",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "碗"
+          },
+          " (bowl): 一碗面条 (a bowl of noodles)."
+        ],
+        "Common collocations: 吃面条 (eat noodles), 做面条 (make noodles), 牛肉面条 (beef noodles).",
+        "In China, eating long noodles on a birthday symbolizes longevity."
+      ],
+      "examples": [
+        {
+          "zh": "今天中午我想吃一碗鸡蛋面条。",
+          "pinyin": "Jīntiān zhōngwǔ wǒ xiǎng chī yì wǎn jīdàn miàntiáo.",
+          "en": "At noon today I want to eat a bowl of egg noodles."
+        },
+        {
+          "zh": "我姐姐很会做面条，全家人都喜欢吃。",
+          "pinyin": "Wǒ jiějie hěn huì zuò miàntiáo, quánjiā rén dōu xǐhuan chī.",
+          "en": "My older sister is great at making noodles; the whole family loves eating them."
+        }
+      ]
+    },
+    {
+      "hanzi": "打篮球",
+      "pinyin": "dǎlánqiú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to play basketball",
+      "shortMeaning": "play basketball",
+      "usage": [
+        [
+          "A verb-object phrase (打 + 篮球): ",
+          {
+            "pattern": "去打篮球"
+          },
+          " (go play basketball)."
+        ],
+        "Sports played with the hands use 打 (打篮球, 打乒乓球); football uses 踢 (踢足球).",
+        "Time or modifiers can go in the middle: 打了一个小时篮球."
+      ],
+      "examples": [
+        {
+          "zh": "星期六下午，我经常和朋友一起打篮球。",
+          "pinyin": "Xīngqīliù xiàwǔ, wǒ jīngcháng hé péngyou yìqǐ dǎ lánqiú.",
+          "en": "On Saturday afternoons, I often play basketball with my friends."
+        },
+        {
+          "zh": "我哥哥个子很高，他非常喜欢打篮球。",
+          "pinyin": "Wǒ gēge gèzi hěn gāo, tā fēicháng xǐhuan dǎ lánqiú.",
+          "en": "My older brother is very tall, and he loves playing basketball."
+        }
+      ]
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "because",
+      "shortMeaning": "because",
+      "usage": [
+        [
+          "Usually paired with 所以: ",
+          {
+            "pattern": "因为……，所以……"
+          },
+          " (Because…, therefore…)."
+        ],
+        "Unlike English, Chinese often uses both 因为 and 所以 together in the same sentence, though either one can be left out.",
+        "Can also be used alone to answer a 为什么 question: 因为今天下雨了."
+      ],
+      "examples": [
+        {
+          "zh": "因为今天下雨了，所以我们没去公园跑步。",
+          "pinyin": "Yīnwèi jīntiān xiàyǔ le, suǒyǐ wǒmen méi qù gōngyuán pǎobù.",
+          "en": "Because it rained today, we didn't go jogging in the park."
+        },
+        {
+          "zh": "我喜欢游泳，因为游泳对身体非常好。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng, yīnwèi yóuyǒng duì shēntǐ fēicháng hǎo.",
+          "en": "I like swimming because swimming is very good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "so, therefore",
+      "shortMeaning": "so, therefore",
+      "usage": [
+        [
+          "Introduces the result clause: ",
+          {
+            "pattern": "因为 + cause，所以 + result"
+          },
+          "."
+        ],
+        "Can also stand without 因为 when the reason is already clear: 今天太冷了，所以我不出去了.",
+        "Placed at the start of the result clause, before the subject."
+      ],
+      "examples": [
+        {
+          "zh": "他昨天生病了，所以今天没来上课。",
+          "pinyin": "Tā zuótiān shēngbìng le, suǒyǐ jīntiān méi lái shàngkè.",
+          "en": "He got sick yesterday, so he didn't come to class today."
+        },
+        {
+          "zh": "因为明天有考试，所以我今天晚上要好好复习。",
+          "pinyin": "Yīnwèi míngtiān yǒu kǎoshì, suǒyǐ wǒ jīntiān wǎnshang yào hǎohǎo fùxí.",
+          "en": "Because there is an exam tomorrow, I need to review well tonight."
+        }
+      ]
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to swim",
+      "shortMeaning": "to swim",
+      "usage": [
+        [
+          "A verb-object phrase (游 + 泳): ",
+          {
+            "pattern": "去游泳"
+          },
+          " (go swimming), 会游泳 (know how to swim)."
+        ],
+        "Duration can go between 游 and 泳: 游了一个小时泳 / 游泳一个小时.",
+        "Common collocations: 游泳池 (swimming pool), 游泳馆 (swimming center / indoor pool)."
+      ],
+      "examples": [
+        {
+          "zh": "夏天天气很热，我最喜欢去游泳。",
+          "pinyin": "Xiàtiān tiānqì hěn rè, wǒ zuì xǐhuan qù yóuyǒng.",
+          "en": "The weather is very hot in summer, and I like going swimming the most."
+        },
+        {
+          "zh": "我姐姐每个星期都去游泳馆游泳两次。",
+          "pinyin": "Wǒ jiějie měi gè xīngqī dōu qù yóuyǒngguǎn yóuyǒng liǎng cì.",
+          "en": "My older sister goes to the swimming center to swim twice every week."
+        }
+      ]
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "often, frequently",
+      "shortMeaning": "often",
+      "usage": [
+        [
+          "Placed before the verb: ",
+          {
+            "pattern": "Subject + 经常 + verb"
+          },
+          " (我经常去跑步)."
+        ],
+        "Negated with 不: 我不经常喝咖啡 (I don't drink coffee often).",
+        "Similar in meaning to 常常, and slightly more formal or neutral."
+      ],
+      "examples": [
+        {
+          "zh": "他经常骑自行车去公司上班。",
+          "pinyin": "Tā jīngcháng qí zìxíngchē qù gōngsī shàngbān.",
+          "en": "He often rides a bicycle to work at the company."
+        },
+        {
+          "zh": "周末我们经常一起去那家饭馆吃面条。",
+          "pinyin": "Zhōumò wǒmen jīngcháng yìqǐ qù nà jiā fànguǎn chī miàntiáo.",
+          "en": "On weekends we often go together to that restaurant to eat noodles."
+        }
+      ]
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "kilogram",
+      "shortMeaning": "kilogram",
+      "usage": [
+        [
+          "Standard metric unit of weight: ",
+          {
+            "pattern": "一公斤"
+          },
+          " (1 kg), 两公斤苹果 (2 kg of apples)."
+        ],
+        "1 公斤 equals 2 斤 (the traditional Chinese market unit of 500 grams).",
+        "Used for both groceries and body weight: 他重七十公斤 (He weighs 70 kg)."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈在超市买了两公斤苹果和一公斤羊肉。",
+          "pinyin": "Māma zài chāoshì mǎi le liǎng gōngjīn píngguǒ hé yì gōngjīn yángròu.",
+          "en": "Mum bought two kilograms of apples and one kilogram of mutton at the supermarket."
+        },
+        {
+          "zh": "这个箱子有二十公斤，太重了。",
+          "pinyin": "Zhège xiāngzi yǒu èrshí gōngjīn, tài zhòng le.",
+          "en": "This suitcase weighs twenty kilograms; it's too heavy."
+        }
+      ]
+    },
+    {
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "elder sister, older sister",
+      "shortMeaning": "older sister",
+      "usage": [
+        [
+          "Refers to an older sister: ",
+          {
+            "pattern": "我姐姐"
+          },
+          " (my older sister), 大姐 (eldest sister)."
+        ],
+        "Compare with 妹妹 (younger sister), 哥哥 (older brother), and 弟弟 (younger brother).",
+        "Note the neutral tone on the second syllable: jiějie."
+      ],
+      "examples": [
+        {
+          "zh": "我姐姐比我大三岁，她在北京工作。",
+          "pinyin": "Wǒ jiějie bǐ wǒ dà sān suì, tā zài Běijīng gōngzuò.",
+          "en": "My older sister is three years older than me; she works in Beijing."
+        },
+        {
+          "zh": "姐姐很喜欢运动，她经常去游泳。",
+          "pinyin": "Jiějie hěn xǐhuan yùndòng, tā jīngcháng qù yóuyǒng.",
+          "en": "My older sister loves sports; she often goes swimming."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "门 · 外 · 自行车 · 羊肉 · 好吃 · 面条 · 打篮球 · 因为 · 所以 · 游泳 · 经常 · 公斤 · 姐姐"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面有点儿冷，请你把",
+            {
+              "blank": ""
+            },
+            "关上吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "窗",
+            {
+              "blank": ""
+            },
+            "下雪了，树都变白了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上骑",
+            {
+              "blank": ""
+            },
+            "去学校。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我不吃牛肉，但是我很喜欢吃",
+            {
+              "blank": ""
+            },
+            "，比如羊肉面条。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈做的菜真",
+            {
+              "blank": ""
+            },
+            "，我吃了两碗米饭。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天中午我想吃一碗热乎乎的鸡蛋",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下午下课以后，男生们喜欢去操场",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "今天下大雨了，所以我没出门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他昨天晚上没睡好，",
+            {
+              "blank": ""
+            },
+            "今天非常累。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "夏天太热了，我最喜欢去水里",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他很喜欢看书，周末",
+            {
+              "blank": ""
+            },
+            "去图书馆。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在水果店买了两",
+            {
+              "blank": ""
+            },
+            "红苹果。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "比我大四岁，她已经工作了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "门（……请你把门关上吧。 …please close the door.）",
+            "外（窗外下雪了…… It's snowing outside the window…）",
+            "自行车（……骑自行车去学校。 …ride a bicycle to school.）",
+            "羊肉（……我很喜欢吃羊肉，比如羊肉面条。 …I like eating mutton, for example mutton noodles.）",
+            "好吃（妈妈做的菜真好吃…… The dishes Mum makes are really delicious…）",
+            "面条（……一碗热乎乎的鸡蛋面条。 …a hot bowl of egg noodles.）",
+            "打篮球（……去操场打篮球。 …go to the sports field to play basketball.）",
+            "因为（因为今天下大雨了…… Because it rained heavily today…）",
+            "所以（……所以今天非常累。 …so he is very tired today.）",
+            "游泳（……去水里游泳。 …go swimming in the water.）",
+            "经常（……周末经常去图书馆。 …often goes to the library on weekends.）",
+            "公斤（……买了两公斤红苹果。 …bought two kilograms of red apples.）",
+            "姐姐（我姐姐比我大四岁…… My older sister is four years older than me…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Because it rained today, we didn't go play basketball.”",
+        "Translate into Chinese: “I ride a bicycle to school every day.”",
+        "Translate into Chinese: “The mutton noodles at this restaurant are really delicious.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我姐姐经常去游泳馆游泳。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "门外停着一辆红色的自行车。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他买了一（　）新自行车。"
+          },
+          " A. 辆　B. 条　C. 件"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）明天有考试，所以我今天不去玩了。"
+          },
+          " A. 因为　B. 所以　C. 经常"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "妈妈在超市买了两（　）羊肉。"
+          },
+          " A. 公斤　B. 碗　C. 米"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我哥哥每天下午都去操场（　）篮球。"
+          },
+          " A. 打　B. 踢　C. 骑"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我每天早上坐自行车去上班。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "因为今天下雨了，所以我们没去打篮球。",
+          "我每天骑自行车去学校。",
+          "这家饭馆的羊肉面条真好吃。",
+          "My older sister often goes to the swimming center to swim.",
+          "A red bicycle is parked outside the door.",
+          "A. 辆（一辆自行车 = one bicycle）",
+          "A. 因为（因为……，所以…… = because…, therefore…）",
+          "A. 公斤（两公斤羊肉 = two kilograms of mutton）",
+          "A. 打（打篮球 = play basketball）",
+          "我每天早上骑自行车去上班。（Use 骑 for riding a bicycle, not 坐.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "小李，你怎么不吃了？这碗",
+            {
+              "blank": "（1）"
+            },
+            "不",
+            {
+              "blank": "（2）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "不是，这里的",
+            {
+              "blank": "（3）"
+            },
+            "面味道真不错！",
+            {
+              "blank": "（4）"
+            },
+            "我今天吃得太饱了，",
+            {
+              "blank": "（5）"
+            },
+            "吃不下了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "对了，你下午准备做什么？去",
+            {
+              "blank": "（6）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "不去，我",
+            {
+              "blank": "（7）"
+            },
+            "约了我去游泳馆",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真好，你们",
+            {
+              "blank": "（9）"
+            },
+            "一起去运动吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "对！对了，我的",
+            {
+              "blank": "（10）"
+            },
+            "就停在门外，我先走啦！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "面条 · 好吃 · 羊肉 · 因为 · 所以 · 打篮球 · 姐姐 · 游泳 · 经常 · 自行车"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李今天下午要和谁去做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）面条　（2）好吃　（3）羊肉　（4）因为　（5）所以　（6）打篮球　（7）姐姐　（8）游泳　（9）经常　（10）自行车"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小李今天下午要和姐姐去游泳馆游泳。"
+          },
+          "This afternoon Xiao Li is going to the swimming center to swim with his older sister."
+        ]
+      }
+    }
+  ]
+}

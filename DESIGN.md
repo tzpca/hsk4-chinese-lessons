@@ -34,7 +34,7 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
 │       ├── level-2/
-│       │   └── chapter-01.json … chapter-05.json # Level 2 Chapters 1 to 5 content
+│       │   └── chapter-01.json … chapter-10.json # Level 2 Chapters 1 to 10 content
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1 content
 │       │   ├── chapter-02.json # Level 4 Chapter 2 content
@@ -460,7 +460,7 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - `H.homographsOf(chapters)`: scans a level's chapters (each `{ words }` or `{ chapter: { words } }`) and returns `{ [hanzi]: true }` for every `hanzi` that appears with more than one distinct `normPinyin` in that level.
 - `H.wordFlagId(hanzi, pinyin, homographs)`: returns `hanzi + ":" + normPinyin(pinyin)` when `homographs[hanzi]` is set, otherwise `hanzi`.
 
-Flags are stored as `"<levelId>:<flagId>"`. A word repeated with the same pronunciation (Level 4 省 `shěng`, Chapters 13 and 14) is not a homograph, so it stays one card with the key `4:省`, and flags saved before this change keep working. Level 2 长 is a true homograph: `cháng` ("long", Chapter 4) and `zhǎng` ("to grow", Chapter 13). Once Chapter 13 is published, the all-level deck shows two 长 cards with independent keys `2:长:cháng` and `2:长:zhǎng`. With only Chapters 1 to 5 published, 长 has one reading and keeps the plain key `2:长`.
+Flags are stored as `"<levelId>:<flagId>"`. A word repeated with the same pronunciation (Level 4 省 `shěng`, Chapters 13 and 14) is not a homograph, so it stays one card with the key `4:省`, and flags saved before this change keep working. Level 2 长 is a true homograph: `cháng` ("long", Chapter 4) and `zhǎng` ("to grow", Chapter 13). Once Chapter 13 is published, the all-level deck shows two 长 cards with independent keys `2:长:cháng` and `2:长:zhǎng`. With only Chapters 1 to 10 published, 长 has one reading and keeps the plain key `2:长`.
 
 The flash card page (`assets/flashcards.js`) and the landing flash card panel (`assets/index.js`) deduplicate the level-wide decks and counts by this flag id, and read and write flags with it. `levelUniqueWordCount()` in `tests/data.js` deduplicates by `(hanzi, normPinyin)` to match.
 
@@ -620,3 +620,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add Level 4 Chapters 17 to 20 from textbook Lessons 17 to 20 (30, 32, 32 and 30 words; 623 entries and 622 distinct words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 20) and previous/next update from the manifest. Add context guards to word-popover.js that remove 90 false single-character links across 得, 干, 刚, 云, 擦, 火 and 空 found by the Chapters 1 to 20 audit, and add Playwright checks for those contexts, the surviving valid links and all 20 chapters. |
 | 2026-12-25 | Stop linking 刚 inside 刚好 (Chapter 2, 正好 usage note) by adding `"刚": "好"` to the popover context guards; 我刚 and the other valid 刚 links are unchanged. |
 | 2026-12-27 | Add Level 2 Chapters 1 to 5 (12, 15, 16, 13 and 14 words; 70 words) in data/chapters/level-2/ and list Level 2 before Level 4 in data/index.json, keeping defaultLevel "4" so index.html, legacy lesson.html?chapter=NN and lessons/chapter-01.html still open Level 4. The level selector shows a Level 2 | Level 4 switcher. Flash cards, the landing flash card panel and popover flags use homograph-aware flag ids: a word with more than one pronunciation in a level (Level 2 长 cháng / zhǎng) gets one card and key per reading (2:长:cháng, 2:长:zhǎng), while same-pronunciation repeats (Level 4 省) keep one card and the existing key 4:省. Scope the Level 4 popover context guards to Level 4 and gate the 得 rule on the level's 得 being dé, and add an empty LEVEL_GUARDS["2"] table for the later Level 2 audit. |
+| 2026-12-27 | Add Level 2 Chapters 6 to 10 (13, 13, 10, 11 and 9 words; 56 new words, 126 words in Level 2) by appending them to the Level 2 chapter list in data/index.json; the landing list, "Latest chapter" (now Level 2 Chapter 10) and previous/next update from the manifest, with no code changes. Level 2 still has no homographs, so 长 keeps the plain key 2:长 until Chapter 13 is published. |

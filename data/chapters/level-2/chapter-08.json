@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 2,
+  "id": "08",
+  "title": "让我想想再告诉你 (Let Me Think About It Before Telling You)",
+  "words": [
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "again, once more; then (after doing something else)",
+      "shortMeaning": "again; then",
+      "usage": [
+        [
+          "Indicates an action happening again in the future: ",
+          {
+            "pattern": "再 + verb"
+          },
+          " (再见, 再说一遍, 再来一次)."
+        ],
+        [
+          "Indicates sequence ('do A, then do B'): ",
+          {
+            "pattern": "先……再……"
+          },
+          " (先吃饭再去看电影, 让我想想再告诉你)."
+        ],
+        "Compare with 又 (again in the past): 昨天又下雨了 vs 明天再来吧."
+      ],
+      "examples": [
+        {
+          "zh": "这件事让我想想再告诉你吧。",
+          "pinyin": "Zhè jiàn shì ràng wǒ xiǎngxiang zài gàosu nǐ ba.",
+          "en": "Let me think about this matter and tell you afterward."
+        },
+        {
+          "zh": "对不起，我没听清楚，请你再说一遍。",
+          "pinyin": "Duìbuqǐ, wǒ méi tīng qīngchu, qǐng nǐ zài shuō yí biàn.",
+          "en": "Sorry, I didn't hear clearly—please say it one more time."
+        }
+      ]
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to let, to allow; to ask or make (someone do something)",
+      "shortMeaning": "to let; to ask",
+      "usage": [
+        [
+          "Pivotal verb pattern: ",
+          {
+            "pattern": "让 + person + verb"
+          },
+          " (让我看看, 妈妈让我早点儿回家)."
+        ],
+        "Can express permission ('let me think'), a request ('ask him to wait'), or causation ('make someone happy').",
+        "Negated with 不让: 医生不让他喝咖啡 (The doctor doesn't allow him to drink coffee)."
+      ],
+      "examples": [
+        {
+          "zh": "老师让我们今天晚上好好复习生词。",
+          "pinyin": "Lǎoshī ràng wǒmen jīntiān wǎnshang hǎohǎo fùxí shēngcí.",
+          "en": "The teacher asked us to review the new words carefully tonight."
+        },
+        {
+          "zh": "别着急，让我先看一下再回答你。",
+          "pinyin": "Bié zháojí, ràng wǒ xiān kàn yíxià zài huídá nǐ.",
+          "en": "Don't rush; let me take a look first and then answer you."
+        }
+      ]
+    },
+    {
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to tell, to let know",
+      "shortMeaning": "to tell",
+      "usage": [
+        [
+          "Takes two objects directly without 给: ",
+          {
+            "pattern": "告诉 + person + information"
+          },
+          " (告诉我你的电话号码)."
+        ],
+        "Never say 告诉给我: say 告诉我 (tell me).",
+        "Note the neutral tone on the second syllable: gàosu."
+      ],
+      "examples": [
+        {
+          "zh": "请你告诉我明天几点在学校门口见面。",
+          "pinyin": "Qǐng nǐ gàosu wǒ míngtiān jǐ diǎn zài xuéxiào ménkǒu jiànmiàn.",
+          "en": "Please tell me what time we're meeting at the school gate tomorrow."
+        },
+        {
+          "zh": "这件事我还没告诉爸爸妈妈呢。",
+          "pinyin": "Zhè jiàn shì wǒ hái méi gàosu bàba māma ne.",
+          "en": "I haven't told Mum and Dad about this matter yet."
+        }
+      ]
+    },
+    {
+      "hanzi": "等",
+      "pinyin": "děng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wait, to wait for",
+      "shortMeaning": "to wait",
+      "usage": [
+        [
+          "Used with or without an object: ",
+          {
+            "pattern": "等一下"
+          },
+          " (wait a moment), 等我 (wait for me), 等公共汽车 (wait for the bus)."
+        ],
+        "Common polite phrase: 请稍等 / 请等一下 (Please wait a moment).",
+        "Duration goes after the verb: 我等了他半个小时 (I waited for him for half an hour)."
+      ],
+      "examples": [
+        {
+          "zh": "请等我五分钟，我马上就下来。",
+          "pinyin": "Qǐng děng wǒ wǔ fēnzhōng, wǒ mǎshàng jiù xiàlái.",
+          "en": "Please wait for me for five minutes; I'll come right down."
+        },
+        {
+          "zh": "我在地铁站门口等了你很长时间。",
+          "pinyin": "Wǒ zài dìtiězhàn ménkǒu děng le nǐ hěn cháng shíjiān.",
+          "en": "I waited for you at the subway station entrance for a very long time."
+        }
+      ]
+    },
+    {
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to look for, to seek",
+      "shortMeaning": "to look for",
+      "usage": [
+        [
+          "To search for a person or thing: ",
+          {
+            "pattern": "找 + noun"
+          },
+          " (找工作, 找手机, 找王老师)."
+        ],
+        "Found = 找到 (result complement); didn't find = 没找到.",
+        "In shopping, 找 also means 'to give change': 找您五块钱 (Here's 5 yuan change)."
+      ],
+      "examples": [
+        {
+          "zh": "请问，王老师在办公室吗？我有点儿事找他。",
+          "pinyin": "Qǐngwèn, Wáng lǎoshī zài bàngōngshì ma? Wǒ yǒudiǎnr shì zhǎo tā.",
+          "en": "Excuse me, is Teacher Wang in the office? I have something to see him about."
+        },
+        {
+          "zh": "我的手机不见了，你帮我一起找一下吧。",
+          "pinyin": "Wǒ de shǒujī bújiàn le, nǐ bāng wǒ yìqǐ zhǎo yíxià ba.",
+          "en": "My cell phone is missing; help me look for it together."
+        }
+      ]
+    },
+    {
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "thing, matter, affair",
+      "shortMeaning": "matter, thing",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "件"
+          },
+          ": 一件事情 (one matter), 这件事情 (this matter)."
+        ],
+        "Used for abstract matters, tasks, or events—not physical objects (which use 东西).",
+        "Note the neutral tone on the second syllable: shìqing."
+      ],
+      "examples": [
+        {
+          "zh": "今天公司有很多事情要做，我可能要晚一点儿回家。",
+          "pinyin": "Jīntiān gōngsī yǒu hěn duō shìqing yào zuò, wǒ kěnéng yào wǎn yìdiǎnr huíjiā.",
+          "en": "There are many things to do at the company today, so I may get home a little late."
+        },
+        {
+          "zh": "我想找你商量一件很重要的事情。",
+          "pinyin": "Wǒ xiǎng zhǎo nǐ shāngliang yí jiàn hěn zhòngyào de shìqing.",
+          "en": "I want to discuss a very important matter with you."
+        }
+      ]
+    },
+    {
+      "hanzi": "服务员",
+      "pinyin": "fúwùyuán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "attendant, waiter, waitress, shop assistant",
+      "shortMeaning": "waiter, attendant",
+      "usage": [
+        [
+          "Polite way to address staff in restaurants, hotels, and shops: ",
+          {
+            "pattern": "服务员，请给我一杯水."
+          }
+        ],
+        "Gender-neutral: used for both men and women.",
+        "Literally 'service person' (服务 + 员)."
+      ],
+      "examples": [
+        {
+          "zh": "服务员，请问洗手间在哪里？",
+          "pinyin": "Fúwùyuán, qǐngwèn xǐshǒujiān zài nǎli?",
+          "en": "Excuse me, where is the restroom?"
+        },
+        {
+          "zh": "这家饭馆的服务员非常热情，总是笑着说话。",
+          "pinyin": "Zhè jiā fànguǎn de fúwùyuán fēicháng rèqíng, zǒngshì xiào zhe shuōhuà.",
+          "en": "The waiters at this restaurant are very warm and always speak with a smile."
+        }
+      ]
+    },
+    {
+      "hanzi": "白",
+      "pinyin": "bái",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "white",
+      "shortMeaning": "white",
+      "usage": [
+        [
+          "Used directly before short nouns or as 白色: ",
+          {
+            "pattern": "白衬衫"
+          },
+          " (white shirt), 白色的花 (white flowers)."
+        ],
+        "Common everyday combinations: 白天 (daytime), 白纸 (blank/white paper), 白云 (white clouds).",
+        "Opposite color is 黑 (black)."
+      ],
+      "examples": [
+        {
+          "zh": "冬天外面下雪了，地上全都是白的。",
+          "pinyin": "Dōngtiān wàimiàn xiàxuě le, dìshang quándōu shì bái de.",
+          "en": "It snowed outside in winter, and the ground is all white."
+        },
+        {
+          "zh": "他今天穿了一件干净的白衬衫。",
+          "pinyin": "Tā jīntiān chuān le yí jiàn gānjìng de bái chènshān.",
+          "en": "He wore a clean white shirt today."
+        }
+      ]
+    },
+    {
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "black; dark",
+      "shortMeaning": "black; dark",
+      "usage": [
+        [
+          "Describes the color black: ",
+          {
+            "pattern": "黑头发"
+          },
+          " (black hair), 黑色的包 (black bag)."
+        ],
+        "Also describes darkness: 天黑了 (It has gotten dark), 屋子里很黑 (It's very dark in the room).",
+        "Opposite color is 白 (white)."
+      ],
+      "examples": [
+        {
+          "zh": "天已经黑了，你一个人回家要小心。",
+          "pinyin": "Tiān yǐjīng hēi le, nǐ yí gè rén huíjiā yào xiǎoxīn.",
+          "en": "It's already dark; be careful going home by yourself."
+        },
+        {
+          "zh": "那件黑色的外套真好看，不过有点儿贵。",
+          "pinyin": "Nà jiàn hēisè de wàitào zhēn hǎokàn, búguò yǒudiǎnr guì.",
+          "en": "That black coat is really nice, though a little expensive."
+        }
+      ]
+    },
+    {
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "expensive",
+      "shortMeaning": "expensive",
+      "usage": [
+        [
+          "Describes high price: ",
+          {
+            "pattern": "太贵了"
+          },
+          " (too expensive), 不贵 (not expensive), 有点儿贵 (a bit expensive)."
+        ],
+        "Opposite is 便宜 (cheap, inexpensive; Ch 11).",
+        "Also used in the polite expression 您贵姓？ (What is your honorable surname?)."
+      ],
+      "examples": [
+        {
+          "zh": "这块手表要五千块钱，我觉得太贵了。",
+          "pinyin": "Zhè kuài shǒubiǎo yào wǔqiān kuài qián, wǒ juéde tài guì le.",
+          "en": "This watch costs 5,000 yuan; I think it's too expensive."
+        },
+        {
+          "zh": "这家商店的衣服质量很好，而且一点儿也不贵。",
+          "pinyin": "Zhè jiā shāngdiàn de yīfu zhìliàng hěn hǎo, érqiě yìdiǎnr yě bú guì.",
+          "en": "The clothes at this store are good quality, and not expensive at all."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "再 · 让 · 告诉 · 等 · 找 · 事情 · 服务员 · 白 · 黑 · 贵"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请你先休息一下，",
+            {
+              "blank": ""
+            },
+            "继续学习吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "医生不",
+            {
+              "blank": ""
+            },
+            "他喝太多咖啡。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请你",
+            {
+              "blank": ""
+            },
+            "我你的新电话号码。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在车站",
+            {
+              "blank": ""
+            },
+            "了二十分钟，公共汽车还没来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的钥匙不见了，你帮我一起",
+            {
+              "blank": ""
+            },
+            "一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天公司有很多",
+            {
+              "blank": ""
+            },
+            "要处理，我得晚点儿回去。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "，请再给我们拿两双筷子。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "冬天下雪以后，山和房子都变成",
+            {
+              "blank": ""
+            },
+            "色的了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "已经晚上九点了，外面天都",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件外套要三千块，太",
+            {
+              "blank": ""
+            },
+            "了，我买不起。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "再（请你先休息一下，再继续学习吧。 Please rest a bit first, then continue studying.）",
+            "让（医生不让他喝太多咖啡。 The doctor doesn't allow him to drink too much coffee.）",
+            "告诉（请你告诉我你的新电话号码。 Please tell me your new phone number.）",
+            "等（我在车站等了二十分钟…… I waited at the bus stop for twenty minutes…）",
+            "找（……你帮我一起找一下吧。 …help me look for it together.）",
+            "事情（今天公司有很多事情要处理…… There are many matters to handle at the company today…）",
+            "服务员（服务员，请再给我们拿两双筷子。 Waiter, please bring us two more pairs of chopsticks.）",
+            "白（……都变成白色的了。 …have all turned white.）",
+            "黑（……外面天都黑了。 …it's already dark outside.）",
+            "贵（……太贵了，我买不起。 …too expensive, I can't afford it.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Let me think about it and then tell you.”",
+        "Translate into Chinese: “Waiter, please give me a cup of hot water.”",
+        "Translate into Chinese: “This white shirt is nice, and it's not expensive.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "天已经黑了，快回家吧。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我有一件重要的事情想找你商量。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请（　）我一下，我马上就来。"
+          },
+          " A. 等　B. 贵　C. 黑"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件事我还没（　）老师呢。"
+          },
+          " A. 告诉　B. 事情　C. 白"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "妈妈（　）我每天早上喝一杯牛奶。"
+          },
+          " A. 让　B. 再　C. 等"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这块手表三千块钱，有点儿（　）。"
+          },
+          " A. 贵　B. 找　C. 告诉"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "请你告诉给我明天几点开会。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "让我想想再告诉你。",
+          "服务员，请给我一杯热水。",
+          "这件白衬衫很好看，而且不贵。",
+          "It's already dark; hurry and go home.",
+          "I have an important matter I want to discuss with you.",
+          "A. 等（等我一下 = wait a moment for me）",
+          "A. 告诉（告诉老师 = tell the teacher）",
+          "A. 让（让我喝牛奶 = asks/has me drink milk）",
+          "A. 贵（有点儿贵 = a bit expensive）",
+          "请你告诉我明天几点开会。（告诉 takes the person directly without 给.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "",
+            {
+              "blank": "（1）"
+            },
+            "，请问那件",
+            {
+              "blank": "（2）"
+            },
+            "色的外套多少钱？"
+          ]
+        },
+        {
+          "speaker": "店员",
+          "text": [
+            "那件八百块，旁边这件",
+            {
+              "blank": "（3）"
+            },
+            "色的像雪一样，只要三百块。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "八百块有点儿",
+            {
+              "blank": "（4）"
+            },
+            "。",
+            {
+              "blank": "（5）"
+            },
+            "我试一下三百块这件，然后",
+            {
+              "blank": "（6）"
+            },
+            "决定吧。"
+          ]
+        },
+        {
+          "speaker": "店员",
+          "text": [
+            "好的，您先试，我在这里",
+            {
+              "blank": "（7）"
+            },
+            "您。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "对了，刚才我朋友给我打电话，说有",
+            {
+              "blank": "（8）"
+            },
+            "要",
+            {
+              "blank": "（9）"
+            },
+            "我，请问试衣间在哪儿？"
+          ]
+        },
+        {
+          "speaker": "店员",
+          "text": [
+            "就在右边，往前走两步就是！选好了随时",
+            {
+              "blank": "（10）"
+            },
+            "我。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "服务员 · 黑 · 白 · 贵 · 让 · 再 · 等 · 事情 · 找 · 告诉"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小丽准备先试哪一件外套？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）服务员　（2）黑　（3）白　（4）贵　（5）让　（6）再　（7）等　（8）事情　（9）找　（10）告诉"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小丽准备先试三百块的那件白色外套。"
+          },
+          "Xiao Li plans to try on the 300-yuan white coat first."
+        ]
+      }
+    }
+  ]
+}

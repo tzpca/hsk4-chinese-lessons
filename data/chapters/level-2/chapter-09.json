@@ -1,0 +1,709 @@
+{
+  "schemaVersion": 2,
+  "id": "09",
+  "title": "题太多，我没做完 (There Were Too Many Questions; I Didn't Finish)",
+  "words": [
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "wrong, incorrect",
+      "shortMeaning": "wrong",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "错了"
+          },
+          " (wrong), 不错 (pretty good, not bad)."
+        ],
+        [
+          "As a result complement after a verb: ",
+          {
+            "pattern": "写错了"
+          },
+          " (wrote wrongly), 听错了 (misheard), 走错了 (went the wrong way)."
+        ],
+        "Opposite is 对 (correct)."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我写错了两个汉字，马上改过来。",
+          "pinyin": "Duìbuqǐ, wǒ xiě cuò le liǎng gè Hànzì, mǎshàng gǎi guòlái.",
+          "en": "Sorry, I wrote two Chinese characters wrong; I'll fix them right away."
+        },
+        {
+          "zh": "今天的考试他一道题也没做错。",
+          "pinyin": "Jīntiān de kǎoshì tā yí dào tí yě méi zuò cuò.",
+          "en": "On today's exam, he didn't get a single question wrong."
+        }
+      ]
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "from",
+      "shortMeaning": "from",
+      "usage": [
+        [
+          "Introduces a starting point in space or time: ",
+          {
+            "pattern": "从 A 到 B"
+          },
+          " (从家到公司, 从星期一到星期五)."
+        ],
+        [
+          "Used with 开始 for starting times: ",
+          {
+            "pattern": "从明天开始"
+          },
+          " (starting from tomorrow)."
+        ],
+        "Also used for origin: 他是从北京来的 (He came from Beijing)."
+      ],
+      "examples": [
+        {
+          "zh": "我从去年九月开始学习汉语。",
+          "pinyin": "Wǒ cóng qùnián Jiǔyuè kāishǐ xuéxí Hànyǔ.",
+          "en": "I started learning Chinese in September last year."
+        },
+        {
+          "zh": "从我家到学校走路只要十分钟。",
+          "pinyin": "Cóng wǒ jiā dào xuéxiào zǒulù zhǐ yào shí fēnzhōng.",
+          "en": "Walking from my home to school only takes ten minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to dance",
+      "shortMeaning": "to dance",
+      "usage": [
+        [
+          "A verb-object phrase (跳 + 舞): ",
+          {
+            "pattern": "学跳舞"
+          },
+          " (learn to dance), 喜欢跳舞 (love dancing)."
+        ],
+        "Duration or modifiers can go in the middle: 跳了一个小时舞 (danced for an hour).",
+        "Often paired with 唱歌 (to sing): 唱歌跳舞 (singing and dancing)."
+      ],
+      "examples": [
+        {
+          "zh": "我妹妹从小就喜欢唱歌和跳舞。",
+          "pinyin": "Wǒ mèimei cóngxiǎo jiù xǐhuan chànggē hé tiàowǔ.",
+          "en": "My younger sister has loved singing and dancing since she was little."
+        },
+        {
+          "zh": "晚上公园里有很多老人在跳舞。",
+          "pinyin": "Wǎnshang gōngyuán lǐ yǒu hěn duō lǎorén zài tiàowǔ.",
+          "en": "In the evening there are many older people dancing in the park."
+        }
+      ]
+    },
+    {
+      "hanzi": "第一",
+      "pinyin": "dìyī",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "first",
+      "shortMeaning": "first",
+      "usage": [
+        [
+          "Ordinal number formed with 第 + number: ",
+          {
+            "pattern": "第一次"
+          },
+          " (the first time), 第一名 (first place), 第一课 (Lesson 1)."
+        ],
+        "Other ordinals work the same way: 第二 (second), 第三 (third).",
+        "Notice 第 + 一 keeps its 1st tone (dìyī)."
+      ],
+      "examples": [
+        {
+          "zh": "这是我第一次来北京旅游，非常开心。",
+          "pinyin": "Zhè shì wǒ dìyī cì lái Běijīng lǚyóu, fēicháng kāixīn.",
+          "en": "This is my first time traveling to Beijing, and I'm very happy."
+        },
+        {
+          "zh": "今天的跑步比赛，他得了第一名。",
+          "pinyin": "Jīntiān de pǎobù bǐsài, tā dé le dìyī míng.",
+          "en": "In today's running race, he won first place."
+        }
+      ]
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to hope, to wish; hope",
+      "shortMeaning": "to hope",
+      "usage": [
+        [
+          "Followed by a clause or verb: ",
+          {
+            "pattern": "我希望……"
+          },
+          " (I hope that…), 希望明年再去中国."
+        ],
+        "Used for realistic hopes and good wishes: 希望你早点儿好起来 (I hope you get well soon).",
+        "As a noun: 有希望 (there is hope)."
+      ],
+      "examples": [
+        {
+          "zh": "我希望明天的考试大家都能考好。",
+          "pinyin": "Wǒ xīwàng míngtiān de kǎoshì dàjiā dōu néng kǎo hǎo.",
+          "en": "I hope everyone does well on tomorrow's exam."
+        },
+        {
+          "zh": "他希望今年夏天能去上海旅游。",
+          "pinyin": "Tā xīwàng jīnnián xiàtiān néng qù Shànghǎi lǚyóu.",
+          "en": "He hopes to be able to travel to Shanghai this summer."
+        }
+      ]
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "question, problem",
+      "shortMeaning": "question, problem",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个问题 (a question/problem), 问问题 (ask a question)."
+        ],
+        [
+          "Very common reply meaning 'No problem!': ",
+          {
+            "pattern": "没问题!"
+          }
+        ],
+        "Used for both questions you ask and problems/issues to solve."
+      ],
+      "examples": [
+        {
+          "zh": "如果大家有问题，下课以后可以来问我。",
+          "pinyin": "Rúguǒ dàjiā yǒu wèntí, xiàkè yǐhòu kěyǐ lái wèn wǒ.",
+          "en": "If anyone has questions, you can come ask me after class."
+        },
+        {
+          "zh": "明天早上八点见面，没问题吧？",
+          "pinyin": "Míngtiān zǎoshang bā diǎn jiànmiàn, méi wèntí ba?",
+          "en": "Meeting at eight tomorrow morning—no problem, right?"
+        }
+      ]
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to welcome",
+      "shortMeaning": "to welcome",
+      "usage": [
+        [
+          "Warm greeting to guests or newcomers: ",
+          {
+            "pattern": "欢迎来北京！"
+          },
+          " (Welcome to Beijing!), 欢迎你 (Welcome!)."
+        ],
+        "Shopkeepers and hosts often say 欢迎光临 (Welcome to our shop/restaurant).",
+        "Also used in 很受欢迎 (very popular / well-received)."
+      ],
+      "examples": [
+        {
+          "zh": "欢迎你来我们家做客，请进请坐！",
+          "pinyin": "Huānyíng nǐ lái wǒmen jiā zuòkè, qǐng jìn qǐng zuò!",
+          "en": "Welcome to our home as a guest—please come in and have a seat!"
+        },
+        {
+          "zh": "欢迎大家来到我们的汉语课堂。",
+          "pinyin": "Huānyíng dàjiā lái dào wǒmen de Hànyǔ kètáng.",
+          "en": "Welcome everyone to our Chinese classroom."
+        }
+      ]
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to go to work, to start work",
+      "shortMeaning": "go to work",
+      "usage": [
+        [
+          "A verb-object phrase (上 + 班): ",
+          {
+            "pattern": "去上班"
+          },
+          " (go to work), 八点上班 (start work at eight)."
+        ],
+        "Opposite is 下班 (to get off work, finish work for the day).",
+        "Compare with 上课 (go to class) and 上学 (go to school)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上八点去公司上班，下午五点下班。",
+          "pinyin": "Wǒ měi tiān zǎoshang bā diǎn qù gōngsī shàngbān, xiàwǔ wǔ diǎn xiàbān.",
+          "en": "I go to work at the company at eight every morning and get off at five in the afternoon."
+        },
+        {
+          "zh": "星期六和星期天我不用上班，可以在家休息。",
+          "pinyin": "Xīngqīliù hé xīngqītiān wǒ bú yòng shàngbān, kěyǐ zài jiā xiūxi.",
+          "en": "I don't have to work on Saturdays and Sundays, so I can rest at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to understand, to know",
+      "shortMeaning": "to understand",
+      "usage": [
+        [
+          "Often used as a result complement after 听 or 看: ",
+          {
+            "pattern": "听懂了"
+          },
+          " (understood by listening), ",
+          {
+            "pattern": "看懂了"
+          },
+          " (understood by reading)."
+        ],
+        "Negative forms: 没听懂 (didn't understand), 看不懂 (can't understand by reading).",
+        "Can also stand alone: 我懂了 (I understand now)."
+      ],
+      "examples": [
+        {
+          "zh": "老师刚才说的话，你听懂了吗？",
+          "pinyin": "Lǎoshī gāngcái shuō de huà, nǐ tīng dǒng le ma?",
+          "en": "Did you understand what the teacher just said?"
+        },
+        {
+          "zh": "这篇中文短文不太难，我全都看懂了。",
+          "pinyin": "Zhè piān Zhōngwén duǎnwén bú tài nán, wǒ quándōu kàn dǒng le.",
+          "en": "This short Chinese passage isn't too hard; I understood all of it."
+        }
+      ]
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to finish, to end",
+      "shortMeaning": "to finish",
+      "usage": [
+        [
+          "Most commonly used as a result complement right after another verb: ",
+          {
+            "pattern": "Verb + 完"
+          },
+          " (做完, 吃完, 看完, 写完)."
+        ],
+        "Negative past: 没做完 (didn't finish doing); inability: 做不完 (can't finish).",
+        "Notice: 完 usually follows another verb rather than standing alone with an object."
+      ],
+      "examples": [
+        {
+          "zh": "今天的考试题太多了，我没做完。",
+          "pinyin": "Jīntiān de kǎoshì tí tài duō le, wǒ méi zuò wán.",
+          "en": "There were too many questions on today's exam; I didn't finish them."
+        },
+        {
+          "zh": "你看完这本书以后，可以借给我看吗？",
+          "pinyin": "Nǐ kàn wán zhè běn shū yǐhòu, kěyǐ jiè gěi wǒ kàn ma?",
+          "en": "After you finish reading this book, could you lend it to me to read?"
+        }
+      ]
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "question, problem (on a test or homework)",
+      "shortMeaning": "test question",
+      "usage": [
+        [
+          "Refers specifically to test, quiz, or exercise questions: ",
+          {
+            "pattern": "做题"
+          },
+          " (do exercises/questions), 考试题 (exam questions)."
+        ],
+        "Measure word is 道 (一道题, 十道题) or 个 (一个题).",
+        "Compare with 问题, which covers both spoken questions and general problems."
+      ],
+      "examples": [
+        {
+          "zh": "今天的汉语作业有十道题，我已经做完了八道。",
+          "pinyin": "Jīntiān de Hànyǔ zuòyè yǒu shí dào tí, wǒ yǐjīng zuò wán le bā dào.",
+          "en": "Today's Chinese homework has ten questions, and I've already finished eight of them."
+        },
+        {
+          "zh": "这道题有点儿难，你能帮我看看吗？",
+          "pinyin": "Zhè dào tí yǒudiǎnr nán, nǐ néng bāng wǒ kànkan ma?",
+          "en": "This question is a bit difficult; can you help me take a look at it?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "错 · 从 · 跳舞 · 第一 · 希望 · 问题 · 欢迎 · 上班 · 懂 · 完 · 题"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不好意思，我写",
+            {
+              "blank": ""
+            },
+            "了一个字，现在改过来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "明天开始，我每天早上七点起床。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我妹妹非常喜欢唱歌和",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这是我",
+            {
+              "blank": ""
+            },
+            "次来上海，觉得这里真漂亮。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "明年夏天能和家人一起去北京旅游。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "没",
+            {
+              "blank": ""
+            },
+            "！明天上午我一定准时到。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "你来我们学校参观！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爸爸每天早上八点去公司",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师讲的意思，我全都听",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的作业太多了，我还没写",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这次考试有二十道",
+            {
+              "blank": ""
+            },
+            "，最后两道有点儿难。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "错（……我写错了一个字…… …I wrote one character wrong…）",
+            "从（从明天开始…… Starting from tomorrow…）",
+            "跳舞（……喜欢唱歌和跳舞。 …loves singing and dancing.）",
+            "第一（这是我第一次来上海…… This is my first time coming to Shanghai…）",
+            "希望（我希望明年夏天能……去北京旅游。 I hope next summer I can travel to Beijing…）",
+            "问题（没问题！ No problem!）",
+            "欢迎（欢迎你来我们学校参观！ Welcome to visit our school!）",
+            "上班（……去公司上班。 …goes to work at the company.）",
+            "懂（老师讲的意思，我全都听懂了。 I understood everything the teacher explained.）",
+            "完（……我还没写完。 …I haven't finished writing it yet.）",
+            "题（这次考试有二十道题…… This exam has twenty questions…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “There were too many questions; I didn't finish them.”",
+        "Translate into Chinese: “This is my first time coming to Beijing.”",
+        "Translate into Chinese: “Did you understand what the teacher just said?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我希望明天的考试大家都能考好。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "欢迎你来我们家做客！"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天的作业我还没做（　）。"
+          },
+          " A. 完　B. 懂　C. 从"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）星期一到星期五，我每天都要上班。"
+          },
+          " A. 从　B. 错　C. 题"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我听（　）了，这个词是“欢迎”的意思。"
+          },
+          " A. 懂　B. 完　C. 跳舞"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天下午帮我看看这篇短文，好吗？——没（　）！"
+          },
+          " A. 问题　B. 希望　C. 第一"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "问题"
+          },
+          " and ",
+          {
+            "zh": "题"
+          },
+          " in one or two sentences."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "题太多了，我没做完。",
+          "这是我第一次来北京。",
+          "老师刚才说的话，你听懂了吗？",
+          "I hope everyone does well on tomorrow's exam.",
+          "Welcome to our home as a guest!",
+          "A. 完（没做完 = didn't finish doing）",
+          "A. 从（从……到…… = from… to…）",
+          "A. 懂（听懂了 = understood by listening）",
+          "A. 问题（没问题 = no problem）",
+          "问题 means a general question or problem (问问题, 没问题); 题 specifically refers to test, quiz, or homework questions (一道题, 考试题)."
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "小张，",
+            {
+              "blank": "（1）"
+            },
+            "你来我们公司！你今天是",
+            {
+              "blank": "（2）"
+            },
+            "天",
+            {
+              "blank": "（3）"
+            },
+            "吧？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "谢谢！对，我",
+            {
+              "blank": "（4）"
+            },
+            "今天开始在这里工作。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "刚才经理介绍的工作内容，你都听",
+            {
+              "blank": "（5）"
+            },
+            "了吗？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "大部分听明白了，如果以后有",
+            {
+              "blank": "（6）"
+            },
+            "，我可以问你吗？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "当然可以！对了，昨天那次汉语测试，你考得怎么样？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "",
+            {
+              "blank": "（7）"
+            },
+            "太多了，我没做",
+            {
+              "blank": "（8）"
+            },
+            "，而且还写",
+            {
+              "blank": "（9）"
+            },
+            "了两个字。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "没关系，",
+            {
+              "blank": "（10）"
+            },
+            "你下次一定能考得更好！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "欢迎 · 第一 · 上班 · 从 · 懂 · 问题 · 题 · 完 · 错 · 希望"
+        },
+        ". Then answer: ",
+        {
+          "zh": "为什么小张昨天汉语测试没考好？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）欢迎　（2）第一　（3）上班　（4）从　（5）懂　（6）问题　（7）题　（8）完　（9）错　（10）希望"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为题太多，他没做完，而且还写错了两个字。"
+          },
+          "Because there were too many questions, he didn't finish them, and he also wrote two characters wrong."
+        ]
+      }
+    }
+  ]
+}

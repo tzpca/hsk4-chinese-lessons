@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 2,
+  "id": "10",
+  "title": "别找了，手机在桌子上呢 (Stop Looking—Your Phone Is on the Table)",
+  "words": [
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "class, lesson",
+      "shortMeaning": "class, lesson",
+      "usage": [
+        [
+          "Common verb-object phrases: ",
+          {
+            "pattern": "上课"
+          },
+          " (have/attend class), ",
+          {
+            "pattern": "下课"
+          },
+          " (finish class)."
+        ],
+        "Measure word is 节 (一节课, one class period) or 堂. Also used for textbook lessons: 第一课 (Lesson 1).",
+        "Subject + 课 names a course: 汉语课 (Chinese class), 英语课 (English class)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天上午都有两节汉语课。",
+          "pinyin": "Wǒ měi tiān shàngwǔ dōu yǒu liǎng jié Hànyǔ kè.",
+          "en": "I have two Chinese classes every morning."
+        },
+        {
+          "zh": "明天上午九点上课，别迟到了。",
+          "pinyin": "Míngtiān shàngwǔ jiǔ diǎn shàngkè, bié chídào le.",
+          "en": "Class starts at nine tomorrow morning; don't be late."
+        }
+      ]
+    },
+    {
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to help, to assist; help, assistance",
+      "shortMeaning": "to help; help",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "帮助 + person (+ verb)"
+          },
+          " (帮助同学, 帮助我学习汉语)."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "对……很有帮助"
+          },
+          " (very helpful for…), 谢谢你的帮助 (Thank you for your help)."
+        ],
+        "More complete and slightly more formal than single-syllable 帮 (Ch 4)."
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你这段时间对我的帮助！",
+          "pinyin": "Xièxie nǐ zhè duàn shíjiān duì wǒ de bāngzhù!",
+          "en": "Thank you for your help during this period!"
+        },
+        {
+          "zh": "多听录音对学习汉语很有帮助。",
+          "pinyin": "Duō tīng lùyīn duì xuéxí Hànyǔ hěn yǒu bāngzhù.",
+          "en": "Listening to recordings more is very helpful for learning Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "don't",
+      "shortMeaning": "don't",
+      "usage": [
+        [
+          "Used in negative commands or gentle advice: ",
+          {
+            "pattern": "别 + verb (+ 了)"
+          },
+          " (别找了, 别看手机了, 别忘了)."
+        ],
+        "Adding 了 at the end often means 'stop doing what you're currently doing': 别看了，快睡觉吧!",
+        "Similar to 不要, with 别 being shorter and more conversational."
+      ],
+      "examples": [
+        {
+          "zh": "别找了，你的手机就在桌子上呢。",
+          "pinyin": "Bié zhǎo le, nǐ de shǒujī jiù zài zhuōzi shàng ne.",
+          "en": "Stop looking—your cell phone is right on the table."
+        },
+        {
+          "zh": "外面下雨了，出门别忘了带伞。",
+          "pinyin": "Wàimiàn xiàyǔ le, chūmén bié wàng le dài sǎn.",
+          "en": "It's raining outside; don't forget to take an umbrella when you go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "elder brother, older brother",
+      "shortMeaning": "older brother",
+      "usage": [
+        [
+          "Refers to an older brother: ",
+          {
+            "pattern": "我哥哥"
+          },
+          " (my older brother), 大哥哥 (big brother)."
+        ],
+        "Compare with 弟弟 (younger brother), 姐姐 (older sister), and 妹妹 (younger sister).",
+        "Note the neutral tone on the second syllable: gēge."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥正在房间里看书呢。",
+          "pinyin": "Wǒ gēge zhèngzài fángjiān lǐ kànshū ne.",
+          "en": "My older brother is reading in his room right now."
+        },
+        {
+          "zh": "哥哥比我高，他很喜欢打篮球。",
+          "pinyin": "Gēge bǐ wǒ gāo, tā hěn xǐhuan dǎ lánqiú.",
+          "en": "My older brother is taller than me, and he likes playing basketball very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "egg (chicken egg)",
+      "shortMeaning": "egg",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个鸡蛋 (one egg), 两个鸡蛋 (two eggs)."
+        ],
+        "Literally 'chicken egg' (鸡 + 蛋).",
+        "Very common everyday breakfast item: 吃鸡蛋 (eat eggs), 鸡蛋面条 (egg noodles)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上吃一个鸡蛋，喝一杯牛奶。",
+          "pinyin": "Wǒ měi tiān zǎoshang chī yí gè jīdàn, hē yì bēi niúnǎi.",
+          "en": "Every morning I eat an egg and drink a glass of milk."
+        },
+        {
+          "zh": "冰箱里没有鸡蛋了，下午我去超市买一些。",
+          "pinyin": "Bīngxiāng lǐ méiyǒu jīdàn le, xiàwǔ wǒ qù chāoshì mǎi yìxiē.",
+          "en": "There are no eggs left in the fridge; I'll go to the supermarket to buy some this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "watermelon",
+      "shortMeaning": "watermelon",
+      "usage": [
+        [
+          "Measure words: ",
+          {
+            "pattern": "个"
+          },
+          " for a whole melon (一个西瓜), ",
+          {
+            "pattern": "块"
+          },
+          " for a slice (一块西瓜)."
+        ],
+        "Literally 'western melon' (西 + 瓜).",
+        "Favorite summer fruit in China: 夏天吃西瓜真凉快!"
+      ],
+      "examples": [
+        {
+          "zh": "夏天天气热，我最喜欢吃冰西瓜。",
+          "pinyin": "Xiàtiān tiānqì rè, wǒ zuì xǐhuan chī bīng xīguā.",
+          "en": "When the weather is hot in summer, I love eating chilled watermelon the most."
+        },
+        {
+          "zh": "爸爸买了一个大西瓜，又红又甜。",
+          "pinyin": "Bàba mǎi le yí gè dà xīguā, yòu hóng yòu tián.",
+          "en": "Dad bought a big watermelon; it's red and sweet."
+        }
+      ]
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "in the process of (doing something), right now",
+      "shortMeaning": "in the middle of",
+      "usage": [
+        [
+          "Expresses an ongoing action: ",
+          {
+            "pattern": "正在 + verb (+ 呢)"
+          },
+          " (我正在吃饭呢)."
+        ],
+        "Often paired with sentence-final 呢 for a natural conversational tone.",
+        "Negated with 没在 (not 没正在): 他没在睡觉 (He isn't sleeping)."
+      ],
+      "examples": [
+        {
+          "zh": "别打扰他，他正在上课呢。",
+          "pinyin": "Bié dǎrǎo tā, tā zhèngzài shàngkè ne.",
+          "en": "Don't disturb him; he's in class right now."
+        },
+        {
+          "zh": "妈妈正在厨房洗水果，一会儿就能吃了。",
+          "pinyin": "Māma zhèngzài chúfáng xǐ shuǐguǒ, yíhuìr jiù néng chī le.",
+          "en": "Mum is washing fruit in the kitchen right now; we can eat it in a moment."
+        }
+      ]
+    },
+    {
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cell phone, mobile phone",
+      "shortMeaning": "cell phone",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "部"
+          },
+          " or ",
+          {
+            "pattern": "个"
+          },
+          ": 一部新手机 (a new cell phone)."
+        ],
+        "Common collocations: 看手机 (look at one's phone), 用手机 (use a phone), 手机号码 (mobile number).",
+        "Literally 'hand machine' (手 + 机)."
+      ],
+      "examples": [
+        {
+          "zh": "别看手机了，眼睛会累的。",
+          "pinyin": "Bié kàn shǒujī le, yǎnjing huì lèi de.",
+          "en": "Stop looking at your phone; your eyes will get tired."
+        },
+        {
+          "zh": "我的手机放在桌子上，怎么找不到了？",
+          "pinyin": "Wǒ de shǒujī fàng zài zhuōzi shàng, zěnme zhǎo bu dào le?",
+          "en": "I put my cell phone on the table—why can't I find it?"
+        }
+      ]
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wash",
+      "shortMeaning": "to wash",
+      "usage": [
+        [
+          "Everyday verb for washing: ",
+          {
+            "pattern": "洗手"
+          },
+          " (wash hands), 洗衣服 (wash clothes), 洗水果 (wash fruit), 洗澡 (take a shower/bath)."
+        ],
+        "Often followed by result complement 干净: 洗干净了 (washed clean).",
+        "Compare with 擦 (to wipe)."
+      ],
+      "examples": [
+        {
+          "zh": "吃饭以前，别忘了先洗手。",
+          "pinyin": "Chīfàn yǐqián, bié wàng le xiān xǐshǒu.",
+          "en": "Before eating, don't forget to wash your hands first."
+        },
+        {
+          "zh": "我正在洗衣服，洗完就去超市买西瓜。",
+          "pinyin": "Wǒ zhèngzài xǐ yīfu, xǐ wán jiù qù chāoshì mǎi xīguā.",
+          "en": "I'm washing clothes right now; once I finish, I'll go to the supermarket to buy a watermelon."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "课 · 帮助 · 别 · 哥哥 · 鸡蛋 · 西瓜 · 正在 · 手机 · 洗"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天上午都有两节汉语",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "非常感谢你这段时间对我的",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "时间太晚了，",
+            {
+              "blank": ""
+            },
+            "看电视了，快去睡觉吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "比我大两岁，他已经上大学了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上吃一个",
+            {
+              "blank": ""
+            },
+            "，喝一杯热牛奶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "夏天天气很热，吃一块冰",
+            {
+              "blank": ""
+            },
+            "真凉快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别打扰爸爸，他",
+            {
+              "blank": ""
+            },
+            "房间里工作呢。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "没电了，不能给你打电话了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "吃饭以前，大家都要先",
+            {
+              "blank": ""
+            },
+            "手。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "课（……有两节汉语课。 …have two Chinese classes.）",
+            "帮助（……对我的帮助！ …for your help!）",
+            "别（……别看电视了…… …don't watch TV anymore…）",
+            "哥哥（我哥哥比我大两岁…… My older brother is two years older than me…）",
+            "鸡蛋（……吃一个鸡蛋…… …eat an egg…）",
+            "西瓜（……吃一块冰西瓜真凉快。 …eating a slice of chilled watermelon is so refreshing.）",
+            "正在（……他正在房间里工作呢。 …he is working in the room right now.）",
+            "手机（我的手机没电了…… My cell phone is out of battery…）",
+            "洗（……先洗手。 …wash hands first.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Stop looking—your cell phone is on the table.”",
+        "Translate into Chinese: “Don't forget to wash your hands before eating.”",
+        "Translate into Chinese: “My older brother is reading in his room right now.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "谢谢你这段时间对我的帮助。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "夏天我最喜欢吃又红又甜的西瓜。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）看手机了，快上课了！"
+          },
+          " A. 别　B. 正在　C. 洗"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "妈妈（　）厨房做早饭呢。"
+          },
+          " A. 正在　B. 帮助　C. 别"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我每天早上吃一（　）鸡蛋。"
+          },
+          " A. 个　B. 节　C. 辆"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "多听录音对学习汉语很有（　）。"
+          },
+          " A. 帮助　B. 课　C. 手机"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他没正在看书，他在休息呢。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "别找了，你的手机在桌子上呢。",
+          "吃饭以前别忘了洗手。",
+          "我哥哥正在房间里看书呢。",
+          "Thank you for your help during this period.",
+          "In summer I like eating red, sweet watermelon the most.",
+          "A. 别（别看手机了 = stop looking at your phone）",
+          "A. 正在（正在……呢 = in the middle of doing）",
+          "A. 个（一个鸡蛋 = one egg）",
+          "A. 帮助（很有帮助 = very helpful）",
+          "他没在看书，他在休息呢。（Negate 正在 with 没在, not 没正在.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小明",
+          "text": [
+            "",
+            {
+              "blank": "（1）"
+            },
+            "，你看见我的",
+            {
+              "blank": "（2）"
+            },
+            "了吗？我找了半天都没找到。"
+          ]
+        },
+        {
+          "speaker": "小亮",
+          "text": [
+            {
+              "blank": "（3）"
+            },
+            "找了，就在书桌上面呢！你不是",
+            {
+              "blank": "（4）"
+            },
+            "准备明天的汉语",
+            {
+              "blank": "（5）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "对，不过有几个词我不太懂，想请妈妈",
+            {
+              "blank": "（6）"
+            },
+            "我一下。妈妈在哪儿？"
+          ]
+        },
+        {
+          "speaker": "小亮",
+          "text": [
+            "她在厨房",
+            {
+              "blank": "（7）"
+            },
+            "菜呢，一会儿还要煮",
+            {
+              "blank": "（8）"
+            },
+            "做晚饭。"
+          ]
+        },
+        {
+          "speaker": "小明",
+          "text": [
+            "那我先切一块",
+            {
+              "blank": "（9）"
+            },
+            "吃，吃完再复习！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "哥哥 · 手机 · 别 · 正在 · 课 · 帮助 · 洗 · 鸡蛋 · 西瓜"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小明的手机在哪里？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）哥哥　（2）手机　（3）别　（4）正在　（5）课　（6）帮助　（7）洗　（8）鸡蛋　（9）西瓜"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小明的手机就在书桌上面。"
+          },
+          "Xiao Ming's cell phone is right on top of the desk."
+        ]
+      }
+    }
+  ]
+}
