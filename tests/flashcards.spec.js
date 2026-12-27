@@ -720,6 +720,31 @@ test.describe("Flash cards", () => {
               await expectNoHskBranding(page);
               await expectNoIndex(page);
               expect(await page.evaluate(() => getComputedStyle(document.body).overflow), label + " scroll lock").toBe("hidden");
+              // The white card area extends flush to the bottom of the viewport.
+              const area = await page.locator(".flash-card-area").boundingBox();
+              expect(Math.abs((area.y + area.height) - vp.height), label + " card area flush bottom").toBeLessThanOrEqual(1);
+              const cardBox = await card(page).boundingBox();
+              expect(Math.abs((cardBox.y + cardBox.height) - vp.height), label + " card flush bottom").toBeLessThanOrEqual(1);
+              if (side === "front") {
+                // The front content stays vertically centered in the card.
+                const hz = await page.locator(".flash-front .flash-hanzi").boundingBox();
+                const hint = await page.locator(".flash-front .flash-hint").boundingBox();
+                const contentMid = (hz.y + hint.y + hint.height) / 2;
+                expect(Math.abs(contentMid - (cardBox.y + cardBox.height / 2)), label + " front centered").toBeLessThanOrEqual(cardBox.height * 0.08);
+              } else {
+                // The back scrolls inside the card, not the page.
+                const scroll = await page.evaluate(() => {
+                  const el = document.querySelector(".flash-card");
+                  const before = el.scrollTop;
+                  el.scrollTop = el.scrollHeight;
+                  const after = el.scrollTop;
+                  el.scrollTop = before;
+                  return { scrollable: el.scrollHeight > el.clientHeight, after, overflowY: getComputedStyle(el).overflowY, win: window.scrollY };
+                });
+                expect(scroll.overflowY, label + " back overflow").toBe("auto");
+                if (scroll.scrollable) expect(scroll.after, label + " back scrolls").toBeGreaterThan(0);
+                expect(scroll.win, label + " page stays put").toBe(0);
+              }
             }
             await card(page).click();
             await expectFront(page);
