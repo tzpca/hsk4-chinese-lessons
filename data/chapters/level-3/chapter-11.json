@@ -1,0 +1,936 @@
+{
+  "schemaVersion": 2,
+  "id": "11",
+  "title": "别忘了把空调关了 (Don't Forget to Turn Off the Air Conditioner)",
+  "words": [
+    {
+      "hanzi": "图书馆",
+      "pinyin": "túshūguǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "library",
+      "shortMeaning": "library",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "座"
+          },
+          ": 一个图书馆 (a library)."
+        ],
+        "Common phrases: 去图书馆 (go to the library), 图书馆里 (inside the library)."
+      ],
+      "examples": [
+        {
+          "zh": "我下午要去图书馆借一本词典。",
+          "pinyin": "Wǒ xiàwǔ yào qù túshūguǎn jiè yì běn cídiǎn.",
+          "en": "I'm going to the library this afternoon to borrow a dictionary."
+        },
+        {
+          "zh": "学校图书馆里很安静，很多同学在那儿看书。",
+          "pinyin": "Xuéxiào túshūguǎn lǐ hěn ānjìng, hěn duō tóngxué zài nàr kànshū.",
+          "en": "The school library is very quiet, and many students read there."
+        }
+      ]
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to borrow; to lend",
+      "shortMeaning": "to borrow; to lend",
+      "usage": [
+        [
+          "Borrow: ",
+          {
+            "pattern": "向/跟 + person + 借"
+          },
+          " (borrow from someone). Lend: ",
+          {
+            "pattern": "借给 + person"
+          },
+          " (lend to someone)."
+        ],
+        "The direction depends on the preposition: 我向他借书 (I borrowed a book from him); 我把书借给他 (I lent the book to him)."
+      ],
+      "examples": [
+        {
+          "zh": "我想向图书馆借两本中文小说。",
+          "pinyin": "Wǒ xiǎng xiàng túshūguǎn jiè liǎng běn Zhōngwén xiǎoshuō.",
+          "en": "I want to borrow two Chinese novels from the library."
+        },
+        {
+          "zh": "你能把这本词典借给我用几天吗？",
+          "pinyin": "Nǐ néng bǎ zhè běn cídiǎn jiè gěi wǒ yòng jǐ tiān ma?",
+          "en": "Could you lend me this dictionary for a few days?"
+        }
+      ]
+    },
+    {
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dictionary",
+      "shortMeaning": "dictionary",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "本"
+          },
+          " (běn): 一本词典 (a dictionary)."
+        ],
+        "Common phrases: 查词典 (look up a word in a dictionary), 汉语词典 (Chinese dictionary)."
+      ],
+      "examples": [
+        {
+          "zh": "遇到不认识的词，我习惯先查词典。",
+          "pinyin": "Yùdào bú rènshi de cí, wǒ xíguàn xiān chá cídiǎn.",
+          "en": "When I come across a word I don't know, I usually look it up in a dictionary first."
+        },
+        {
+          "zh": "这本汉语词典是老师借给我的。",
+          "pinyin": "Zhè běn Hànyǔ cídiǎn shì lǎoshī jiè gěi wǒ de.",
+          "en": "This Chinese dictionary was lent to me by the teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "huán",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to return, to give back",
+      "shortMeaning": "to return, give back",
+      "usage": [
+        [
+          "Pronounced huán (2nd tone) when it means 'return': ",
+          {
+            "pattern": "还 + object"
+          },
+          " (还书 return a book, 还钱 pay money back)."
+        ],
+        "Different from the adverb 还 (hái, still/also). 把书还给图书馆 (return the book to the library)."
+      ],
+      "examples": [
+        {
+          "zh": "这本书我已经看完了，明天还给图书馆。",
+          "pinyin": "Zhè běn shū wǒ yǐjīng kànwán le, míngtiān huán gěi túshūguǎn.",
+          "en": "I've finished this book and will return it to the library tomorrow."
+        },
+        {
+          "zh": "别忘了把借的词典还给小王。",
+          "pinyin": "Bié wàng le bǎ jiè de cídiǎn huán gěi Xiǎo Wáng.",
+          "en": "Don't forget to return the borrowed dictionary to Xiao Wang."
+        }
+      ]
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "lamp, light",
+      "shortMeaning": "lamp, light",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "盏"
+          },
+          " (zhǎn): 一盏灯 (a lamp)."
+        ],
+        "Common verbs: 开灯 (turn on the light), 关灯 (turn off the light)."
+      ],
+      "examples": [
+        {
+          "zh": "离开教室以前，请把灯关了。",
+          "pinyin": "Líkāi jiàoshì yǐqián, qǐng bǎ dēng guān le.",
+          "en": "Before leaving the classroom, please turn off the lights."
+        },
+        {
+          "zh": "晚上看书的时候，最好开一盏亮一点儿的灯。",
+          "pinyin": "Wǎnshang kànshū de shíhou, zuìhǎo kāi yì zhǎn liàng yìdiǎnr de dēng.",
+          "en": "When reading at night, it's best to turn on a slightly brighter lamp."
+        }
+      ]
+    },
+    {
+      "hanzi": "会议",
+      "pinyin": "huìyì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "meeting, conference",
+      "shortMeaning": "meeting",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个会议 (a meeting)."
+        ],
+        "Common verbs: 开会 (hold/attend a meeting), 参加会议 (attend a meeting)."
+      ],
+      "examples": [
+        {
+          "zh": "下午三点有一个重要的会议，请大家准时参加。",
+          "pinyin": "Xiàwǔ sān diǎn yǒu yí ge zhòngyào de huìyì, qǐng dàjiā zhǔnshí cānjiā.",
+          "en": "There is an important meeting at 3 p.m.; please attend on time."
+        },
+        {
+          "zh": "会议结束以后，经理让我把空调关了。",
+          "pinyin": "Huìyì jiéshù yǐhòu, jīnglǐ ràng wǒ bǎ kōngtiáo guān le.",
+          "en": "After the meeting ended, the manager asked me to turn off the air conditioner."
+        }
+      ]
+    },
+    {
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to end, to finish, to be over",
+      "shortMeaning": "to end, to finish",
+      "usage": [
+        [
+          "Used for events, meetings, classes, and trips: ",
+          {
+            "pattern": "会议结束"
+          },
+          " (the meeting ends), ",
+          {
+            "pattern": "课结束了"
+          },
+          " (class is over)."
+        ],
+        "Often followed by 以后/之后: 比赛结束以后 (after the match ends)."
+      ],
+      "examples": [
+        {
+          "zh": "电影九点结束，我们一起去吃晚饭吧。",
+          "pinyin": "Diànyǐng jiǔ diǎn jiéshù, wǒmen yìqǐ qù chī wǎnfàn ba.",
+          "en": "The movie ends at nine—let's go have dinner together."
+        },
+        {
+          "zh": "会议结束了，大家可以离开了。",
+          "pinyin": "Huìyì jiéshù le, dàjiā kěyǐ líkāi le.",
+          "en": "The meeting is over; everyone may leave."
+        }
+      ]
+    },
+    {
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to forget",
+      "shortMeaning": "to forget",
+      "usage": [
+        [
+          "Takes a noun, clause, or verb: ",
+          {
+            "pattern": "忘记 + noun/verb"
+          },
+          " (忘记带钥匙 forget to bring the keys)."
+        ],
+        "Similar to 忘 (wàng). 别忘记 (don't forget) is a common reminder."
+      ],
+      "examples": [
+        {
+          "zh": "出门的时候别忘记带钥匙。",
+          "pinyin": "Chūmén de shíhou bié wàngjì dài yàoshi.",
+          "en": "Don't forget to bring your keys when you go out."
+        },
+        {
+          "zh": "我忘记今天要还书了，明天再去图书馆吧。",
+          "pinyin": "Wǒ wàngjì jīntiān yào huán shū le, míngtiān zài qù túshūguǎn ba.",
+          "en": "I forgot that I needed to return the book today; I'll go to the library tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "air conditioner",
+      "shortMeaning": "air conditioner",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "台"
+          },
+          " (tái): 一台空调 (an air conditioner)."
+        ],
+        "Common verbs: 开空调 (turn on the AC), 关空调 (turn off the AC)."
+      ],
+      "examples": [
+        {
+          "zh": "天气太热了，请把空调打开。",
+          "pinyin": "Tiānqì tài rè le, qǐng bǎ kōngtiáo dǎkāi.",
+          "en": "It's too hot—please turn on the air conditioner."
+        },
+        {
+          "zh": "别忘了把空调关了再离开办公室。",
+          "pinyin": "Bié wàng le bǎ kōngtiáo guān le zài líkāi bàngōngshì.",
+          "en": "Don't forget to turn off the air conditioner before leaving the office."
+        }
+      ]
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to turn off; to close",
+      "shortMeaning": "to turn off; to close",
+      "usage": [
+        [
+          "Turn off appliances: ",
+          {
+            "pattern": "关灯"
+          },
+          " (turn off the light), ",
+          {
+            "pattern": "关空调"
+          },
+          " (turn off the AC)."
+        ],
+        "Close doors and windows: 关门 (close the door), 关窗户 (close the window). Opposite is 开 (kāi)."
+      ],
+      "examples": [
+        {
+          "zh": "睡觉以前请把窗户关上。",
+          "pinyin": "Shuìjiào yǐqián qǐng bǎ chuānghu guānshàng.",
+          "en": "Please close the window before going to bed."
+        },
+        {
+          "zh": "离开房间的时候，记得把灯关了。",
+          "pinyin": "Líkāi fángjiān de shíhou, jìde bǎ dēng guān le.",
+          "en": "When you leave the room, remember to turn off the light."
+        }
+      ]
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "subway, underground, metro",
+      "shortMeaning": "subway",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "坐地铁"
+          },
+          " (take the subway), ",
+          {
+            "pattern": "地铁站"
+          },
+          " (subway station)."
+        ],
+        "Measure word for a line is 条 (tiáo): 一条地铁线."
+      ],
+      "examples": [
+        {
+          "zh": "我每天坐地铁去上班，大概要半个小时。",
+          "pinyin": "Wǒ měitiān zuò dìtiě qù shàngbān, dàgài yào bàn ge xiǎoshí.",
+          "en": "I take the subway to work every day; it takes about half an hour."
+        },
+        {
+          "zh": "地铁站就在图书馆对面，走路五分钟就到。",
+          "pinyin": "Dìtiězhàn jiù zài túshūguǎn duìmiàn, zǒulù wǔ fēnzhōng jiù dào.",
+          "en": "The subway station is right across from the library, a five-minute walk away."
+        }
+      ]
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "pair (for things that come in twos)",
+      "shortMeaning": "pair",
+      "usage": [
+        [
+          "Used for pairs: ",
+          {
+            "pattern": "一双筷子"
+          },
+          " (a pair of chopsticks), ",
+          {
+            "pattern": "一双鞋"
+          },
+          " (a pair of shoes), ",
+          {
+            "pattern": "一双手"
+          },
+          " (a pair of hands)."
+        ],
+        "Do not use 双 for a single item of a pair."
+      ],
+      "examples": [
+        {
+          "zh": "服务员，请再给我一双筷子。",
+          "pinyin": "Fúwùyuán, qǐng zài gěi wǒ yì shuāng kuàizi.",
+          "en": "Waiter, please give me another pair of chopsticks."
+        },
+        {
+          "zh": "我买了一双新鞋，穿着很舒服。",
+          "pinyin": "Wǒ mǎi le yì shuāng xīn xié, chuānzhe hěn shūfu.",
+          "en": "I bought a new pair of shoes, and they are very comfortable."
+        }
+      ]
+    },
+    {
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "chopsticks",
+      "shortMeaning": "chopsticks",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "双"
+          },
+          " (shuāng): 一双筷子 (a pair of chopsticks)."
+        ],
+        "Common verb: 用筷子 (use chopsticks). Note the neutral second tone: kuàizi."
+      ],
+      "examples": [
+        {
+          "zh": "他刚来中国，还不太会用筷子。",
+          "pinyin": "Tā gāng lái Zhōngguó, hái bú tài huì yòng kuàizi.",
+          "en": "He has just arrived in China and still isn't very good at using chopsticks."
+        },
+        {
+          "zh": "桌子上放着两双筷子和几个盘子。",
+          "pinyin": "Zhuōzi shàng fàngzhe liǎng shuāng kuàizi hé jǐ ge pánzi.",
+          "en": "Two pairs of chopsticks and several plates are on the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "啤酒",
+      "pinyin": "píjiǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "beer",
+      "shortMeaning": "beer",
+      "usage": [
+        [
+          "Measure words: ",
+          {
+            "pattern": "瓶"
+          },
+          " (píng, bottle), ",
+          {
+            "pattern": "杯"
+          },
+          " (bēi, glass): 一瓶啤酒 (a bottle of beer)."
+        ],
+        "Common verb: 喝啤酒 (drink beer)."
+      ],
+      "examples": [
+        {
+          "zh": "天气热的时候，他喜欢喝一瓶冰啤酒。",
+          "pinyin": "Tiānqì rè de shíhou, tā xǐhuan hē yì píng bīng píjiǔ.",
+          "en": "When the weather is hot, he likes to drink a bottle of cold beer."
+        },
+        {
+          "zh": "晚饭时爸爸只喝了一杯啤酒。",
+          "pinyin": "Wǎnfàn shí bàba zhǐ hē le yì bēi píjiǔ.",
+          "en": "At dinner Dad drank only one glass of beer."
+        }
+      ]
+    },
+    {
+      "hanzi": "口",
+      "sense": "mw",
+      "pinyin": "kǒu",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for mouthfuls; for family members; for a manner of speech",
+      "shortMeaning": "m.w. for mouthfuls, family members",
+      "usage": [
+        [
+          "Mouthfuls: ",
+          {
+            "pattern": "一口 + drink/food"
+          },
+          " (喝一口水 take a sip of water). Family members: ",
+          {
+            "pattern": "number + 口 + 人"
+          },
+          " (我家有四口人)."
+        ],
+        "Also for a manner of speech: 说一口流利的汉语 (speak fluent Chinese). (Note: 口 meaning 'mouth' is taught separately in Chapter 17.)"
+      ],
+      "examples": [
+        {
+          "zh": "天气太热了，先喝一口水再说话吧。",
+          "pinyin": "Tiānqì tài rè le, xiān hē yì kǒu shuǐ zài shuōhuà ba.",
+          "en": "It's too hot—have a sip of water first, then talk."
+        },
+        {
+          "zh": "我家有四口人，爸爸、妈妈、姐姐和我。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, jiějie hé wǒ.",
+          "en": "There are four people in my family: Dad, Mom, my older sister, and me."
+        }
+      ]
+    },
+    {
+      "hanzi": "瓶子",
+      "pinyin": "píngzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bottle",
+      "shortMeaning": "bottle",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个瓶子 (a bottle). As a measure word itself, 瓶 counts bottled things: 一瓶水."
+        ],
+        "Note the neutral second tone: píngzi. 空瓶子 (empty bottle)."
+      ],
+      "examples": [
+        {
+          "zh": "请把空瓶子放到那边的箱子里。",
+          "pinyin": "Qǐng bǎ kōng píngzi fàng dào nàbiān de xiāngzi lǐ.",
+          "en": "Please put the empty bottles into the box over there."
+        },
+        {
+          "zh": "这个瓶子里还有半瓶啤酒。",
+          "pinyin": "Zhège píngzi lǐ hái yǒu bàn píng píjiǔ.",
+          "en": "There is still half a bottle of beer left in this bottle."
+        }
+      ]
+    },
+    {
+      "hanzi": "笔记本",
+      "pinyin": "bǐjìběn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "notebook; laptop (short for 笔记本电脑)",
+      "shortMeaning": "notebook; laptop",
+      "usage": [
+        [
+          "Can mean a paper notebook or a laptop. Laptop is short for ",
+          {
+            "pattern": "笔记本电脑"
+          },
+          " (bǐjìběn diànnǎo)."
+        ],
+        "Measure word for a paper notebook is 本 (běn); for a laptop, 台 (tái)."
+      ],
+      "examples": [
+        {
+          "zh": "我把今天开会的内容都写在笔记本上了。",
+          "pinyin": "Wǒ bǎ jīntiān kāihuì de nèiróng dōu xiě zài bǐjìběn shàng le.",
+          "en": "I wrote down everything from today's meeting in my notebook."
+        },
+        {
+          "zh": "这台笔记本很轻，带着去图书馆很方便。",
+          "pinyin": "Zhè tái bǐjìběn hěn qīng, dàizhe qù túshūguǎn hěn fāngbiàn.",
+          "en": "This laptop is very light, so it's convenient to take to the library."
+        }
+      ]
+    },
+    {
+      "hanzi": "电子邮件",
+      "pinyin": "diànzǐyóujiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "email",
+      "shortMeaning": "email",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "封"
+          },
+          " (fēng): 一封电子邮件 (an email)."
+        ],
+        "Common verbs: 发电子邮件 (send an email), 收电子邮件 (receive/check email). Often shortened to 邮件 in speech."
+      ],
+      "examples": [
+        {
+          "zh": "请把会议的时间用电子邮件告诉我。",
+          "pinyin": "Qǐng bǎ huìyì de shíjiān yòng diànzǐyóujiàn gàosu wǒ.",
+          "en": "Please tell me the meeting time by email."
+        },
+        {
+          "zh": "我每天早上都会先看一下电子邮件。",
+          "pinyin": "Wǒ měitiān zǎoshang dōu huì xiān kàn yíxià diànzǐyóujiàn.",
+          "en": "Every morning I check my email first."
+        }
+      ]
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to be used to; habit",
+      "shortMeaning": "be used to; habit",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "习惯 + verb/noun"
+          },
+          " (习惯早起 be used to getting up early)."
+        ],
+        "As a noun: 好习惯 (a good habit), 养成习惯 (form a habit)."
+      ],
+      "examples": [
+        {
+          "zh": "我已经习惯了每天坐地铁上班。",
+          "pinyin": "Wǒ yǐjīng xíguàn le měitiān zuò dìtiě shàngbān.",
+          "en": "I'm already used to taking the subway to work every day."
+        },
+        {
+          "zh": "睡前看一会儿书是他的好习惯。",
+          "pinyin": "Shuìqián kàn yíhuìr shū shì tā de hǎo xíguàn.",
+          "en": "Reading for a while before bed is a good habit of his."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我去",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "了一本",
+            {
+              "blank": ""
+            },
+            "，下星期要",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "离开房间以前，别",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "灯和",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "以后，请把办公室的门",
+            {
+              "blank": ""
+            },
+            "上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天坐",
+            {
+              "blank": ""
+            },
+            "上班，已经",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "服务员，请给我一",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "和一瓶",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他先喝了一",
+            {
+              "blank": ""
+            },
+            "水，然后把空",
+            {
+              "blank": ""
+            },
+            "放回桌上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请用",
+            {
+              "blank": ""
+            },
+            "把文件发给我，我用",
+            {
+              "blank": ""
+            },
+            "打开看。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "图书馆；借；词典；还（去图书馆借了一本词典，下星期要还。 Borrowed a dictionary from the library and will return it next week.）",
+            "忘记；关；空调（别忘记关灯和空调。 Don't forget to turn off the lights and the air conditioner.）",
+            "会议；结束；关（会议结束以后，请把门关上。 After the meeting ends, please close the door.）",
+            "地铁；习惯（每天坐地铁上班，已经习惯了。 Take the subway to work every day and am used to it.）",
+            "双；筷子；啤酒（一双筷子和一瓶啤酒。 A pair of chopsticks and a bottle of beer.）",
+            "口；瓶子（喝了一口水，把空瓶子放回桌上。 Took a sip of water and put the empty bottle back on the table.）",
+            "电子邮件；笔记本（用电子邮件发文件，用笔记本打开。 Send the file by email and open it on the laptop.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Don't forget to turn off the air conditioner.”",
+        "Translate into Chinese: “Please return this dictionary to the library tomorrow.”",
+        "Translate into Chinese: “There are four people in my family.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "会议结束以后，我给经理发了一封电子邮件。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我已经习惯坐地铁去图书馆了。"
+          }
+        ],
+        [
+          "Choose the correct reading: ",
+          {
+            "zh": "请把书（　）给图书馆。"
+          },
+          " A. 还 huán　B. 还 hái　C. 借 jiè"
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "请给我一（　）筷子。"
+          },
+          " A. 个　B. 双　C. 口"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我家有三（　）人。"
+          },
+          " A. 双　B. 口　C. 瓶"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "别忘了把空调关了。",
+          "请明天把这本词典还给图书馆。",
+          "我家有四口人。",
+          "After the meeting ended, I sent the manager an email.",
+          "I'm already used to taking the subway to the library.",
+          "A. 还 huán（还书 = return a book; 还 hái means still/also）",
+          "B. 双（一双筷子 = a pair of chopsticks）",
+          "B. 口（三口人 = three family members）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你下午去哪儿？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我去",
+            {
+              "blank": "（1）"
+            },
+            " ",
+            {
+              "blank": "（2）"
+            },
+            "一本",
+            {
+              "blank": "（3）"
+            },
+            "，看完了再",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "那你离开办公室的时候，别",
+            {
+              "blank": "（5）"
+            },
+            "把",
+            {
+              "blank": "（6）"
+            },
+            " ",
+            {
+              "blank": "（7）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "放心，我已经",
+            {
+              "blank": "（8）"
+            },
+            "出门前检查一遍了。晚上我们坐",
+            {
+              "blank": "（9）"
+            },
+            "去吃饭吧，我请你喝",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "好啊！记得带上你的",
+            {
+              "blank": "（11）"
+            },
+            "，我想看看你写的那封",
+            {
+              "blank": "（12）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "图书馆 · 借 · 词典 · 还 · 忘记 · 空调 · 关 · 习惯 · 地铁 · 啤酒 · 笔记本 · 电子邮件"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李下午要去做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）图书馆　（2）借　（3）词典　（4）还　（5）忘记　（6）空调　（7）关　（8）习惯　（9）地铁　（10）啤酒　（11）笔记本　（12）电子邮件"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他下午要去借词典，看完了再还回去。"
+          },
+          "He is going to borrow a dictionary this afternoon and return it after he finishes reading it."
+        ]
+      }
+    }
+  ]
+}

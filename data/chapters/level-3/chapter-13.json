@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 2,
+  "id": "13",
+  "title": "我是走回来的 (I Walked Back)",
+  "words": [
+    {
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "finally, at last",
+      "shortMeaning": "finally, at last",
+      "usage": [
+        [
+          "Placed before the verb, often with 了: ",
+          {
+            "pattern": "终于 + verb + 了"
+          },
+          " (终于到了 finally arrived)."
+        ],
+        "Used when something long-awaited happens."
+      ],
+      "examples": [
+        {
+          "zh": "等了半个小时，公共汽车终于来了。",
+          "pinyin": "Děng le bàn ge xiǎoshí, gōnggòngqìchē zhōngyú lái le.",
+          "en": "After waiting half an hour, the bus finally came."
+        },
+        {
+          "zh": "练习了很多遍，我终于会用筷子了。",
+          "pinyin": "Liànxí le hěn duō biàn, wǒ zhōngyú huì yòng kuàizi le.",
+          "en": "After practicing many times, I can finally use chopsticks."
+        }
+      ]
+    },
+    {
+      "hanzi": "爷爷",
+      "pinyin": "yéye",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grandfather (father's father)",
+      "shortMeaning": "grandfather",
+      "usage": [
+        [
+          "Paternal grandfather. Maternal grandfather is 外公 (wàigōng) or 姥爷 (lǎoye)."
+        ],
+        "Note the neutral second tone: yéye."
+      ],
+      "examples": [
+        {
+          "zh": "我爷爷今年七十岁了，身体还很健康。",
+          "pinyin": "Wǒ yéye jīnnián qīshí suì le, shēntǐ hái hěn jiànkāng.",
+          "en": "My grandfather is seventy this year, and he is still in good health."
+        },
+        {
+          "zh": "周末我常常去看爷爷和奶奶。",
+          "pinyin": "Zhōumò wǒ chángcháng qù kàn yéye hé nǎinai.",
+          "en": "On weekends I often go to see Grandpa and Grandma."
+        }
+      ]
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "gift, present",
+      "shortMeaning": "gift, present",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "件"
+          },
+          " or ",
+          {
+            "pattern": "份"
+          },
+          ": 一件礼物 (a gift)."
+        ],
+        "Common verbs: 送礼物 (give a gift), 收到礼物 (receive a gift)."
+      ],
+      "examples": [
+        {
+          "zh": "这件礼物是爷爷送给我的，我很喜欢。",
+          "pinyin": "Zhè jiàn lǐwù shì yéye sòng gěi wǒ de, wǒ hěn xǐhuan.",
+          "en": "This gift was given to me by Grandpa, and I like it very much."
+        },
+        {
+          "zh": "明天是奶奶的生日，我想给她买一份礼物。",
+          "pinyin": "Míngtiān shì nǎinai de shēngrì, wǒ xiǎng gěi tā mǎi yí fèn lǐwù.",
+          "en": "Tomorrow is Grandma's birthday, and I want to buy her a gift."
+        }
+      ]
+    },
+    {
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grandmother (father's mother)",
+      "shortMeaning": "grandmother",
+      "usage": [
+        [
+          "Paternal grandmother. Maternal grandmother is 外婆 (wàipó) or 姥姥 (lǎolao)."
+        ],
+        "Note the neutral second tone: nǎinai."
+      ],
+      "examples": [
+        {
+          "zh": "奶奶做的菜特别好吃，我每次都吃很多。",
+          "pinyin": "Nǎinai zuò de cài tèbié hǎochī, wǒ měi cì dōu chī hěn duō.",
+          "en": "The dishes Grandma cooks are especially delicious, and I eat a lot every time."
+        },
+        {
+          "zh": "奶奶喜欢一边喝茶一边听京剧。",
+          "pinyin": "Nǎinai xǐhuan yìbiān hē chá yìbiān tīng jīngjù.",
+          "en": "Grandma likes drinking tea while listening to Peking opera."
+        }
+      ]
+    },
+    {
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to meet, to run into, to encounter",
+      "shortMeaning": "to run into, encounter",
+      "usage": [
+        [
+          "Often unexpected: ",
+          {
+            "pattern": "遇到 + person/problem"
+          },
+          " (遇到老朋友 run into an old friend, 遇到问题 encounter a problem)."
+        ],
+        "Different from planned 见面 (meet up)."
+      ],
+      "examples": [
+        {
+          "zh": "我在路上遇到了以前的同事，我们聊了一会儿。",
+          "pinyin": "Wǒ zài lùshang yùdào le yǐqián de tóngshì, wǒmen liáo le yíhuìr.",
+          "en": "I ran into a former colleague on the road, and we chatted for a while."
+        },
+        {
+          "zh": "学习中遇到问题，可以问老师。",
+          "pinyin": "Xuéxí zhōng yùdào wèntí, kěyǐ wèn lǎoshī.",
+          "en": "If you encounter a problem while studying, you can ask the teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "一边",
+      "pinyin": "yìbiān",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "at the same time (一边……一边……, doing two things at once)",
+      "shortMeaning": "while (doing two things)",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "一边 + verb A + 一边 + verb B"
+          },
+          " (一边吃饭一边看电视 eat while watching TV)."
+        ],
+        "Both actions happen at the same time. Note tone sandhi: yìbiān."
+      ],
+      "examples": [
+        {
+          "zh": "他喜欢一边听音乐一边跑步。",
+          "pinyin": "Tā xǐhuan yìbiān tīng yīnyuè yìbiān pǎobù.",
+          "en": "He likes listening to music while jogging."
+        },
+        {
+          "zh": "我们一边喝茶一边聊天，过得很愉快。",
+          "pinyin": "Wǒmen yìbiān hē chá yìbiān liáotiān, guò de hěn yúkuài.",
+          "en": "We drank tea and chatted, and had a very pleasant time."
+        }
+      ]
+    },
+    {
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "the past; in the past",
+      "shortMeaning": "the past",
+      "usage": [
+        [
+          "Time noun: ",
+          {
+            "pattern": "过去 + clause"
+          },
+          " (in the past)."
+        ],
+        "Also a directional verb guòqu 'go over', but this chapter teaches the time meaning. 过去的事情 (things in the past)."
+      ],
+      "examples": [
+        {
+          "zh": "过去这里没有地铁，大家出门很不方便。",
+          "pinyin": "Guòqù zhèlǐ méiyǒu dìtiě, dàjiā chūmén hěn bù fāngbiàn.",
+          "en": "In the past there was no subway here, and getting around was very inconvenient."
+        },
+        {
+          "zh": "过去的事情就别再想了，我们看看以后吧。",
+          "pinyin": "Guòqù de shìqing jiù bié zài xiǎng le, wǒmen kànkan yǐhòu ba.",
+          "en": "Don't keep thinking about the past—let's look ahead."
+        }
+      ]
+    },
+    {
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "general, ordinary, usual; usually",
+      "shortMeaning": "usual; usually",
+      "usage": [
+        [
+          "As an adverb: ",
+          {
+            "pattern": "一般 + verb"
+          },
+          " (我一般七点起床 I usually get up at seven)."
+        ],
+        "As an adjective: 一般的问题 (an ordinary problem). Note tone sandhi: yìbān."
+      ],
+      "examples": [
+        {
+          "zh": "我一般早上七点起床，然后去公园锻炼。",
+          "pinyin": "Wǒ yìbān zǎoshang qī diǎn qǐchuáng, ránhòu qù gōngyuán duànliàn.",
+          "en": "I usually get up at seven in the morning, and then go to the park to exercise."
+        },
+        {
+          "zh": "这种问题一般不难，你自己可以解决。",
+          "pinyin": "Zhè zhǒng wèntí yìbān bù nán, nǐ zìjǐ kěyǐ jiějué.",
+          "en": "This kind of problem is usually not hard; you can solve it yourself."
+        }
+      ]
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be willing; would like to",
+      "shortMeaning": "to be willing",
+      "usage": [
+        [
+          "Followed by a verb: ",
+          {
+            "pattern": "愿意 + verb"
+          },
+          " (愿意帮助别人 be willing to help others)."
+        ],
+        "Question: 你愿意跟我一起去吗？ (Would you like to go with me?)"
+      ],
+      "examples": [
+        {
+          "zh": "如果你愿意，周末我可以教你画画儿。",
+          "pinyin": "Rúguǒ nǐ yuànyì, zhōumò wǒ kěyǐ jiāo nǐ huàhuàr.",
+          "en": "If you're willing, I can teach you to draw this weekend."
+        },
+        {
+          "zh": "他很愿意帮助遇到困难的同学。",
+          "pinyin": "Tā hěn yuànyì bāngzhù yùdào kùnnan de tóngxué.",
+          "en": "He is very willing to help classmates who run into difficulties."
+        }
+      ]
+    },
+    {
+      "hanzi": "起来",
+      "pinyin": "qǐlái",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to rise, to get up; used after a verb for upward movement or the start of an action",
+      "shortMeaning": "to get up; up",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "起来"
+          },
+          " (get up). As a complement: ",
+          {
+            "pattern": "站起来"
+          },
+          " (stand up), ",
+          {
+            "pattern": "拿起来"
+          },
+          " (pick up)."
+        ],
+        "Can mark the start of an action: 笑起来 (start laughing). Full tone lái matches earlier chapters."
+      ],
+      "examples": [
+        {
+          "zh": "早上六点我就起来了，然后去跑步。",
+          "pinyin": "Zǎoshang liù diǎn wǒ jiù qǐlái le, ránhòu qù pǎobù.",
+          "en": "I got up at six in the morning and then went jogging."
+        },
+        {
+          "zh": "请你站起来，回答老师的问题。",
+          "pinyin": "Qǐng nǐ zhàn qǐlái, huídá lǎoshī de wèntí.",
+          "en": "Please stand up and answer the teacher's question."
+        }
+      ]
+    },
+    {
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "should, ought to",
+      "shortMeaning": "should, ought to",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "应该 + verb"
+          },
+          " (应该早点儿睡 should go to bed earlier)."
+        ],
+        "Negated with 不: 不应该 (should not)."
+      ],
+      "examples": [
+        {
+          "zh": "明天有考试，你应该早点儿睡觉。",
+          "pinyin": "Míngtiān yǒu kǎoshì, nǐ yīnggāi zǎodiǎnr shuìjiào.",
+          "en": "There is an exam tomorrow; you should go to bed a bit earlier."
+        },
+        {
+          "zh": "遇到不懂的地方，应该问老师。",
+          "pinyin": "Yùdào bù dǒng de dìfang, yīnggāi wèn lǎoshī.",
+          "en": "When you come across something you don't understand, you should ask the teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "life; to live",
+      "shortMeaning": "life; to live",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "日常生活"
+          },
+          " (daily life), ",
+          {
+            "pattern": "生活习惯"
+          },
+          " (lifestyle)."
+        ],
+        "As a verb: 在北京生活 (live in Beijing)."
+      ],
+      "examples": [
+        {
+          "zh": "来中国以后，我慢慢习惯了这里的生活。",
+          "pinyin": "Lái Zhōngguó yǐhòu, wǒ mànmàn xíguàn le zhèlǐ de shēnghuó.",
+          "en": "After coming to China, I gradually got used to life here."
+        },
+        {
+          "zh": "爷爷奶奶在南方生活了很多年。",
+          "pinyin": "Yéye nǎinai zài nánfāng shēnghuó le hěn duō nián.",
+          "en": "Grandpa and Grandma lived in the south for many years."
+        }
+      ]
+    },
+    {
+      "hanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "principal, headmaster, president (of a school)",
+      "shortMeaning": "principal",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "位"
+          },
+          ": 一位校长 (a principal)."
+        ],
+        "校 (school) + 长 (zhǎng, head). Not zhǎng as 'grow'."
+      ],
+      "examples": [
+        {
+          "zh": "校长今天来我们班听课了。",
+          "pinyin": "Xiàozhǎng jīntiān lái wǒmen bān tīngkè le.",
+          "en": "The principal came to our class today to observe the lesson."
+        },
+        {
+          "zh": "新校长对学生非常热情。",
+          "pinyin": "Xīn xiàozhǎng duì xuésheng fēicháng rèqíng.",
+          "en": "The new principal is very warm toward the students."
+        }
+      ]
+    },
+    {
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "bad; broken",
+      "shortMeaning": "bad; broken",
+      "usage": [
+        [
+          "Bad: ",
+          {
+            "pattern": "坏人"
+          },
+          " (bad person). Broken: ",
+          {
+            "pattern": "坏了"
+          },
+          " (broke down): 电脑坏了."
+        ],
+        "Opposite of 好 (hǎo)."
+      ],
+      "examples": [
+        {
+          "zh": "我的自行车坏了，今天只能走路回家。",
+          "pinyin": "Wǒ de zìxíngchē huài le, jīntiān zhǐ néng zǒulù huíjiā.",
+          "en": "My bicycle is broken, so today I can only walk home."
+        },
+        {
+          "zh": "天气坏的时候，我们就不去爬山了。",
+          "pinyin": "Tiānqì huài de shíhou, wǒmen jiù bú qù páshān le.",
+          "en": "When the weather is bad, we don't go hiking."
+        }
+      ]
+    },
+    {
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "often, frequently",
+      "shortMeaning": "often",
+      "usage": [
+        [
+          "Before a verb: ",
+          {
+            "pattern": "经常 + verb"
+          },
+          " (经常运动 often exercise)."
+        ],
+        "Similar to 常常 (chángcháng)."
+      ],
+      "examples": [
+        {
+          "zh": "我经常一边走路一边听音乐。",
+          "pinyin": "Wǒ jīngcháng yìbiān zǒulù yìbiān tīng yīnyuè.",
+          "en": "I often listen to music while walking."
+        },
+        {
+          "zh": "爷爷经常去公园和老朋友聊天。",
+          "pinyin": "Yéye jīngcháng qù gōngyuán hé lǎo péngyou liáotiān.",
+          "en": "Grandpa often goes to the park to chat with old friends."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "坐了两个小时的车，我们",
+            {
+              "blank": ""
+            },
+            "到家了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件",
+            {
+              "blank": ""
+            },
+            "是",
+            {
+              "blank": ""
+            },
+            "和",
+            {
+              "blank": ""
+            },
+            "送给我的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在公园",
+            {
+              "blank": ""
+            },
+            "了老朋友，我们",
+            {
+              "blank": ""
+            },
+            "喝茶",
+            {
+              "blank": ""
+            },
+            "聊天。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "这里没有地铁，现在交通方便多了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "六点半",
+            {
+              "blank": ""
+            },
+            "，然后去跑步。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "如果你",
+            {
+              "blank": ""
+            },
+            "，我可以帮你；遇到问题",
+            {
+              "blank": ""
+            },
+            "问老师。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "说，学校的",
+            {
+              "blank": ""
+            },
+            "很有意思，大家都很喜欢。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "自行车",
+            {
+              "blank": ""
+            },
+            "了，我",
+            {
+              "blank": ""
+            },
+            "走路回家。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "终于（我们终于到家了。 We finally got home.）",
+            "礼物；爷爷；奶奶（礼物是爷爷和奶奶送给我的。 The gift was from Grandpa and Grandma.）",
+            "遇到；一边；一边（遇到老朋友，一边喝茶一边聊天。 Ran into an old friend and chatted over tea.）",
+            "过去（过去这里没有地铁。 In the past there was no subway here.）",
+            "一般；起来（一般六点半起来。 Usually get up at 6:30.）",
+            "愿意；应该（如果你愿意，我可以帮你；应该问老师。 If you're willing, I can help; you should ask the teacher.）",
+            "校长；生活（校长说学校的生活很有意思。 The principal said school life is interesting.）",
+            "坏；经常（自行车坏了，我经常走路回家。 The bike broke, and I often walk home.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I walked back.”",
+        "Translate into Chinese: “Grandpa often listens to music while drinking tea.”",
+        "Translate into Chinese: “You should get up a bit earlier tomorrow.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "过去我经常走路回家，现在我坐地铁。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我的电脑坏了，我愿意拿去修。"
+          }
+        ],
+        [
+          "Choose the correct pattern: ",
+          {
+            "zh": "她（　）唱歌（　）跳舞。"
+          },
+          " A. 一边……一边……　B. 又……又……　C. 先……先……"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "等了很久，他（　）来了。"
+          },
+          " A. 一般　B. 终于　C. 经常"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天要早起，你（　）早点儿睡。"
+          },
+          " A. 愿意　B. 应该　C. 过去"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我是走回来的。",
+          "爷爷经常一边喝茶一边听音乐。",
+          "你明天应该早点儿起来。",
+          "In the past I often walked home; now I take the subway.",
+          "My computer is broken, and I'm willing to take it in for repair.",
+          "A. 一边……一边……（two actions at the same time）",
+          "B. 终于（终于来了 = finally came）",
+          "B. 应该（应该早点儿睡 = should go to bed earlier）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你今天怎么这么晚才到？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "路上自行车",
+            {
+              "blank": "（1）"
+            },
+            "了，我是走回来的。走的时候",
+            {
+              "blank": "（2）"
+            },
+            "了",
+            {
+              "blank": "（3）"
+            },
+            "，他送了我一件",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真好！你",
+            {
+              "blank": "（5）"
+            },
+            "也走路回家吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "不，我",
+            {
+              "blank": "（6）"
+            },
+            "坐公共汽车。走了快一个小时，我",
+            {
+              "blank": "（7）"
+            },
+            "回来了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "明天早上你",
+            {
+              "blank": "（8）"
+            },
+            "早点儿",
+            {
+              "blank": "（9）"
+            },
+            "，我们一起去修车吧。你",
+            {
+              "blank": "（10）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好啊，没问题。对了，",
+            {
+              "blank": "（11）"
+            },
+            "今天说，学校的",
+            {
+              "blank": "（12）"
+            },
+            "越来越方便了。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "坏 · 遇到 · 爷爷 · 礼物 · 过去 · 一般 · 终于 · 应该 · 起来 · 愿意 · 校长 · 生活"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李今天为什么走回来？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）坏　（2）遇到　（3）爷爷　（4）礼物　（5）过去　（6）一般　（7）终于　（8）应该　（9）起来　（10）愿意　（11）校长　（12）生活"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为他的自行车坏了。"
+          },
+          "Because his bicycle was broken."
+        ]
+      }
+    }
+  ]
+}

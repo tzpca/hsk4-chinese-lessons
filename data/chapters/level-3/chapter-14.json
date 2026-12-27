@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 2,
+  "id": "14",
+  "title": "你把水果拿过来 (Bring the Fruit Over)",
+  "words": [
+    {
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to clean, to sweep",
+      "shortMeaning": "to clean, to sweep",
+      "usage": [
+        [
+          "Takes a place as object: ",
+          {
+            "pattern": "打扫 + place"
+          },
+          " (打扫房间 clean the room, 打扫教室 clean the classroom)."
+        ],
+        "Often with 干净: 打扫干净 (clean thoroughly)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我一般在家打扫房间。",
+          "pinyin": "Zhōumò wǒ yìbān zài jiā dǎsǎo fángjiān.",
+          "en": "On weekends I usually clean the room at home."
+        },
+        {
+          "zh": "请把教室打扫干净，然后把窗户关上。",
+          "pinyin": "Qǐng bǎ jiàoshì dǎsǎo gānjìng, ránhòu bǎ chuānghu guānshàng.",
+          "en": "Please clean the classroom thoroughly, and then close the windows."
+        }
+      ]
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "clean",
+      "shortMeaning": "clean",
+      "usage": [
+        [
+          "Describes places, clothes, and objects: ",
+          {
+            "pattern": "很干净"
+          },
+          " (very clean)."
+        ],
+        "In casual speech the second syllable is often pronounced neutral (gānjing). Opposite is 脏 (zāng, dirty)."
+      ],
+      "examples": [
+        {
+          "zh": "打扫以后，房间变得又干净又漂亮。",
+          "pinyin": "Dǎsǎo yǐhòu, fángjiān biàn de yòu gānjìng yòu piàoliang.",
+          "en": "After cleaning, the room became both clean and pretty."
+        },
+        {
+          "zh": "这件衬衫洗得很干净。",
+          "pinyin": "Zhè jiàn chènshān xǐ de hěn gānjìng.",
+          "en": "This shirt was washed very clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "then, after that",
+      "shortMeaning": "then, after that",
+      "usage": [
+        [
+          "Links two actions in order: ",
+          {
+            "pattern": "先 + A，然后 + B"
+          },
+          " (first A, then B)."
+        ],
+        "然后 starts the second clause."
+      ],
+      "examples": [
+        {
+          "zh": "我先打扫房间，然后去洗澡。",
+          "pinyin": "Wǒ xiān dǎsǎo fángjiān, ránhòu qù xǐzǎo.",
+          "en": "I clean the room first, and then take a shower."
+        },
+        {
+          "zh": "我们先看菜单，然后再点菜。",
+          "pinyin": "Wǒmen xiān kàn càidān, ránhòu zài diǎncài.",
+          "en": "We'll look at the menu first, and then order."
+        }
+      ]
+    },
+    {
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "refrigerator, fridge",
+      "shortMeaning": "refrigerator",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "台"
+          },
+          ": 一台冰箱 (a refrigerator)."
+        ],
+        "Common phrases: 放进冰箱 (put into the fridge)."
+      ],
+      "examples": [
+        {
+          "zh": "香蕉放在冰箱里会变黑，放在外面就好。",
+          "pinyin": "Xiāngjiāo fàng zài bīngxiāng lǐ huì biàn hēi, fàng zài wàimiàn jiù hǎo.",
+          "en": "Bananas turn black in the refrigerator; it's fine to leave them outside."
+        },
+        {
+          "zh": "冰箱里还有一些水果和一瓶啤酒。",
+          "pinyin": "Bīngxiāng lǐ hái yǒu yìxiē shuǐguǒ hé yì píng píjiǔ.",
+          "en": "There is still some fruit and a bottle of beer in the refrigerator."
+        }
+      ]
+    },
+    {
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take a bath or shower",
+      "shortMeaning": "to bathe, shower",
+      "usage": [
+        [
+          "Separable verb: ",
+          {
+            "pattern": "洗个澡"
+          },
+          " (take a shower), ",
+          {
+            "pattern": "洗了个热水澡"
+          },
+          "."
+        ],
+        "Do not add another object after 洗澡."
+      ],
+      "examples": [
+        {
+          "zh": "运动以后，我先洗澡，然后吃晚饭。",
+          "pinyin": "Yùndòng yǐhòu, wǒ xiān xǐzǎo, ránhòu chī wǎnfàn.",
+          "en": "After exercising, I take a shower first, and then eat dinner."
+        },
+        {
+          "zh": "他每天晚上都洗澡，已经成了习惯。",
+          "pinyin": "Tā měitiān wǎnshang dōu xǐzǎo, yǐjīng chéng le xíguàn.",
+          "en": "He showers every evening; it has already become a habit."
+        }
+      ]
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "program (TV, radio, show)",
+      "shortMeaning": "program",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个节目 (a program)."
+        ],
+        "Common phrases: 电视节目 (TV program), 看节目 (watch a program)."
+      ],
+      "examples": [
+        {
+          "zh": "晚上我喜欢看一个轻松的电视节目。",
+          "pinyin": "Wǎnshang wǒ xǐhuan kàn yí ge qīngsōng de diànshì jiémù.",
+          "en": "In the evening I like watching a relaxing TV program."
+        },
+        {
+          "zh": "这个节目很有意思，孩子们都爱看。",
+          "pinyin": "Zhège jiémù hěn yǒuyìsi, háizimen dōu ài kàn.",
+          "en": "This program is very interesting, and the children all love watching it."
+        }
+      ]
+    },
+    {
+      "hanzi": "月亮",
+      "pinyin": "yuèliang",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "moon",
+      "shortMeaning": "moon",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "月亮出来了"
+          },
+          " (the moon has come out), ",
+          {
+            "pattern": "看月亮"
+          },
+          "."
+        ],
+        "Note the neutral second tone: yuèliang."
+      ],
+      "examples": [
+        {
+          "zh": "今天晚上的月亮又大又圆。",
+          "pinyin": "Jīntiān wǎnshang de yuèliang yòu dà yòu yuán.",
+          "en": "The moon tonight is both big and round."
+        },
+        {
+          "zh": "我们坐在院子里一边喝茶一边看月亮。",
+          "pinyin": "Wǒmen zuò zài yuànzi lǐ yìbiān hē chá yìbiān kàn yuèliang.",
+          "en": "We sat in the courtyard, drinking tea and looking at the moon."
+        }
+      ]
+    },
+    {
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be like, to resemble",
+      "shortMeaning": "to resemble",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "A + 像 + B"
+          },
+          " (A resembles B)."
+        ],
+        [
+          "Also ",
+          {
+            "pattern": "像……一样"
+          },
+          " (as ... as). 她长得像她妈妈。"
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她长得很像她妈妈，笑起来也一样。",
+          "pinyin": "Tā zhǎng de hěn xiàng tā māma, xiào qǐlái yě yíyàng.",
+          "en": "She looks very much like her mother, and her smile is the same too."
+        },
+        {
+          "zh": "这块云像一只小狗，真有意思。",
+          "pinyin": "Zhè kuài yún xiàng yì zhī xiǎogǒu, zhēn yǒuyìsi.",
+          "en": "This cloud looks like a little dog—how interesting."
+        }
+      ]
+    },
+    {
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "plate, dish",
+      "shortMeaning": "plate",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个盘子 (a plate)."
+        ],
+        "Note the neutral second tone: pánzi."
+      ],
+      "examples": [
+        {
+          "zh": "请把水果放在这个盘子里。",
+          "pinyin": "Qǐng bǎ shuǐguǒ fàng zài zhège pánzi lǐ.",
+          "en": "Please put the fruit on this plate."
+        },
+        {
+          "zh": "桌子上有三个盘子和两双筷子。",
+          "pinyin": "Zhuōzi shàng yǒu sān ge pánzi hé liǎng shuāng kuàizi.",
+          "en": "There are three plates and two pairs of chopsticks on the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "刮风",
+      "pinyin": "guāfēng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be windy, (of wind) to blow",
+      "shortMeaning": "to be windy",
+      "usage": [
+        [
+          "Separable weather verb: ",
+          {
+            "pattern": "刮风了"
+          },
+          " (it's windy), ",
+          {
+            "pattern": "刮大风"
+          },
+          " (a strong wind is blowing)."
+        ],
+        "Do not say 天气刮风. Say 今天刮风了."
+      ],
+      "examples": [
+        {
+          "zh": "今天刮风了，出门记得多穿一件衣服。",
+          "pinyin": "Jīntiān guāfēng le, chūmén jìde duō chuān yí jiàn yīfu.",
+          "en": "It's windy today—remember to wear an extra layer when you go out."
+        },
+        {
+          "zh": "外面正在刮风，我们别出去了。",
+          "pinyin": "Wàimiàn zhèngzài guāfēng, wǒmen bié chūqù le.",
+          "en": "It's windy outside; let's not go out."
+        }
+      ]
+    },
+    {
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "uncle (father's younger brother); uncle (polite address for a man of one's parents' generation)",
+      "shortMeaning": "uncle",
+      "usage": [
+        [
+          "Father's younger brother. Also a polite address for a middle-aged man."
+        ],
+        "Note the neutral second tone: shūshu."
+      ],
+      "examples": [
+        {
+          "zh": "叔叔明天来我家，我去地铁站接他。",
+          "pinyin": "Shūshu míngtiān lái wǒ jiā, wǒ qù dìtiězhàn jiē tā.",
+          "en": "Uncle is coming to my home tomorrow, and I'll pick him up at the subway station."
+        },
+        {
+          "zh": "这位叔叔教我们画画儿，讲得很清楚。",
+          "pinyin": "Zhè wèi shūshu jiāo wǒmen huàhuàr, jiǎng de hěn qīngchu.",
+          "en": "This uncle teaches us to draw, and he explains things very clearly."
+        }
+      ]
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "aunt; auntie (also polite address for a woman of one's parents' generation)",
+      "shortMeaning": "aunt, auntie",
+      "usage": [
+        [
+          "Mother's sister is often 阿姨. Also used politely for a woman of one's parents' age."
+        ],
+        "Note the second tone on 姨: āyí."
+      ],
+      "examples": [
+        {
+          "zh": "阿姨给我讲了一个很有意思的故事。",
+          "pinyin": "Āyí gěi wǒ jiǎng le yí ge hěn yǒuyìsi de gùshi.",
+          "en": "Auntie told me a very interesting story."
+        },
+        {
+          "zh": "邻居阿姨经常帮我们打扫楼道。",
+          "pinyin": "Línjū āyí jīngcháng bāng wǒmen dǎsǎo lóudào.",
+          "en": "The auntie next door often helps us clean the hallway."
+        }
+      ]
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "story",
+      "shortMeaning": "story",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个故事 (a story)."
+        ],
+        "Common verb: 讲故事 (tell a story). Note the neutral second tone: gùshi."
+      ],
+      "examples": [
+        {
+          "zh": "睡前奶奶常常给我讲故事。",
+          "pinyin": "Shuìqián nǎinai chángcháng gěi wǒ jiǎng gùshi.",
+          "en": "Before bed, Grandma often tells me stories."
+        },
+        {
+          "zh": "这个故事很简单，孩子们一听就明白了。",
+          "pinyin": "Zhège gùshi hěn jiǎndān, háizimen yì tīng jiù míngbai le.",
+          "en": "This story is very simple; the children understood it as soon as they heard it."
+        }
+      ]
+    },
+    {
+      "hanzi": "声音",
+      "pinyin": "shēngyīn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sound, voice",
+      "shortMeaning": "sound, voice",
+      "usage": [
+        [
+          "Common descriptions: ",
+          {
+            "pattern": "声音很大"
+          },
+          " (loud), ",
+          {
+            "pattern": "声音很小"
+          },
+          " (quiet/soft)."
+        ],
+        "她的声音很好听 (Her voice sounds lovely)."
+      ],
+      "examples": [
+        {
+          "zh": "电视的声音太大了，请关小一点儿。",
+          "pinyin": "Diànshì de shēngyīn tài dà le, qǐng guān xiǎo yìdiǎnr.",
+          "en": "The TV is too loud—please turn it down a little."
+        },
+        {
+          "zh": "隔壁的声音很小，我几乎听不见。",
+          "pinyin": "Gébì de shēngyīn hěn xiǎo, wǒ jīhū tīngbujiàn.",
+          "en": "The sound next door is very soft; I can hardly hear it."
+        }
+      ]
+    },
+    {
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "menu",
+      "shortMeaning": "menu",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "张"
+          },
+          " or ",
+          {
+            "pattern": "份"
+          },
+          ": 一份菜单 (a menu)."
+        ],
+        "Common verb: 看菜单 (look at the menu)."
+      ],
+      "examples": [
+        {
+          "zh": "服务员，请给我们一份菜单。",
+          "pinyin": "Fúwùyuán, qǐng gěi wǒmen yí fèn càidān.",
+          "en": "Waiter, please bring us a menu."
+        },
+        {
+          "zh": "菜单上有很多菜，我不知道点什么好。",
+          "pinyin": "Càidān shàng yǒu hěn duō cài, wǒ bù zhīdao diǎn shénme hǎo.",
+          "en": "There are many dishes on the menu, and I don't know what to order."
+        }
+      ]
+    },
+    {
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "simple, easy",
+      "shortMeaning": "simple",
+      "usage": [
+        [
+          "Describes tasks, questions, and meals: ",
+          {
+            "pattern": "很简单"
+          },
+          " (very simple), ",
+          {
+            "pattern": "简单的问题"
+          },
+          "."
+        ],
+        "Opposite is 复杂 (fùzá, complicated) or 难 (nán, hard)."
+      ],
+      "examples": [
+        {
+          "zh": "这道题很简单，我一会儿就能做完。",
+          "pinyin": "Zhè dào tí hěn jiǎndān, wǒ yíhuìr jiù néng zuòwán.",
+          "en": "This question is very simple; I can finish it in a moment."
+        },
+        {
+          "zh": "晚饭我只做了一个简单的菜。",
+          "pinyin": "Wǎnfàn wǒ zhǐ zuò le yí ge jiǎndān de cài.",
+          "en": "For dinner I made only one simple dish."
+        }
+      ]
+    },
+    {
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "banana",
+      "shortMeaning": "banana",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "根"
+          },
+          " (gēn): 一根香蕉 (a banana)."
+        ],
+        "Common phrase: 吃香蕉 (eat a banana)."
+      ],
+      "examples": [
+        {
+          "zh": "盘子里有两根香蕉和一个苹果。",
+          "pinyin": "Pánzi lǐ yǒu liǎng gēn xiāngjiāo hé yí ge píngguǒ.",
+          "en": "There are two bananas and an apple on the plate."
+        },
+        {
+          "zh": "我每天早上吃一根香蕉，对身体很好。",
+          "pinyin": "Wǒ měitiān zǎoshang chī yì gēn xiāngjiāo, duì shēntǐ hěn hǎo.",
+          "en": "I eat a banana every morning, which is good for my health."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我先",
+            {
+              "blank": ""
+            },
+            "房间，",
+            {
+              "blank": ""
+            },
+            "去",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "打扫以后，厨房变得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "里有水果，你把",
+            {
+              "blank": ""
+            },
+            "拿过来放在",
+            {
+              "blank": ""
+            },
+            "里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚上我们一边看",
+            {
+              "blank": ""
+            },
+            "，一边看外面的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这块云",
+            {
+              "blank": ""
+            },
+            "一只小羊。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天",
+            {
+              "blank": ""
+            },
+            "了，",
+            {
+              "blank": ""
+            },
+            "和",
+            {
+              "blank": ""
+            },
+            "都不出门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "阿姨讲的",
+            {
+              "blank": ""
+            },
+            "很",
+            {
+              "blank": ""
+            },
+            "，她的",
+            {
+              "blank": ""
+            },
+            "也很轻。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请给我一份",
+            {
+              "blank": ""
+            },
+            "，我再点一根",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "打扫；然后；洗澡（先打扫房间，然后去洗澡。 Clean the room first, then shower.）",
+            "干净（厨房变得很干净。 The kitchen became very clean.）",
+            "冰箱；香蕉；盘子（冰箱里有水果，把香蕉放在盘子里。 There is fruit in the fridge; put the banana on the plate.）",
+            "节目；月亮（一边看节目，一边看月亮。 Watch a program and look at the moon.）",
+            "像（这块云像一只小羊。 This cloud looks like a little sheep.）",
+            "刮风；叔叔；阿姨（今天刮风了，叔叔和阿姨都不出门。 It's windy today; Uncle and Auntie aren't going out.）",
+            "故事；简单；声音（故事很简单，声音也很轻。 The story is simple, and her voice is soft.）",
+            "菜单；香蕉（一份菜单，再点一根香蕉。 A menu, and order a banana too.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Bring the fruit over.”",
+        "Translate into Chinese: “I clean the room first, and then take a shower.”",
+        "Translate into Chinese: “It's windy today, so please close the window.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "她长得很像她妈妈。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这个故事很简单，孩子们都听懂了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天（　）了，出门要多穿一件衣服。"
+          },
+          " A. 刮风　B. 月亮　C. 打扫"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请把香蕉放在（　）里。"
+          },
+          " A. 节目　B. 盘子　C. 声音"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "服务员，请给我们一份（　）。"
+          },
+          " A. 菜单　B. 故事　C. 冰箱"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你把水果拿过来。",
+          "我先打扫房间，然后去洗澡。",
+          "今天刮风了，请把窗户关上。",
+          "She looks very much like her mother.",
+          "This story is very simple, and the children all understood it.",
+          "A. 刮风（今天刮风了 = it's windy today）",
+          "B. 盘子（放在盘子里 = put on the plate）",
+          "A. 菜单（一份菜单 = a menu）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "周末你一般做什么？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我先",
+            {
+              "blank": "（1）"
+            },
+            "房间，把桌子擦",
+            {
+              "blank": "（2）"
+            },
+            "，",
+            {
+              "blank": "（3）"
+            },
+            "去",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "晚上呢？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "晚上我和",
+            {
+              "blank": "（5）"
+            },
+            "一起看",
+            {
+              "blank": "（6）"
+            },
+            "。如果天气好，我们还到院子里看",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "今天外面",
+            {
+              "blank": "（8）"
+            },
+            "了，你们还出去吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "不出去了。",
+            {
+              "blank": "（9）"
+            },
+            "要来，她会给我们讲",
+            {
+              "blank": "（10）"
+            },
+            "。她的",
+            {
+              "blank": "（11）"
+            },
+            "很轻，内容也很",
+            {
+              "blank": "（12）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "那你们吃什么？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我把",
+            {
+              "blank": "（13）"
+            },
+            "里的",
+            {
+              "blank": "（14）"
+            },
+            "拿出来，放在",
+            {
+              "blank": "（15）"
+            },
+            "里。它弯弯的，",
+            {
+              "blank": "（16）"
+            },
+            "小船一样。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "打扫 · 干净 · 然后 · 洗澡 · 叔叔 · 节目 · 月亮 · 刮风 · 阿姨 · 故事 · 声音 · 简单 · 冰箱 · 香蕉 · 盘子 · 像"
+        },
+        ". Then answer: ",
+        {
+          "zh": "今天晚上小李为什么不出门？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）打扫　（2）干净　（3）然后　（4）洗澡　（5）叔叔　（6）节目　（7）月亮　（8）刮风　（9）阿姨　（10）故事　（11）声音　（12）简单　（13）冰箱　（14）香蕉　（15）盘子　（16）像"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为外面风很大。"
+          },
+          "Because it is very windy outside."
+        ]
+      }
+    }
+  ]
+}
