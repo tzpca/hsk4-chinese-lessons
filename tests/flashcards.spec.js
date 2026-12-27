@@ -1,4 +1,4 @@
-import { test, expect, open, swipe } from "./helpers.js";
+import { test, expect, open, swipe, seedStorage, setPinyin, expectNoHorizontalOverflow, expectNoHskBranding, expectNoIndex } from "./helpers.js";
 import { chapterById, chapters, findWord, levelUniqueWordCount, levelWordCount, lessonPath } from "./data.js";
 
 const FLAGS = "chinese-lessons.flags";
@@ -318,6 +318,417 @@ test.describe("Flash cards", () => {
       await page.waitForTimeout(500);
       await expect(topPos(page)).toHaveText(/^Card 1 of /);
       await expectFront(page);
+    });
+  });
+
+  test.describe("full-screen mode", () => {
+    const fsEnter = (page) => page.locator(".flash-controls-top .flash-fs-enter");
+    const fsBar = (page) => page.locator(".flash-fs-bar");
+    const fsBtn = (page, action) => page.locator('.flash-fs-bar [data-action="' + action + '"]');
+    const fsPos = (page) => page.locator(".flash-fs-bar .flash-position");
+    const flagBtn = (page) => page.locator(".flash-card-top .flag-btn");
+    const L4C1 = "flashcards.html?level=4&deck=chapter&chapter=01";
+
+    async function enterFs(page) {
+      await fsEnter(page).click();
+      await expect(page.locator("body")).toHaveClass(/fc-fullscreen/);
+    }
+    async function expectChromeHidden(page) {
+      for (const s of [".site-header", ".flash-head", ".deck-chooser", "#flash-chapter", ".flash-controls-top", ".flash-controls-bottom"]) await expect(page.locator(s)).toBeHidden();
+      await expect(fsBar(page)).toBeVisible();
+    }
+    async function expectChromeShown(page) {
+      await expect(page.locator("body")).not.toHaveClass(/fc-fullscreen/);
+      for (const s of [".site-header", ".flash-head", ".deck-chooser", "#flash-chapter", ".flash-controls-top", ".flash-controls-bottom"]) await expect(page.locator(s)).toBeVisible();
+      await expect(fsBar(page)).toBeHidden();
+    }
+    async function expectInsideViewport(page, locator) {
+      const box = await locator.boundingBox();
+      expect(box).not.toBeNull();
+      const vp = await page.evaluate(() => ({ w: window.innerWidth, h: window.innerHeight }));
+      expect(box.x).toBeGreaterThanOrEqual(-1);
+      expect(box.y).toBeGreaterThanOrEqual(-1);
+      expect(box.x + box.width).toBeLessThanOrEqual(vp.w + 1);
+      expect(box.y + box.height).toBeLessThanOrEqual(vp.h + 1);
+    }
+
+    // 1
+    test("the Full screen button is visible without scrolling at 1280x800, 390x844 and 320x568", { tag: ["@mobile", "@small"] }, async ({ page }) => {
+      for (const url of [L4C1, "flashcards.html?level=2&deck=chapter&chapter=01"]) {
+        for (const vp of [{ width: 1280, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 568 }]) {
+          await page.setViewportSize(vp);
+          await open(page, url, ".flash-card");
+          await page.evaluate(() => window.scrollTo(0, 0));
+          const btn = fsEnter(page);
+          await expect(btn).toBeVisible();
+          await expect(btn).toHaveText("⛶ Full screen");
+          const box = await btn.boundingBox();
+          expect(box.y, url + " " + vp.width + " top").toBeGreaterThanOrEqual(0);
+          expect(box.y + box.height, url + " " + vp.width + "x" + vp.height + " bottom").toBeLessThanOrEqual(vp.height);
+          await expectNoHorizontalOverflow(page);
+        }
+      }
+    });
+
+    // 2
+    test("entering and exiting with the buttons works for all decks and both levels", async ({ page }) => {
+      const first4 = chapterById("01").words[0].hanzi;
+      const cases = [
+        [L4C1, chapterById("01").words.length],
+        ["flashcards.html?level=4&deck=all", levelUniqueWordCount("4")],
+        ["flashcards.html?level=2&deck=chapter&chapter=01", chapterById("01", "2").words.length],
+        ["flashcards.html?level=2&deck=all", levelUniqueWordCount("2")],
+        ["flashcards.html?level=4&deck=flagged", 1]
+      ];
+      await seedStorage(page, { [FLAGS]: JSON.stringify({ ["4:" + first4]: true }) });
+      for (const [url, n] of cases) {
+        await open(page, url, ".flash-card");
+        await expectChromeShown(page);
+        await enterFs(page);
+        await expectChromeHidden(page);
+        await expect(page.locator("html")).toHaveClass(/fc-fullscreen/);
+        await expect(fsBtn(page, "prev")).toHaveText("← Previous");
+        await expect(fsPos(page)).toHaveText("Card 1 of " + n);
+        await expect(fsBtn(page, "next")).toHaveText("Next →");
+        await expect(fsBtn(page, "pinyin")).toHaveText("Pinyin on");
+        await expect(page.locator(".flash-fs-exit")).toHaveAttribute("aria-label", "Exit full screen");
+        await expect(page.locator(".flash-fs-exit")).toBeVisible();
+        await expect(fsBtn(page, "exit-fullscreen")).toBeFocused();
+        await expect(flagBtn(page)).toBeVisible();
+        await page.locator(".flash-fs-exit").click();
+        await expectChromeShown(page);
+        await expect(topPos(page)).toHaveText("Card 1 of " + n);
+        await expectFront(page);
+        await expect(fsEnter(page)).toBeFocused();
+      }
+    });
+
+    // 3
+    test("position and side are kept when entering and leaving full-screen mode", async ({ page }) => {
+      const n = chapterById("01").words.length;
+      await open(page, L4C1, ".flash-card");
+      await topBtn(page, "next").click();
+      await topBtn(page, "next").click();
+      await flipToBack(page);
+      await enterFs(page);
+      await expect(fsPos(page)).toHaveText("Card 3 of " + n);
+      await expect(card(page)).toHaveClass(/is-back/);
+      await page.locator(".flash-fs-exit").click();
+      await expectChromeShown(page);
+      await expect(topPos(page)).toHaveText("Card 3 of " + n);
+      await expect(card(page)).toHaveClass(/is-back/);
+    });
+
+    // 4
+    test("the pinned bar stays reachable while the back side is scrolled", async ({ page }) => {
+      await page.setViewportSize({ width: 390, height: 844 });
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await card(page).click();
+      await expect(card(page)).toHaveClass(/is-back/);
+      const scrolled = await page.evaluate(() => {
+        const el = document.querySelector(".flash-card");
+        el.scrollTop = el.scrollHeight;
+        return { top: el.scrollTop, scrollable: el.scrollHeight > el.clientHeight };
+      });
+      expect(scrolled.scrollable, "the back side scrolls inside the card").toBe(true);
+      expect(scrolled.top).toBeGreaterThan(0);
+      for (const action of ["prev", "next", "pinyin", "exit-fullscreen"]) {
+        await expectInsideViewport(page, fsBtn(page, action));
+        await expect(fsBtn(page, action)).toBeVisible();
+      }
+      await expectInsideViewport(page, flagBtn(page));
+      await fsBtn(page, "next").click();
+      await expect(fsPos(page)).toHaveText(/^Card 2 of /);
+      await expectFront(page);
+      expect(await page.evaluate(() => document.querySelector(".flash-card").scrollTop)).toBe(0);
+    });
+
+    // 5
+    test("flip, navigation and front reset work inside full-screen mode", async ({ page }) => {
+      const n = chapterById("01").words.length;
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await expect(fsBtn(page, "prev")).toBeDisabled();
+      await card(page).click();
+      await expect(card(page)).toHaveClass(/is-back/);
+      await card(page).click();
+      await expectFront(page);
+
+      await card(page).click();
+      await fsBtn(page, "next").click();
+      await expect(fsPos(page)).toHaveText("Card 2 of " + n);
+      await expectFront(page);
+      await fsBtn(page, "prev").click();
+      await expect(fsPos(page)).toHaveText("Card 1 of " + n);
+      await expectFront(page);
+
+      await card(page).click();
+      await card(page).focus();
+      await expect(card(page)).toHaveClass(/is-back/);
+      await page.keyboard.press("ArrowRight");
+      await expect(fsPos(page)).toHaveText("Card 2 of " + n);
+      await expectFront(page);
+      await page.keyboard.press("ArrowLeft");
+      await expect(fsPos(page)).toHaveText("Card 1 of " + n);
+      await expectFront(page);
+
+      await card(page).focus();
+      await page.keyboard.press("Enter");
+      await expect(card(page)).toHaveClass(/is-back/);
+      await page.keyboard.press("Space");
+      await expectFront(page);
+
+      for (let i = 1; i < n; i++) await fsBtn(page, "next").click();
+      await expect(fsPos(page)).toHaveText("Card " + n + " of " + n);
+      await expect(fsBtn(page, "next")).toBeDisabled();
+      await expectFront(page);
+    });
+
+    // 6
+    test("Space and Enter on full-screen bar buttons do not flip the card", async ({ page }) => {
+      const n = chapterById("01").words.length;
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await fsBtn(page, "next").focus();
+      await page.keyboard.press("Space");
+      await expect(fsPos(page)).toHaveText("Card 2 of " + n);
+      await expectFront(page);
+      await fsBtn(page, "next").focus();
+      await page.keyboard.press("Enter");
+      await expect(fsPos(page)).toHaveText("Card 3 of " + n);
+      await expectFront(page);
+
+      await page.locator(".flash-fs-exit").focus();
+      await page.keyboard.press("Enter");
+      await expectChromeShown(page);
+      await expect(topPos(page)).toHaveText("Card 3 of " + n);
+      await expectFront(page);
+    });
+
+    // 7
+    test("arrow keys move between cards while a full-screen bar button has focus", async ({ page }) => {
+      const n = chapterById("01").words.length;
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await fsBtn(page, "next").focus();
+      await page.keyboard.press("ArrowRight");
+      await expect(fsPos(page)).toHaveText("Card 2 of " + n);
+      await expect(fsBtn(page, "next")).toBeFocused();
+      await expectFront(page);
+      await page.keyboard.press("ArrowLeft");
+      await expect(fsPos(page)).toHaveText("Card 1 of " + n);
+    });
+
+    // 8
+    test("swipes move between cards in full-screen mode and a vertical drag scrolls a long back", { tag: "@mobile" }, async ({ page, isMobile }) => {
+      test.skip(!isMobile, "touch swipe needs a touch context");
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await card(page).click();
+      await expect(card(page)).toHaveClass(/is-back/);
+      await swipe(page, card(page), "left");
+      await expect(fsPos(page)).toHaveText(/^Card 2 of /);
+      await page.waitForTimeout(500);
+      await expectFront(page);
+
+      await swipe(page, card(page), "right");
+      await expect(fsPos(page)).toHaveText(/^Card 1 of /);
+      await page.waitForTimeout(500);
+      await expectFront(page);
+
+      await page.waitForTimeout(500);
+      await card(page).tap();
+      await expect(card(page)).toHaveClass(/is-back/);
+      await page.waitForTimeout(500);
+      await swipe(page, card(page), "left", { dx: 0, dy: -160, steps: 8, stepDelay: 16 });
+      await page.waitForTimeout(500);
+      await expect(fsPos(page)).toHaveText(/^Card 1 of /);
+      await expect(card(page)).toHaveClass(/is-back/);
+      expect(await page.evaluate(() => document.querySelector(".flash-card").scrollTop), "vertical drag scrolls the back").toBeGreaterThan(0);
+    });
+
+    // 9
+    test("the full-screen Pinyin button shares the header toggle state", async ({ page }) => {
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await card(page).click();
+      await expect(card(page)).toHaveClass(/is-back/);
+      const fsPinyin = fsBtn(page, "pinyin");
+      await fsPinyin.click();
+      await expect(page.locator("html")).toHaveClass(/pinyin-off/);
+      await expect(page.locator(".flash-back .word-head .pinyin")).toBeHidden();
+      await expect(fsPinyin).toHaveText("Pinyin off");
+      await expect(fsPinyin).toHaveAttribute("aria-pressed", "false");
+      expect(await page.evaluate(() => localStorage.getItem("chinese-lessons.pinyin"))).toBe("off");
+      await expect(fsPinyin).toBeFocused();
+
+      await page.locator(".flash-fs-exit").click();
+      await expectChromeShown(page);
+      await expect(page.locator("#pinyin-toggle")).toHaveText("Pinyin off");
+
+      await setPinyin(page, "on");
+      await enterFs(page);
+      await expect(fsPinyin).toHaveText("Pinyin on");
+      await expect(fsPinyin).toHaveAttribute("aria-pressed", "true");
+      await page.locator(".flash-fs-exit").click();
+
+      await setPinyin(page, "off");
+      await enterFs(page);
+      await expect(fsPinyin).toHaveText("Pinyin off");
+      await expect(fsPinyin).toHaveAttribute("aria-pressed", "false");
+    });
+
+    // 10
+    test("a flag set in full-screen mode persists across moves, exit, re-entry and reload", async ({ page }) => {
+      const first = chapterById("01").words[0].hanzi;
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await flagBtn(page).click();
+      await expect(flagBtn(page)).toHaveText("★ Flagged for review");
+      expect(await flags(page)).toEqual({ ["4:" + first]: true });
+      await fsBtn(page, "next").click();
+      await fsBtn(page, "prev").click();
+      await expect(flagBtn(page)).toHaveText("★ Flagged for review");
+      await page.locator(".flash-fs-exit").click();
+      await expectChromeShown(page);
+      await expect(flagBtn(page)).toHaveText("★ Flagged for review");
+      await enterFs(page);
+      await expect(flagBtn(page)).toHaveText("★ Flagged for review");
+      await page.reload();
+      await expect(card(page)).toBeVisible();
+      await expect(flagBtn(page)).toHaveText("★ Flagged for review");
+      expect(await flags(page)).toEqual({ ["4:" + first]: true });
+    });
+
+    // 11
+    test("unflagging the last card of the flagged deck leaves full-screen mode", async ({ page }) => {
+      const words = chapterById("01").words;
+      await seedStorage(page, { [FLAGS]: JSON.stringify({ ["4:" + words[0].hanzi]: true, ["4:" + words[1].hanzi]: true }) });
+      await open(page, "flashcards.html?level=4&deck=flagged", ".flash-card");
+      await enterFs(page);
+      await expect(fsPos(page)).toHaveText("Card 1 of 2");
+      await flagBtn(page).click();
+      await expect(fsPos(page)).toHaveText("Card 1 of 1");
+      await expectFront(page);
+      await expect(page.locator("body")).toHaveClass(/fc-fullscreen/);
+      await flagBtn(page).click();
+      await expect(page.locator("body")).not.toHaveClass(/fc-fullscreen/);
+      await expect(page.locator("html")).not.toHaveClass(/fc-fullscreen/);
+      await expect(page.locator(".status-message")).toContainText("No flagged words in Level 4 yet.");
+      await expect(page.locator(".deck-chooser")).toBeVisible();
+      await expect(page.locator(".flash-fs-enter")).toHaveCount(0);
+      expect(await page.evaluate(() => document.fullscreenElement)).toBeNull();
+    });
+
+    // 12
+    test("Escape leaves full-screen mode and returns focus to the Full screen button", async ({ page }) => {
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await expectChromeHidden(page);
+      await page.keyboard.press("Escape");
+      await expectChromeShown(page);
+      await expect(page.locator("html")).not.toHaveClass(/fc-fullscreen/);
+      await expect(fsEnter(page)).toBeFocused();
+      expect(await page.evaluate(() => document.fullscreenElement)).toBeNull();
+    });
+
+    // 13
+    test("leaving native fullscreen ends full-screen mode", async ({ page }, testInfo) => {
+      test.skip(testInfo.project.name !== "desktop-1280", "native fullscreen is checked on desktop");
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await expect.poll(() => page.evaluate(() => !!document.fullscreenElement)).toBe(true);
+      await page.evaluate(() => document.exitFullscreen());
+      await expectChromeShown(page);
+      await expect(fsEnter(page)).toBeFocused();
+    });
+
+    test("a rejected native fullscreen request still opens the overlay", async ({ page }) => {
+      await page.addInitScript(() => {
+        Element.prototype.requestFullscreen = function () { return Promise.reject(new TypeError("denied")); };
+      });
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await page.waitForTimeout(200);
+      await expectChromeHidden(page);
+      expect(await page.evaluate(() => document.fullscreenElement)).toBeNull();
+      await page.locator(".flash-fs-exit").click();
+      await expectChromeShown(page);
+    });
+
+    test("without the Fullscreen API the overlay still opens and closes", async ({ page }) => {
+      await page.addInitScript(() => {
+        Element.prototype.requestFullscreen = undefined;
+        Element.prototype.webkitRequestFullscreen = undefined;
+      });
+      await open(page, L4C1, ".flash-card");
+      await enterFs(page);
+      await expectChromeHidden(page);
+      await fsBtn(page, "next").click();
+      await expect(fsPos(page)).toHaveText(/^Card 2 of /);
+      await page.keyboard.press("Escape");
+      await expectChromeShown(page);
+      await expect(topPos(page)).toHaveText(/^Card 2 of /);
+    });
+
+    // 14
+    test("empty decks and missing chapters show no Full screen button", async ({ page }) => {
+      await open(page, "flashcards.html?level=4&deck=flagged", ".status-message");
+      await expect(page.locator(".flash-fs-enter")).toHaveCount(0);
+      await expect(fsBar(page)).toHaveCount(0);
+      await open(page, "flashcards.html?level=4&deck=chapter&chapter=99", ".status-message");
+      await expect(page.locator(".status-message")).toContainText("Chapter not found.");
+      await expect(page.locator(".flash-fs-enter")).toHaveCount(0);
+      await expect(fsBar(page)).toHaveCount(0);
+    });
+
+    // 15
+    test("full-screen mode fits the viewport without overflow or branding", { tag: ["@mobile", "@small"] }, async ({ page }) => {
+      test.setTimeout(120_000);
+      for (const level of ["4", "2"]) {
+        const url = "flashcards.html?level=" + level + "&deck=all";
+        for (const vp of [{ width: 1280, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 568 }]) {
+          await page.setViewportSize(vp);
+          await open(page, url, ".flash-card");
+          const before = await page.evaluate(() => getComputedStyle(document.body).overflow);
+          await enterFs(page);
+          const n = levelUniqueWordCount(level);
+          for (const which of ["first", "last"]) {
+            if (which === "last") {
+              await fsBtn(page, "next").focus();
+              for (let i = 1; i < n; i++) await page.keyboard.press("ArrowRight");
+              await expect(fsPos(page)).toHaveText("Card " + n + " of " + n);
+            }
+            for (const side of ["front", "back"]) {
+              if (side === "back") {
+                await card(page).click();
+                await expect(card(page)).toHaveClass(/is-back/);
+              }
+              const label = "level " + level + " " + vp.width + "x" + vp.height + " " + which + " " + side;
+              await expectNoHorizontalOverflow(page);
+              const box = await page.locator("#flash-stage").boundingBox();
+              expect(Math.abs(box.x), label + " stage x").toBeLessThanOrEqual(1);
+              expect(Math.abs(box.y), label + " stage y").toBeLessThanOrEqual(1);
+              expect(Math.abs(box.width - vp.width), label + " stage width").toBeLessThanOrEqual(1);
+              expect(Math.abs(box.height - vp.height), label + " stage height").toBeLessThanOrEqual(1);
+              for (const action of ["prev", "next", "pinyin", "exit-fullscreen"]) {
+                const b = await fsBtn(page, action).boundingBox();
+                expect(b.x, label + " " + action).toBeGreaterThanOrEqual(-1);
+                expect(b.x + b.width, label + " " + action).toBeLessThanOrEqual(vp.width + 1);
+              }
+              await expectNoHskBranding(page);
+              await expectNoIndex(page);
+              expect(await page.evaluate(() => getComputedStyle(document.body).overflow), label + " scroll lock").toBe("hidden");
+            }
+            await card(page).click();
+            await expectFront(page);
+          }
+          await page.locator(".flash-fs-exit").click();
+          await expectChromeShown(page);
+          expect(await page.evaluate(() => getComputedStyle(document.body).overflow)).toBe(before);
+        }
+      }
     });
   });
 });
