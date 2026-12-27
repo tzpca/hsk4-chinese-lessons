@@ -1,6 +1,6 @@
 # Chinese Lessons
 
-A small static website of ongoing Mandarin Chinese practice lessons, hosted on GitHub Pages. Lessons are organised by level. Level 2 and Level 4 are available; Level 2 currently has Chapters 1 to 5 (70 words).
+A small static website of ongoing Mandarin Chinese practice lessons, hosted on GitHub Pages. Lessons are organised by level. Level 2 and Level 4 are available; Level 2 currently has Chapters 1 to 10 (126 words).
 
 - Site: https://tzpca.github.io/hsk4-chinese-lessons/
 - Level 2: https://tzpca.github.io/hsk4-chinese-lessons/index.html?level=2
@@ -102,7 +102,12 @@ The test files are committed and can be reached by URL on GitHub Pages, but noth
 │       │   ├── chapter-02.json # Level 2 Chapter 2: 我每天六点起床 (I Get Up at Six Every Day)
 │       │   ├── chapter-03.json # Level 2 Chapter 3: 左边那个红色的是我的 (The Red One on the Left Is Mine)
 │       │   ├── chapter-04.json # Level 2 Chapter 4: 这个工作是他帮我介绍的 (He Recommended Me for This Job)
-│       │   └── chapter-05.json # Level 2 Chapter 5: 就买这件吧 (Let's Just Buy This One)
+│       │   ├── chapter-05.json # Level 2 Chapter 5: 就买这件吧 (Let's Just Buy This One)
+│       │   ├── chapter-06.json # Level 2 Chapter 6: 你怎么不吃了 (Why Aren't You Eating Anymore?)
+│       │   ├── chapter-07.json # Level 2 Chapter 7: 你家离公司远吗 (Is Your Home Far from Your Company?)
+│       │   ├── chapter-08.json # Level 2 Chapter 8: 让我想想再告诉你 (Let Me Think About It Before Telling You)
+│       │   ├── chapter-09.json # Level 2 Chapter 9: 题太多，我没做完 (There Were Too Many Questions; I Didn't Finish)
+│       │   └── chapter-10.json # Level 2 Chapter 10: 别找了，手机在桌子上呢 (Stop Looking—Your Phone Is on the Table)
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1: 简单的爱情 (Simple Love)
 │       │   ├── chapter-02.json # Level 4 Chapter 2: 真正的朋友 (True Friends)
