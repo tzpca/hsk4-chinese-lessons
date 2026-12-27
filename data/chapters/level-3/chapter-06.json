@@ -1,0 +1,811 @@
+{
+  "schemaVersion": 2,
+  "id": "06",
+  "title": "怎么突然找不到了 (Why Did It Suddenly Disappear?)",
+  "words": [
+    {
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "glasses, eyeglasses",
+      "shortMeaning": "glasses",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "副"
+          },
+          " (fù, pair): 一副眼镜 (a pair of glasses)."
+        ],
+        "Common verb: 戴眼镜 (dài yǎnjìng, to wear glasses). Do not confuse with 眼睛 (yǎnjing, eyes)."
+      ],
+      "examples": [
+        {
+          "zh": "我的眼镜刚才还放在桌子上，怎么突然找不到了？",
+          "pinyin": "Wǒ de yǎnjìng gāngcái hái fàng zài zhuōzi shàng, zěnme tūrán zhǎobudào le?",
+          "en": "My glasses were just on the table a moment ago—why can't I suddenly find them?"
+        },
+        {
+          "zh": "他戴上眼镜以后，看黑板清楚多了。",
+          "pinyin": "Tā dàishàng yǎnjìng yǐhòu, kàn hēibǎn qīngchu duō le.",
+          "en": "After putting on his glasses, he can see the blackboard much more clearly."
+        }
+      ]
+    },
+    {
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "suddenly, unexpectedly; sudden",
+      "shortMeaning": "suddenly; sudden",
+      "usage": [
+        [
+          "Placed before the verb or before the subject: ",
+          {
+            "pattern": "突然 + verb"
+          },
+          " (突然下雨了 it suddenly started raining)."
+        ],
+        "As an adjective: 这件事太突然了 (This matter is too sudden)."
+      ],
+      "examples": [
+        {
+          "zh": "我们正在公园里散步，突然下起了大雨。",
+          "pinyin": "Wǒmen zhèngzài gōngyuán lǐ sànbù, tūrán xiàqǐle dàyǔ.",
+          "en": "We were taking a walk in the park when it suddenly started pouring."
+        },
+        {
+          "zh": "他突然想起今天忘了带手机。",
+          "pinyin": "Tā tūrán xiǎngqǐ jīntiān wàng le dài shǒujī.",
+          "en": "He suddenly remembered that he forgot to bring his phone today."
+        }
+      ]
+    },
+    {
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to leave, to depart from",
+      "shortMeaning": "to leave",
+      "usage": [
+        [
+          "Takes a place or person directly as object: ",
+          {
+            "pattern": "离开 + place/person"
+          },
+          " (离开北京 leave Beijing, 离开家 leave home)."
+        ],
+        "Often paired with 以前/以后: 离开教室以前请关灯 (Please turn off the lights before leaving the classroom)."
+      ],
+      "examples": [
+        {
+          "zh": "她上个月离开上海，回老家工作了。",
+          "pinyin": "Tā shàng ge yuè líkāi Shànghǎi, huí lǎojiā gōngzuò le.",
+          "en": "She left Shanghai last month and returned to her hometown to work."
+        },
+        {
+          "zh": "你离开办公室的时候，记得把门锁好。",
+          "pinyin": "Nǐ líkāi bàngōngshì de shíhou, jìde bǎ mén suǒhǎo.",
+          "en": "When you leave the office, remember to lock the door properly."
+        }
+      ]
+    },
+    {
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "clear, distinct; to be clear about",
+      "shortMeaning": "clear",
+      "usage": [
+        [
+          "Used as a predicate or result complement: ",
+          {
+            "pattern": "看清楚"
+          },
+          " (see clearly), ",
+          {
+            "pattern": "听清楚"
+          },
+          " (hear clearly), ",
+          {
+            "pattern": "说清楚"
+          },
+          " (explain clearly)."
+        ],
+        "Note the neutral second tone: qīngchu. 我不太清楚 means 'I'm not quite sure'."
+      ],
+      "examples": [
+        {
+          "zh": "老师讲得很清楚，我一下子就听懂了。",
+          "pinyin": "Lǎoshī jiǎng de hěn qīngchu, wǒ yíxiàzi jiù tīngdǒng le.",
+          "en": "The teacher explained it very clearly, and I understood right away."
+        },
+        {
+          "zh": "字太小了，我不戴眼镜看不清楚。",
+          "pinyin": "Zì tài xiǎo le, wǒ bú dài yǎnjìng kànbuqīngchu.",
+          "en": "The characters are too small—I can't see them clearly without my glasses."
+        }
+      ]
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "just now, a moment ago",
+      "shortMeaning": "just now",
+      "usage": [
+        [
+          "Time noun placed before or after the subject: ",
+          {
+            "pattern": "刚才 + subject + verb"
+          },
+          " or ",
+          {
+            "pattern": "subject + 刚才 + verb"
+          },
+          "."
+        ],
+        "Unlike the adverb 刚 (gāng), 刚才 can stand before the subject and can modify nouns: 刚才那个人 (that person just now)."
+      ],
+      "examples": [
+        {
+          "zh": "刚才谁给你打电话了？",
+          "pinyin": "Gāngcái shéi gěi nǐ dǎ diànhuà le?",
+          "en": "Who called you just now?"
+        },
+        {
+          "zh": "我刚才在门口看见王老师了，他正要回家。",
+          "pinyin": "Wǒ gāngcái zài ménkǒu kànjiàn Wáng lǎoshī le, tā zhèng yào huíjiā.",
+          "en": "I saw Teacher Wang at the entrance just now; he was about to go home."
+        }
+      ]
+    },
+    {
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to help, to do a favour",
+      "shortMeaning": "to help",
+      "usage": [
+        [
+          "Separable verb (帮 help + 忙 busy): do NOT put a person after 帮忙. Instead say ",
+          {
+            "pattern": "帮 + person + 忙"
+          },
+          " or ",
+          {
+            "pattern": "帮 + person + 一个忙"
+          },
+          "."
+        ],
+        "Can also precede another verb: 请你帮忙找一下我的钥匙 (Please help me look for my keys)."
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你今天过来帮忙，不然我一个人做不完。",
+          "pinyin": "Xièxie nǐ jīntiān guòlái bāngmáng, bùrán wǒ yí ge rén zuòbuwán.",
+          "en": "Thank you for coming over to help today; otherwise I couldn't finish it alone."
+        },
+        {
+          "zh": "这个箱子太重了，你能帮忙搬一下吗？",
+          "pinyin": "Zhège xiāngzi tài zhòng le, nǐ néng bāngmáng bān yíxià ma?",
+          "en": "This suitcase is too heavy—could you help carry it for a moment?"
+        }
+      ]
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "especially, particularly; special",
+      "shortMeaning": "especially; special",
+      "usage": [
+        [
+          "As an adverb of degree (stronger than 很): ",
+          {
+            "pattern": "特别 + adj. / mental verb"
+          },
+          " (特别好玩 especially fun, 特别喜欢 especially like)."
+        ],
+        "As an adjective: 一份特别的礼物 (a special gift)."
+      ],
+      "examples": [
+        {
+          "zh": "她特别喜欢听音乐，每天睡前都要听一会儿。",
+          "pinyin": "Tā tèbié xǐhuan tīng yīnyuè, měitiān shuìqián dōu yào tīng yíhuìr.",
+          "en": "She especially likes listening to music and listens for a while every night before bed."
+        },
+        {
+          "zh": "今天的晚霞特别漂亮，快拍张照片吧。",
+          "pinyin": "Jīntiān de wǎnxiá tèbié piàoliang, kuài pāi zhāng zhàopiàn ba.",
+          "en": "Today's sunset clouds are especially beautiful—hurry and take a photo."
+        }
+      ]
+    },
+    {
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to explain; to speak, to tell (a story)",
+      "shortMeaning": "to explain, tell",
+      "usage": [
+        [
+          "Common objects: ",
+          {
+            "pattern": "讲课"
+          },
+          " (give a lecture/teach a class), ",
+          {
+            "pattern": "讲故事"
+          },
+          " (tell a story), ",
+          {
+            "pattern": "讲汉语"
+          },
+          " (speak Chinese)."
+        ],
+        "Often takes a complement: 讲清楚 (explain clearly), 讲明白 (make clear)."
+      ],
+      "examples": [
+        {
+          "zh": "这道题我没听懂，你能再给我讲一遍吗？",
+          "pinyin": "Zhè dào tí wǒ méi tīngdǒng, nǐ néng zài gěi wǒ jiǎng yí biàn ma?",
+          "en": "I didn't understand this question—could you explain it to me one more time?"
+        },
+        {
+          "zh": "爷爷每天晚上都给小孙女讲故事。",
+          "pinyin": "Yéye měitiān wǎnshang dōu gěi xiǎo sūnnǚ jiǎng gùshi.",
+          "en": "Grandpa tells his little granddaughter stories every evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to understand, to realize; clear",
+      "shortMeaning": "to understand; clear",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "明白了"
+          },
+          " (I understand / got it), ",
+          {
+            "pattern": "明白 + noun/clause"
+          },
+          " (明白你的意思 understand what you mean)."
+        ],
+        "Note the neutral second tone: míngbai. Also used as a result complement: 听明白 (listen and understand)."
+      ],
+      "examples": [
+        {
+          "zh": "听了你的解释，我现在完全明白了。",
+          "pinyin": "Tīng le nǐ de jiěshì, wǒ xiànzài wánquán míngbai le.",
+          "en": "After hearing your explanation, I completely understand now."
+        },
+        {
+          "zh": "这句话是什么意思，我还是不太明白。",
+          "pinyin": "Zhè jù huà shì shénme yìsi, wǒ háishi bú tài míngbai.",
+          "en": "I'm still not quite clear on what this sentence means."
+        }
+      ]
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to exercise, to work out",
+      "shortMeaning": "to exercise",
+      "usage": [
+        [
+          "Often paired with ",
+          {
+            "pattern": "身体"
+          },
+          " (shēntǐ): 锻炼身体 (exercise one's body / work out)."
+        ],
+        "Can also stand alone: 去公园锻炼 (go to the park to exercise)."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷每天早上六点去公园锻炼身体。",
+          "pinyin": "Yéye měitiān zǎoshang liù diǎn qù gōngyuán duànliàn shēntǐ.",
+          "en": "Grandpa goes to the park at six every morning to exercise."
+        },
+        {
+          "zh": "工作再忙，也要抽出时间多锻炼。",
+          "pinyin": "Gōngzuò zài máng, yě yào chōuchū shíjiān duō duànliàn.",
+          "en": "No matter how busy work is, you should still make time to exercise more."
+        }
+      ]
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "music",
+      "shortMeaning": "music",
+      "usage": [
+        [
+          "Common verbs: ",
+          {
+            "pattern": "听音乐"
+          },
+          " (listen to music), ",
+          {
+            "pattern": "放音乐"
+          },
+          " (play music)."
+        ],
+        "Note the pronunciation of 乐 here is yuè (music), not lè (happy, as in 快乐)."
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢一边做饭一边听轻音乐。",
+          "pinyin": "Wǒ xǐhuan yìbiān zuòfàn yìbiān tīng qīngyīnyuè.",
+          "en": "I like listening to light music while cooking."
+        },
+        {
+          "zh": "这首音乐很好听，能让我马上放松下来。",
+          "pinyin": "Zhè shǒu yīnyuè hěn hǎotīng, néng ràng wǒ mǎshàng fàngsōng xiàlái.",
+          "en": "This piece of music sounds lovely and helps me relax right away."
+        }
+      ]
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "park",
+      "shortMeaning": "park",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "座"
+          },
+          ": 一个公园 (a park), 去公园 (go to the park)."
+        ],
+        "Common activities: 在公园散步 (stroll in the park), 去公园锻炼 (go to the park to work out)."
+      ],
+      "examples": [
+        {
+          "zh": "周末天气好，我们一家人去公园玩儿吧。",
+          "pinyin": "Zhōumò tiānqì hǎo, wǒmen yìjiārén qù gōngyuán wánr ba.",
+          "en": "The weather is nice this weekend—let's go to the park as a family."
+        },
+        {
+          "zh": "我家附近有一个很大的公园，很多人去那儿跑步。",
+          "pinyin": "Wǒ jiā fùjìn yǒu yí ge hěn dà de gōngyuán, hěn duō rén qù nàr pǎobù.",
+          "en": "There is a big park near my home where many people go jogging."
+        }
+      ]
+    },
+    {
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to chat, to talk casually",
+      "shortMeaning": "to chat",
+      "usage": [
+        [
+          "Separable verb (聊 chat + 天): ",
+          {
+            "pattern": "跟 + person + 聊天"
+          },
+          " (chat with someone), ",
+          {
+            "pattern": "聊了一会儿天"
+          },
+          " (chatted for a while)."
+        ],
+        "In northern spoken Mandarin, the erhua form 聊天儿 (liáotiānr) is very common."
+      ],
+      "examples": [
+        {
+          "zh": "晚饭后，我喜欢和朋友一边喝茶一边聊天。",
+          "pinyin": "Wǎnfàn hòu, wǒ xǐhuan hé péngyou yìbiān hēchá yìbiān liáotiān.",
+          "en": "After dinner, I like drinking tea and chatting with friends."
+        },
+        {
+          "zh": "好久没见了，周末我们找个咖啡馆好好聊天吧。",
+          "pinyin": "Hǎojiǔ méi jiàn le, zhōumò wǒmen zhǎo ge kāfēiguǎn hǎohāo liáotiān ba.",
+          "en": "We haven't seen each other in a long time—let's find a cafe this weekend and have a good chat."
+        }
+      ]
+    },
+    {
+      "hanzi": "睡着",
+      "pinyin": "shuìzháo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to fall asleep",
+      "shortMeaning": "to fall asleep",
+      "usage": [
+        [
+          "Verb + result complement 着 (zháo, successfully reach a state): ",
+          {
+            "pattern": "睡着了"
+          },
+          " (fell asleep), ",
+          {
+            "pattern": "睡不着"
+          },
+          " (cannot fall asleep)."
+        ],
+        "Contrast with 睡觉 (shuìjiào, to go to bed / sleep as an activity): 我十点睡觉，十一点才睡着。"
+      ],
+      "examples": [
+        {
+          "zh": "他太累了，刚躺到床上就睡着了。",
+          "pinyin": "Tā tài lèi le, gāng tǎng dào chuángshàng jiù shuìzháo le.",
+          "en": "He was so tired that he fell asleep as soon as he lay down on the bed."
+        },
+        {
+          "zh": "昨晚喝了太多咖啡，我到凌晨两点还没睡着。",
+          "pinyin": "Zuówǎn hē le tài duō kāfēi, wǒ dào língchén liǎng diǎn hái méi shuìzháo.",
+          "en": "I drank too much coffee last night and still hadn't fallen asleep by 2 a.m."
+        }
+      ]
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "more, even more",
+      "shortMeaning": "even more",
+      "usage": [
+        [
+          "Placed before an adjective or mental verb: ",
+          {
+            "pattern": "更 + adj."
+          },
+          " (更好 even better, 更快 even faster, 更喜欢 like even more)."
+        ],
+        "Often used in comparisons: 今天比昨天更冷 (Today is even colder than yesterday)."
+      ],
+      "examples": [
+        {
+          "zh": "听了老师的话，我对学好汉语更有信心了。",
+          "pinyin": "Tīng le lǎoshī de huà, wǒ duì xuéhǎo Hànyǔ gèng yǒu xìnxīn le.",
+          "en": "After hearing the teacher's words, I have even more confidence in learning Chinese well."
+        },
+        {
+          "zh": "早上空气新鲜，在公园里跑步比在家里更舒服。",
+          "pinyin": "Zǎoshang kōngqì xīnxiān, zài gōngyuán lǐ pǎobù bǐ zài jiālǐ gèng shūfu.",
+          "en": "The morning air is fresh—jogging in the park is even more comfortable than exercising at home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不戴",
+            {
+              "blank": ""
+            },
+            "的话，黑板上的字我看不",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天刚才还晴着，怎么",
+            {
+              "blank": ""
+            },
+            "下起雨来了？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "在教室里看见小王了，他好像还没",
+            {
+              "blank": ""
+            },
+            "学校。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这几个箱子太重了，麻烦你过来",
+            {
+              "blank": ""
+            },
+            "搬一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师把这道题",
+            {
+              "blank": ""
+            },
+            "得很详细，我现在终于",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "奶奶每天早上都去",
+            {
+              "blank": ""
+            },
+            "里",
+            {
+              "blank": ""
+            },
+            "身体。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "喜欢一边听",
+            {
+              "blank": ""
+            },
+            "一边看书。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨晚我和室友",
+            {
+              "blank": ""
+            },
+            "聊到很晚，躺下后马上就",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多复习几遍，你对这些词的用法会",
+            {
+              "blank": ""
+            },
+            "熟悉。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "眼镜；清楚（不戴眼镜看不清楚。 Without glasses I can't see clearly.）",
+            "突然（怎么突然下起雨来了？ Why did it suddenly start raining?）",
+            "刚才；离开（我刚才看见小王了，他还没离开学校。 I saw Xiao Wang just now; he hasn't left school yet.）",
+            "帮忙（麻烦你过来帮忙搬一下。 Please come over and help carry these.）",
+            "讲；明白（老师讲得很详细，我终于明白了。 The teacher explained in detail and I finally understood.）",
+            "公园；锻炼（去公园里锻炼身体。 Go to the park to exercise.）",
+            "特别；音乐（我特别喜欢一边听音乐一边看书。 I especially like listening to music while reading.）",
+            "聊天；睡着（和室友聊天聊到很晚，躺下马上就睡着了。 Chatted late with my roommate and fell asleep right away.）",
+            "更（会更熟悉。 Will be even more familiar.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “My glasses were on the table just now—why can't I suddenly find them?”",
+        "Translate into Chinese: “The teacher explained very clearly, so I completely understand now.”",
+        "Translate into Chinese: “I go to the park every morning to exercise.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "她太累了，刚躺下就睡着了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "周末我们一边喝茶一边聊天吧。"
+          }
+        ],
+        [
+          "Choose the correct sentence: ",
+          {
+            "zh": "哪一句是对的？"
+          },
+          " A. 请你帮忙我一下。　B. 请你帮我一个忙。　C. 请你帮一下忙我。"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我十点上床，可是十二点才（　）。"
+          },
+          " A. 睡觉　B. 睡着　C. 锻炼"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天比昨天（　）暖和。"
+          },
+          " A. 刚才　B. 明白　C. 更"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我的眼镜刚才还在桌子上，怎么突然找不到了？",
+          "老师讲得很清楚，我现在完全明白了。",
+          "我每天早上都去公园锻炼身体。",
+          "She was so tired that she fell asleep as soon as she lay down.",
+          "Let's drink tea and chat this weekend.",
+          "B. 请你帮我一个忙。（帮忙 is a separable verb; do not put the person after 帮忙）",
+          "B. 睡着（睡着 = fall asleep, the result of 睡觉）",
+          "C. 更（今天比昨天更暖和 = Today is even warmer than yesterday）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": [
+            "你",
+            {
+              "blank": "（1）"
+            },
+            "在找什么呢？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "我的",
+            {
+              "blank": "（2）"
+            },
+            "怎么",
+            {
+              "blank": "（3）"
+            },
+            "不见了？没有它我什么都看不",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "别急，我来",
+            {
+              "blank": "（5）"
+            },
+            "找找。你是不是",
+            {
+              "blank": "（6）"
+            },
+            "沙发时落在抱枕旁边了？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "啊，真的在这儿！谢谢你！对了，下午天气好，我们去",
+            {
+              "blank": "（7）"
+            },
+            "走走、",
+            {
+              "blank": "（8）"
+            },
+            "一下身体吧？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好主意！带上耳机听听",
+            {
+              "blank": "（9）"
+            },
+            "，或者坐在长椅上",
+            {
+              "blank": "（10）"
+            },
+            "，比待在家里舒服多了！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "刚才 · 眼镜 · 突然 · 清楚 · 帮忙 · 离开 · 公园 · 锻炼 · 音乐 · 聊天"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王的东西最后是在哪儿找到的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）刚才　（2）眼镜　（3）突然　（4）清楚　（5）帮忙　（6）离开　（7）公园　（8）锻炼　（9）音乐　（10）聊天"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "在沙发的抱枕旁边找到的。"
+          },
+          "It was found next to the cushion on the sofa."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 2,
+  "id": "10",
+  "title": "数学比历史难多了 (Math Is Much Harder Than History)",
+  "words": [
+    {
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "height, stature (of a person)",
+      "shortMeaning": "height, stature",
+      "usage": [
+        [
+          "Common descriptions: ",
+          {
+            "pattern": "个子很高"
+          },
+          " (tall in stature), ",
+          {
+            "pattern": "个子不高 / 个子矮"
+          },
+          " (short in stature)."
+        ],
+        "Note the neutral second tone: gèzi."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥个子很高，有一米八五。",
+          "pinyin": "Wǒ gēge gèzi hěn gāo, yǒu yì mǐ bāwǔ.",
+          "en": "My older brother is very tall—he's 1.85 meters."
+        },
+        {
+          "zh": "一年没见，小明的个子长高了不少。",
+          "pinyin": "Yì nián méi jiàn, Xiǎo Míng de gèzi zhǎnggāo le bùshǎo.",
+          "en": "Having not seen him for a year, Xiao Ming has grown quite a bit taller."
+        }
+      ]
+    },
+    {
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "short (of stature or low height)",
+      "shortMeaning": "short (height)",
+      "usage": [
+        [
+          "Opposite of 高 (gāo, tall/high): ",
+          {
+            "pattern": "个子矮"
+          },
+          " (short in stature), ",
+          {
+            "pattern": "比……矮"
+          },
+          " (shorter than ...)."
+        ],
+        "For length of objects or duration of time, use 短 (duǎn), not 矮."
+      ],
+      "examples": [
+        {
+          "zh": "妹妹比我矮五厘米，站在前排正好。",
+          "pinyin": "Mèimei bǐ wǒ ǎi wǔ límǐ, zhàn zài qiánpái zhènghǎo.",
+          "en": "My younger sister is five centimeters shorter than me, so standing in the front row is just right."
+        },
+        {
+          "zh": "这把椅子太矮了，坐着写字不太舒服。",
+          "pinyin": "Zhè bǎ yǐzi tài ǎi le, zuòzhe xiězì bú tài shūfu.",
+          "en": "This chair is too low; it's not very comfortable for writing."
+        }
+      ]
+    },
+    {
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "history",
+      "shortMeaning": "history",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "历史课"
+          },
+          " (history class), ",
+          {
+            "pattern": "中国历史"
+          },
+          " (Chinese history), ",
+          {
+            "pattern": "有……年的历史"
+          },
+          " (have a history of ... years)."
+        ],
+        "Used both for the school subject and for the past."
+      ],
+      "examples": [
+        {
+          "zh": "我觉得数学比历史难多了，历史故事很有意思。",
+          "pinyin": "Wǒ juéde shùxué bǐ lìshǐ nán duō le, lìshǐ gùshi hěn yǒuyìsi.",
+          "en": "I think math is much harder than history; history stories are very interesting."
+        },
+        {
+          "zh": "西安是一座有着几千年历史的古城。",
+          "pinyin": "Xī'ān shì yí zuò yǒuzhe jǐ qiān nián lìshǐ de gǔchéng.",
+          "en": "Xi'an is an ancient city with thousands of years of history."
+        }
+      ]
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐyù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "physical education (PE), sports",
+      "shortMeaning": "PE, sports",
+      "usage": [
+        [
+          "Common compounds: ",
+          {
+            "pattern": "体育课"
+          },
+          " (PE class), ",
+          {
+            "pattern": "体育馆"
+          },
+          " (gymnasium), ",
+          {
+            "pattern": "体育运动"
+          },
+          " (sports / athletics)."
+        ],
+        "Often paired with 喜欢: 他最喜欢上体育课 (He likes PE class the most)."
+      ],
+      "examples": [
+        {
+          "zh": "小学生们最喜欢星期三下午的体育课。",
+          "pinyin": "Xiǎoxuéshēngmen zuì xǐhuan xīngqīsān xiàwǔ de tǐyùkè.",
+          "en": "The elementary school students like Wednesday afternoon's PE class the most."
+        },
+        {
+          "zh": "学校新建了一个很大的体育馆，里面可以打羽毛球。",
+          "pinyin": "Xuéxiào xīnjiàn le yí ge hěn dà de tǐyùguǎn, lǐmiàn kěyǐ dǎ yǔmáoqiú.",
+          "en": "The school newly built a large gymnasium where you can play badminton."
+        }
+      ]
+    },
+    {
+      "hanzi": "数学",
+      "pinyin": "shùxué",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "math, mathematics",
+      "shortMeaning": "math",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "数学课"
+          },
+          " (math class), ",
+          {
+            "pattern": "数学题"
+          },
+          " (math problem), ",
+          {
+            "pattern": "数学老师"
+          },
+          " (math teacher)."
+        ],
+        "School subject alongside 历史 (history) and 体育 (PE)."
+      ],
+      "examples": [
+        {
+          "zh": "今天的数学作业有点儿难，我做了快一个小时。",
+          "pinyin": "Jīntiān de shùxué zuòyè yǒudiǎnr nán, wǒ zuò le kuài yí ge xiǎoshí.",
+          "en": "Today's math homework is a bit hard; I worked on it for almost an hour."
+        },
+        {
+          "zh": "她的数学成绩一直都是全班第一名。",
+          "pinyin": "Tā de shùxué chéngjì yìzhí dōu shì quánbān dì-yī míng.",
+          "en": "Her math grade has always been first in the whole class."
+        }
+      ]
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "convenient, handy",
+      "shortMeaning": "convenient",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "交通方便"
+          },
+          " (convenient transportation), ",
+          {
+            "pattern": "很方便"
+          },
+          " (very convenient), ",
+          {
+            "pattern": "你现在方便吗？"
+          },
+          " (Is now a good time for you?)."
+        ],
+        "Opposite is 不方便 (inconvenient)."
+      ],
+      "examples": [
+        {
+          "zh": "这附近有地铁站也有超市，生活非常方便。",
+          "pinyin": "Zhè fùjìn yǒu dìtiězhàn yě yǒu chāoshì, shēnghuó fēicháng fāngbiàn.",
+          "en": "There is both a subway station and a supermarket nearby, so daily life is very convenient."
+        },
+        {
+          "zh": "请问你现在方便接电话吗？我有件事想问你。",
+          "pinyin": "Qǐngwèn nǐ xiànzài fāngbiàn jiē diànhuà ma? Wǒ yǒu jiàn shì xiǎng wèn nǐ.",
+          "en": "Excuse me, is it convenient for you to take a call right now? I have something to ask you."
+        }
+      ]
+    },
+    {
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bicycle, bike",
+      "shortMeaning": "bicycle",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "辆"
+          },
+          " (liàng): 一辆自行车 (a bicycle)."
+        ],
+        "Common verb: 骑自行车 (qí zìxíngchē, to ride a bicycle)."
+      ],
+      "examples": [
+        {
+          "zh": "天气暖和的时候，我喜欢骑自行车去上班。",
+          "pinyin": "Tiānqì nuǎnhuo de shíhou, wǒ xǐhuan qí zìxíngchē qù shàngbān.",
+          "en": "When the weather is warm, I like riding a bicycle to work."
+        },
+        {
+          "zh": "那辆蓝色的自行车是我去年买的。",
+          "pinyin": "Nà liàng lánsè de zìxíngchē shì wǒ qùnián mǎi de.",
+          "en": "That blue bicycle is the one I bought last year."
+        }
+      ]
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to ride (straddling: a bicycle, horse, motorcycle)",
+      "shortMeaning": "to ride (bike/horse)",
+      "usage": [
+        [
+          "Used for vehicles or animals you sit astride: ",
+          {
+            "pattern": "骑自行车"
+          },
+          " (ride a bicycle), ",
+          {
+            "pattern": "骑马"
+          },
+          " (ride a horse), ",
+          {
+            "pattern": "骑摩托车"
+          },
+          " (ride a motorcycle)."
+        ],
+        "For cars, buses, and trains, use 坐 (sit/ride) or 开 (drive), never 骑."
+      ],
+      "examples": [
+        {
+          "zh": "从我家骑车到学校只要十分钟。",
+          "pinyin": "Cóng wǒ jiā qíchē dào xuéxiào zhǐyào shí fēnzhōng.",
+          "en": "Riding a bike from my home to school only takes ten minutes."
+        },
+        {
+          "zh": "去年去内蒙古旅游时，我第一次骑了马。",
+          "pinyin": "Qùnián qù Nèiměnggǔ lǚyóu shí, wǒ dì-yī cì qí le mǎ.",
+          "en": "When I traveled to Inner Mongolia last year, I rode a horse for the first time."
+        }
+      ]
+    },
+    {
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "old, used, worn (of things, clothes, books, buildings)",
+      "shortMeaning": "old, worn (things)",
+      "usage": [
+        [
+          "Opposite of 新 (xīn, new): ",
+          {
+            "pattern": "旧书"
+          },
+          " (used/old book), ",
+          {
+            "pattern": "旧衣服"
+          },
+          " (old clothes), ",
+          {
+            "pattern": "旧手机"
+          },
+          " (old phone)."
+        ],
+        "Do NOT use 旧 for people's age (use 老 lǎo instead)."
+      ],
+      "examples": [
+        {
+          "zh": "这辆自行车太旧了，我想换一辆新的。",
+          "pinyin": "Zhè liàng zìxíngchē tài jiù le, wǒ xiǎng huàn yí liàng xīn de.",
+          "en": "This bicycle is too old and worn—I want to switch to a new one."
+        },
+        {
+          "zh": "我把以前看过的旧书都捐给了社区图书馆。",
+          "pinyin": "Wǒ bǎ yǐqián kànguo de jiùshū dōu juān gěi le shèqū túshūguǎn.",
+          "en": "I donated all the old books I had already read to the community library."
+        }
+      ]
+    },
+    {
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to change, to replace, to exchange",
+      "shortMeaning": "to change, exchange",
+      "usage": [
+        [
+          "Common uses: ",
+          {
+            "pattern": "换衣服"
+          },
+          " (change clothes), ",
+          {
+            "pattern": "换工作"
+          },
+          " (change jobs), ",
+          {
+            "pattern": "换钱"
+          },
+          " (exchange currency), ",
+          {
+            "pattern": "换一个"
+          },
+          " (replace with another one)."
+        ],
+        "Pattern for replacing A with B: 把旧的换成新的 (replace the old one with a new one)."
+      ],
+      "examples": [
+        {
+          "zh": "这件衬衫有点儿小，请问可以换大一号的吗？",
+          "pinyin": "Zhè jiàn chènshān yǒudiǎnr xiǎo, qǐngwèn kěyǐ huàn dà yí hào de ma?",
+          "en": "This shirt is a little small—excuse me, may I exchange it for one size larger?"
+        },
+        {
+          "zh": "我想去银行把美元换成人民币。",
+          "pinyin": "Wǒ xiǎng qù yínháng bǎ Měiyuán huànchéng Rénmínbì.",
+          "en": "I want to go to the bank to exchange US dollars for RMB."
+        }
+      ]
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "place, location, spot",
+      "shortMeaning": "place",
+      "usage": [
+        [
+          "General word for any place or spot: ",
+          {
+            "pattern": "什么地方"
+          },
+          " (what place / where), ",
+          {
+            "pattern": "好地方"
+          },
+          " (a good place), ",
+          {
+            "pattern": "这个地方"
+          },
+          " (this place)."
+        ],
+        "Note the neutral second tone: dìfang."
+      ],
+      "examples": [
+        {
+          "zh": "这个地方风景优美，空气也很清新。",
+          "pinyin": "Zhège dìfang fēngjǐng yōuměi, kōngqì yě hěn qīngxīn.",
+          "en": "This place has beautiful scenery and very fresh air."
+        },
+        {
+          "zh": "你最想去中国的哪些地方旅游？",
+          "pinyin": "Nǐ zuì xiǎng qù Zhōngguó de nǎxiē dìfang lǚyóu?",
+          "en": "Which places in China do you most want to visit?"
+        }
+      ]
+    },
+    {
+      "hanzi": "中介",
+      "pinyin": "zhōngjiè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "agent, agency, intermediary (especially real estate agent)",
+      "shortMeaning": "agent, agency",
+      "usage": [
+        [
+          "Very common in renting or buying apartments: ",
+          {
+            "pattern": "房产中介"
+          },
+          " (real estate agency/agent), ",
+          {
+            "pattern": "通过中介找房子"
+          },
+          " (find an apartment through an agent)."
+        ],
+        "Can refer to either the agency or the individual broker."
+      ],
+      "examples": [
+        {
+          "zh": "我是通过中介找到学校附近这套房子的。",
+          "pinyin": "Wǒ shì tōngguò zhōngjiè zhǎodào xuéxiào fùjìn zhè tào fángzi de.",
+          "en": "I found this apartment near the school through a real estate agent."
+        },
+        {
+          "zh": "明天上午中介要带我们去看两套新房子。",
+          "pinyin": "Míngtiān shàngwǔ zhōngjiè yào dài wǒmen qù kàn liǎng tào xīn fángzi.",
+          "en": "Tomorrow morning the agent is taking us to view two new apartments."
+        }
+      ]
+    },
+    {
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "main, principal, primary; mainly",
+      "shortMeaning": "main; mainly",
+      "usage": [
+        [
+          "As an adjective before a noun: ",
+          {
+            "pattern": "主要原因"
+          },
+          " (main reason), ",
+          {
+            "pattern": "主要问题"
+          },
+          " (main problem)."
+        ],
+        "As an adverb before a verb: 我租这里主要是因为离公司近 (I rented here mainly because it's close to the company)."
+      ],
+      "examples": [
+        {
+          "zh": "我选这套房子，主要是因为附近环境安静。",
+          "pinyin": "Wǒ xuǎn zhè tào fángzi, zhǔyào shì yīnwèi fùjìn huánjìng ānjìng.",
+          "en": "I chose this apartment mainly because the surrounding environment is quiet."
+        },
+        {
+          "zh": "今天开会的主要内容是讨论下个季度的计划。",
+          "pinyin": "Jīntiān kāihuì de zhǔyào nèiróng shì tǎolùn xià ge jìdù de jìhuà.",
+          "en": "The main agenda of today's meeting is discussing next quarter's plan."
+        }
+      ]
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "environment, surroundings",
+      "shortMeaning": "environment",
+      "usage": [
+        [
+          "Used for both nature and living/working surroundings: ",
+          {
+            "pattern": "保护环境"
+          },
+          " (protect the environment), ",
+          {
+            "pattern": "生活环境"
+          },
+          " (living environment), ",
+          {
+            "pattern": "工作环境"
+          },
+          " (work environment)."
+        ],
+        "Common description: 这里的环境非常舒适 (The environment here is very comfortable)."
+      ],
+      "examples": [
+        {
+          "zh": "保护环境是我们每个人的责任。",
+          "pinyin": "Bǎohù huánjìng shì wǒmen měi ge rén de zérèn.",
+          "en": "Protecting the environment is everyone's responsibility."
+        },
+        {
+          "zh": "这个小区的环境很不错，到处都是绿树和鲜花。",
+          "pinyin": "Zhège xiǎoqū de huánjìng hěn búcuò, dàochù dōu shì lǜshù hé xiānhuā.",
+          "en": "The surroundings of this residential complex are very nice, with green trees and fresh flowers everywhere."
+        }
+      ]
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "nearby, in the vicinity; nearby area",
+      "shortMeaning": "nearby",
+      "usage": [
+        [
+          "Placed after a place noun: ",
+          {
+            "pattern": "place + 附近"
+          },
+          " (学校附近 near the school, 地铁站附近 near the subway station)."
+        ],
+        "Can also modify a noun: 附近的超市 (the nearby supermarket)."
+      ],
+      "examples": [
+        {
+          "zh": "请问这附近有没有卖水果的商店？",
+          "pinyin": "Qǐngwèn zhè fùjìn yǒu méiyǒu mài shuǐguǒ de shāngdiàn?",
+          "en": "Excuse me, is there a store that sells fruit nearby?"
+        },
+        {
+          "zh": "公司附近新开了一家川菜馆，中午我们去尝尝吧。",
+          "pinyin": "Gōngsī fùjìn xīnkāi le yì jiā Chuāncàiguǎn, zhōngwǔ wǒmen qù chángchang ba.",
+          "en": "A Sichuan restaurant just opened near the company—let's go try it at noon."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "弟弟今年十四岁，",
+            {
+              "blank": ""
+            },
+            "比姐姐还高，一点儿也不",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "在学校的所有课程里，我觉得",
+            {
+              "blank": ""
+            },
+            "最难，",
+            {
+              "blank": ""
+            },
+            "故事最有趣，而操场上的",
+            {
+              "blank": ""
+            },
+            "课最轻松。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这辆",
+            {
+              "blank": ""
+            },
+            "太",
+            {
+              "blank": ""
+            },
+            "了，刹车也不灵，我打算",
+            {
+              "blank": ""
+            },
+            "一辆新的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上",
+            {
+              "blank": ""
+            },
+            "车去上班，既环保又",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "带我看了三套公寓，我最满意学校",
+            {
+              "blank": ""
+            },
+            "的那一套。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们喜欢这个",
+            {
+              "blank": ""
+            },
+            "，",
+            {
+              "blank": ""
+            },
+            "是因为这里的居住",
+            {
+              "blank": ""
+            },
+            "特别好。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "个子；矮（个子比姐姐还高，一点儿也不矮。 Taller in stature than his older sister, not short at all.）",
+            "数学；历史；体育（数学最难，历史故事最有趣，操场上的体育课最轻松。 Math is hardest, history stories are most interesting, PE on the sports field is most relaxing.）",
+            "自行车；旧；换（自行车太旧了，打算换一辆新的。 The bicycle is too old; planning to replace it with a new one.）",
+            "骑；方便（每天骑车上班，既环保又方便。 Ride a bike to work every day—both eco-friendly and convenient.）",
+            "中介；附近（中介带我看公寓，最满意学校附近那套。 The agent showed me apartments; most satisfied with the one near school.）",
+            "地方；主要；环境（喜欢这个地方，主要是因为居住环境特别好。 Like this place mainly because the living environment is especially good.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Math is much harder than history.”",
+        "Translate into Chinese: “This bicycle is too old—I want to switch to a new one.”",
+        "Translate into Chinese: “I chose this place mainly because the nearby environment is very quiet.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "从我家骑自行车到地铁站非常方便。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我通过中介在公司附近租了一套房子。"
+          }
+        ],
+        [
+          "Choose the correct verb: ",
+          {
+            "zh": "周末我们去公园（　）自行车吧。"
+          },
+          " A. 坐　B. 开　C. 骑"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这双鞋穿了三年，已经很（　）了。"
+          },
+          " A. 老　B. 旧　C. 矮"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "弟弟的（　）比去年高了十厘米。"
+          },
+          " A. 个子　B. 地方　C. 中介"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "数学比历史难多了。",
+          "这辆自行车太旧了，我想换一辆新的。",
+          "我选这个地方，主要是因为附近的环境很安静。",
+          "Riding a bicycle from my home to the subway station is very convenient.",
+          "I rented an apartment near the company through an agent.",
+          "C. 骑（骑自行车 = ride a bicycle）",
+          "B. 旧（旧 is used for worn/used things; 老 is for people/age）",
+          "A. 个子（个子高 = tall in stature）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": [
+            "你最近是不是搬家了？新住的",
+            {
+              "blank": "（1）"
+            },
+            "怎么样？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "很不错！我是找",
+            {
+              "blank": "（2）"
+            },
+            "在公司",
+            {
+              "blank": "（3）"
+            },
+            "租的，交通特别",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "那你为什么想搬呢？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            {
+              "blank": "（5）"
+            },
+            "是因为以前那套房子太",
+            {
+              "blank": "（6）"
+            },
+            "了，而且小区",
+            {
+              "blank": "（7）"
+            },
+            "有点儿吵。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "现在离公司近，上班轻松多了吧？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "是啊，我刚",
+            {
+              "blank": "（8）"
+            },
+            "了一辆新的",
+            {
+              "blank": "（9）"
+            },
+            "，每天",
+            {
+              "blank": "（10）"
+            },
+            "十分钟就到办公室了！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "地方 · 中介 · 附近 · 方便 · 主要 · 旧 · 环境 · 换 · 自行车 · 骑"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张现在每天上班需要花多长时间？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）地方　（2）中介　（3）附近　（4）方便　（5）主要　（6）旧　（7）环境　（8）换　（9）自行车　（10）骑"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "每天骑十分钟就到办公室了。"
+          },
+          "It takes ten minutes by bike to get to the office every day."
+        ]
+      }
+    }
+  ]
+}

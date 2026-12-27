@@ -16,21 +16,66 @@
       "labelZh": "第二级",
       "kicker": "Chinese Level 2",
       "chapters": [
-        { "id": "01", "file": "chapters/level-2/chapter-01.json" },
-        { "id": "02", "file": "chapters/level-2/chapter-02.json" },
-        { "id": "03", "file": "chapters/level-2/chapter-03.json" },
-        { "id": "04", "file": "chapters/level-2/chapter-04.json" },
-        { "id": "05", "file": "chapters/level-2/chapter-05.json" },
-        { "id": "06", "file": "chapters/level-2/chapter-06.json" },
-        { "id": "07", "file": "chapters/level-2/chapter-07.json" },
-        { "id": "08", "file": "chapters/level-2/chapter-08.json" },
-        { "id": "09", "file": "chapters/level-2/chapter-09.json" },
-        { "id": "10", "file": "chapters/level-2/chapter-10.json" },
-        { "id": "11", "file": "chapters/level-2/chapter-11.json" },
-        { "id": "12", "file": "chapters/level-2/chapter-12.json" },
-        { "id": "13", "file": "chapters/level-2/chapter-13.json" },
-        { "id": "14", "file": "chapters/level-2/chapter-14.json" },
-        { "id": "15", "file": "chapters/level-2/chapter-15.json" }
+        {
+          "id": "01",
+          "file": "chapters/level-2/chapter-01.json"
+        },
+        {
+          "id": "02",
+          "file": "chapters/level-2/chapter-02.json"
+        },
+        {
+          "id": "03",
+          "file": "chapters/level-2/chapter-03.json"
+        },
+        {
+          "id": "04",
+          "file": "chapters/level-2/chapter-04.json"
+        },
+        {
+          "id": "05",
+          "file": "chapters/level-2/chapter-05.json"
+        },
+        {
+          "id": "06",
+          "file": "chapters/level-2/chapter-06.json"
+        },
+        {
+          "id": "07",
+          "file": "chapters/level-2/chapter-07.json"
+        },
+        {
+          "id": "08",
+          "file": "chapters/level-2/chapter-08.json"
+        },
+        {
+          "id": "09",
+          "file": "chapters/level-2/chapter-09.json"
+        },
+        {
+          "id": "10",
+          "file": "chapters/level-2/chapter-10.json"
+        },
+        {
+          "id": "11",
+          "file": "chapters/level-2/chapter-11.json"
+        },
+        {
+          "id": "12",
+          "file": "chapters/level-2/chapter-12.json"
+        },
+        {
+          "id": "13",
+          "file": "chapters/level-2/chapter-13.json"
+        },
+        {
+          "id": "14",
+          "file": "chapters/level-2/chapter-14.json"
+        },
+        {
+          "id": "15",
+          "file": "chapters/level-2/chapter-15.json"
+        }
       ]
     },
     {
@@ -39,11 +84,46 @@
       "labelZh": "第三级",
       "kicker": "Chinese Level 3",
       "chapters": [
-        { "id": "01", "file": "chapters/level-3/chapter-01.json" },
-        { "id": "02", "file": "chapters/level-3/chapter-02.json" },
-        { "id": "03", "file": "chapters/level-3/chapter-03.json" },
-        { "id": "04", "file": "chapters/level-3/chapter-04.json" },
-        { "id": "05", "file": "chapters/level-3/chapter-05.json" }
+        {
+          "id": "01",
+          "file": "chapters/level-3/chapter-01.json"
+        },
+        {
+          "id": "02",
+          "file": "chapters/level-3/chapter-02.json"
+        },
+        {
+          "id": "03",
+          "file": "chapters/level-3/chapter-03.json"
+        },
+        {
+          "id": "04",
+          "file": "chapters/level-3/chapter-04.json"
+        },
+        {
+          "id": "05",
+          "file": "chapters/level-3/chapter-05.json"
+        },
+        {
+          "id": "06",
+          "file": "chapters/level-3/chapter-06.json"
+        },
+        {
+          "id": "07",
+          "file": "chapters/level-3/chapter-07.json"
+        },
+        {
+          "id": "08",
+          "file": "chapters/level-3/chapter-08.json"
+        },
+        {
+          "id": "09",
+          "file": "chapters/level-3/chapter-09.json"
+        },
+        {
+          "id": "10",
+          "file": "chapters/level-3/chapter-10.json"
+        }
       ]
     },
     {
@@ -52,26 +132,86 @@
       "labelZh": "第四级",
       "kicker": "Chinese Level 4",
       "chapters": [
-        { "id": "01", "file": "chapters/level-4/chapter-01.json" },
-        { "id": "02", "file": "chapters/level-4/chapter-02.json" },
-        { "id": "03", "file": "chapters/level-4/chapter-03.json" },
-        { "id": "04", "file": "chapters/level-4/chapter-04.json" },
-        { "id": "05", "file": "chapters/level-4/chapter-05.json" },
-        { "id": "06", "file": "chapters/level-4/chapter-06.json" },
-        { "id": "07", "file": "chapters/level-4/chapter-07.json" },
-        { "id": "08", "file": "chapters/level-4/chapter-08.json" },
-        { "id": "09", "file": "chapters/level-4/chapter-09.json" },
-        { "id": "10", "file": "chapters/level-4/chapter-10.json" },
-        { "id": "11", "file": "chapters/level-4/chapter-11.json" },
-        { "id": "12", "file": "chapters/level-4/chapter-12.json" },
-        { "id": "13", "file": "chapters/level-4/chapter-13.json" },
-        { "id": "14", "file": "chapters/level-4/chapter-14.json" },
-        { "id": "15", "file": "chapters/level-4/chapter-15.json" },
-        { "id": "16", "file": "chapters/level-4/chapter-16.json" },
-        { "id": "17", "file": "chapters/level-4/chapter-17.json" },
-        { "id": "18", "file": "chapters/level-4/chapter-18.json" },
-        { "id": "19", "file": "chapters/level-4/chapter-19.json" },
-        { "id": "20", "file": "chapters/level-4/chapter-20.json" }
+        {
+          "id": "01",
+          "file": "chapters/level-4/chapter-01.json"
+        },
+        {
+          "id": "02",
+          "file": "chapters/level-4/chapter-02.json"
+        },
+        {
+          "id": "03",
+          "file": "chapters/level-4/chapter-03.json"
+        },
+        {
+          "id": "04",
+          "file": "chapters/level-4/chapter-04.json"
+        },
+        {
+          "id": "05",
+          "file": "chapters/level-4/chapter-05.json"
+        },
+        {
+          "id": "06",
+          "file": "chapters/level-4/chapter-06.json"
+        },
+        {
+          "id": "07",
+          "file": "chapters/level-4/chapter-07.json"
+        },
+        {
+          "id": "08",
+          "file": "chapters/level-4/chapter-08.json"
+        },
+        {
+          "id": "09",
+          "file": "chapters/level-4/chapter-09.json"
+        },
+        {
+          "id": "10",
+          "file": "chapters/level-4/chapter-10.json"
+        },
+        {
+          "id": "11",
+          "file": "chapters/level-4/chapter-11.json"
+        },
+        {
+          "id": "12",
+          "file": "chapters/level-4/chapter-12.json"
+        },
+        {
+          "id": "13",
+          "file": "chapters/level-4/chapter-13.json"
+        },
+        {
+          "id": "14",
+          "file": "chapters/level-4/chapter-14.json"
+        },
+        {
+          "id": "15",
+          "file": "chapters/level-4/chapter-15.json"
+        },
+        {
+          "id": "16",
+          "file": "chapters/level-4/chapter-16.json"
+        },
+        {
+          "id": "17",
+          "file": "chapters/level-4/chapter-17.json"
+        },
+        {
+          "id": "18",
+          "file": "chapters/level-4/chapter-18.json"
+        },
+        {
+          "id": "19",
+          "file": "chapters/level-4/chapter-19.json"
+        },
+        {
+          "id": "20",
+          "file": "chapters/level-4/chapter-20.json"
+        }
       ]
     }
   ]
