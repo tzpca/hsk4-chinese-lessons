@@ -190,9 +190,9 @@
           "en": "When I traveled to Sichuan, I saw giant pandas for the first time."
         },
         {
-          "zh": "动物园里的那只小熊猫正在安静地吃竹子。",
-          "pinyin": "Dòngwùyuán lǐ de nà zhī xiǎo xióngmāo zhèngzài ānjìng de chī zhúzi.",
-          "en": "That little panda at the zoo is quietly eating bamboo."
+          "zh": "动物园里的那只熊猫宝宝正在安静地吃竹子。",
+          "pinyin": "Dòngwùyuán lǐ de nà zhī xióngmāo bǎobao zhèngzài ānjìng de chī zhúzi.",
+          "en": "That baby panda at the zoo is quietly eating bamboo."
         }
       ]
     },
@@ -428,9 +428,9 @@
       ],
       "examples": [
         {
-          "zh": "爷爷虽然年纪老了，但是身体依然很健康。",
-          "pinyin": "Yéye suīrán niánjì lǎo le, dànshì shēntǐ yīrán hěn jiànkāng.",
-          "en": "Although Grandpa is old in years, his health is still very good."
+          "zh": "爷爷虽然老了，但是身体依然很健康。",
+          "pinyin": "Yéye suīrán lǎo le, dànshì shēntǐ yīrán hěn jiànkāng.",
+          "en": "Although Grandpa is old, his health is still very good."
         },
         {
           "zh": "昨晚我跟几位大学老朋友一起吃了顿饭。",

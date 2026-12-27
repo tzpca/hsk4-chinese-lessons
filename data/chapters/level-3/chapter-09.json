@@ -434,8 +434,8 @@
       ],
       "examples": [
         {
-          "zh": "晚上看手机太久会影响第二天的睡眠。",
-          "pinyin": "Wǎnshang kàn shǒujī tài jiǔ huì yǐngxiǎng dì-èr tiān de shuìmián.",
+          "zh": "晚上看手机太久会影响睡眠。",
+          "pinyin": "Wǎnshang kàn shǒujī tài jiǔ huì yǐngxiǎng shuìmián.",
           "en": "Looking at your phone too long at night will affect your sleep."
         },
         {
@@ -547,11 +547,11 @@
         {
           "lang": "zh-Hans",
           "content": [
-            "噪音太大，严重",
+            "昨天临时加班，",
             {
               "blank": ""
             },
-            "了大家的工作，所以我没",
+            "了我的计划，所以我没能",
             {
               "blank": ""
             },
@@ -571,7 +571,7 @@
             "了解（对这座城市还不太了解。 Don't know this city very well yet.）",
             "中间（在体育馆和宿舍楼中间。 Between the gym and the dorm building.）",
             "最后（我们最后还是顺利完成了。 In the end we still finished smoothly.）",
-            "影响；参加（严重影响了工作，没参加下午的讨论。 Seriously affected work; didn't attend the afternoon discussion.）"
+            "影响；参加（昨天临时加班，影响了我的计划，所以我没能参加下午的讨论。 Overtime yesterday affected my plans, so I couldn't attend the afternoon discussion.）"
           ]
         }
       }
