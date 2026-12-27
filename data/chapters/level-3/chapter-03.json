@@ -528,9 +528,9 @@
           "en": "Spring has arrived, and all the flowers in the park have bloomed."
         },
         {
-          "zh": "桌子上放着一瓶刚买的新鲜花。",
-          "pinyin": "Zhuōzi shàng fàngzhe yì píng gāng mǎi de xīnxiān huā.",
-          "en": "There is a vase of freshly bought flowers on the table."
+          "zh": "桌子上放着一束新鲜的花。",
+          "pinyin": "Zhuōzi shàng fàngzhe yí shù xīnxiān de huā.",
+          "en": "There is a bouquet of fresh flowers on the table."
         }
       ]
     },
@@ -781,7 +781,7 @@
             {
               "blank": "（2）"
             },
-            "绿茶？"
+            "茶？"
           ]
         },
         {
@@ -823,7 +823,7 @@
         {
           "speaker": "小张",
           "text": [
-            "去爬山吧，山上空气",
+            "第一个更好，山上空气",
             {
               "blank": "（9）"
             },
@@ -842,7 +842,7 @@
         },
         ". Then answer: ",
         {
-          "zh": "小张为什么选绿茶不选果汁？"
+          "zh": "小张为什么选茶不选果汁？"
         }
       ],
       "answers": {
