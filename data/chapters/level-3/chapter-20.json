@@ -412,9 +412,9 @@
       ],
       "examples": [
         {
-          "zh": "这件新外套很好看，你可以试一下吗？",
-          "pinyin": "Zhè jiàn xīn wàitào hěn hǎokàn, nǐ kěyǐ shì yíxià ma?",
-          "en": "This new coat looks very nice—would you like to try it on?"
+          "zh": "这件新外套很好看，你要不要试一下？",
+          "pinyin": "Zhè jiàn xīn wàitào hěn hǎokàn, nǐ yào bu yào shì yíxià?",
+          "en": "This new coat looks great—would you like to try it on?"
         },
         {
           "zh": "不试怎么知道行不行？先试试再说吧！",
