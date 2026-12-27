@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 2,
+  "id": "15",
+  "title": "新年就要到了 (The New Year Is Almost Here)",
+  "words": [
+    {
+      "hanzi": "日",
+      "pinyin": "rì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "day, date",
+      "shortMeaning": "day, date",
+      "usage": [
+        [
+          "Used in written dates: ",
+          {
+            "pattern": "一月一日"
+          },
+          " (January 1st), 十月十五日 (October 15th). In speech, 号 is more common."
+        ],
+        "Also appears in 生日 (birthday; Ch 4), 节日 (holiday/festival), and 星期日 (Sunday).",
+        "Original meaning is 'sun', which is why 日 is the radical in 晴 (sunny) and 时 (time)."
+      ],
+      "examples": [
+        {
+          "zh": "一月一日是新年，大家都会互相祝贺。",
+          "pinyin": "Yīyuè yīrì shì xīnnián, dàjiā dōu huì hùxiāng zhùhè.",
+          "en": "January 1st is New Year's Day, and everyone congratulates each other."
+        },
+        {
+          "zh": "星期日天气不错，我们一家人去公园玩儿吧。",
+          "pinyin": "Xīngqīrì tiānqì búcuò, wǒmen yìjiārén qù gōngyuán wánr ba.",
+          "en": "The weather on Sunday is pretty nice; let's go have fun in the park as a family."
+        }
+      ]
+    },
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "New Year",
+      "shortMeaning": "New Year",
+      "usage": [
+        [
+          "Most common holiday greeting: ",
+          {
+            "pattern": "新年快乐！"
+          },
+          " (Happy New Year!) or 新年好!"
+        ],
+        "Common pattern with 就要……了: 新年就要到了 (New Year is almost here).",
+        "Also used in 过新年 (celebrate the New Year) and 新年礼物 (New Year gift)."
+      ],
+      "examples": [
+        {
+          "zh": "新年就要到了，祝大家新年快乐，身体健康！",
+          "pinyin": "Xīnnián jiùyào dào le, zhù dàjiā xīnnián kuàilè, shēntǐ jiànkāng!",
+          "en": "The New Year is almost here—wishing everyone a Happy New Year and good health!"
+        },
+        {
+          "zh": "我们准备回老家和爸爸妈妈一起过新年。",
+          "pinyin": "Wǒmen zhǔnbèi huí lǎojiā hé bàba māma yìqǐ guò xīnnián.",
+          "en": "We plan to go back to our hometown to celebrate the New Year with Mum and Dad."
+        }
+      ]
+    },
+    {
+      "hanzi": "票",
+      "pinyin": "piào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ticket",
+      "shortMeaning": "ticket",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "张"
+          },
+          ": 一张票 (one ticket), 两张火车票 (two train tickets)."
+        ],
+        "Combine with the type of transport or event: 火车票 (train ticket), 飞机票 (plane ticket), 电影票 (movie ticket).",
+        "Common verb: 买票 (buy tickets)."
+      ],
+      "examples": [
+        {
+          "zh": "过年回家的人很多，我们要提前买好火车票。",
+          "pinyin": "Guònián huíjiā de rén hěn duō, wǒmen yào tíqián mǎi hǎo huǒchēpiào.",
+          "en": "Many people go home for New Year, so we need to buy train tickets in advance."
+        },
+        {
+          "zh": "我买了两张明天晚上的电影票，我们一起去看吧。",
+          "pinyin": "Wǒ mǎi le liǎng zhāng míngtiān wǎnshang de diànyǐngpiào, wǒmen yìqǐ qù kàn ba.",
+          "en": "I bought two movie tickets for tomorrow night; let's go watch it together."
+        }
+      ]
+    },
+    {
+      "hanzi": "火车站",
+      "pinyin": "huǒchēzhàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "railway station, train station",
+      "shortMeaning": "train station",
+      "usage": [
+        [
+          "Literally 'train stop' (火车 + 站): ",
+          {
+            "pattern": "去火车站"
+          },
+          " (go to the train station), 在火车站接人 (pick someone up at the train station)."
+        ],
+        "Compare with 机场 (airport; Ch 7) and 地铁站 (subway station).",
+        "Common phrase: 火车站离这里远吗?"
+      ],
+      "examples": [
+        {
+          "zh": "明天早上八点，我要去火车站接我妹妹。",
+          "pinyin": "Míngtiān zǎoshang bā diǎn, wǒ yào qù huǒchēzhàn jiē wǒ mèimei.",
+          "en": "At eight tomorrow morning, I'm going to the train station to pick up my younger sister."
+        },
+        {
+          "zh": "从这家宾馆坐地铁到火车站只要二十分钟。",
+          "pinyin": "Cóng zhè jiā bīnguǎn zuò dìtiě dào huǒchēzhàn zhǐ yào èrshí fēnzhōng.",
+          "en": "Taking the subway from this hotel to the train station only takes twenty minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "everyone, everybody",
+      "shortMeaning": "everyone",
+      "usage": [
+        [
+          "Common group greeting: ",
+          {
+            "pattern": "大家好！"
+          },
+          " (Hello everyone!)."
+        ],
+        "Often followed by 都 (all): 大家都很高兴 (Everyone is very happy).",
+        "Refers to all people in a group or room; do not add 们 after 大家."
+      ],
+      "examples": [
+        {
+          "zh": "大家好，很高兴今天能和大家一起学习汉语。",
+          "pinyin": "Dàjiā hǎo, hěn gāoxìng jīntiān néng hé dàjiā yìqǐ xuéxí Hànyǔ.",
+          "en": "Hello everyone—I'm very happy to study Chinese together with everyone today."
+        },
+        {
+          "zh": "新年快到了，大家都很开心。",
+          "pinyin": "Xīnnián kuài dào le, dàjiā dōu hěn kāixīn.",
+          "en": "The New Year is almost here, and everyone is very happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "更",
+      "pinyin": "gèng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "more, even more",
+      "shortMeaning": "even more",
+      "usage": [
+        [
+          "Placed before an adjective or mental verb to express a higher degree: ",
+          {
+            "pattern": "更好"
+          },
+          " (even better), ",
+          {
+            "pattern": "更冷"
+          },
+          " (even colder), 更喜欢 (like even more)."
+        ],
+        "Frequently used in 比 comparisons: 今天比昨天更冷 (Today is even colder than yesterday).",
+        "Do not combine with 很: say 更好, not 更很好."
+      ],
+      "examples": [
+        {
+          "zh": "希望新的一年，大家的生活越来越好，身体更健康！",
+          "pinyin": "Xīwàng xīn de yì nián, dàjiā de shēnghuó yuèláiyuè hǎo, shēntǐ gèng jiànkāng!",
+          "en": "I hope that in the new year everyone's life gets better and better and everyone is even healthier!"
+        },
+        {
+          "zh": "昨天已经很冷了，没想到今天比昨天更冷。",
+          "pinyin": "Zuótiān yǐjīng hěn lěng le, méi xiǎngdào jīntiān bǐ zuótiān gèng lěng.",
+          "en": "Yesterday was already very cold, and unexpectedly today is even colder than yesterday."
+        }
+      ]
+    },
+    {
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "younger sister",
+      "shortMeaning": "younger sister",
+      "usage": [
+        [
+          "Refers to a younger sister: ",
+          {
+            "pattern": "我妹妹"
+          },
+          " (my younger sister), 小妹妹 (little sister)."
+        ],
+        "Completes the sibling set with 哥哥 (Ch 10), 姐姐 (Ch 6), and 弟弟 (Ch 12).",
+        "Note the neutral tone on the second syllable: mèimei."
+      ],
+      "examples": [
+        {
+          "zh": "我妹妹今年上大学，她最喜欢粉色。",
+          "pinyin": "Wǒ mèimei jīnnián shàng dàxué, tā zuì xǐhuan fěnsè.",
+          "en": "My younger sister is in university this year, and she likes pink the most."
+        },
+        {
+          "zh": "明天妹妹坐火车回家过新年，我去火车站接她。",
+          "pinyin": "Míngtiān mèimei zuò huǒchē huíjiā guò xīnnián, wǒ qù huǒchēzhàn jiē tā.",
+          "en": "Tomorrow my younger sister is taking the train home for New Year, and I'm going to the train station to pick her up."
+        }
+      ]
+    },
+    {
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "overcast, cloudy",
+      "shortMeaning": "cloudy, overcast",
+      "usage": [
+        [
+          "Describes grey, cloudy skies: ",
+          {
+            "pattern": "阴天"
+          },
+          " (cloudy/overcast day), 天阴了 (The sky has turned overcast)."
+        ],
+        "Opposite is 晴 (sunny, clear; Ch 14).",
+        "Common weather forecast expression: 今天阴转晴 (Cloudy turning sunny today)."
+      ],
+      "examples": [
+        {
+          "zh": "今天天阴了，可能要下雨，出门带把伞吧。",
+          "pinyin": "Jīntiān tiān yīn le, kěnéng yào xiàyǔ, chūmén dài bǎ sǎn ba.",
+          "en": "The sky has turned overcast today and it might rain; take an umbrella when you go out."
+        },
+        {
+          "zh": "虽然今天是阴天，没有太阳，但是一点儿也不冷。",
+          "pinyin": "Suīrán jīntiān shì yīntiān, méiyǒu tàiyáng, dànshì yìdiǎnr yě bù lěng.",
+          "en": "Although today is an overcast day with no sun, it's not cold at all."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "日 · 新年 · 票 · 火车站 · 大家 · 更 · 妹妹 · 阴"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一月一",
+            {
+              "blank": ""
+            },
+            "是元旦，很多地方都放假。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "就要到了，祝你们全家快乐！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我已经在网上买好了两张火车",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天上午九点，我去",
+            {
+              "blank": ""
+            },
+            "接坐高铁来的朋友。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "好！今天我们学习第十五课。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天下雪了，今天比昨天",
+            {
+              "blank": ""
+            },
+            "冷了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "比我小四岁，今年上小学五年级。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天",
+            {
+              "blank": ""
+            },
+            "了，没有太阳，下午可能会下雨。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "日（一月一日是元旦…… January 1st is New Year's Day…）",
+            "新年（新年就要到了…… The New Year is almost here…）",
+            "票（……买好了两张火车票。 …already bought two train tickets.）",
+            "火车站（……去火车站接……朋友。 …go to the train station to pick up a friend.）",
+            "大家（大家好！ Hello everyone!）",
+            "更（……今天比昨天更冷了。 …today is even colder than yesterday.）",
+            "妹妹（我妹妹比我小四岁…… My younger sister is four years younger than me…）",
+            "阴（天阴了…… The sky turned overcast…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “The New Year is almost here; Happy New Year to everyone!”",
+        "Translate into Chinese: “Tomorrow I'm going to the train station to pick up my younger sister.”",
+        "Translate into Chinese: “Today is even colder than yesterday.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "虽然今天是阴天，但是一点儿也不冷。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我买了两张明天晚上的电影票。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我买了两（　）去上海的火车票。"
+          },
+          " A. 张　B. 支　C. 辆"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "希望明年我们的汉语水平（　）高。"
+          },
+          " A. 更　B. 阴　C. 日"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "天气预报说明天是（　）天，没有太阳。"
+          },
+          " A. 阴　B. 晴　C. 票"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）都很喜欢上王老师的汉语课。"
+          },
+          " A. 大家　B. 新年　C. 火车站"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "今天比昨天更很冷。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "新年就要到了，祝大家新年快乐！",
+          "明天我要去火车站接我妹妹。",
+          "今天比昨天更冷。",
+          "Although today is an overcast day, it's not cold at all.",
+          "I bought two movie tickets for tomorrow evening.",
+          "A. 张（两张火车票 = two train tickets）",
+          "A. 更（更高 = even higher）",
+          "A. 阴（阴天 = overcast/cloudy day）",
+          "A. 大家（大家都很喜欢 = everyone likes）",
+          "今天比昨天更冷。（Do not combine 更 with 很.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "一月一",
+            {
+              "blank": "（1）"
+            },
+            "快到了，",
+            {
+              "blank": "（2）"
+            },
+            "都准备怎么过？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "今年",
+            {
+              "blank": "（3）"
+            },
+            "我想回家和父母一起过，车",
+            {
+              "blank": "（4）"
+            },
+            "昨天已经买好了！"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真好！你几点去",
+            {
+              "blank": "（5）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "明天上午十点。我",
+            {
+              "blank": "（6）"
+            },
+            "也会坐同一趟车回家，我们在站门口见面。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "听说老家明天是",
+            {
+              "blank": "（7）"
+            },
+            "天，比这里",
+            {
+              "blank": "（8）"
+            },
+            "冷，记得多穿点儿衣服！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": "谢谢关心，也祝你节日快乐！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "日 · 大家 · 新年 · 票 · 火车站 · 妹妹 · 阴 · 更"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李准备怎么过新年？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）日　（2）大家　（3）新年　（4）票　（5）火车站　（6）妹妹　（7）阴　（8）更"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小李已经买好了车票，明天上午和妹妹一起坐火车回家，和父母一起过新年。"
+          },
+          "Xiao Li has already bought train tickets and will take the train home with his younger sister tomorrow morning to celebrate the New Year with their parents."
+        ]
+      }
+    }
+  ]
+}

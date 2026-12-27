@@ -181,9 +181,14 @@
 
   /* Level-specific guards. The tables above were audited for Level 4 only, so they apply
      only on Level 4 pages. Other levels use LEVEL_GUARDS[levelId] (Level 2 is filled in
-     after the full Level 2 audit). */
+     from the Level 2 Chapters 1 to 15 audit). */
   var LEVEL_GUARDS = {
-    "2": { names: [], left: {}, right: {}, forms: {} }
+    "2": {
+      names: [],
+      left: { "得": "我", "着": "冻" },
+      right: { "对": "了，！" },
+      forms: { "对": ["对 (correct)"], "门": ["你门的时候"] }
+    }
   };
 
   function guardsFor(dict) {
@@ -326,6 +331,15 @@
   function resolveVariant(text, m, variants, container, currentChapterId) {
     var list = variants[m.word];
     if (!list || !list.length) return null;
+    /* 0. 长 followed by an explicit reading label ("长 as zhǎng", "长 cháng", "长 is cháng")
+       uses that labelled reading, even inside the other reading's word card. */
+    if (m.word === "长") {
+      var label = text.slice(m.end).match(/^\s*(?:is\s+|as\s+)?(cháng|zhǎng)\b/);
+      if (label) {
+        var labelled = variantByPinyin(list, label[1]);
+        if (labelled) return labelled;
+      }
+    }
     /* 1. Inside the word card of one of the readings, use that card's reading. */
     var section = container && container.closest ? container.closest("section.word") : null;
     if (section) {
