@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 2,
+  "id": "18",
+  "title": "我相信他们会同意的 (I Believe They Will Agree)",
+  "words": [
+    {
+      "hanzi": "向",
+      "pinyin": "xiàng",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "towards, to, from (direction or target of an action)",
+      "shortMeaning": "towards, to",
+      "usage": [
+        [
+          "Direction: ",
+          {
+            "pattern": "向 + direction + verb"
+          },
+          " (向前走 walk forward, 向东看 look east)."
+        ],
+        [
+          "Target/source: ",
+          {
+            "pattern": "向 + person + verb"
+          },
+          " (向老师请假 ask the teacher for leave, 向他学习 learn from him)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "从这个路口一直向前走两百米就到了。",
+          "pinyin": "Cóng zhège lùkǒu yìzhí xiàng qián zǒu liǎngbǎi mǐ jiù dào le.",
+          "en": "Walk straight forward 200 metres from this intersection and you'll be there."
+        },
+        {
+          "zh": "遇到不懂的问题，我会主动向老师请教。",
+          "pinyin": "Yùdào bù dǒng de wèntí, wǒ huì zhǔdòng xiàng lǎoshī qǐngjiào.",
+          "en": "When I encounter a question I don't understand, I take the initiative to ask the teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "ten thousand (10,000)",
+      "shortMeaning": "ten thousand",
+      "usage": [
+        [
+          "Chinese groups large numbers by 10,000s: ",
+          {
+            "pattern": "一万"
+          },
+          " (10,000), ",
+          {
+            "pattern": "十万"
+          },
+          " (100,000), ",
+          {
+            "pattern": "一百万"
+          },
+          " (1,000,000)."
+        ],
+        "Also used figuratively for 'a great many': 成千上万 (thousands upon thousands)."
+      ],
+      "examples": [
+        {
+          "zh": "这座历史悠久的城市有一百多万人口。",
+          "pinyin": "Zhè zuò lìshǐ yōujiǔ de chéngshì yǒu yìbǎi duō wàn rénkǒu.",
+          "en": "This historic city has a population of over one million."
+        },
+        {
+          "zh": "这辆新汽车一共花了十二万元。",
+          "pinyin": "Zhè liàng xīn qìchē yígòng huā le shí'èr wàn yuán.",
+          "en": "This new car cost 120,000 yuan in total."
+        }
+      ]
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for certain animals, birds, and one of a pair",
+      "shortMeaning": "m.w. for animals, birds, objects",
+      "usage": [
+        [
+          "Pronounced zhī (1st tone): ",
+          {
+            "pattern": "一只猫"
+          },
+          " (a cat), ",
+          {
+            "pattern": "一只小鸟"
+          },
+          " (a bird), ",
+          {
+            "pattern": "一只鞋"
+          },
+          " (one shoe), ",
+          {
+            "pattern": "一只船"
+          },
+          " (a boat)."
+        ],
+        "Distinct from the adverb 只 (zhǐ, 3rd tone, 'only') taught in Chapter 3."
+      ],
+      "examples": [
+        {
+          "zh": "树枝上停着两只漂亮的小鸟。",
+          "pinyin": "Shùzhī shàng tíngzhe liǎng zhī piàoliang de xiǎoniǎo.",
+          "en": "Two pretty little birds are perched on the tree branch."
+        },
+        {
+          "zh": "朋友家养了一只很聪明的小狗。",
+          "pinyin": "Péngyou jiā yǎng le yì zhī hěn cōngming de xiǎogǒu.",
+          "en": "My friend's family keeps a very clever puppy."
+        }
+      ]
+    },
+    {
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mouth",
+      "shortMeaning": "mouth",
+      "usage": [
+        [
+          "Everyday spoken word for the physical mouth: ",
+          {
+            "pattern": "张开嘴"
+          },
+          " (open one's mouth), ",
+          {
+            "pattern": "闭嘴"
+          },
+          " (shut one's mouth)."
+        ],
+        "Also in 嘴巴 (zuǐba, mouth) and 嘴唇 (zuǐchún, lips)."
+      ],
+      "examples": [
+        {
+          "zh": "医生让我张开嘴，检查一下嗓子。",
+          "pinyin": "Yīshēng ràng wǒ zhāngkāi zuǐ, jiǎnchá yíxià sǎngzi.",
+          "en": "The doctor asked me to open my mouth to examine my throat."
+        },
+        {
+          "zh": "这只小鸟的嘴尖尖的，颜色特别好看。",
+          "pinyin": "Zhè zhī xiǎoniǎo de zuǐ jiānjiān de, yánsè tèbié hǎokàn.",
+          "en": "This little bird has a pointed beak, and its colours are especially pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "动物",
+      "pinyin": "dòngwù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "animal",
+      "shortMeaning": "animal",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "种"
+          },
+          " (kind) or ",
+          {
+            "pattern": "只"
+          },
+          " (individual): 一种动物 (a kind of animal), 动物园 (zoo)."
+        ],
+        "Common phrases: 野生动物 (wild animals), 保护动物 (protect animals)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我带妹妹去动物园看了很多动物。",
+          "pinyin": "Zhōumò wǒ dài mèimei qù dòngwùyuán kàn le hěn duō dòngwù.",
+          "en": "Over the weekend I took my younger sister to the zoo to see many animals."
+        },
+        {
+          "zh": "每种动物都有自己独特的生活特点。",
+          "pinyin": "Měi zhǒng dòngwù dōu yǒu zìjǐ dútè de shēnghuó tèdiǎn.",
+          "en": "Every kind of animal has its own unique living characteristics."
+        }
+      ]
+    },
+    {
+      "hanzi": "段",
+      "pinyin": "duàn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for periods of time, sections, segments, or paragraphs",
+      "shortMeaning": "m.w. for periods, sections",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "一段时间"
+          },
+          " (a period of time), ",
+          {
+            "pattern": "一段路"
+          },
+          " (a stretch of road), ",
+          {
+            "pattern": "一段话"
+          },
+          " (a paragraph/passage)."
+        ],
+        "Used for things that can be divided into segments."
+      ],
+      "examples": [
+        {
+          "zh": "最近这段时间工作特别忙，周末都没休息。",
+          "pinyin": "Zuìjìn zhè duàn shíjiān gōngzuò tèbié máng, zhōumò dōu méi xiūxi.",
+          "en": "Work has been especially busy during this recent period; I haven't even rested on weekends."
+        },
+        {
+          "zh": "请你把文章的第三段大声读一遍。",
+          "pinyin": "Qǐng nǐ bǎ wénzhāng de dì-sān duàn dàshēng dú yí biàn.",
+          "en": "Please read the third paragraph of the article aloud once."
+        }
+      ]
+    },
+    {
+      "hanzi": "不但",
+      "pinyin": "búdàn",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "not only (used in 不但……而且……, not only ... but also ...)",
+      "shortMeaning": "not only (不但……而且……)",
+      "usage": [
+        [
+          "Core correlative pattern: ",
+          {
+            "pattern": "不但 + A，而且 + B"
+          },
+          " (not only A, but also B)."
+        ],
+        "When both clauses share one subject, put 不但 after the subject (她不但会说汉语，而且写得很好). Note tone sandhi: búdàn."
+      ],
+      "examples": [
+        {
+          "zh": "这家饭馆的菜不但味道好，而且价格便宜。",
+          "pinyin": "Zhè jiā fànguǎn de cài búdàn wèidào hǎo, érqiě jiàgé piányi.",
+          "en": "The dishes at this restaurant are not only delicious, but also inexpensive."
+        },
+        {
+          "zh": "他不但同意了这个计划，而且还提出了很多好建议。",
+          "pinyin": "Tā búdàn tóngyì le zhège jìhuà, érqiě hái tíchū le hěn duō hǎo jiànyì.",
+          "en": "He not only agreed to the plan, but also put forward many good suggestions."
+        }
+      ]
+    },
+    {
+      "hanzi": "有名",
+      "pinyin": "yǒumíng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "famous, well-known",
+      "shortMeaning": "famous",
+      "usage": [
+        [
+          "Used as a predicate or modifier: ",
+          {
+            "pattern": "很有名"
+          },
+          " (very famous), ",
+          {
+            "pattern": "有名的作家"
+          },
+          " (a famous writer)."
+        ],
+        "Literally 'have a name'."
+      ],
+      "examples": [
+        {
+          "zh": "烤鸭是北京最有名的传统美食之一。",
+          "pinyin": "Kǎoyā shì Běijīng zuì yǒumíng de chuántǒng měishí zhī yī.",
+          "en": "Roast duck is one of Beijing's most famous traditional delicacies."
+        },
+        {
+          "zh": "这位老教授在历史研究方面非常有名。",
+          "pinyin": "Zhè wèi lǎo jiàoshòu zài lìshǐ yánjiū fāngmiàn fēicháng yǒumíng.",
+          "en": "This senior professor is very famous in the field of historical research."
+        }
+      ]
+    },
+    {
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to agree, to consent, to approve",
+      "shortMeaning": "to agree",
+      "usage": [
+        [
+          "Takes a person's opinion, plan, or clause: ",
+          {
+            "pattern": "同意 + noun/clause"
+          },
+          " (同意你的看法 agree with your view)."
+        ],
+        "Negated with 不: 我不同意 (I disagree)."
+      ],
+      "examples": [
+        {
+          "zh": "我相信只要把理由说清楚，他们一定会同意的。",
+          "pinyin": "Wǒ xiāngxìn zhǐyào bǎ lǐyóu shuō qīngchu, tāmen yídìng huì tóngyì de.",
+          "en": "I believe that as long as we explain the reasons clearly, they will definitely agree."
+        },
+        {
+          "zh": "大家经过讨论，一致同意下星期举行活动。",
+          "pinyin": "Dàjiā jīngguò tǎolùn, yízhì tóngyì xià xīngqī jǔxíng huódòng.",
+          "en": "After discussion, everyone unanimously agreed to hold the event next week."
+        }
+      ]
+    },
+    {
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to believe, to trust",
+      "shortMeaning": "to believe, trust",
+      "usage": [
+        [
+          "Takes a person or clause: ",
+          {
+            "pattern": "相信 + person/clause"
+          },
+          " (相信自己 believe in oneself, 相信你会成功 believe you will succeed)."
+        ],
+        "Common reassurance: 请相信我 (Please trust me)."
+      ],
+      "examples": [
+        {
+          "zh": "我相信只要坚持努力，梦想就一定能实现。",
+          "pinyin": "Wǒ xiāngxìn zhǐyào jiānchí nǔlì, mèngxiǎng jiù yídìng néng shíxiàn.",
+          "en": "I believe that as long as you keep working hard, your dream can definitely come true."
+        },
+        {
+          "zh": "她是个非常可靠的朋友，我很相信她。",
+          "pinyin": "Tā shì ge fēicháng kěkào de péngyou, wǒ hěn xiāngxìn tā.",
+          "en": "She is a very reliable friend, and I trust her completely."
+        }
+      ]
+    },
+    {
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "about, regarding, concerning",
+      "shortMeaning": "about, regarding",
+      "usage": [
+        [
+          "Introduces a topic at the start of a sentence or before a noun with 的: ",
+          {
+            "pattern": "关于 + topic，……"
+          },
+          " or ",
+          {
+            "pattern": "关于 + topic + 的 + noun"
+          },
+          "."
+        ],
+        "Common phrases: 关于中国历史的书 (a book about Chinese history)."
+      ],
+      "examples": [
+        {
+          "zh": "关于明天的会议安排，我们再确认一下时间吧。",
+          "pinyin": "Guānyú míngtiān de huìyì ānpái, wǒmen zài quèrèn yíxià shíjiān ba.",
+          "en": "Regarding tomorrow's meeting arrangements, let's confirm the time once more."
+        },
+        {
+          "zh": "我在图书馆借了一本关于中国茶文化的书。",
+          "pinyin": "Wǒ zài túshūguǎn jiè le yì běn guānyú Zhōngguó chá wénhuà de shū.",
+          "en": "I borrowed a book about Chinese tea culture from the library."
+        }
+      ]
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "opportunity, chance",
+      "shortMeaning": "opportunity, chance",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "有机会"
+          },
+          " (have a chance), ",
+          {
+            "pattern": "好机会"
+          },
+          " (a good opportunity), ",
+          {
+            "pattern": "抓住机会"
+          },
+          " (seize an opportunity)."
+        ],
+        "Measure word is 个: 一次难得的机会 (a rare opportunity)."
+      ],
+      "examples": [
+        {
+          "zh": "如果有机会，我一定要去四川看看大熊猫。",
+          "pinyin": "Rúguǒ yǒu jīhuì, wǒ yídìng yào qù Sìchuān kànkan dàxióngmāo.",
+          "en": "If I get the chance, I must go to Sichuan to see giant pandas."
+        },
+        {
+          "zh": "这次留学对你来说是一次非常难得的好机会。",
+          "pinyin": "Zhè cì liúxué duì nǐ láishuō shì yí cì fēicháng nándé de hǎo jīhuì.",
+          "en": "This study-abroad program is a very rare and great opportunity for you."
+        }
+      ]
+    },
+    {
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "country, nation, state",
+      "shortMeaning": "country, nation",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个国家 (a country), 不同的国家 (different countries)."
+        ],
+        "Common phrases: 国家公园 (national park), 发达国家 (developed country)."
+      ],
+      "examples": [
+        {
+          "zh": "我们班的同学来自八个不同的国家。",
+          "pinyin": "Wǒmen bān de tóngxué láizì bā ge bùtóng de guójiā.",
+          "en": "The students in our class come from eight different countries."
+        },
+        {
+          "zh": "每个国家都有自己独特的节日和文化。",
+          "pinyin": "Měi ge guójiā dōu yǒu zìjǐ dútè de jiérì hé wénhuà.",
+          "en": "Every country has its own unique festivals and culture."
+        }
+      ]
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "kind, type, sort",
+      "shortMeaning": "kind, type",
+      "usage": [
+        [
+          "Pronounced zhǒng (3rd tone): ",
+          {
+            "pattern": "一种 + noun"
+          },
+          " (a kind of ...), ",
+          {
+            "pattern": "各种 + noun"
+          },
+          " (all kinds of ...)."
+        ],
+        "Distinct from the verb 种 (zhòng, 4th tone, 'to plant')."
+      ],
+      "examples": [
+        {
+          "zh": "这种绿茶香气很淡，喝起来非常清爽。",
+          "pinyin": "Zhè zhǒng lǜchá xiāngqì hěn dàn, hē qǐlái fēicháng qīngshuǎng.",
+          "en": "This kind of green tea has a light aroma and tastes very refreshing."
+        },
+        {
+          "zh": "超市里有各种新鲜的水果和蔬菜。",
+          "pinyin": "Chāoshì lǐ yǒu gè zhǒng xīnxiān de shuǐguǒ hé shūcài.",
+          "en": "There are all kinds of fresh fruits and vegetables in the supermarket."
+        }
+      ]
+    },
+    {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "characteristic, feature, distinguishing trait",
+      "shortMeaning": "characteristic, feature",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "最大的特点"
+          },
+          " (biggest feature), ",
+          {
+            "pattern": "很有特点"
+          },
+          " (very distinctive)."
+        ],
+        "Measure word is 个: 一个特点 (one feature)."
+      ],
+      "examples": [
+        {
+          "zh": "这座古镇的建筑非常有特点，吸引了很多游客。",
+          "pinyin": "Zhè zuò gǔzhèn de jiànzhù fēicháng yǒu tèdiǎn, xīyǐn le hěn duō yóukè.",
+          "en": "The architecture of this ancient town is very distinctive and attracts many tourists."
+        },
+        {
+          "zh": "你能说说这两个词语在用法上有什么特点吗？",
+          "pinyin": "Nǐ néng shuōshuo zhè liǎng ge cíyǔ zài yòngfǎ shàng yǒu shénme tèdiǎn ma?",
+          "en": "Can you talk about what features these two words have in their usage?"
+        }
+      ]
+    },
+    {
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "strange, odd, surprising",
+      "shortMeaning": "strange, odd",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "真奇怪"
+          },
+          " (really strange), ",
+          {
+            "pattern": "奇怪的事"
+          },
+          " (a strange thing), ",
+          {
+            "pattern": "觉得奇怪"
+          },
+          " (find it strange)."
+        ],
+        "Often used when something unexpected happens."
+      ],
+      "examples": [
+        {
+          "zh": "真奇怪，我的钥匙刚才明明放在桌上，怎么不见了？",
+          "pinyin": "Zhēn qíguài, wǒ de yàoshi gāngcái míngmíng fàng zài zhuō shàng, zěnme bújiàn le?",
+          "en": "How strange—my keys were clearly on the table just now; how did they disappear?"
+        },
+        {
+          "zh": "他今天一句话都没说，大家觉得有点儿奇怪。",
+          "pinyin": "Tā jīntiān yí jù huà dōu méi shuō, dàjiā juéde yǒudiǎnr qíguài.",
+          "en": "He didn't say a single word today, which everyone found a little odd."
+        }
+      ]
+    },
+    {
+      "hanzi": "地",
+      "pinyin": "de",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "structural particle connecting an adverbial modifier to the verb it modifies",
+      "shortMeaning": "adverbial particle (-ly)",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "adj. / adverbial + 地 + verb"
+          },
+          " (认真地听 listen earnestly, 高兴地说 say happily, 安静地看书 read quietly)."
+        ],
+        "Pronounced de (neutral tone) here; distinct from the noun 地 (dì, ground/earth/place)."
+      ],
+      "examples": [
+        {
+          "zh": "同学们都在教室里认真地听老师讲课。",
+          "pinyin": "Tóngxuémen dōu zài jiàoshì lǐ rènzhēn de tīng lǎoshī jiǎngkè.",
+          "en": "The students are all listening earnestly to the teacher's lecture in the classroom."
+        },
+        {
+          "zh": "她高兴地告诉我，自己通过了汉语考试。",
+          "pinyin": "Tā gāoxìng de gàosu wǒ, zìjǐ tōngguò le Hànyǔ kǎoshì.",
+          "en": "She happily told me that she passed the Chinese exam."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "沿着这条路一直",
+            {
+              "blank": ""
+            },
+            "前走，就能看到",
+            {
+              "blank": ""
+            },
+            "园的大门。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小猫张开",
+            {
+              "blank": ""
+            },
+            "巴，叫了两声，真是一",
+            {
+              "blank": ""
+            },
+            "可爱的小",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小鸟张开尖尖的",
+            {
+              "blank": ""
+            },
+            "，欢快",
+            {
+              "blank": ""
+            },
+            "叫了起来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在这座",
+            {
+              "blank": ""
+            },
+            "的古城生活了一",
+            {
+              "blank": ""
+            },
+            "时间。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本书",
+            {
+              "blank": ""
+            },
+            "内容丰富，而且语言生动，很受读者欢迎。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "只要说明原因，大家都会",
+            {
+              "blank": ""
+            },
+            "这个方案的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "这次出国交流的",
+            {
+              "blank": ""
+            },
+            "，我想去了解不同",
+            {
+              "blank": ""
+            },
+            "的风俗。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这",
+            {
+              "blank": ""
+            },
+            "乐器的声音很有",
+            {
+              "blank": ""
+            },
+            "，可是今天听起来有点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "向；动物（一直向前走，就能看到动物园的大门。 Walk straight ahead to see the zoo entrance.）",
+            "嘴；只；动物（小猫张开嘴巴，叫了两声，真是一只可爱的小动物！ The kitten opened its mouth and meowed twice—what a cute little animal!）",
+            "嘴；地（张开尖尖的嘴，欢快地叫了起来。 Opened its pointed beak and chirped cheerfully.）",
+            "有名；段（在这座有名的古城生活了一段时间。 Lived in this famous ancient city for a period of time.）",
+            "不但（不但内容丰富，而且语言生动。 Not only rich in content, but also vivid in language.）",
+            "相信；同意（我相信大家都会同意这个方案。 I believe everyone will agree to this plan.）",
+            "关于；机会；国家（关于出国交流的机会，想了解不同国家的风俗。 Regarding the overseas exchange opportunity, I want to learn about customs of different countries.）",
+            "种；特点；奇怪（这种乐器很有特点，今天听起来有点儿奇怪。 This kind of instrument is distinctive, though it sounds a bit odd today.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I believe they will agree.”",
+        "Translate into Chinese: “This restaurant is not only delicious, but also inexpensive.”",
+        "Translate into Chinese: “The students are listening earnestly to the teacher.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我借了一本关于中国动物的书。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "每个国家都有自己独特的文化特点。"
+          }
+        ],
+        [
+          "Choose the correct particle: ",
+          {
+            "zh": "他高兴（　）跳了起来。"
+          },
+          " A. 的　B. 地　C. 得"
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "草地上有两（　）可爱的小狗。"
+          },
+          " A. 只　B. 段　C. 位"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这（　）茶叶味道非常香。"
+          },
+          " A. 种　B. 万　C. 向"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我相信他们会同意的。",
+          "这家饭馆不但好吃，而且便宜。",
+          "同学们都在认真地听老师讲课。",
+          "I borrowed a book about Chinese animals.",
+          "Every country has its own unique cultural characteristics.",
+          "B. 地（adverbial particle before a verb: 高兴地跳了起来）",
+          "A. 只（两只小狗 = two puppies）",
+          "A. 种（这种茶叶 = this kind of tea leaves）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你听说学校要派学生去国外交流一",
+            {
+              "blank": "（1）"
+            },
+            "时间的事了吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "听说了！",
+            {
+              "blank": "（2）"
+            },
+            "这个项目，我已经",
+            {
+              "blank": "（3）"
+            },
+            "老师打听清楚了，这是一次非常好的",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "那你想去哪个",
+            {
+              "blank": "（5）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我想去看看那座很",
+            {
+              "blank": "（6）"
+            },
+            "的自然公园，那里",
+            {
+              "blank": "（7）"
+            },
+            "风景美，而且有很多珍稀",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真棒！每种生物都有自己的",
+            {
+              "blank": "（9）"
+            },
+            "，你父母会",
+            {
+              "blank": "（10）"
+            },
+            "你报名吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我",
+            {
+              "blank": "（11）"
+            },
+            "他们肯定支持我，刚才妈妈还高兴",
+            {
+              "blank": "（12）"
+            },
+            "帮我准备材料呢！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "段 · 关于 · 向 · 机会 · 国家 · 有名 · 不但 · 动物 · 特点 · 同意 · 相信 · 地"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李的妈妈对这个交流项目是什么态度？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）段　（2）关于　（3）向　（4）机会　（5）国家　（6）有名　（7）不但　（8）动物　（9）特点　（10）同意　（11）相信　（12）地"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "妈妈很支持，还帮他准备材料。"
+          },
+          "His mom is very supportive and even helped him prepare the application materials."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "schemaVersion": 2,
+  "id": "19",
+  "title": "你没看出来吗 (Didn't You Notice?)",
+  "words": [
+    {
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "ear",
+      "shortMeaning": "ear",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (one ear) or ",
+          {
+            "pattern": "双"
+          },
+          " (pair of ears): 一只耳朵, 两只耳朵."
+        ],
+        "Note the neutral second tone: ěrduo."
+      ],
+      "examples": [
+        {
+          "zh": "小兔子的耳朵长长的，摸起来软软的。",
+          "pinyin": "Xiǎo tùzi de ěrduo chángcháng de, mō qǐlái ruǎnruǎn de.",
+          "en": "The little rabbit's ears are long and feel soft to the touch."
+        },
+        {
+          "zh": "飞机起飞时，我的耳朵有点儿不舒服。",
+          "pinyin": "Fēijī qǐfēi shí, wǒ de ěrduo yǒudiǎnr bù shūfu.",
+          "en": "When the plane took off, my ears felt a little uncomfortable."
+        }
+      ]
+    },
+    {
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "face",
+      "shortMeaning": "face",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "洗脸"
+          },
+          " (wash one's face), ",
+          {
+            "pattern": "脸上"
+          },
+          " (on one's face), ",
+          {
+            "pattern": "笑脸"
+          },
+          " (smiling face)."
+        ],
+        "Measure word is 张 (zhāng): 一张圆脸 (a round face)."
+      ],
+      "examples": [
+        {
+          "zh": "一听到这个好消息，她脸上立刻露出了笑容。",
+          "pinyin": "Yì tīngdào zhège hǎo xiāoxi, tā liǎnshàng lìkè lùchū le xiàoróng.",
+          "en": "As soon as she heard the good news, a smile immediately appeared on her face."
+        },
+        {
+          "zh": "天气太冷了，外面风一吹，我的脸都冻红了。",
+          "pinyin": "Tiānqì tài lěng le, wàimiàn fēng yì chuī, wǒ de liǎn dōu dònghóng le.",
+          "en": "It's so cold that as soon as the wind blew outside, my face turned red from the chill."
+        }
+      ]
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "short (in length or duration)",
+      "shortMeaning": "short (length/time)",
+      "usage": [
+        [
+          "Opposite of 长 (cháng, long): ",
+          {
+            "pattern": "短头发"
+          },
+          " (short hair), ",
+          {
+            "pattern": "时间太短"
+          },
+          " (time is too short), ",
+          {
+            "pattern": "短裤"
+          },
+          " (shorts)."
+        ],
+        "For a person's height, use 矮 (ǎi), not 短."
+      ],
+      "examples": [
+        {
+          "zh": "这条裙子有点儿短，我再试试那条长的吧。",
+          "pinyin": "Zhè tiáo qúnzi yǒudiǎnr duǎn, wǒ zài shìshi nà tiáo cháng de ba.",
+          "en": "This skirt is a little short—let me try on that longer one too."
+        },
+        {
+          "zh": "冬天白天很短，下午五点天就黑了。",
+          "pinyin": "Dōngtiān báitiān hěn duǎn, xiàwǔ wǔ diǎn tiān jiù hēi le.",
+          "en": "Days are very short in winter; it gets dark by 5 p.m."
+        }
+      ]
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "horse",
+      "shortMeaning": "horse",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "匹"
+          },
+          " (pǐ): 一匹马 (a horse), 骑马 (ride a horse)."
+        ],
+        "Also a very common Chinese surname (马老师, 小马) and used in 马上 (immediately)."
+      ],
+      "examples": [
+        {
+          "zh": "草原上有几匹棕色的马正在慢慢吃草。",
+          "pinyin": "Cǎoyuán shàng yǒu jǐ pǐ zōngsè de mǎ zhèngzài mànmàn chīcǎo.",
+          "en": "Several brown horses are grazing slowly on the grassland."
+        },
+        {
+          "zh": "去草原旅游的时候，我学会了骑马。",
+          "pinyin": "Qù cǎoyuán lǚyóu de shíhou, wǒ xuéhuì le qímǎ.",
+          "en": "When I traveled to the grassland, I learned how to ride a horse."
+        }
+      ]
+    },
+    {
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for flat objects (paper, photos, tables, beds, tickets, mouths, faces)",
+      "shortMeaning": "m.w. for flat objects",
+      "usage": [
+        [
+          "Pattern: ",
+          {
+            "pattern": "number + 张 + noun"
+          },
+          " (一张照片 a photo, 一张纸 a sheet of paper, 一张桌子 a table, 一张机票 a plane ticket)."
+        ],
+        "Also a very common Chinese surname (张先生, 小张)."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上放着两张去北京的高铁票。",
+          "pinyin": "Zhuōzi shàng fàngzhe liǎng zhāng qù Běijīng de gāotiěpiào.",
+          "en": "There are two high-speed train tickets to Beijing on the table."
+        },
+        {
+          "zh": "请你帮我拿一张白纸，我想画张地图。",
+          "pinyin": "Qǐng nǐ bāng wǒ ná yì zhāng báizhǐ, wǒ xiǎng huà zhāng dìtú.",
+          "en": "Please hand me a sheet of white paper; I want to draw a map."
+        }
+      ]
+    },
+    {
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "polite measure word for people",
+      "shortMeaning": "m.w. for people (polite)",
+      "usage": [
+        [
+          "Polite counterpart to 个 for people: ",
+          {
+            "pattern": "一位老师"
+          },
+          " (a teacher), ",
+          {
+            "pattern": "这位客人"
+          },
+          " (this guest), ",
+          {
+            "pattern": "各位朋友"
+          },
+          " (everyone / friends)."
+        ],
+        "Do not use 位 for oneself (say 我是一个学生, not 我是一位学生)."
+      ],
+      "examples": [
+        {
+          "zh": "请问您几位？——我们一共四位。",
+          "pinyin": "Qǐngwèn nín jǐ wèi? — Wǒmen yígòng sì wèi.",
+          "en": "How many in your party, please? — Four of us in total."
+        },
+        {
+          "zh": "这位新来的老师讲课非常生动。",
+          "pinyin": "Zhè wèi xīn lái de lǎoshī jiǎngkè fēicháng shēngdòng.",
+          "en": "This newly arrived teacher gives very lively lectures."
+        }
+      ]
+    },
+    {
+      "hanzi": "蓝",
+      "pinyin": "lán",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "blue",
+      "shortMeaning": "blue",
+      "usage": [
+        [
+          "Used directly before a noun or as ",
+          {
+            "pattern": "蓝色"
+          },
+          " (lánsè, blue colour): 蓝天 (blue sky), 蓝色的衣服 (blue clothes)."
+        ],
+        "Common pairing: 蓝天白云 (blue sky and white clouds)."
+      ],
+      "examples": [
+        {
+          "zh": "秋天的天空特别蓝，几乎看不到一朵云。",
+          "pinyin": "Qiūtiān de tiānkōng tèbié lán, jīhū kànbudào yì duǒ yún.",
+          "en": "The autumn sky is especially blue, with hardly a single cloud in sight."
+        },
+        {
+          "zh": "她今天穿了一条蓝色的连衣裙。",
+          "pinyin": "Tā jīntiān chuān le yì tiáo lánsè de liányīqún.",
+          "en": "She wore a blue dress today."
+        }
+      ]
+    },
+    {
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "autumn, fall",
+      "shortMeaning": "autumn, fall",
+      "usage": [
+        [
+          "Used as a time word or noun: ",
+          {
+            "pattern": "秋天到了"
+          },
+          " (autumn has arrived), ",
+          {
+            "pattern": "在秋天"
+          },
+          " (in autumn)."
+        ],
+        "Short form is 秋 (qiū), used in compounds like 秋季 (qiūjì, autumn season) and 中秋节 (Zhōngqiūjié, Mid-Autumn Festival)."
+      ],
+      "examples": [
+        {
+          "zh": "北京的秋天不冷不热，是一年中最舒服的季节。",
+          "pinyin": "Běijīng de qiūtiān bù lěng bú rè, shì yì nián zhōng zuì shūfu de jìjié.",
+          "en": "Autumn in Beijing is neither cold nor hot; it's the most comfortable season of the year."
+        },
+        {
+          "zh": "秋天来了，香山上的树叶都变红了。",
+          "pinyin": "Qiūtiān lái le, Xiāngshān shàng de shùyè dōu biànhóng le.",
+          "en": "Autumn has arrived, and the leaves on Fragrant Hills have all turned red."
+        }
+      ]
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to spend, to pass (time); to celebrate (a festival, birthday); to cross",
+      "shortMeaning": "to spend (time); celebrate",
+      "usage": [
+        [
+          "Celebrate / spend time: ",
+          {
+            "pattern": "过生日"
+          },
+          " (celebrate a birthday), ",
+          {
+            "pattern": "过春节"
+          },
+          " (celebrate Spring Festival), ",
+          {
+            "pattern": "过得很快"
+          },
+          " (pass quickly)."
+        ],
+        "Cross a street/river: 过马路 (cross the street). Distinct from the experiential particle 过 (guo)."
+      ],
+      "examples": [
+        {
+          "zh": "时间过得真快，转眼就到秋天了。",
+          "pinyin": "Shíjiān guò de zhēn kuài, zhuǎnyǎn jiù dào qiūtiān le.",
+          "en": "Time passes so fast—in the blink of an eye, autumn is already here."
+        },
+        {
+          "zh": "今年春节我打算回老家陪父母一起过。",
+          "pinyin": "Jīnnián Chūnjié wǒ dǎsuàn huí lǎojiā péi fùmǔ yìqǐ guò.",
+          "en": "This Spring Festival I plan to go back to my hometown to celebrate with my parents."
+        }
+      ]
+    },
+    {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bird",
+      "shortMeaning": "bird",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (zhī): 一只小鸟 (a little bird)."
+        ],
+        "Common phrases: 鸟叫声 (birdsong), 候鸟 (migratory bird)."
+      ],
+      "examples": [
+        {
+          "zh": "清晨，窗外的树上有几只小鸟在唱歌。",
+          "pinyin": "Qīngchén, chuāngwài de shùshàng yǒu jǐ zhī xiǎoniǎo zài chànggē.",
+          "en": "In the early morning, several little birds are singing in the tree outside the window."
+        },
+        {
+          "zh": "秋天到了，很多鸟准备飞往南方过冬。",
+          "pinyin": "Qiūtiān dào le, hěn duō niǎo zhǔnbèi fēiwǎng nánfāng guòdōng.",
+          "en": "Autumn has arrived, and many birds are getting ready to fly south for the winter."
+        }
+      ]
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to cry, to weep",
+      "shortMeaning": "to cry",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "别哭了"
+          },
+          " (Don't cry), ",
+          {
+            "pattern": "哭起来"
+          },
+          " (burst out crying), ",
+          {
+            "pattern": "哭得很伤心"
+          },
+          " (cry sadly)."
+        ],
+        "Opposite is 笑 (xiào, laugh/smile)."
+      ],
+      "examples": [
+        {
+          "zh": "小男孩摔了一跤，疼得大声哭了起来。",
+          "pinyin": "Xiǎo nánhái shuāi le yì jiāo, téng de dàshēng kū le qǐlái.",
+          "en": "The little boy took a fall and cried loudly from the pain."
+        },
+        {
+          "zh": "这部电影的结尾太感人了，很多人都看哭了。",
+          "pinyin": "Zhè bù diànyǐng de jiéwěi tài gǎnrén le, hěn duō rén dōu kànkū le.",
+          "en": "The ending of this movie was so moving that many people cried watching it."
+        }
+      ]
+    },
+    {
+      "hanzi": "黄河",
+      "pinyin": "Huánghé",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "the Yellow River",
+      "shortMeaning": "Yellow River",
+      "usage": [
+        [
+          "China's second-longest river, often called the 'Mother River' (母亲河): ",
+          {
+            "pattern": "黄河流域"
+          },
+          " (Yellow River basin)."
+        ],
+        "Proper noun; capitalized in pinyin as Huánghé."
+      ],
+      "examples": [
+        {
+          "zh": "黄河是中国第二长的河流，全长五千多公里。",
+          "pinyin": "Huánghé shì Zhōngguó dì-èr cháng de héliú, quáncháng wǔqiān duō gōnglǐ.",
+          "en": "The Yellow River is China's second-longest river, with a total length of over 5,000 kilometres."
+        },
+        {
+          "zh": "坐火车经过兰州的时候，我第一次看到了黄河。",
+          "pinyin": "Zuò huǒchē jīngguò Lánzhōu de shíhou, wǒ dì-yī cì kàndào le Huánghé.",
+          "en": "When passing through Lanzhou by train, I saw the Yellow River for the first time."
+        }
+      ]
+    },
+    {
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "boat, ship",
+      "shortMeaning": "boat, ship",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          " (tiáo), ",
+          {
+            "pattern": "只"
+          },
+          " (zhī), or ",
+          {
+            "pattern": "艘"
+          },
+          " (sōu): 一条小船 (a small boat), 坐船 (travel by boat)."
+        ],
+        "Common compounds: 轮船 (steamship/ferry), 渔船 (fishing boat)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我们去西湖坐船欣赏风景吧。",
+          "pinyin": "Zhōumò wǒmen qù Xīhú zuòchuán xīnshǎng fēngjǐng ba.",
+          "en": "Let's go to West Lake this weekend and take a boat to enjoy the scenery."
+        },
+        {
+          "zh": "湖面上有几条小船正慢慢向前划去。",
+          "pinyin": "Húmiàn shàng yǒu jǐ tiáo xiǎochuán zhèng mànmàn xiàng qián huáqù.",
+          "en": "Several small boats are slowly rowing forward on the lake."
+        }
+      ]
+    },
+    {
+      "hanzi": "经过",
+      "pinyin": "jīngguò",
+      "pos": [
+        "verb",
+        "preposition"
+      ],
+      "meaning": "to pass by, to pass through; after, through (a process)",
+      "shortMeaning": "to pass by; through",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "经过 + place"
+          },
+          " (经过公园 pass by the park, 经过黄河 pass the Yellow River)."
+        ],
+        [
+          "As a preposition: ",
+          {
+            "pattern": "经过 + effort/time"
+          },
+          " (经过努力 after hard work, 经过讨论 after discussion)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我每天骑车上班都会经过那家书店。",
+          "pinyin": "Wǒ měitiān qíchē shàngbān dōu huì jīngguò nà jiā shūdiàn.",
+          "en": "I pass by that bookstore every day when biking to work."
+        },
+        {
+          "zh": "经过几个月的认真练习，他的发音标准多了。",
+          "pinyin": "Jīngguò jǐ ge yuè de rènzhēn liànxí, tā de fāyīn biāozhǔn duō le.",
+          "en": "After several months of earnest practice, his pronunciation is much more standard."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小狗的",
+            {
+              "blank": ""
+            },
+            "竖起来了，正歪着",
+            {
+              "blank": ""
+            },
+            "听主人说话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她最近剪了",
+            {
+              "blank": ""
+            },
+            "头发，看起来很清爽。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "草原上有一匹白",
+            {
+              "blank": ""
+            },
+            "，天空非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这",
+            {
+              "blank": ""
+            },
+            "教授给了我两",
+            {
+              "blank": ""
+            },
+            "音乐会的门票。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "到了，很多小",
+            {
+              "blank": ""
+            },
+            "准备飞去南方",
+            {
+              "blank": ""
+            },
+            "冬。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "了，擦干眼泪，咱们一起去坐小",
+            {
+              "blank": ""
+            },
+            "玩儿吧！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "列车",
+            {
+              "blank": ""
+            },
+            "郑州附近时，我们从车窗看到了宽阔的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "耳朵；脸（小狗的耳朵竖起来了，正歪着脸听主人说话。 The puppy's ears perked up, tilting its face to listen to its owner.）",
+            "短（她最近剪了短头发，看起来很清爽。 She recently cut her hair short and looks refreshed.）",
+            "马；蓝（草原上有一匹白马，天空非常蓝。 There is a white horse on the grassland, and the sky is very blue.）",
+            "位；张（这位教授给了我两张音乐会的门票。 This professor gave me two concert tickets.）",
+            "秋天；鸟；过（秋天到了，很多小鸟准备飞去南方过冬。 Autumn has arrived; many little birds are getting ready to fly south for the winter.）",
+            "哭；船（别哭了，擦干眼泪，咱们一起去坐小船玩儿吧！ Don't cry, wipe your tears, let's go ride a small boat!）",
+            "经过；黄河（列车经过郑州附近时，我们从车窗看到了宽阔的黄河。 When the train passed near Zhengzhou, we saw the wide Yellow River from the window.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Time passes so fast—autumn is already here.”",
+        "Translate into Chinese: “I pass by that park every day on my way to work.”",
+        "Translate into Chinese: “Please hand me a sheet of paper.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "草原上有几匹马正在吃草。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "经过大家的努力，我们顺利完成了任务。"
+          }
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "那（　）老人非常和蔼。"
+          },
+          " A. 张　B. 位　C. 条"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这条裤子太（　）了，我想换一条长一点儿的。"
+          },
+          " A. 矮　B. 短　C. 蓝"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今年春节我回家陪父母一起（　）。"
+          },
+          " A. 哭　B. 过　C. 经过"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "时间过得真快，秋天已经到了。",
+          "我每天上班都会经过那个公园。",
+          "请帮我拿一张纸。",
+          "Several horses are grazing on the grassland.",
+          "Through everyone's efforts, we smoothly completed the task.",
+          "B. 位（polite measure word for people）",
+          "B. 短（short in length; 矮 is for stature/height）",
+          "B. 过（过春节 = celebrate Spring Festival）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你看这",
+            {
+              "blank": "（1）"
+            },
+            "照片，拍得真美！天那么",
+            {
+              "blank": "（2）"
+            },
+            "，河水那么宽！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "这是去年",
+            {
+              "blank": "（3）"
+            },
+            "我坐火车",
+            {
+              "blank": "（4）"
+            },
+            "兰州时拍的，照片里那条大河就是",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真壮观！旁边坐",
+            {
+              "blank": "（6）"
+            },
+            "的那",
+            {
+              "blank": "（7）"
+            },
+            "叔叔是谁？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "是我舅舅，他剪了",
+            {
+              "blank": "（8）"
+            },
+            "发，你差点儿没认出来吧？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "哈哈，确实！还有，树上停着几只小",
+            {
+              "blank": "（9）"
+            },
+            "，草地上有两匹",
+            {
+              "blank": "（10）"
+            },
+            "。时间",
+            {
+              "blank": "（11）"
+            },
+            "得真快，转眼又一年了！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "张 · 蓝 · 秋天 · 经过 · 黄河 · 船 · 位 · 短 · 鸟 · 马 · 过"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李这张照片是在哪座城市拍的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）张　（2）蓝　（3）秋天　（4）经过　（5）黄河　（6）船　（7）位　（8）短　（9）鸟　（10）马　（11）过"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "是在兰州拍的。"
+          },
+          "It was taken in Lanzhou."
+        ]
+      }
+    }
+  ]
+}
