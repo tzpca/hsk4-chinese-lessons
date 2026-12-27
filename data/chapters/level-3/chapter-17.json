@@ -1,0 +1,864 @@
+{
+  "schemaVersion": 2,
+  "id": "17",
+  "title": "谁都有办法看好你的“病” (Anyone Can Cure Your \"Illness\")",
+  "words": [
+    {
+      "hanzi": "请假",
+      "pinyin": "qǐngjià",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to ask for leave, to take time off",
+      "shortMeaning": "to ask for leave",
+      "usage": [
+        [
+          "Separable verb (请 request + 假 leave): ",
+          {
+            "pattern": "请一天假"
+          },
+          " (ask for one day's leave), ",
+          {
+            "pattern": "向老师请假"
+          },
+          " (ask the teacher for leave)."
+        ],
+        "Note fourth tone on 假: qǐngjià (vacation/leave), not jiǎ (fake)."
+      ],
+      "examples": [
+        {
+          "zh": "他今天发烧了，刚才向经理请假休息一天。",
+          "pinyin": "Tā jīntiān fāshāo le, gāngcái xiàng jīnglǐ qǐngjià xiūxi yì tiān.",
+          "en": "He has a fever today and just asked the manager for a day off to rest."
+        },
+        {
+          "zh": "如果你明天有事不能来上课，记得提前请假。",
+          "pinyin": "Rúguǒ nǐ míngtiān yǒushì bù néng lái shàngkè, jìde tíqián qǐngjià.",
+          "en": "If you have something to do tomorrow and can't come to class, remember to ask for leave in advance."
+        }
+      ]
+    },
+    {
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "altogether, in total",
+      "shortMeaning": "altogether, in total",
+      "usage": [
+        [
+          "Placed before a verb or number phrase: ",
+          {
+            "pattern": "一共有 + number"
+          },
+          " (一共有二十人 twenty people in total)."
+        ],
+        "Note tone sandhi: yígòng."
+      ],
+      "examples": [
+        {
+          "zh": "这些水果和饮料一共花了八十五元。",
+          "pinyin": "Zhèxiē shuǐguǒ hé yǐnliào yígòng huā le bāshíwǔ yuán.",
+          "en": "These fruits and drinks cost eighty-five yuan in total."
+        },
+        {
+          "zh": "我们这次旅行一共去了三个城市。",
+          "pinyin": "Wǒmen zhè cì lǚxíng yígòng qù le sān ge chéngshì.",
+          "en": "We visited three cities altogether on this trip."
+        }
+      ]
+    },
+    {
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "neighbour, neighbor",
+      "shortMeaning": "neighbour",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "位"
+          },
+          ": 一位邻居 (a neighbour), 好邻居 (a good neighbour)."
+        ],
+        "Common phrases: 邻居之间 (between neighbours)."
+      ],
+      "examples": [
+        {
+          "zh": "搬来新小区以后，我认识了几位很热情的邻居。",
+          "pinyin": "Bānlái xīn xiǎoqū yǐhòu, wǒ rènshi le jǐ wèi hěn rèqíng de línjū.",
+          "en": "After moving into the new complex, I met several very warm neighbours."
+        },
+        {
+          "zh": "晚上放音乐声音别太大，免得影响邻居休息。",
+          "pinyin": "Wǎnshang fàng yīnyuè shēngyīn bié tài dà, miǎnde yǐngxiǎng línjū xiūxi.",
+          "en": "Don't play music too loud at night, so you don't disturb the neighbours' rest."
+        }
+      ]
+    },
+    {
+      "hanzi": "后来",
+      "pinyin": "hòulái",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "later, afterwards (in past narratives)",
+      "shortMeaning": "later, afterwards",
+      "usage": [
+        [
+          "Used only for past events, standing alone at the start of a clause: ",
+          {
+            "pattern": "后来 + past clause"
+          },
+          "."
+        ],
+        "Contrast with 以后 (yǐhòu), which can refer to the future or follow a specific event."
+      ],
+      "examples": [
+        {
+          "zh": "他以前在银行工作，后来换到了一家出版社。",
+          "pinyin": "Tā yǐqián zài yínháng gōngzuò, hòulái huàn dào le yì jiā chūbǎnshè.",
+          "en": "He used to work at a bank, and later switched to a publishing house."
+        },
+        {
+          "zh": "我们大学毕业以后各自忙工作，后来很少见面了。",
+          "pinyin": "Wǒmen dàxué bìyè yǐhòu gèzì máng gōngzuò, hòulái hěn shǎo jiànmiàn le.",
+          "en": "After graduating from college we were each busy with work, and afterwards we rarely met."
+        }
+      ]
+    },
+    {
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "hobby, interest; to be fond of",
+      "shortMeaning": "hobby, interest",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "我的爱好是……"
+          },
+          " (My hobby is ...), ",
+          {
+            "pattern": "共同爱好"
+          },
+          " (shared hobby)."
+        ],
+        "Note fourth tone on 好: àihào (fondness), not hǎo (good)."
+      ],
+      "examples": [
+        {
+          "zh": "我的爱好是爬山、摄影和听音乐。",
+          "pinyin": "Wǒ de àihào shì páshān, shèyǐng hé tīng yīnyuè.",
+          "en": "My hobbies are hiking, photography, and listening to music."
+        },
+        {
+          "zh": "因为有共同的爱好，我们很快成了好朋友。",
+          "pinyin": "Yīnwèi yǒu gòngtóng de àihào, wǒmen hěn kuài chéng le hǎo péngyou.",
+          "en": "Because we share common hobbies, we quickly became good friends."
+        }
+      ]
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "way, method, solution",
+      "shortMeaning": "way, method, solution",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "想办法"
+          },
+          " (think of a way), ",
+          {
+            "pattern": "没办法"
+          },
+          " (have no choice / no way), ",
+          {
+            "pattern": "好办法"
+          },
+          " (a good solution)."
+        ],
+        "Measure word is 个: 一个好办法 (a good method)."
+      ],
+      "examples": [
+        {
+          "zh": "别着急，我们一起想办法解决这个问题。",
+          "pinyin": "Bié zháojí, wǒmen yìqǐ xiǎng bànfǎ jiějué zhège wèntí.",
+          "en": "Don't worry—let's think of a way to solve this problem together."
+        },
+        {
+          "zh": "每天朗读十分钟是提高口语的好办法。",
+          "pinyin": "Měitiān lǎngdú shí fēnzhōng shì tígāo kǒuyǔ de hǎo bànfǎ.",
+          "en": "Reading aloud for ten minutes every day is a good way to improve spoken Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "full (after eating), eaten one's fill",
+      "shortMeaning": "full (after eating)",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "吃饱了"
+          },
+          " (eaten one's fill / full), ",
+          {
+            "pattern": "太饱了"
+          },
+          " (too full)."
+        ],
+        "Opposite is 饿 (è, hungry)."
+      ],
+      "examples": [
+        {
+          "zh": "今天的菜太好吃了，我吃得饱极了。",
+          "pinyin": "Jīntiān de cài tài hǎochī le, wǒ chī de bǎo jíle.",
+          "en": "Today's dishes are so delicious—I ate until I was completely full."
+        },
+        {
+          "zh": "谢谢，我已经饱了，真的吃不下了。",
+          "pinyin": "Xièxie, wǒ yǐjīng bǎo le, zhēnde chībuxià le.",
+          "en": "Thank you, I'm already full and really can't eat any more."
+        }
+      ]
+    },
+    {
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "in order to, for the sake of",
+      "shortMeaning": "in order to, for",
+      "usage": [
+        [
+          "Introduces purpose at the beginning of a sentence: ",
+          {
+            "pattern": "为了 + goal，subject + verb"
+          },
+          "."
+        ],
+        "Unlike 因为 (because, cause), 为了 always expresses a goal or purpose."
+      ],
+      "examples": [
+        {
+          "zh": "为了提高汉语水平，她每天坚持练习听力。",
+          "pinyin": "Wèile tígāo Hànyǔ shuǐpíng, tā měitiān jiānchí liànxí tīnglì.",
+          "en": "In order to improve her Chinese level, she keeps practicing listening every day."
+        },
+        {
+          "zh": "为了身体健康，我决定每天早睡早起。",
+          "pinyin": "Wèile shēntǐ jiànkāng, wǒ juédìng měitiān zǎoshuì zǎoqǐ.",
+          "en": "For the sake of my health, I decided to go to bed early and get up early every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to decide; decision",
+      "shortMeaning": "to decide; decision",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "决定 + verb/clause"
+          },
+          " (决定去留学 decide to study abroad)."
+        ],
+        "As a noun: 做决定 (make a decision), 一个重要的决定 (an important decision)."
+      ],
+      "examples": [
+        {
+          "zh": "经过认真考虑，我决定接受这份新工作。",
+          "pinyin": "Jīngguò rènzhēn kǎolǜ, wǒ juédìng jiēshòu zhè fèn xīn gōngzuò.",
+          "en": "After careful consideration, I decided to accept this new job."
+        },
+        {
+          "zh": "在做出决定以前，我们再了解一下具体情况吧。",
+          "pinyin": "Zài zuòchū juédìng yǐqián, wǒmen zài liǎojiě yíxià jùtǐ qíngkuàng ba.",
+          "en": "Before making a decision, let's learn a bit more about the specific situation."
+        }
+      ]
+    },
+    {
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to choose, to select; choice",
+      "shortMeaning": "to choose; choice",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "选择 + noun/verb"
+          },
+          " (选择专业 choose a major)."
+        ],
+        "As a noun: 最好的选择 (the best choice)."
+      ],
+      "examples": [
+        {
+          "zh": "你可以根据自己的情况选择最适合的课程。",
+          "pinyin": "Nǐ kěyǐ gēnjù zìjǐ de qíngkuàng xuǎnzé zuì shìhé de kèchéng.",
+          "en": "You can choose the most suitable course based on your own situation."
+        },
+        {
+          "zh": "冬天去南方旅游是个很不错的选择。",
+          "pinyin": "Dōngtiān qù nánfāng lǚyóu shì ge hěn búcuò de xuǎnzé.",
+          "en": "Traveling to the south in winter is a very good choice."
+        }
+      ]
+    },
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "winter, wintertime",
+      "shortMeaning": "winter",
+      "usage": [
+        [
+          "Used as a time word or noun: ",
+          {
+            "pattern": "冬天很冷"
+          },
+          " (winter is very cold), ",
+          {
+            "pattern": "在冬天"
+          },
+          " (in winter)."
+        ],
+        "Short form is 冬 (dōng), used in compounds like 冬季 (dōngjì, winter season) and 春夏秋冬 (the four seasons)."
+      ],
+      "examples": [
+        {
+          "zh": "北方的冬天非常冷，常常下大雪。",
+          "pinyin": "Běifāng de dōngtiān fēicháng lěng, chángcháng xià dàxuě.",
+          "en": "Winter in the north is very cold and it often snows heavily."
+        },
+        {
+          "zh": "今年冬天我打算去哈尔滨看冰灯。",
+          "pinyin": "Jīnnián dōngtiān wǒ dǎsuàn qù Hā'ěrbīn kàn bīngdēng.",
+          "en": "This winter I plan to go to Harbin to see the ice lanterns."
+        }
+      ]
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "must, have to",
+      "shortMeaning": "must, have to",
+      "usage": [
+        [
+          "Placed before a verb or adjective: ",
+          {
+            "pattern": "必须 + verb"
+          },
+          " (必须准时 must be on time, 必须完成 must complete)."
+        ],
+        "Stronger than 应该 (should). Negated with 不必 (need not) or 不能 (must not)."
+      ],
+      "examples": [
+        {
+          "zh": "这份报告非常重要，今天下班前必须完成。",
+          "pinyin": "Zhè fèn bàogào fēicháng zhòngyào, jīntiān xiàbān qián bìxū wánchéng.",
+          "en": "This report is very important and must be finished before leaving work today."
+        },
+        {
+          "zh": "坐飞机必须带上有效证件。",
+          "pinyin": "Zuò fēijī bìxū dàishàng yǒuxiào zhèngjiàn.",
+          "en": "You must bring valid identification when flying."
+        }
+      ]
+    },
+    {
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "pos": [
+        "preposition",
+        "noun"
+      ],
+      "meaning": "according to, based on; basis",
+      "shortMeaning": "according to, based on",
+      "usage": [
+        [
+          "As a preposition: ",
+          {
+            "pattern": "根据 + noun + verb"
+          },
+          " (根据天气情况 based on the weather, 根据要求 according to requirements)."
+        ],
+        "As a noun: 有根据 (well-founded), 没根据 (baseless)."
+      ],
+      "examples": [
+        {
+          "zh": "根据天气预报，明天下午可能会下雪。",
+          "pinyin": "Gēnjù tiānqì yùbào, míngtiān xiàwǔ kěnéng huì xiàxuě.",
+          "en": "According to the weather forecast, it may snow tomorrow afternoon."
+        },
+        {
+          "zh": "请大家根据自己的时间选择上课日期。",
+          "pinyin": "Qǐng dàjiā gēnjù zìjǐ de shíjiān xuǎnzé shàngkè rìqī.",
+          "en": "Please choose your class dates based on your own schedule."
+        }
+      ]
+    },
+    {
+      "hanzi": "情况",
+      "pinyin": "qíngkuàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "situation, condition, circumstances",
+      "shortMeaning": "situation, condition",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "具体情况"
+          },
+          " (specific situation), ",
+          {
+            "pattern": "身体情况"
+          },
+          " (health condition), ",
+          {
+            "pattern": "了解情况"
+          },
+          " (understand the situation)."
+        ],
+        "Measure word is 种 (zhǒng): 这种情况 (this kind of situation)."
+      ],
+      "examples": [
+        {
+          "zh": "我们先了解一下现场情况，再决定怎么做。",
+          "pinyin": "Wǒmen xiān liǎojiě yíxià xiànchǎng qíngkuàng, zài juédìng zěnme zuò.",
+          "en": "Let's first learn about the on-site situation, and then decide what to do."
+        },
+        {
+          "zh": "病人休息了两天，现在情况已经稳定多了。",
+          "pinyin": "Bìngrén xiūxi le liǎng tiān, xiànzài qíngkuàng yǐjīng wěndìng duō le.",
+          "en": "After resting for two days, the patient's condition is now much more stable."
+        }
+      ]
+    },
+    {
+      "hanzi": "口",
+      "sense": "mouth",
+      "pinyin": "kǒu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mouth; opening, entrance",
+      "shortMeaning": "mouth",
+      "usage": [
+        [
+          "Used in compounds and set phrases: ",
+          {
+            "pattern": "口渴"
+          },
+          " (thirsty), ",
+          {
+            "pattern": "门口"
+          },
+          " (doorway/entrance), ",
+          {
+            "pattern": "路口"
+          },
+          " (intersection), ",
+          {
+            "pattern": "口语"
+          },
+          " (spoken language)."
+        ],
+        "(Note: 口 as the measure word for mouthfuls and family members was taught in Chapter 11.)"
+      ],
+      "examples": [
+        {
+          "zh": "走了这么远的路，我口渴极了，想喝杯水。",
+          "pinyin": "Zǒu le zhème yuǎn de lù, wǒ kǒukě jíle, xiǎng hē bēi shuǐ.",
+          "en": "After walking so far, I'm extremely thirsty and want a glass of water."
+        },
+        {
+          "zh": "地铁站出口就在前面，走两分钟就到。",
+          "pinyin": "Dìtiězhàn chūkǒu jiù zài qiánmiàn, zǒu liǎng fēnzhōng jiù dào.",
+          "en": "The subway station exit is right ahead—just a two-minute walk."
+        }
+      ]
+    },
+    {
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "thirsty",
+      "shortMeaning": "thirsty",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "渴了"
+          },
+          " (thirsty), ",
+          {
+            "pattern": "口渴"
+          },
+          " (thirsty), ",
+          {
+            "pattern": "很渴"
+          },
+          " (very thirsty)."
+        ],
+        "Often paired with 饿 (hungry): 又饿又渴 (both hungry and thirsty)."
+      ],
+      "examples": [
+        {
+          "zh": "打完篮球我非常渴，一下子喝了两杯水。",
+          "pinyin": "Dǎwán lánqiú wǒ fēicháng kě, yíxiàzi hē le liǎng bēi shuǐ.",
+          "en": "After playing basketball I was very thirsty and drank two glasses of water right away."
+        },
+        {
+          "zh": "你渴不渴？桌子上放着刚泡好的绿茶。",
+          "pinyin": "Nǐ kě bu kě? Zhuōzi shàng fàngzhe gāng pàohǎo de lǜchá.",
+          "en": "Are you thirsty? There is freshly brewed green tea on the table."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我感冒发烧了，今天不得不向公司",
+            {
+              "blank": ""
+            },
+            "休息一天。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这三本书",
+            {
+              "blank": ""
+            },
+            "九十元，我用手机付吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "搬家以后，我们和隔壁的",
+            {
+              "blank": ""
+            },
+            "相处得非常融洽。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他刚开始学中文时觉得很难，",
+            {
+              "blank": ""
+            },
+            "慢慢找到了好",
+            {
+              "blank": ""
+            },
+            "，越学越轻松。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "摄影和游泳都是我最喜欢的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爬了一上午山，我现在又饿又",
+            {
+              "blank": ""
+            },
+            "，等会儿一定要吃个",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "保护好身体，",
+            {
+              "blank": ""
+            },
+            "出门时",
+            {
+              "blank": ""
+            },
+            "穿够衣服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "实际",
+            {
+              "blank": ""
+            },
+            "做出",
+            {
+              "blank": ""
+            },
+            "，再",
+            {
+              "blank": ""
+            },
+            "最合适的方案。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "请假（向公司请假休息一天。 Ask the company for a day's leave to rest.）",
+            "一共（三本书一共九十元。 Three books are 90 yuan in total.）",
+            "邻居（和隔壁的邻居相处融洽。 Get along harmoniously with the next-door neighbours.）",
+            "后来；办法（后来慢慢找到了好办法。 Later gradually found a good method.）",
+            "爱好（摄影和游泳都是最喜欢的爱好。 Photography and swimming are favourite hobbies.）",
+            "渴；饱（又饿又渴，一定要吃个饱。 Both hungry and thirsty; must eat one's fill.）",
+            "为了；冬天；必须（为了保护好身体，冬天出门必须穿够衣服。 To protect your health, in winter you must dress warmly enough.）",
+            "根据；情况；决定；选择（根据实际情况做出决定，再选择最合适的方案。 Make a decision based on the actual situation, then choose the most suitable plan.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “In order to improve my Chinese, I decided to practice every day.”",
+        "Translate into Chinese: “According to the weather forecast, it will snow tomorrow.”",
+        "Translate into Chinese: “I'm already full, thank you.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "他因为发烧向经理请了两天假。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "走了这么远，我口渴极了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他以前住在北京，（　）搬到了上海。"
+          },
+          " A. 以后　B. 后来　C. 一共"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）学好汉语，她每天早起半小时背单词。"
+          },
+          " A. 为了　B. 根据　C. 必须"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请（　）自己的兴趣选一门课。"
+          },
+          " A. 决定　B. 根据　C. 爱好"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "为了提高汉语水平，我决定每天练习。",
+          "根据天气预报，明天会下雪。",
+          "我已经饱了，谢谢。",
+          "He asked the manager for two days' leave because of a fever.",
+          "After walking so far, I'm extremely thirsty.",
+          "B. 后来（introduces what happened afterwards in a past narrative）",
+          "A. 为了（introduces purpose: in order to learn Chinese well）",
+          "B. 根据（根据自己的兴趣 = based on one's own interest）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你今天怎么没去上班？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我有点儿感冒，向经理",
+            {
+              "blank": "（1）"
+            },
+            "了。",
+            {
+              "blank": "（2）"
+            },
+            "快点儿好起来，我",
+            {
+              "blank": "（3）"
+            },
+            "在家好好休息。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "现在",
+            {
+              "blank": "（4）"
+            },
+            "怎么样？",
+            {
+              "blank": "（5）"
+            },
+            "不",
+            {
+              "blank": "（6）"
+            },
+            "？我给你带了热茶和粥。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "太谢谢你了！刚吃完午饭，已经",
+            {
+              "blank": "（7）"
+            },
+            "了，不过喝杯热茶正好润润",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "北方",
+            {
+              "blank": "（9）"
+            },
+            "又冷又干，出门",
+            {
+              "blank": "（10）"
+            },
+            "注意保暖。咱们",
+            {
+              "blank": "（11）"
+            },
+            "之间互相照顾，别客气！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "说得对，等我好了，我们",
+            {
+              "blank": "（12）"
+            },
+            "天气再一起去滑冰吧！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "请假 · 为了 · 决定 · 情况 · 渴 · 饱 · 口 · 冬天 · 必须 · 邻居 · 根据"
+        },
+        " (渴 used twice)",
+        ". Then answer: ",
+        {
+          "zh": "小王给小李带了什么东西？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）请假　（2）为了　（3）决定　（4）情况　（5）渴　（6）渴　（7）饱　（8）口　（9）冬天　（10）必须　（11）邻居　（12）根据"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王给小李带了热茶和粥。"
+          },
+          "Xiao Wang brought hot tea and porridge for Xiao Li."
+        ]
+      }
+    }
+  ]
+}

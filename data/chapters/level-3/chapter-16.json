@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 2,
+  "id": "16",
+  "title": "我现在累得下了班就想睡觉 (I'm So Tired Now That I Want to Sleep Right After Work)",
+  "words": [
+    {
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "city",
+      "shortMeaning": "city",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "座"
+          },
+          " (zuò) or ",
+          {
+            "pattern": "个"
+          },
+          ": 一座城市 (a city), 大城市 (big city)."
+        ],
+        "Common phrases: 城市生活 (city life), 沿海城市 (coastal city)."
+      ],
+      "examples": [
+        {
+          "zh": "上海是一座非常现代化的城市。",
+          "pinyin": "Shànghǎi shì yí zuò fēicháng xiàndàihuà de chéngshì.",
+          "en": "Shanghai is a very modern city."
+        },
+        {
+          "zh": "我喜欢去不同的城市旅游，体验当地文化。",
+          "pinyin": "Wǒ xǐhuan qù bùtóng de chéngshì lǚyóu, tǐyàn dāngdì wénhuà.",
+          "en": "I like traveling to different cities to experience local culture."
+        }
+      ]
+    },
+    {
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "if",
+      "shortMeaning": "if",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "如果 + condition，就 + result"
+          },
+          " (如果明天下雨，我们就不去爬山)."
+        ],
+        "Can appear before or after the subject of the first clause."
+      ],
+      "examples": [
+        {
+          "zh": "如果明天不下雨，我们就去公园散步。",
+          "pinyin": "Rúguǒ míngtiān bú xiàyǔ, wǒmen jiù qù gōngyuán sànbù.",
+          "en": "If it doesn't rain tomorrow, we'll go for a walk in the park."
+        },
+        {
+          "zh": "如果你累了，就先休息一会儿吧。",
+          "pinyin": "Rúguǒ nǐ lèi le, jiù xiān xiūxi yíhuìr ba.",
+          "en": "If you're tired, take a short rest first."
+        }
+      ]
+    },
+    {
+      "hanzi": "认为",
+      "pinyin": "rènwéi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to think, to believe, to consider",
+      "shortMeaning": "to think, consider",
+      "usage": [
+        [
+          "Introduces a considered opinion or judgment: ",
+          {
+            "pattern": "认为 + clause"
+          },
+          "."
+        ],
+        "Slightly more formal than 觉得 (juéde), often used for viewpoints and discussions."
+      ],
+      "examples": [
+        {
+          "zh": "我认为健康比什么都重要。",
+          "pinyin": "Wǒ rènwéi jiànkāng bǐ shénme dōu zhòngyào.",
+          "en": "I believe health is more important than anything else."
+        },
+        {
+          "zh": "大家一致认为这个办法很实用。",
+          "pinyin": "Dàjiā yízhì rènwéi zhège bànfǎ hěn shíyòng.",
+          "en": "Everyone unanimously considered this method very practical."
+        }
+      ]
+    },
+    {
+      "hanzi": "皮鞋",
+      "pinyin": "píxié",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "leather shoes",
+      "shortMeaning": "leather shoes",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "双"
+          },
+          " (shuāng): 一双皮鞋 (a pair of leather shoes)."
+        ],
+        "Common verb: 穿皮鞋 (wear leather shoes)."
+      ],
+      "examples": [
+        {
+          "zh": "参加面试时，他穿了一双黑色的皮鞋。",
+          "pinyin": "Cānjiā miànshì shí, tā chuān le yì shuāng hēisè de píxié.",
+          "en": "When attending the interview, he wore a pair of black leather shoes."
+        },
+        {
+          "zh": "这双新皮鞋有点儿紧，走久了脚会疼。",
+          "pinyin": "Zhè shuāng xīn píxié yǒudiǎnr jǐn, zǒu jiǔ le jiǎo huì téng.",
+          "en": "This new pair of leather shoes is a bit tight; my feet hurt if I walk for long."
+        }
+      ]
+    },
+    {
+      "hanzi": "帽子",
+      "pinyin": "màozi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hat, cap",
+      "shortMeaning": "hat, cap",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "顶"
+          },
+          " (dǐng): 一顶帽子 (a hat)."
+        ],
+        "Common verb: 戴帽子 (dài màozi, wear a hat). Note the neutral second tone: màozi."
+      ],
+      "examples": [
+        {
+          "zh": "外面风很大，出门记得戴上帽子。",
+          "pinyin": "Wàimiàn fēng hěn dà, chūmén jìde dàishàng màozi.",
+          "en": "It's very windy outside—remember to put on a hat before going out."
+        },
+        {
+          "zh": "她戴了一顶白色的帽子，看起来很精神。",
+          "pinyin": "Tā dài le yì dǐng báisè de màozi, kàn qǐlái hěn jīngshen.",
+          "en": "She wore a white hat and looks very lively."
+        }
+      ]
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to grow; to look, to appear (especially in 长得)",
+      "shortMeaning": "to grow; to look (长得)",
+      "usage": [
+        [
+          "Pronounced zhǎng (3rd tone): ",
+          {
+            "pattern": "长高"
+          },
+          " (grow taller), ",
+          {
+            "pattern": "长大"
+          },
+          " (grow up), ",
+          {
+            "pattern": "长得 + adj."
+          },
+          " (look [tall/cute/like someone])."
+        ],
+        "Distinct from the adjective 长 (cháng, long) taught in Level 2."
+      ],
+      "examples": [
+        {
+          "zh": "一年没见，这个孩子长高了不少。",
+          "pinyin": "Yì nián méi jiàn, zhège háizi zhǎnggāo le bùshǎo.",
+          "en": "Not having seen him for a year, this child has grown quite a bit taller."
+        },
+        {
+          "zh": "这只小猫长得非常可爱，眼睛圆圆的。",
+          "pinyin": "Zhè zhī xiǎomāo zhǎng de fēicháng kě'ài, yǎnjing yuányuán de.",
+          "en": "This kitten looks very cute, with round eyes."
+        }
+      ]
+    },
+    {
+      "hanzi": "可爱",
+      "pinyin": "kě'ài",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "cute, lovely, adorable",
+      "shortMeaning": "cute, lovely",
+      "usage": [
+        [
+          "Describes children, animals, or charming people/things: ",
+          {
+            "pattern": "很可爱"
+          },
+          " (very cute)."
+        ],
+        "Note the syllable-dividing apostrophe in pinyin: kě'ài."
+      ],
+      "examples": [
+        {
+          "zh": "邻居家的小宝宝笑起来真可爱。",
+          "pinyin": "Línjū jiā de xiǎo bǎobao xiào qǐlái zhēn kě'ài.",
+          "en": "The neighbour's little baby is really adorable when smiling."
+        },
+        {
+          "zh": "动物园里的熊猫宝宝看起来特别可爱。",
+          "pinyin": "Dòngwùyuán lǐ de xióngmāo bǎobao kàn qǐlái tèbié kě'ài.",
+          "en": "The baby panda at the zoo looks especially cute."
+        }
+      ]
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "metre (meter); rice",
+      "shortMeaning": "metre; rice",
+      "usage": [
+        [
+          "Unit of length: ",
+          {
+            "pattern": "number + 米"
+          },
+          " (一米八 1.8 metres tall, 两百米 200 metres)."
+        ],
+        "Also means uncooked rice (大米 dàmǐ)."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥个子很高，有一米八二。",
+          "pinyin": "Wǒ gēge gèzi hěn gāo, yǒu yì mǐ bā'èr.",
+          "en": "My older brother is very tall—he is 1.82 metres."
+        },
+        {
+          "zh": "从我家走到地铁站大概只有三百米。",
+          "pinyin": "Cóng wǒ jiā zǒu dào dìtiězhàn dàgài zhǐ yǒu sānbǎi mǐ.",
+          "en": "Walking from my home to the subway station is only about 300 metres."
+        }
+      ]
+    },
+    {
+      "hanzi": "公斤",
+      "pinyin": "gōngjīn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "kilogram (kg)",
+      "shortMeaning": "kilogram",
+      "usage": [
+        [
+          "Metric unit of weight: ",
+          {
+            "pattern": "number + 公斤"
+          },
+          " (两公斤苹果 two kilograms of apples)."
+        ],
+        "1 公斤 = 2 斤 (jīn, traditional half-kilogram unit)."
+      ],
+      "examples": [
+        {
+          "zh": "这个行李箱重二十公斤，刚好可以托运。",
+          "pinyin": "Zhège xínglixiāng zhòng èrshí gōngjīn, gānghǎo kěyǐ tuōyùn.",
+          "en": "This suitcase weighs twenty kilograms, just within the checked-luggage limit."
+        },
+        {
+          "zh": "妈妈在超市买了两公斤新鲜的苹果。",
+          "pinyin": "Māma zài chāoshì mǎi le liǎng gōngjīn xīnxiān de píngguǒ.",
+          "en": "Mom bought two kilograms of fresh apples at the supermarket."
+        }
+      ]
+    },
+    {
+      "hanzi": "鼻子",
+      "pinyin": "bízi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "nose",
+      "shortMeaning": "nose",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 高鼻子 (high nose)."
+        ],
+        "Note the neutral second tone: bízi."
+      ],
+      "examples": [
+        {
+          "zh": "她的鼻子高高的，长得很像她爸爸。",
+          "pinyin": "Tā de bízi gāogāo de, zhǎng de hěn xiàng tā bàba.",
+          "en": "She has a high nose and looks very much like her father."
+        },
+        {
+          "zh": "我感冒了，现在鼻子有点儿不通气。",
+          "pinyin": "Wǒ gǎnmào le, xiànzài bízi yǒudiǎnr bù tōngqì.",
+          "en": "I caught a cold, and my nose is a bit stuffy right now."
+        }
+      ]
+    },
+    {
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hair (on the head)",
+      "shortMeaning": "hair",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "长头发"
+          },
+          " (long hair), ",
+          {
+            "pattern": "短头发"
+          },
+          " (short hair), ",
+          {
+            "pattern": "剪头发"
+          },
+          " (get a haircut)."
+        ],
+        "Note the neutral second tone: tóufa (not fā)."
+      ],
+      "examples": [
+        {
+          "zh": "姐姐把长头发剪短了，看起来更精神。",
+          "pinyin": "Jiějie bǎ cháng tóufa jiǎnduǎn le, kàn qǐlái gèng jīngshen.",
+          "en": "My older sister cut her long hair short and looks even livelier."
+        },
+        {
+          "zh": "奶奶的头发虽然白了，但是身体依然很好。",
+          "pinyin": "Nǎinai de tóufa suīrán bái le, dànshì shēntǐ yīrán hěn hǎo.",
+          "en": "Although Grandma's hair has turned white, she is still in very good health."
+        }
+      ]
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to check, to examine, to inspect",
+      "shortMeaning": "to check, examine",
+      "usage": [
+        [
+          "Takes a noun or clause: ",
+          {
+            "pattern": "检查身体"
+          },
+          " (have a medical check-up), ",
+          {
+            "pattern": "检查作业"
+          },
+          " (check homework)."
+        ],
+        "Often followed by 一遍 (check once through)."
+      ],
+      "examples": [
+        {
+          "zh": "交作业以前，请再仔细检查一遍。",
+          "pinyin": "Jiāo zuòyè yǐqián, qǐng zài zǐxì jiǎnchá yí biàn.",
+          "en": "Before handing in your homework, please check it carefully once more."
+        },
+        {
+          "zh": "爷爷每年都去医院检查一次身体。",
+          "pinyin": "Yéye měi nián dōu qù yīyuàn jiǎnchá yí cì shēntǐ.",
+          "en": "Grandpa goes to the hospital once a year for a physical check-up."
+        }
+      ]
+    },
+    {
+      "hanzi": "刷牙",
+      "pinyin": "shuāyá",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to brush one's teeth",
+      "shortMeaning": "to brush teeth",
+      "usage": [
+        [
+          "Separable verb (刷 brush + 牙 teeth): ",
+          {
+            "pattern": "早晚刷牙"
+          },
+          " (brush teeth morning and night)."
+        ],
+        "Do not put an object after 刷牙."
+      ],
+      "examples": [
+        {
+          "zh": "每天早上起床以后，我先刷牙洗脸，再吃早饭。",
+          "pinyin": "Měitiān zǎoshang qǐchuáng yǐhòu, wǒ xiān shuāyá xǐliǎn, zài chī zǎofàn.",
+          "en": "Every morning after getting up, I brush my teeth and wash my face first, then eat breakfast."
+        },
+        {
+          "zh": "睡觉以前一定要刷牙，保护好牙齿。",
+          "pinyin": "Shuìjiào yǐqián yídìng yào shuāyá, bǎohù hǎo yáchǐ.",
+          "en": "Be sure to brush your teeth before bed to protect them well."
+        }
+      ]
+    },
+    {
+      "hanzi": "关系",
+      "pinyin": "guānxi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "relationship, relation, connection",
+      "shortMeaning": "relationship",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "没关系"
+          },
+          " (It doesn't matter / You're welcome), ",
+          {
+            "pattern": "有关系"
+          },
+          " (be related), ",
+          {
+            "pattern": "关系很好"
+          },
+          " (have a close relationship)."
+        ],
+        "Note the neutral second tone: guānxi."
+      ],
+      "examples": [
+        {
+          "zh": "我和大学室友的关系一直非常好。",
+          "pinyin": "Wǒ hé dàxué shìyǒu de guānxi yìzhí fēicháng hǎo.",
+          "en": "My relationship with my college roommate has always been very good."
+        },
+        {
+          "zh": "这件事跟他没有关系，你别误会他。",
+          "pinyin": "Zhè jiàn shì gēn tā méiyǒu guānxi, nǐ bié wùhuì tā.",
+          "en": "This matter has nothing to do with him—don't misunderstand him."
+        }
+      ]
+    },
+    {
+      "hanzi": "别人",
+      "pinyin": "biéren",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "other people, others",
+      "shortMeaning": "other people",
+      "usage": [
+        [
+          "Refers to people other than oneself: ",
+          {
+            "pattern": "帮助别人"
+          },
+          " (help others), ",
+          {
+            "pattern": "别人的东西"
+          },
+          " (other people's things)."
+        ],
+        "Note the neutral second tone: biéren."
+      ],
+      "examples": [
+        {
+          "zh": "在图书馆里说话要小声，别影响别人看书。",
+          "pinyin": "Zài túshūguǎn lǐ shuōhuà yào xiǎoshēng, bié yǐngxiǎng biéren kànshū.",
+          "en": "Speak softly in the library so you don't disturb other people reading."
+        },
+        {
+          "zh": "她总是很热心地帮助别人。",
+          "pinyin": "Tā zǒngshì hěn rèxīn de bāngzhù biéren.",
+          "en": "She is always warm-hearted in helping others."
+        }
+      ]
+    },
+    {
+      "hanzi": "词语",
+      "pinyin": "cíyǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "word, expression, vocabulary item",
+      "shortMeaning": "word, expression",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个词语 (a word/expression), 生词/新词语 (new vocabulary)."
+        ],
+        "Used when talking about language learning and reading."
+      ],
+      "examples": [
+        {
+          "zh": "这篇课文里有不少新词语，我打算今晚复习一遍。",
+          "pinyin": "Zhè piān kèwén lǐ yǒu bùshǎo xīn cíyǔ, wǒ dǎsuàn jīnwǎn fùxí yí biàn.",
+          "en": "There are quite a few new words in this text; I plan to review them tonight."
+        },
+        {
+          "zh": "请用今天学过的词语造两个句子。",
+          "pinyin": "Qǐng yòng jīntiān xuéguo de cíyǔ zào liǎng ge jùzi.",
+          "en": "Please make two sentences using the words learned today."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "有时间，我很想去南方那座海边",
+            {
+              "blank": ""
+            },
+            "看看。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "每天认真复习",
+            {
+              "blank": ""
+            },
+            "对提高汉语很有帮助。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爸爸穿了一双黑",
+            {
+              "blank": ""
+            },
+            "，还戴了一顶灰色的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这只小猫",
+            {
+              "blank": ""
+            },
+            "得真",
+            {
+              "blank": ""
+            },
+            "，大家都喜欢抱它。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "哥哥身高一",
+            {
+              "blank": ""
+            },
+            "八，体重七十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妹妹的",
+            {
+              "blank": ""
+            },
+            "又黑又长，",
+            {
+              "blank": ""
+            },
+            "也很挺。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天早晚都要",
+            {
+              "blank": ""
+            },
+            "，而且每年最好去医院",
+            {
+              "blank": ""
+            },
+            "一次身体。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们班同学之间",
+            {
+              "blank": ""
+            },
+            "很好，大家总是互相帮助，也愿意关心",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "如果；城市（如果有时间，想去那座海边城市看看。 If there's time, I'd like to visit that coastal city.）",
+            "认为；词语（我认为每天认真复习词语很有帮助。 I think reviewing words carefully every day helps a lot.）",
+            "皮鞋；帽子（穿黑皮鞋，戴灰色帽子。 Wearing black leather shoes and a grey hat.）",
+            "长；可爱（小猫长得真可爱。 The kitten looks really cute.）",
+            "米；公斤（身高一米八，体重七十公斤。 Height 1.8 metres, weight 70 kilograms.）",
+            "头发；鼻子（头发又黑又长，鼻子也很挺。 Hair is black and long, and nose is well-shaped.）",
+            "刷牙；检查（早晚刷牙，每年检查身体。 Brush teeth morning and night, get a check-up each year.）",
+            "关系；别人（同学之间关系很好，也愿意关心别人。 Classmates get along well and care about others.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “If it doesn't rain tomorrow, we will go to the park.”",
+        "Translate into Chinese: “This kitten looks very cute.”",
+        "Translate into Chinese: “Please check your homework once more before handing it in.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这个行李箱重十五公斤。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "在图书馆里别大声说话，免得影响别人。"
+          }
+        ],
+        [
+          "Choose the correct reading: ",
+          {
+            "zh": "一年没见，弟弟（　）高了很多。"
+          },
+          " A. 长 cháng　B. 长 zhǎng　C. 米 mǐ"
+        ],
+        [
+          "Choose the correct verb: ",
+          {
+            "zh": "出门风大，记得（　）帽子。"
+          },
+          " A. 穿　B. 戴　C. 刷"
+        ],
+        [
+          "Choose the correct phrase: ",
+          {
+            "zh": "我和邻居的（　）很融洽。"
+          },
+          " A. 词语　B. 关系　C. 城市"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "如果明天不下雨，我们就去公园。",
+          "这只小猫长得非常可爱。",
+          "交作业以前，请再检查一遍。",
+          "This suitcase weighs fifteen kilograms.",
+          "Don't speak loudly in the library, so you don't disturb others.",
+          "B. 长 zhǎng（长高 = grow taller）",
+          "B. 戴（戴帽子 = wear a hat）",
+          "B. 关系（关系很融洽 = get along harmoniously）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你看照片里那个戴白",
+            {
+              "blank": "（1）"
+            },
+            "的男孩，他",
+            {
+              "blank": "（2）"
+            },
+            "得真",
+            {
+              "blank": "（3）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "那是我表弟，现在已经一",
+            {
+              "blank": "（4）"
+            },
+            "七五了，穿四十码的",
+            {
+              "blank": "（5）"
+            },
+            "呢。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "变化真大！你们平时",
+            {
+              "blank": "（6）"
+            },
+            "怎么样？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "特别好！他住在另一座",
+            {
+              "blank": "（7）"
+            },
+            "，但是",
+            {
+              "blank": "（8）"
+            },
+            "放假了，他就会来看我。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "对了，医生让我明天去",
+            {
+              "blank": "（9）"
+            },
+            "牙齿，我",
+            {
+              "blank": "（10）"
+            },
+            "早晚认真",
+            {
+              "blank": "（11）"
+            },
+            "真的很重要。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "没错，身体是自己的，可不能只听",
+            {
+              "blank": "（12）"
+            },
+            "说才注意。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "帽子 · 长 · 可爱 · 米 · 皮鞋 · 关系 · 城市 · 如果 · 检查 · 认为 · 刷牙 · 别人"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王明天要去医院做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）帽子　（2）长　（3）可爱　（4）米　（5）皮鞋　（6）关系　（7）城市　（8）如果　（9）检查　（10）认为　（11）刷牙　（12）别人"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他明天要去医院看牙。"
+          },
+          "He is going to the hospital tomorrow to have his teeth examined."
+        ]
+      }
+    }
+  ]
+}

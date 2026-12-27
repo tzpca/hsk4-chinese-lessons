@@ -1,0 +1,786 @@
+{
+  "schemaVersion": 2,
+  "id": "20",
+  "title": "我被他影响了 (I Was Influenced by Him)",
+  "words": [
+    {
+      "hanzi": "照相机",
+      "pinyin": "zhàoxiàngjī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "camera",
+      "shortMeaning": "camera",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "台"
+          },
+          " (tái) or ",
+          {
+            "pattern": "架"
+          },
+          " (jià): 一台照相机 (a camera)."
+        ],
+        "Often shortened to 相机 (xiàngjī) in speech."
+      ],
+      "examples": [
+        {
+          "zh": "去旅游的时候，爸爸总是带着他的照相机。",
+          "pinyin": "Qù lǚyóu de shíhou, bàba zǒngshì dàizhe tā de zhàoxiàngjī.",
+          "en": "When traveling, Dad always brings his camera along."
+        },
+        {
+          "zh": "我用这台照相机拍了很多漂亮的风景照。",
+          "pinyin": "Wǒ yòng zhè tái zhàoxiàngjī pāi le hěn duō piàoliang de fēngjǐngzhào.",
+          "en": "I took many beautiful landscape photos with this camera."
+        }
+      ]
+    },
+    {
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "by (marks the passive voice)",
+      "shortMeaning": "by (passive voice)",
+      "usage": [
+        [
+          "Core passive pattern: ",
+          {
+            "pattern": "patient + 被 (+ agent) + verb + complement/了"
+          },
+          " (杯子被弟弟打碎了 The cup was broken by my younger brother)."
+        ],
+        "The agent can be omitted when unknown or unimportant: 蛋糕被吃完了 (The cake was eaten up)."
+      ],
+      "examples": [
+        {
+          "zh": "我的照相机不小心被弟弟摔坏了。",
+          "pinyin": "Wǒ de zhàoxiàngjī bù xiǎoxīn bèi dìdi shuāihuài le.",
+          "en": "My camera was accidentally dropped and broken by my younger brother."
+        },
+        {
+          "zh": "在他的带动下，我也被他影响了，开始每天早起跑步。",
+          "pinyin": "Zài tā de dàidòng xià, wǒ yě bèi tā yǐngxiǎng le, kāishǐ měitiān zǎoqǐ pǎobù.",
+          "en": "Motivated by him, I was also influenced by him and started getting up early to jog every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sad, upset, sorry",
+      "shortMeaning": "sad, upset",
+      "usage": [
+        [
+          "Describes emotional sadness or distress: ",
+          {
+            "pattern": "很难过"
+          },
+          " (very sad), ",
+          {
+            "pattern": "别难过"
+          },
+          " (Don't be sad)."
+        ],
+        "Opposite is 高兴 (gāoxìng, happy) or 开心 (kāixīn)."
+      ],
+      "examples": [
+        {
+          "zh": "听说好朋友要搬去别的城市，她心里非常难过。",
+          "pinyin": "Tīngshuō hǎo péngyou yào bān qù biéde chéngshì, tā xīnlǐ fēicháng nánguò.",
+          "en": "Hearing that her close friend was moving to another city, she felt very sad."
+        },
+        {
+          "zh": "别难过了，一次考试没考好，下次继续努力就行。",
+          "pinyin": "Bié nánguò le, yí cì kǎoshì méi kǎohǎo, xià cì jìxù nǔlì jiù xíng.",
+          "en": "Don't be upset—one exam didn't go well, just keep working hard next time."
+        }
+      ]
+    },
+    {
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "east",
+      "shortMeaning": "east",
+      "usage": [
+        [
+          "Direction word: ",
+          {
+            "pattern": "东边"
+          },
+          " (dōngbian, the east side), ",
+          {
+            "pattern": "向东走"
+          },
+          " (walk east)."
+        ],
+        "Opposite of 西 (xī, west). Also in 东西 (dōngxi, thing — neutral tone xi)."
+      ],
+      "examples": [
+        {
+          "zh": "太阳每天早上从东边升起。",
+          "pinyin": "Tàiyáng měitiān zǎoshang cóng dōngbian shēngqǐ.",
+          "en": "The sun rises in the east every morning."
+        },
+        {
+          "zh": "邮局在学校的东边，走五分钟就到。",
+          "pinyin": "Yóujú zài xuéxiào de dōngbian, zǒu wǔ fēnzhōng jiù dào.",
+          "en": "The post office is on the east side of the school, a five-minute walk away."
+        }
+      ]
+    },
+    {
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "credit card",
+      "shortMeaning": "credit card",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "张"
+          },
+          " (zhāng): 一张信用卡 (a credit card)."
+        ],
+        "Common verbs: 刷信用卡 (swipe/pay by credit card), 办信用卡 (apply for a credit card)."
+      ],
+      "examples": [
+        {
+          "zh": "请问这家商店可以刷信用卡吗？",
+          "pinyin": "Qǐngwèn zhè jiā shāngdiàn kěyǐ shuā xìnyòngkǎ ma?",
+          "en": "Excuse me, does this store accept credit cards?"
+        },
+        {
+          "zh": "出门旅行时，带一张信用卡付款很方便。",
+          "pinyin": "Chūmén lǚxíng shí, dài yì zhāng xìnyòngkǎ fùkuǎn hěn fāngbiàn.",
+          "en": "When traveling, carrying a credit card makes paying very convenient."
+        }
+      ]
+    },
+    {
+      "hanzi": "关心",
+      "pinyin": "guānxīn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to care about, to be concerned about",
+      "shortMeaning": "to care about",
+      "usage": [
+        [
+          "Takes a person or topic directly as object: ",
+          {
+            "pattern": "关心 + person/topic"
+          },
+          " (关心家人 care about family, 关心国家大事 follow national affairs)."
+        ],
+        "Can be modified by degree adverbs: 非常关心 (care very much about)."
+      ],
+      "examples": [
+        {
+          "zh": "父母非常关心我在外地的学习与生活。",
+          "pinyin": "Fùmǔ fēicháng guānxīn wǒ zài wàidì de xuéxí yǔ shēnghuó.",
+          "en": "My parents care very much about my studies and life away from home."
+        },
+        {
+          "zh": "谢谢大家这么关心我，我的感冒已经好了。",
+          "pinyin": "Xièxie dàjiā zhème guānxīn wǒ, wǒ de gǎnmào yǐjīng hǎo le.",
+          "en": "Thank you all for caring so much about me—I've already recovered from my cold."
+        }
+      ]
+    },
+    {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "only if, only (used in 只有……才……, only if ... then ...)",
+      "shortMeaning": "only if (只有……才……)",
+      "usage": [
+        [
+          "Core correlative pattern: ",
+          {
+            "pattern": "只有 + necessary condition，才 + result"
+          },
+          " (只有努力学习，才能取得好成绩)."
+        ],
+        "Unlike 只要……就…… (sufficient condition: as long as), 只有……才…… marks the one indispensable condition."
+      ],
+      "examples": [
+        {
+          "zh": "只有坚持每天练习，才能真正提高汉语水平。",
+          "pinyin": "Zhǐyǒu jiānchí měitiān liànxí, cái néng zhēnzhèng tígāo Hànyǔ shuǐpíng.",
+          "en": "Only by sticking to daily practice can you truly improve your Chinese level."
+        },
+        {
+          "zh": "只有找到问题的真正原因，我们才能彻底解决它。",
+          "pinyin": "Zhǐyǒu zhǎodào wèntí de zhēnzhèng yuányīn, wǒmen cái néng chèdǐ jiějué tā.",
+          "en": "Only by finding the real cause of the problem can we completely solve it."
+        }
+      ]
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grade, score, result, achievement",
+      "shortMeaning": "grade, achievement",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "考试成绩"
+          },
+          " (exam score), ",
+          {
+            "pattern": "学习成绩"
+          },
+          " (academic performance), ",
+          {
+            "pattern": "取得好成绩"
+          },
+          " (achieve good results)."
+        ],
+        "Used for both school grades and work/sports achievements."
+      ],
+      "examples": [
+        {
+          "zh": "期末考试的成绩今天上午出来了。",
+          "pinyin": "Qīmò kǎoshì de chéngjì jīntiān shàngwǔ chūlái le.",
+          "en": "The final exam grades came out this morning."
+        },
+        {
+          "zh": "她学习非常认真，每次测验都取得优异的成绩。",
+          "pinyin": "Tā xuéxí fēicháng rènzhēn, měi cì cèyàn dōu qǔdé yōuyì de chéngjì.",
+          "en": "She studies very earnestly and achieves outstanding results on every quiz."
+        }
+      ]
+    },
+    {
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "pos": [
+        "noun",
+        "measure word"
+      ],
+      "meaning": "bowl; bowlful",
+      "shortMeaning": "bowl",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "一个碗"
+          },
+          " (a bowl), ",
+          {
+            "pattern": "洗碗"
+          },
+          " (wash the dishes/bowls)."
+        ],
+        [
+          "As a measure word: ",
+          {
+            "pattern": "一碗米饭"
+          },
+          " (a bowl of rice), ",
+          {
+            "pattern": "一碗面条"
+          },
+          " (a bowl of noodles)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "服务员，请给我来一碗牛肉面。",
+          "pinyin": "Fúwùyuán, qǐng gěi wǒ lái yì wǎn niúròumiàn.",
+          "en": "Waiter, please bring me a bowl of beef noodles."
+        },
+        {
+          "zh": "吃完晚饭，我帮妈妈把盘子和碗都洗干净了。",
+          "pinyin": "Chīwán wǎnfàn, wǒ bāng māma bǎ pánzi hé wǎn dōu xǐ gānjìng le.",
+          "en": "After dinner, I helped Mom wash all the plates and bowls clean."
+        }
+      ]
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": [
+        "verb",
+        "measure word"
+      ],
+      "meaning": "to distinguish, to tell apart; to divide, to share; minute; point (score)",
+      "shortMeaning": "to distinguish, divide; point",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "分清楚"
+          },
+          " (distinguish clearly), ",
+          {
+            "pattern": "分成"
+          },
+          " (divide into), ",
+          {
+            "pattern": "分给"
+          },
+          " (share/distribute to)."
+        ],
+        "Also a measure word for minutes (十分) and exam points (九十五分)."
+      ],
+      "examples": [
+        {
+          "zh": "这对双胞胎长得太像了，我常常分不清楚。",
+          "pinyin": "Zhè duì shuāngbāotāi zhǎng de tài xiàng le, wǒ chángcháng fēnbuqīngchu.",
+          "en": "These twins look so alike that I often can't tell them apart."
+        },
+        {
+          "zh": "请把这块大蛋糕分成六小块，分给大家吃。",
+          "pinyin": "Qǐng bǎ zhè kuài dà dàngāo fēnchéng liù xiǎo kuài, fēn gěi dàjiā chī.",
+          "en": "Please divide this big cake into six small pieces and share it with everyone."
+        }
+      ]
+    },
+    {
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to solve, to resolve, to settle",
+      "shortMeaning": "to solve, resolve",
+      "usage": [
+        [
+          "Takes a problem, difficulty, or dispute as object: ",
+          {
+            "pattern": "解决问题"
+          },
+          " (solve a problem), ",
+          {
+            "pattern": "解决困难"
+          },
+          " (overcome difficulties)."
+        ],
+        "Often paired with 办法 (method): 想办法解决."
+      ],
+      "examples": [
+        {
+          "zh": "大家一起讨论了半个小时，终于解决了这个难题。",
+          "pinyin": "Dàjiā yìqǐ tǎolùn le bàn ge xiǎoshí, zhōngyú jiějué le zhège nántí.",
+          "en": "Everyone discussed together for half an hour and finally solved this tough problem."
+        },
+        {
+          "zh": "只要找对方法，这个问题其实不难解决。",
+          "pinyin": "Zhǐyào zhǎoduì fāngfǎ, zhège wèntí qíshí bù nán jiějué.",
+          "en": "As long as you find the right method, this problem is actually not hard to solve."
+        }
+      ]
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to try, to test, to try on",
+      "shortMeaning": "to try",
+      "usage": [
+        [
+          "Often reduplicated for a casual try: ",
+          {
+            "pattern": "试一试 / 试试"
+          },
+          " (give it a try, try it on)."
+        ],
+        "Common phrases: 试衣服 (try on clothes), 试一下 (try once)."
+      ],
+      "examples": [
+        {
+          "zh": "这件新外套很好看，你要不要试一下？",
+          "pinyin": "Zhè jiàn xīn wàitào hěn hǎokàn, nǐ yào bu yào shì yíxià?",
+          "en": "This new coat looks great—would you like to try it on?"
+        },
+        {
+          "zh": "不试怎么知道行不行？先试试再说吧！",
+          "pinyin": "Bú shì zěnme zhīdào xíng bu xíng? Xiān shìshi zàishuō ba!",
+          "en": "How will you know whether it works if you don't try? Give it a try first!"
+        }
+      ]
+    },
+    {
+      "hanzi": "真正",
+      "pinyin": "zhēnzhèng",
+      "pos": [
+        "adjective",
+        "adverb"
+      ],
+      "meaning": "real, genuine, true; really, truly",
+      "shortMeaning": "true, genuine; truly",
+      "usage": [
+        [
+          "As an adjective before a noun: ",
+          {
+            "pattern": "真正的朋友"
+          },
+          " (a true friend), ",
+          {
+            "pattern": "真正的原因"
+          },
+          " (the real reason)."
+        ],
+        "As an adverb before a verb: 真正理解 (truly understand)."
+      ],
+      "examples": [
+        {
+          "zh": "在你遇到困难时愿意帮你的人，才是真正的朋友。",
+          "pinyin": "Zài nǐ yùdào kùnnan shí yuànyì bāng nǐ de rén, cái shì zhēnzhèng de péngyou.",
+          "en": "People who are willing to help you when you face difficulties are true friends."
+        },
+        {
+          "zh": "多跟本地人聊天，才能真正了解当地的文化。",
+          "pinyin": "Duō gēn běndìrén liáotiān, cái néng zhēnzhèng liǎojiě dāngdì de wénhuà.",
+          "en": "Only by chatting more with locals can you truly understand the local culture."
+        }
+      ]
+    },
+    {
+      "hanzi": "多么",
+      "pinyin": "duōme",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "how, what (used in exclamations to express high degree)",
+      "shortMeaning": "how! (exclamatory)",
+      "usage": [
+        [
+          "Core exclamatory pattern: ",
+          {
+            "pattern": "多么 + adj. / mental verb + (啊)！"
+          },
+          " (多么漂亮的风景啊！ What beautiful scenery!)."
+        ],
+        "More expressive and slightly more literary than 真 (zhēn)."
+      ],
+      "examples": [
+        {
+          "zh": "今天晚上的星空多么美丽啊！",
+          "pinyin": "Jīntiān wǎnshang de xīngkōng duōme měilì a!",
+          "en": "How beautiful the starry sky is tonight!"
+        },
+        {
+          "zh": "看到孩子们健康快乐地成长，父母心里多么高兴啊！",
+          "pinyin": "Kàndào háizimen jiànkāng kuàilè de chéngzhǎng, fùmǔ xīnlǐ duōme gāoxìng a!",
+          "en": "How happy parents feel seeing their children grow up healthy and joyful!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的新",
+            {
+              "blank": ""
+            },
+            "不小心",
+            {
+              "blank": ""
+            },
+            "小猫从桌上碰掉到了地上。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "了，大家都很",
+            {
+              "blank": ""
+            },
+            "你，我们一起想办法！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "邮局在书店的",
+            {
+              "blank": ""
+            },
+            "边，用",
+            {
+              "blank": ""
+            },
+            "结账也很方便。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "平时认真复习，期末才能取得好",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我饿了，请帮我盛一",
+            {
+              "blank": ""
+            },
+            "热汤，再把西瓜",
+            {
+              "blank": ""
+            },
+            "成几块。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个难题必须先",
+            {
+              "blank": ""
+            },
+            "一试，才能找到",
+            {
+              "blank": ""
+            },
+            "有效的办法去",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "雨后的彩虹",
+            {
+              "blank": ""
+            },
+            "绚丽啊！"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "照相机；被（我的新照相机不小心被小猫从桌上碰掉到了地上。 My new camera was accidentally knocked off the table onto the floor by the kitten.）",
+            "难过；关心（别难过了，大家都很关心你，我们一起想办法！ Don't be sad; everyone cares about you—let's think of a way together!）",
+            "东；信用卡（邮局在书店的东边，用信用卡结账也很方便。 The post office is on the east side of the bookstore; paying by credit card is also convenient.）",
+            "只有；成绩（只有平时认真复习，期末才能取得好成绩。 Only by reviewing earnestly can you get good grades at the end of term.）",
+            "碗；分（我饿了，请帮我盛一碗热汤，再把西瓜分成几块。 I'm hungry—please ladle me a bowl of hot soup and divide the watermelon into several pieces.）",
+            "试；真正；解决（这个难题必须先试一试，才能找到真正有效的办法去解决。 You must give this tough problem a try first to find a truly effective way to solve it.）",
+            "多么（雨后的彩虹多么绚丽啊！ How dazzling the rainbow after the rain is!）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I was influenced by him.”",
+        "Translate into Chinese: “Only by practicing every day can you truly improve your Chinese.”",
+        "Translate into Chinese: “Excuse me, can I pay by credit card here?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请把这块蛋糕分成八块，分给大家吃。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "秋天的公园多么安静、多么美丽啊！"
+          }
+        ],
+        [
+          "Choose the correct pattern: ",
+          {
+            "zh": "（　）找到真正的原因，（　）能彻底解决这个问题。"
+          },
+          " A. 只有……才……　B. 虽然……但是……　C. 一边……一边……"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "杯子不小心（　）弟弟打碎了。"
+          },
+          " A. 把　B. 被　C. 向"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件毛衣颜色真好看，我想（　）一下。"
+          },
+          " A. 分　B. 试　C. 关心"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我被他影响了。",
+          "只有每天练习，才能真正提高汉语水平。",
+          "请问这里可以刷信用卡吗？",
+          "Please divide this cake into eight pieces and share it with everyone.",
+          "How quiet and how beautiful the park is in autumn!",
+          "A. 只有……才……（necessary condition: only if ... then ...）",
+          "B. 被（passive marker: was broken by younger brother）",
+          "B. 试（试一下 = try it on / give it a try）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你今天怎么看起来有点儿",
+            {
+              "blank": "（1）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "这次测验的",
+            {
+              "blank": "（2）"
+            },
+            "不太理想，我的计划都",
+            {
+              "blank": "（3）"
+            },
+            "打乱了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "别灰心！我们把错题",
+            {
+              "blank": "（4）"
+            },
+            "成几类，",
+            {
+              "blank": "（5）"
+            },
+            "弄明白哪里不懂，才能",
+            {
+              "blank": "（6）"
+            },
+            "把问题",
+            {
+              "blank": "（7）"
+            },
+            "掉。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "谢谢你这么",
+            {
+              "blank": "（8）"
+            },
+            "我！你说得对，我打算",
+            {
+              "blank": "（9）"
+            },
+            "一种新的复习方法。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "太棒了！走，先去学校",
+            {
+              "blank": "（10）"
+            },
+            "边那家面馆吃",
+            {
+              "blank": "（11）"
+            },
+            "热面，我刷",
+            {
+              "blank": "（12）"
+            },
+            "请客！"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "有你这样的朋友，我",
+            {
+              "blank": "（13）"
+            },
+            "幸运啊！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "难过 · 成绩 · 被 · 分 · 只有 · 真正 · 解决 · 关心 · 试 · 东 · 碗 · 信用卡 · 多么"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王打算请小李去吃什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）难过　（2）成绩　（3）被　（4）分　（5）只有　（6）真正　（7）解决　（8）关心　（9）试　（10）东　（11）碗　（12）信用卡　（13）多么"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王打算请小李去吃热面。"
+          },
+          "Xiao Wang plans to treat Xiao Li to hot noodles."
+        ]
+      }
+    }
+  ]
+}
