@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 2,
+  "id": "11",
+  "title": "他比我大三岁 (He Is Three Years Older Than Me)",
+  "words": [
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chànggē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to sing",
+      "shortMeaning": "to sing",
+      "usage": [
+        [
+          "A verb-object phrase (唱 + 歌): ",
+          {
+            "pattern": "喜欢唱歌"
+          },
+          " (like singing), 唱中文歌 (sing Chinese songs)."
+        ],
+        "Duration or modifiers can go between 唱 and 歌: 唱了一首歌 (sang a song).",
+        "Often paired with 跳舞 (Ch 9): 唱歌跳舞 (singing and dancing)."
+      ],
+      "examples": [
+        {
+          "zh": "她非常喜欢唱歌，唱得非常好听。",
+          "pinyin": "Tā fēicháng xǐhuan chànggē, chàng de fēicháng hǎotīng.",
+          "en": "She loves singing very much and sings really beautifully."
+        },
+        {
+          "zh": "周末我们常和朋友一起去唱歌。",
+          "pinyin": "Zhōumò wǒmen cháng hé péngyou yìqǐ qù chànggē.",
+          "en": "On weekends we often go singing together with friends."
+        }
+      ]
+    },
+    {
+      "hanzi": "男",
+      "pinyin": "nán",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "male, man",
+      "shortMeaning": "male",
+      "usage": [
+        [
+          "Used before nouns to indicate male: ",
+          {
+            "pattern": "男同学"
+          },
+          " (male classmate), 男老师 (male teacher), 男孩子 (boy)."
+        ],
+        "Also forms 男人 (man), 男生 (boy/male student), 男朋友 (boyfriend).",
+        "Opposite is 女 (female)."
+      ],
+      "examples": [
+        {
+          "zh": "我们班有十个男同学和十二个女同学。",
+          "pinyin": "Wǒmen bān yǒu shí gè nán tóngxué hé shí'èr gè nǚ tóngxué.",
+          "en": "Our class has ten male classmates and twelve female classmates."
+        },
+        {
+          "zh": "站在右边那个穿白衬衫的男孩子是我弟弟。",
+          "pinyin": "Zhàn zài yòubian nàge chuān bái chènshān de nánháizi shì wǒ dìdi.",
+          "en": "That boy in the white shirt standing on the right is my younger brother."
+        }
+      ]
+    },
+    {
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "female, woman",
+      "shortMeaning": "female",
+      "usage": [
+        [
+          "Used before nouns to indicate female: ",
+          {
+            "pattern": "女老师"
+          },
+          " (female teacher), 女孩子 (girl), 女朋友 (girlfriend)."
+        ],
+        "Also forms 女人 (woman), 女生 (girl/female student), 女儿 (daughter).",
+        "Opposite is 男 (male). Note the ü vowel: nǚ."
+      ],
+      "examples": [
+        {
+          "zh": "教我们汉语的那位女老师非常耐心。",
+          "pinyin": "Jiāo wǒmen Hànyǔ de nà wèi nǚ lǎoshī fēicháng nàixīn.",
+          "en": "That female teacher who teaches us Chinese is very patient."
+        },
+        {
+          "zh": "那个爱唱歌的小女孩子今年六岁了。",
+          "pinyin": "Nàge ài chànggē de xiǎo nǚháizi jīnnián liù suì le.",
+          "en": "That little girl who loves singing is six years old this year."
+        }
+      ]
+    },
+    {
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "child, kid",
+      "shortMeaning": "child, kid",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个孩子 (a child), 两个孩子 (two children)."
+        ],
+        "Common combinations: 小孩子 (young child), 男孩子 (boy), 女孩子 (girl).",
+        "Note the neutral tone on the second syllable: háizi."
+      ],
+      "examples": [
+        {
+          "zh": "王老师有两个孩子，一个男孩和一个女孩。",
+          "pinyin": "Wáng lǎoshī yǒu liǎng gè háizi, yí gè nánhái hé yí gè nǚhái.",
+          "en": "Teacher Wang has two children, a boy and a girl."
+        },
+        {
+          "zh": "这个孩子非常聪明，学东西很快。",
+          "pinyin": "Zhège háizi fēicháng cōngming, xué dōngxi hěn kuài.",
+          "en": "This child is very smart and learns things quickly."
+        }
+      ]
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "right side",
+      "shortMeaning": "right side",
+      "usage": [
+        [
+          "Used on its own or after a noun: ",
+          {
+            "pattern": "在右边"
+          },
+          " (on the right), 书店右边 (to the right of the bookstore)."
+        ],
+        "Opposite is 左边 (left side; Ch 3).",
+        "Note the neutral tone on the second syllable: yòubian."
+      ],
+      "examples": [
+        {
+          "zh": "照片里站在我右边的那个人是我哥哥。",
+          "pinyin": "Zhàopiàn lǐ zhàn zài wǒ yòubian de nàge rén shì wǒ gēge.",
+          "en": "The person standing to my right in the photo is my older brother."
+        },
+        {
+          "zh": "往前走，超市就在路口的右边。",
+          "pinyin": "Wǎng qián zǒu, chāoshì jiù zài lùkǒu de yòubian.",
+          "en": "Walk straight ahead; the supermarket is just on the right side of the intersection."
+        }
+      ]
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "than (used in comparisons)",
+      "shortMeaning": "than (comparison)",
+      "usage": [
+        [
+          "Core comparison pattern: ",
+          {
+            "pattern": "A 比 B + adj. (+ amount)"
+          },
+          " (他比我大三岁, 今天比昨天冷)."
+        ],
+        "Do NOT put 很 before the adjective after 比: say 他比我高 (or 他比我高得多), not 他比我很高.",
+        "Negated with 没有: 我没有他高 (I am not as tall as him)."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥比我大三岁，也比我高一点儿。",
+          "pinyin": "Wǒ gēge bǐ wǒ dà sān suì, yě bǐ wǒ gāo yìdiǎnr.",
+          "en": "My older brother is three years older than me, and also a little taller than me."
+        },
+        {
+          "zh": "今天的天气比昨天暖和多了。",
+          "pinyin": "Jīntiān de tiānqì bǐ zuótiān nuǎnhuo duō le.",
+          "en": "Today's weather is much warmer than yesterday's."
+        }
+      ]
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "cheap, inexpensive",
+      "shortMeaning": "cheap, inexpensive",
+      "usage": [
+        [
+          "Describes low price: ",
+          {
+            "pattern": "很便宜"
+          },
+          " (very cheap), 便宜一点儿 (a little cheaper)."
+        ],
+        "Opposite is 贵 (expensive; Ch 8).",
+        "Pay attention to pronunciation: 便 here is pián (2nd tone), not biàn, and 宜 is neutral tone: piányi."
+      ],
+      "examples": [
+        {
+          "zh": "这家水果店的苹果比超市便宜得多。",
+          "pinyin": "Zhè jiā shuǐguǒdiàn de píngguǒ bǐ chāoshì piányi de duō.",
+          "en": "The apples at this fruit shop are much cheaper than at the supermarket."
+        },
+        {
+          "zh": "这件衬衫又好看又便宜，只要八十块钱。",
+          "pinyin": "Zhè jiàn chènshān yòu hǎokàn yòu piányi, zhǐ yào bāshí kuài qián.",
+          "en": "This shirt is both nice-looking and inexpensive—only eighty yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to speak, to talk",
+      "shortMeaning": "to speak, to talk",
+      "usage": [
+        [
+          "A verb-object phrase (说 + 话): ",
+          {
+            "pattern": "正在说话"
+          },
+          " (talking), 说话很快 (speak very fast)."
+        ],
+        "To say who you talk with, put 和/跟 before 说话: 和朋友说话 (talk with a friend).",
+        "With a language, use 说 directly (说汉语), not 说话汉语."
+      ],
+      "examples": [
+        {
+          "zh": "老师说话的时候，大家都在认真听。",
+          "pinyin": "Lǎoshī shuōhuà de shíhou, dàjiā dōu zài rènzhēn tīng.",
+          "en": "When the teacher is speaking, everyone listens carefully."
+        },
+        {
+          "zh": "他说话声音不大，但是非常清楚。",
+          "pinyin": "Tā shuōhuà shēngyīn bú dà, dànshì fēicháng qīngchu.",
+          "en": "He doesn't speak loudly, but he speaks very clearly."
+        }
+      ]
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "pos": [
+        "verb",
+        "adverb"
+      ],
+      "meaning": "maybe, perhaps, probably; possible",
+      "shortMeaning": "maybe, possible",
+      "usage": [
+        [
+          "Expresses likelihood before a verb or subject: ",
+          {
+            "pattern": "明天可能下雨"
+          },
+          " (It might rain tomorrow), 可能他已经回家了."
+        ],
+        "Negated with 不可能 (impossible): 这件事不可能.",
+        "Very common for polite, cautious guesses: 他可能还在公司上班呢."
+      ],
+      "examples": [
+        {
+          "zh": "天阴了，下午可能会下雨，出门带把伞吧。",
+          "pinyin": "Tiān yīn le, xiàwǔ kěnéng huì xiàyǔ, chūmén dài bǎ sǎn ba.",
+          "en": "The sky has turned overcast; it might rain this afternoon, so take an umbrella when you go out."
+        },
+        {
+          "zh": "今天路上车多，他可能要晚十分钟才到。",
+          "pinyin": "Jīntiān lùshang chē duō, tā kěnéng yào wǎn shí fēnzhōng cái dào.",
+          "en": "There's lots of traffic today, so he may arrive ten minutes late."
+        }
+      ]
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "last year",
+      "shortMeaning": "last year",
+      "usage": [
+        [
+          "Part of the core year trio: ",
+          {
+            "pattern": "去年"
+          },
+          " (last year), 今年 (this year), 明年 (next year)."
+        ],
+        "Used directly without a preposition: 去年夏天 (last summer), 去年九月 (September last year).",
+        "Time word goes before or right after the subject: 我去年去了北京."
+      ],
+      "examples": [
+        {
+          "zh": "我去年秋天去北京旅游了一次。",
+          "pinyin": "Wǒ qùnián qiūtiān qù Běijīng lǚyóu le yí cì.",
+          "en": "I traveled to Beijing once last autumn."
+        },
+        {
+          "zh": "今年北京的冬天比去年冷一点儿。",
+          "pinyin": "Jīnnián Běijīng de dōngtiān bǐ qùnián lěng yìdiǎnr.",
+          "en": "This year's winter in Beijing is a little colder than last year's."
+        }
+      ]
+    },
+    {
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to be surnamed; surname, family name",
+      "shortMeaning": "surname",
+      "usage": [
+        [
+          "Standard way to state or ask a family name: ",
+          {
+            "pattern": "我姓王"
+          },
+          " (My surname is Wang), 你姓什么？ / 您贵姓?"
+        ],
+        "Only followed by a surname, not a full name (for a full name, use 叫: 我叫王明).",
+        "Chinese surnames come first, before the given name."
+      ],
+      "examples": [
+        {
+          "zh": "你好，我姓张，叫张明，很高兴认识你。",
+          "pinyin": "Nǐ hǎo, wǒ xìng Zhāng, jiào Zhāng Míng, hěn gāoxìng rènshi nǐ.",
+          "en": "Hello, my surname is Zhang and my name is Zhang Ming; nice to meet you."
+        },
+        {
+          "zh": "请问，那位新来的老师姓什么？",
+          "pinyin": "Qǐngwèn, nà wèi xīn lái de lǎoshī xìng shénme?",
+          "en": "Excuse me, what is that new teacher's surname?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "唱歌 · 男 · 女 · 孩子 · 右边 · 比 · 便宜 · 说话 · 可能 · 去年 · 姓"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她非常喜欢",
+            {
+              "blank": ""
+            },
+            "，唱得非常好听。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "照片里穿西装的那位",
+            {
+              "blank": ""
+            },
+            "士是我的叔叔。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "穿红裙子的那位",
+            {
+              "blank": ""
+            },
+            "同学是我的姐姐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王老师有两个",
+            {
+              "blank": ""
+            },
+            "，今年都上小学了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "书店在银行的左边，超市在银行的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我哥哥",
+            {
+              "blank": ""
+            },
+            "我大三岁，也高十厘米。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家店的水果不贵，非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "上课的时候请安静，不要大声",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "天阴了，下午",
+            {
+              "blank": ""
+            },
+            "会下雨，记得带伞。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "九月开始学汉语，今年已经学了一年了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你好，我",
+            {
+              "blank": ""
+            },
+            "李，叫李明。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "唱歌（她非常喜欢唱歌…… She loves singing very much…）",
+            "男（……那位男士是我的叔叔。 …that gentleman is my uncle.）",
+            "女（……那位女同学是我的姐姐。 …that female classmate is my older sister.）",
+            "孩子（王老师有两个孩子…… Teacher Wang has two children…）",
+            "右边（……超市在银行的右边。 …the supermarket is to the right of the bank.）",
+            "比（我哥哥比我大三岁…… My older brother is three years older than me…）",
+            "便宜（……不贵，非常便宜。 …not expensive, very cheap.）",
+            "说话（……不要大声说话。 …don't talk loudly.）",
+            "可能（……下午可能会下雨…… …it might rain this afternoon…）",
+            "去年（我去年九月开始学汉语…… I started learning Chinese in September last year…）",
+            "姓（……我姓李，叫李明。 …my surname is Li, my name is Li Ming.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “He is three years older than me.”",
+        "Translate into Chinese: “Today's weather is much warmer than yesterday's.”",
+        "Translate into Chinese: “Hello, my surname is Wang; nice to meet you.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这家水果店的苹果比超市便宜得多。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "天阴了，下午可能会下雨。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我姐姐（　）我高一点儿。"
+          },
+          " A. 比　B. 姓　C. 可能"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件衣服只要五十块，真（　）！"
+          },
+          " A. 便宜　B. 去年　C. 右边"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "那位新老师（　）什么？"
+          },
+          " A. 姓　B. 说话　C. 唱歌"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "图书馆在教学楼的（　）。"
+          },
+          " A. 右边　B. 孩子　C. 便宜"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我哥哥比我很高。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "他比我大三岁。",
+          "今天的天气比昨天暖和多了。",
+          "你好，我姓王，很高兴认识你。",
+          "The apples at this fruit shop are much cheaper than at the supermarket.",
+          "The sky is overcast; it might rain this afternoon.",
+          "A. 比（A 比 B + adj.）",
+          "A. 便宜（真便宜 = really cheap）",
+          "A. 姓（姓什么 = what is one's surname）",
+          "A. 右边（在教学楼的右边 = to the right of the classroom building）",
+          "我哥哥比我高。（或：我哥哥比我高得多。Do not put 很 before the adjective in a 比 comparison.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "小王，这张照片里站在你",
+            {
+              "blank": "（1）"
+            },
+            "的那个",
+            {
+              "blank": "（2）"
+            },
+            "孩子是谁？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "那是我表哥，他",
+            {
+              "blank": "（3）"
+            },
+            "张，",
+            {
+              "blank": "（4）"
+            },
+            "我大三岁。这张照片是",
+            {
+              "blank": "（5）"
+            },
+            "夏天拍的。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "他平时喜欢做什么？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "他特别喜欢",
+            {
+              "blank": "（6）"
+            },
+            "，声音很好听，而且",
+            {
+              "blank": "（7）"
+            },
+            "很幽默。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "对了，你明天去不去看电影？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            {
+              "blank": "（8）"
+            },
+            "不去，明天上午我要去超市买水果，听说那里最近很",
+            {
+              "blank": "（9）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "右边 · 男 · 姓 · 比 · 去年 · 唱歌 · 说话 · 可能 · 便宜"
+        },
+        ". Then answer: ",
+        {
+          "zh": "照片里站在小王右边的人是谁？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）右边　（2）男　（3）姓　（4）比　（5）去年　（6）唱歌　（7）说话　（8）可能　（9）便宜"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "是小王的表哥，他姓张，比小王大三岁。"
+          },
+          "It is Xiao Wang's older male cousin; his surname is Zhang, and he is three years older than Xiao Wang."
+        ]
+      }
+    }
+  ]
+}

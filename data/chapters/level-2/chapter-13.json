@@ -1,0 +1,689 @@
+{
+  "schemaVersion": 2,
+  "id": "13",
+  "title": "门开着呢 (The Door Is Open)",
+  "words": [
+    {
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "aspect particle indicating a continuous state",
+      "shortMeaning": "ongoing state particle",
+      "usage": [
+        [
+          "Placed right after a verb to show a lasting state: ",
+          {
+            "pattern": "Verb + 着 (+ 呢)"
+          },
+          " (门开着呢, 灯亮着, 穿着红衣服)."
+        ],
+        [
+          "Used in existential sentences: ",
+          {
+            "pattern": "Place + Verb + 着 + noun"
+          },
+          " (桌子上放着一本书)."
+        ],
+        "Always neutral tone (zhe) here. Negated with 没: 门没开着 (The door isn't open)."
+      ],
+      "examples": [
+        {
+          "zh": "门开着呢，请直接进来吧。",
+          "pinyin": "Mén kāi zhe ne, qǐng zhíjiē jìnlái ba.",
+          "en": "The door is open—please come right in."
+        },
+        {
+          "zh": "桌子上放着一杯热茶和两本书。",
+          "pinyin": "Zhuōzi shàng fàng zhe yì bēi rè chá hé liǎng běn shū.",
+          "en": "On the table sit a cup of hot tea and two books."
+        }
+      ]
+    },
+    {
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hand",
+      "shortMeaning": "hand",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (一只手, one hand) or ",
+          {
+            "pattern": "双"
+          },
+          " (一双手, a pair of hands)."
+        ],
+        "Common everyday phrases: 洗手 (wash hands), 手里拿着 (holding in one's hand), 左手 / 右手.",
+        "Also appears in 手表 (wristwatch; Ch 3) and 手机 (cell phone; Ch 10)."
+      ],
+      "examples": [
+        {
+          "zh": "他手里拿着一支铅笔和一个本子。",
+          "pinyin": "Tā shǒu lǐ ná zhe yì zhī qiānbǐ hé yí gè běnzi.",
+          "en": "He is holding a pencil and a notebook in his hand."
+        },
+        {
+          "zh": "外面太冷了，我的手都冻红了。",
+          "pinyin": "Wàimiàn tài lěng le, wǒ de shǒu dōu dòng hóng le.",
+          "en": "It's so cold outside that my hands have turned red from the cold."
+        }
+      ]
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hold, to take, to bring",
+      "shortMeaning": "to hold, to take",
+      "usage": [
+        [
+          "Used for holding or picking up something by hand: ",
+          {
+            "pattern": "手里拿着"
+          },
+          " (holding in hand), 拿书 (take/bring a book)."
+        ],
+        "Common polite request: 请帮我拿一下这个包 (Please hold this bag for me for a moment).",
+        "Compare with 带 (to bring along with you, e.g., 带伞, 带护照)."
+      ],
+      "examples": [
+        {
+          "zh": "那个笑着说话的女孩手里拿着一束花。",
+          "pinyin": "Nàge xiào zhe shuōhuà de nǚhái shǒu lǐ ná zhe yí shù huā.",
+          "en": "That girl talking with a smile is holding a bouquet of flowers in her hand."
+        },
+        {
+          "zh": "你的东西太多了，我帮你拿一个箱子吧。",
+          "pinyin": "Nǐ de dōngxi tài duō le, wǒ bāng nǐ ná yí gè xiāngzi ba.",
+          "en": "You have too many things; let me carry a suitcase for you."
+        }
+      ]
+    },
+    {
+      "hanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "pencil",
+      "shortMeaning": "pencil",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "支"
+          },
+          ": 一支铅笔 (one pencil), 两支铅笔 (two pencils)."
+        ],
+        "Common collocation: 用铅笔写字 (write with a pencil).",
+        "Compare with 钢笔 (fountain pen) and 圆珠笔 (ballpoint pen)."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上放着三支铅笔和一块橡皮。",
+          "pinyin": "Zhuōzi shàng fàng zhe sān zhī qiānbǐ hé yí kuài xiàngpí.",
+          "en": "Three pencils and an eraser are lying on the table."
+        },
+        {
+          "zh": "小学生刚开始学写汉字的时候，常用铅笔写。",
+          "pinyin": "Xiǎoxuéshēng gāng kāishǐ xué xiě Hànzì de shíhou, cháng yòng qiānbǐ xiě.",
+          "en": "When primary school students first start learning to write Chinese characters, they often write with a pencil."
+        }
+      ]
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "class (group of students); shift",
+      "shortMeaning": "class",
+      "usage": [
+        [
+          "Refers to a class of students: ",
+          {
+            "pattern": "我们班"
+          },
+          " (our class), 汉语班 (Chinese class), 全班 (the whole class)."
+        ],
+        "Measure word is 个: 一个班 (one class). Compare with 课 (a lesson/class period).",
+        "Also appears in 上班 (go to work; Ch 9) and 下班 (get off work)."
+      ],
+      "examples": [
+        {
+          "zh": "我们班有二十个学生，大家关系都很好。",
+          "pinyin": "Wǒmen bān yǒu èrshí gè xuésheng, dàjiā guānxi dōu hěn hǎo.",
+          "en": "There are twenty students in our class, and everyone gets along very well."
+        },
+        {
+          "zh": "她是这个汉语班里学习最认真的同学。",
+          "pinyin": "Tā shì zhège Hànyǔ bān lǐ xuéxí zuì rènzhēn de tóngxué.",
+          "en": "She is the most diligent classmate in this Chinese class."
+        }
+      ]
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "zhǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to grow, to develop; to look (a certain way)",
+      "shortMeaning": "to grow",
+      "usage": [
+        [
+          "Verb meaning 'to grow': ",
+          {
+            "pattern": "长大"
+          },
+          " (grow up), ",
+          {
+            "pattern": "长高"
+          },
+          " (grow taller), 长得很快 (grow very fast)."
+        ],
+        [
+          "With 得 + adj., describes someone's appearance: ",
+          {
+            "pattern": "长得很像"
+          },
+          " (look very alike), 长得很漂亮 (be very pretty)."
+        ],
+        "Polyphone note: here 长 is zhǎng (3rd tone, verb 'to grow'); do not confuse with Chapter 4's 长 cháng (2nd tone, adjective 'long')."
+      ],
+      "examples": [
+        {
+          "zh": "一年没见，这个孩子长高了很多！",
+          "pinyin": "Yì nián méi jiàn, zhège háizi zhǎng gāo le hěn duō!",
+          "en": "We haven't met for a year, and this child has grown so much taller!"
+        },
+        {
+          "zh": "她和她妈妈长得很像，都有一双大眼睛。",
+          "pinyin": "Tā hé tā māma zhǎng de hěn xiàng, dōu yǒu yì shuāng dà yǎnjing.",
+          "en": "She and her mother look very much alike; both have big eyes."
+        }
+      ]
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to smile, to laugh",
+      "shortMeaning": "to smile, to laugh",
+      "usage": [
+        [
+          "Common pattern with 着: ",
+          {
+            "pattern": "笑着说话"
+          },
+          " (speak with a smile), 笑着对我说 (said to me smilingly)."
+        ],
+        "Can mean either a gentle smile (微笑) or laughing aloud (大笑).",
+        "Opposite emotion verb is 哭 (to cry)."
+      ],
+      "examples": [
+        {
+          "zh": "王老师总是笑着和同学们说话，大家都很喜欢她。",
+          "pinyin": "Wáng lǎoshī zǒngshì xiào zhe hé tóngxuémen shuōhuà, dàjiā dōu hěn xǐhuan tā.",
+          "en": "Teacher Wang always talks to the classmates with a smile, and everyone likes her very much."
+        },
+        {
+          "zh": "听到这个好消息，大家都开心地笑了。",
+          "pinyin": "Tīngdào zhège hǎo xiāoxi, dàjiā dōu kāixīn de xiào le.",
+          "en": "Hearing this good news, everyone laughed happily."
+        }
+      ]
+    },
+    {
+      "hanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hotel",
+      "shortMeaning": "hotel",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "家"
+          },
+          ": 一家宾馆 (one hotel), 住宾馆 (stay at a hotel)."
+        ],
+        "Common everyday word for a hotel or guesthouse when traveling.",
+        "Also common in modern Chinese: 酒店 (hotel)."
+      ],
+      "examples": [
+        {
+          "zh": "这家宾馆离火车站很近，房间又大又干净。",
+          "pinyin": "Zhè jiā bīnguǎn lí huǒchēzhàn hěn jìn, fángjiān yòu dà yòu gānjìng.",
+          "en": "This hotel is very close to the train station, and the rooms are big and clean."
+        },
+        {
+          "zh": "请问，去和平宾馆怎么走？",
+          "pinyin": "Qǐngwèn, qù Hépíng Bīnguǎn zěnme zǒu?",
+          "en": "Excuse me, how do I get to the Peace Hotel?"
+        }
+      ]
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "straight (ahead); all along, continuously",
+      "shortMeaning": "straight; all along",
+      "usage": [
+        [
+          "For directions, means 'straight ahead': ",
+          {
+            "pattern": "一直往前走"
+          },
+          " (walk straight ahead)."
+        ],
+        [
+          "For time, means 'all along / continuously': ",
+          {
+            "pattern": "一直下雨"
+          },
+          " (keep raining), 我一直住在北京 (I've lived in Beijing all along)."
+        ],
+        "Note tone sandhi: 一 is 4th tone (yì) before 2nd-tone zhí."
+      ],
+      "examples": [
+        {
+          "zh": "从这里一直往前走，到路口往右转就是宾馆。",
+          "pinyin": "Cóng zhèlǐ yìzhí wǎng qián zǒu, dào lùkǒu wǎng yòu zhuǎn jiùshì bīnguǎn.",
+          "en": "Walk straight ahead from here, turn right at the intersection, and there's the hotel."
+        },
+        {
+          "zh": "从早上到现在，外面一直在下雪。",
+          "pinyin": "Cóng zǎoshang dào xiànzài, wàimiàn yìzhí zài xiàxuě.",
+          "en": "From morning until now, it has been snowing continuously outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "to, towards (direction)",
+      "shortMeaning": "towards",
+      "usage": [
+        [
+          "Placed before a direction and verb: ",
+          {
+            "pattern": "往 + direction + verb"
+          },
+          " (往前走, 往左转, 往右看)."
+        ],
+        "Essential for giving street directions: 一直往前走，然后在路口往右转.",
+        "Similar to 向 (towards)."
+      ],
+      "examples": [
+        {
+          "zh": "前面那个路口往左转，走两百米就到了。",
+          "pinyin": "Qiánmiàn nàge lùkǒu wǎng zuǒ zhuǎn, zǒu liǎngbǎi mǐ jiù dào le.",
+          "en": "Turn left at that intersection ahead, walk 200 metres, and you're there."
+        },
+        {
+          "zh": "你往右边看，那家红色的店就是书店。",
+          "pinyin": "Nǐ wǎng yòubian kàn, nà jiā hóngsè de diàn jiùshì shūdiàn.",
+          "en": "Look to the right—that red shop is the bookstore."
+        }
+      ]
+    },
+    {
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "crossing, intersection",
+      "shortMeaning": "intersection",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个路口 (one intersection), 前面那个路口 (that intersection ahead)."
+        ],
+        "Literally 'road mouth' (路 + 口). Common phrase: 十字路口 (crossroads).",
+        "Frequently paired with 往 and 转 when giving directions."
+      ],
+      "examples": [
+        {
+          "zh": "一直往前走，在第二个路口往右转。",
+          "pinyin": "Yìzhí wǎng qián zǒu, zài dì-èr gè lùkǒu wǎng yòu zhuǎn.",
+          "en": "Walk straight ahead and turn right at the second intersection."
+        },
+        {
+          "zh": "路口旁边有一家咖啡馆，我们在那里见面吧。",
+          "pinyin": "Lùkǒu pángbiān yǒu yì jiā kāfēiguǎn, wǒmen zài nàli jiànmiàn ba.",
+          "en": "There's a café next to the intersection; let's meet there."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "着 · 手 · 拿 · 铅笔 · 班 · 长 · 笑 · 宾馆 · 一直 · 往 · 路口"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "门开",
+            {
+              "blank": ""
+            },
+            "呢，你直接进来吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面太冷了，我的",
+            {
+              "blank": ""
+            },
+            "都冻红了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你的箱子太重了，我帮你",
+            {
+              "blank": ""
+            },
+            "一个吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "桌子上放着两支",
+            {
+              "blank": ""
+            },
+            "和一个笔记本。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们",
+            {
+              "blank": ""
+            },
+            "有二十名学生，大家都很友好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一年没见，这个孩子",
+            {
+              "blank": ""
+            },
+            "高了很多！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王老师总是",
+            {
+              "blank": ""
+            },
+            "着和同学们说话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们去上海旅游的时候，住了一家很干净的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从早上到现在，外面",
+            {
+              "blank": ""
+            },
+            "在下雨，还没停。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "右边看，那家店就是我们要找的书店。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "往前走一百米，在前面的",
+            {
+              "blank": ""
+            },
+            "往左转就到了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "着（门开着呢…… The door is open…）",
+            "手（……我的手都冻红了。 …my hands have turned red from the cold.）",
+            "拿（……我帮你拿一个吧。 …let me carry one for you.）",
+            "铅笔（……放着两支铅笔…… …two pencils are lying…）",
+            "班（我们班有二十名学生…… Our class has twenty students…）",
+            "长（……这个孩子长高了很多！ …this child has grown much taller!）",
+            "笑（王老师总是笑着和同学们说话。 Teacher Wang always talks to the classmates with a smile.）",
+            "宾馆（……住了一家很干净的宾馆。 …stayed at a very clean hotel.）",
+            "一直（……外面一直在下雨…… …it has been raining continuously outside…）",
+            "往（你往右边看…… Look to the right…）",
+            "路口（……在前面的路口往左转就到了。 …turn left at the intersection ahead and you're there.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “The door is open; please come right in.”",
+        "Translate into Chinese: “Walk straight ahead, and turn right at the intersection.”",
+        "Translate into Chinese: “She and her mother look very much alike.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "他手里拿着一支铅笔和一个本子。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这家宾馆离火车站很近。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "桌子上放（　）一杯热茶。"
+          },
+          " A. 着　B. 得　C. 往"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "一年没见，小树（　）高了很多。"
+          },
+          " A. 长　B. 拿　C. 笑"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "从这里（　）往前走两百米就是银行。"
+          },
+          " A. 一直　B. 路口　C. 宾馆"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她买了一（　）新铅笔。"
+          },
+          " A. 支　B. 辆　C. 件"
+        ],
+        [
+          "Explain the two readings and meanings of ",
+          {
+            "zh": "长"
+          },
+          " (Chapter 4 vs Chapter 13) with one short example for each."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "门开着呢，请直接进来吧。",
+          "一直往前走，在路口往右转。",
+          "她和她妈妈长得很像。",
+          "He is holding a pencil and a notebook in his hand.",
+          "This hotel is very close to the train station.",
+          "A. 着（放着 = is placed/lying there）",
+          "A. 长（长高 = zhǎng gāo, grow taller）",
+          "A. 一直（一直往前走 = walk straight ahead）",
+          "A. 支（一支铅笔 = one pencil）",
+          "In Chapter 4, 长 is cháng (2nd tone, adjective 'long'): 这条路很长. In Chapter 13, 长 is zhǎng (3rd tone, verb 'to grow / look like'): 孩子长高了 / 她长得很像妈妈."
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            "请问，去和平",
+            {
+              "blank": "（1）"
+            },
+            "怎么走？"
+          ]
+        },
+        {
+          "speaker": "路人",
+          "text": [
+            "从这里",
+            {
+              "blank": "（2）"
+            },
+            {
+              "blank": "（3）"
+            },
+            "前走，到前面第二个",
+            {
+              "blank": "（4）"
+            },
+            "再右转，就在马路左边。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "太谢谢您了！对了，您看见一位",
+            {
+              "blank": "（5）"
+            },
+            "里",
+            {
+              "blank": "（6）"
+            },
+            {
+              "blank": "（7）"
+            },
+            "一盒",
+            {
+              "blank": "（8）"
+            },
+            "的女生吗？她是我们",
+            {
+              "blank": "（9）"
+            },
+            "的新同学。"
+          ]
+        },
+        {
+          "speaker": "路人",
+          "text": [
+            "看见了！她正",
+            {
+              "blank": "（10）"
+            },
+            "着在前面等你呢。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "宾馆 · 一直 · 往 · 路口 · 手 · 拿 · 着 · 铅笔 · 班 · 笑"
+        },
+        ". Then answer: ",
+        {
+          "zh": "怎么去和平宾馆？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）宾馆　（2）一直　（3）往　（4）路口　（5）手　（6）拿　（7）着　（8）铅笔　（9）班　（10）笑"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "从这里一直往前走，到前面第二个路口右转，就在马路左边。"
+          },
+          "Walk straight ahead from here, turn right at the second intersection ahead, and it's on the left side of the road."
+        ]
+      }
+    }
+  ]
+}

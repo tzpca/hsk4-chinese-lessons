@@ -510,3 +510,66 @@ test.describe("Word popover matching accuracy", () => {
 function chaptersIds() {
   return chapters().map((c) => c.id);
 }
+
+/* Level 2 (Chapters 01-15) popover audit: guards in LEVEL_GUARDS["2"] and 长 readings. */
+test.describe("Level 2 word popover audit", () => {
+  async function level2Links(page, chapter) {
+    await open(page, lessonPath(chapter, "2"), "section.word");
+    await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
+    return page.evaluate(() => {
+      const out = [];
+      document.querySelectorAll(".word-ref").forEach((b) => {
+        let unit = b.parentElement;
+        while (unit && !unit.matches("li, p, td, h3, h4, dd, dt")) unit = unit.parentElement;
+        unit = unit || b.parentElement;
+        let text = "", start = -1;
+        const walker = document.createTreeWalker(unit, NodeFilter.SHOW_TEXT);
+        let n;
+        while ((n = walker.nextNode())) {
+          if (start === -1 && b.contains(n)) start = text.length;
+          text += n.nodeValue;
+        }
+        out.push({ word: b.getAttribute("data-word"), flagId: b.getAttribute("data-flag-id"), start, text });
+      });
+      return out;
+    });
+  }
+  const ids = Array.from({ length: 15 }, (_, i) => String(i + 1).padStart(2, "0"));
+
+  test("Level 2 guards remove the audited false links across all 15 chapters", async ({ page }) => {
+    test.skip(!(await hasSegmenter(page)), "needs Intl.Segmenter");
+    const found = { duiLe: 0, duiStandalone: 0, duiCited: 0, dei: 0, zhao: 0, men: 0 };
+    let de = 0, chang = 0;
+    for (const c of ids) {
+      const links = await level2Links(page, c);
+      for (const l of links) {
+        const next = l.text.charAt(l.start + 1);
+        const prev = l.start > 0 ? l.text.charAt(l.start - 1) : "";
+        if (l.word === "对" && next === "了") found.duiLe++;
+        if (l.word === "对" && (next === "，" || next === "！")) found.duiStandalone++;
+        if (l.word === "对" && l.text.slice(l.start, l.start + 12) === "对 (correct).") found.duiCited++;
+        if (l.word === "得" && prev === "我") found.dei++;
+        if (l.word === "着" && prev === "冻") found.zhao++;
+        if (l.word === "门" && l.text.slice(l.start - 1, l.start + 5) === "你门的时候") found.men++;
+        if (l.word === "得") de++;
+        if (l.word === "长") chang++;
+      }
+    }
+    expect(found).toEqual({ duiLe: 0, duiStandalone: 0, duiCited: 0, dei: 0, zhao: 0, men: 0 });
+    expect(de, "Level 2 得 de links remain").toBeGreaterThan(0);
+    expect(chang).toBe(35);
+  });
+
+  test("Level 2 长 links resolve cháng and zhǎng, including explicit pinyin labels", async ({ page }) => {
+    const c4 = (await level2Links(page, "04")).filter((l) => l.word === "长");
+    const labelled4 = c4.filter((l) => l.text.slice(l.start).startsWith("长 as zhǎng"));
+    expect(labelled4.map((l) => l.flagId)).toEqual(["长:zhǎng"]);
+    expect(c4.filter((l) => !l.text.slice(l.start).startsWith("长 as zhǎng")).every((l) => l.flagId === "长:cháng")).toBe(true);
+    const c13 = (await level2Links(page, "13")).filter((l) => l.word === "长");
+    expect(c13.filter((l) => /^长 cháng|^长 is cháng/.test(l.text.slice(l.start))).map((l) => l.flagId)).toEqual(["长:cháng", "长:cháng"]);
+    const labelled13 = c13.filter((l) => l.text.slice(l.start).startsWith("长 is zhǎng"));
+    expect(labelled13.length).toBeGreaterThan(0);
+    expect(labelled13.every((l) => l.flagId === "长:zhǎng")).toBe(true);
+    expect(c13.some((l) => l.flagId === "长:zhǎng")).toBe(true);
+  });
+});

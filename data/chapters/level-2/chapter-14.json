@@ -1,0 +1,487 @@
+{
+  "schemaVersion": 2,
+  "id": "14",
+  "title": "你看过那个电影吗 (Have You Seen That Movie?)",
+  "words": [
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒuyìsi",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "interesting, fun",
+      "shortMeaning": "interesting",
+      "usage": [
+        [
+          "Describes something enjoyable or engaging: ",
+          {
+            "pattern": "很有意思"
+          },
+          " (very interesting), 真有意思 (really fun)."
+        ],
+        "Negated with 没: 没意思 (boring / not interesting).",
+        "Literally 'has meaning' (有 + 意思). Remember 意思 (meaning; Ch 5)."
+      ],
+      "examples": [
+        {
+          "zh": "昨天我看了一部中国电影，非常有意思。",
+          "pinyin": "Zuótiān wǒ kàn le yí bù Zhōngguó diànyǐng, fēicháng yǒu yìsi.",
+          "en": "Yesterday I watched a Chinese movie; it was very interesting."
+        },
+        {
+          "zh": "这本书虽然有点儿厚，但是故事很有意思。",
+          "pinyin": "Zhè běn shū suīrán yǒudiǎnr hòu, dànshì gùshi hěn yǒu yìsi.",
+          "en": "Although this book is a bit thick, the story is very interesting."
+        }
+      ]
+    },
+    {
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "but, yet",
+      "shortMeaning": "but",
+      "usage": [
+        [
+          "Often paired with 虽然: ",
+          {
+            "pattern": "虽然……，但是……"
+          },
+          " (Although…, [yet]…)."
+        ],
+        "Unlike English, Chinese normally uses both 虽然 and 但是 together in the same sentence.",
+        "Can also be used alone to introduce a contrast: 我想去，但是今天太忙了."
+      ],
+      "examples": [
+        {
+          "zh": "今天虽然天气有点儿冷，但是出了太阳，很晴朗。",
+          "pinyin": "Jīntiān suīrán tiānqì yǒudiǎnr lěng, dànshì chū le tàiyáng, hěn qínglǎng.",
+          "en": "Although the weather is a bit cold today, the sun came out and it's very clear."
+        },
+        {
+          "zh": "我很想去北京玩儿，但是今年工作太忙了。",
+          "pinyin": "Wǒ hěn xiǎng qù Běijīng wánr, dànshì jīnnián gōngzuò tài máng le.",
+          "en": "I really want to go to Beijing for fun, but work is too busy this year."
+        }
+      ]
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "although, though",
+      "shortMeaning": "although",
+      "usage": [
+        [
+          "Introduces a concession clause, paired with 但是: ",
+          {
+            "pattern": "虽然……，但是……"
+          },
+          "."
+        ],
+        "Can go either before or after the subject: 虽然他很忙…… / 他虽然很忙…….",
+        "Compare with 因为……，所以…… (cause and result; Ch 6)."
+      ],
+      "examples": [
+        {
+          "zh": "虽然我只去过一次上海，但是我很喜欢那个城市。",
+          "pinyin": "Suīrán wǒ zhǐ qù guo yí cì Shànghǎi, dànshì wǒ hěn xǐhuan nàge chéngshì.",
+          "en": "Although I've only been to Shanghai once, I like that city very much."
+        },
+        {
+          "zh": "他虽然学汉语的时间不长，但是说得很流利。",
+          "pinyin": "Tā suīrán xué Hànyǔ de shíjiān bù cháng, dànshì shuō de hěn liúlì.",
+          "en": "Although he hasn't studied Chinese for long, he speaks very fluently."
+        }
+      ]
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for times or occurrences",
+      "shortMeaning": "time (occurrence)",
+      "usage": [
+        [
+          "Counts how many times an action happens: ",
+          {
+            "pattern": "一次"
+          },
+          " (once), 两次 (twice), 很多次 (many times)."
+        ],
+        "Often used with 过 (past experience): 我去过三次北京 (I have been to Beijing three times).",
+        "Also used in 第一次 (first time), 上次 (last time), 下次 (next time)."
+      ],
+      "examples": [
+        {
+          "zh": "那个电影太有意思了，我已经看过两次了。",
+          "pinyin": "Nàge diànyǐng tài yǒu yìsi le, wǒ yǐjīng kàn guo liǎng cì le.",
+          "en": "That movie is so interesting—I've already seen it twice."
+        },
+        {
+          "zh": "这是我第三次来这家饭馆吃饭。",
+          "pinyin": "Zhè shì wǒ dìsān cì lái zhè jiā fànguǎn chīfàn.",
+          "en": "This is my third time coming to this restaurant to eat."
+        }
+      ]
+    },
+    {
+      "hanzi": "玩儿",
+      "pinyin": "wánr",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to play, to have fun, to hang out",
+      "shortMeaning": "to play, have fun",
+      "usage": [
+        [
+          "Everyday northern Chinese form with erhua (儿): ",
+          {
+            "pattern": "去公园玩儿"
+          },
+          " (go have fun at the park), 玩儿得很开心 (had a great time)."
+        ],
+        "Pronounced as one r-colored syllable: wánr. In southern China, people simply say 玩 (wán).",
+        "Used for both kids playing and adults hanging out or sightseeing."
+      ],
+      "examples": [
+        {
+          "zh": "星期天天气很好，我们一起去公园玩儿吧。",
+          "pinyin": "Xīngqītiān tiānqì hěn hǎo, wǒmen yìqǐ qù gōngyuán wánr ba.",
+          "en": "The weather is nice on Sunday; let's go have fun in the park together."
+        },
+        {
+          "zh": "假期的时候，我们一家人去海边玩儿了三天。",
+          "pinyin": "Jiàqī de shíhou, wǒmen yìjiārén qù hǎibiān wánr le sān tiān.",
+          "en": "During the holiday, our whole family went to the beach to have fun for three days."
+        }
+      ]
+    },
+    {
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sunny, clear (weather)",
+      "shortMeaning": "sunny, clear",
+      "usage": [
+        [
+          "Describes clear, sunny skies: ",
+          {
+            "pattern": "晴天"
+          },
+          " (sunny day), 天晴了 (The sky has cleared up)."
+        ],
+        "Common weather forecast expression: 明天晴，二十度.",
+        "Opposite is 阴 (overcast, cloudy; Ch 15)."
+      ],
+      "examples": [
+        {
+          "zh": "下了一上午雨，下午终于天晴了。",
+          "pinyin": "Xià le yí shàngwǔ yǔ, xiàwǔ zhōngyú tiān qíng le.",
+          "en": "It rained all morning, and the sky finally cleared up in the afternoon."
+        },
+        {
+          "zh": "天气预报说明天是晴天，很适合去外面玩儿。",
+          "pinyin": "Tiānqì yùbào shuō míngtiān shì qíngtiān, hěn shìhé qù wàimiàn wánr.",
+          "en": "The weather forecast says tomorrow will be sunny—great for going out to have fun."
+        }
+      ]
+    },
+    {
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "hundred",
+      "shortMeaning": "hundred",
+      "usage": [
+        [
+          "Used directly after digits: ",
+          {
+            "pattern": "一百"
+          },
+          " (100), 二百 / 两百 (200), 五百 (500)."
+        ],
+        "With a zero in the tens place, insert 零: 一百零五 (105), 三百零八 (308).",
+        "Compare with 千 (thousand; Ch 3)."
+      ],
+      "examples": [
+        {
+          "zh": "这件红色的外套只要两百块钱，真便宜。",
+          "pinyin": "Zhè jiàn hóngsè de wàitào zhǐ yào liǎngbǎi kuài qián, zhēn piányi.",
+          "en": "This red coat only costs 200 yuan—really cheap."
+        },
+        {
+          "zh": "从我家到地铁站大概有五百米。",
+          "pinyin": "Cóng wǒ jiā dào dìtiězhàn dàgài yǒu wǔbǎi mǐ.",
+          "en": "It is about 500 metres from my home to the subway station."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "有意思 · 但是 · 虽然 · 次 · 玩儿 · 晴 · 百"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那个中国电影非常",
+            {
+              "blank": ""
+            },
+            "，我想再看一遍。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服很好看，",
+            {
+              "blank": ""
+            },
+            "对我来说有点儿贵。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "今天天气很冷，但是我们还是去公园跑步了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我去过三",
+            {
+              "blank": ""
+            },
+            "北京，每次都很开心。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末没课，我们一起去游乐园",
+            {
+              "blank": ""
+            },
+            "吧！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "雨停了，天",
+            {
+              "blank": ""
+            },
+            "了，太阳出来了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双新鞋只要三",
+            {
+              "blank": ""
+            },
+            "块钱。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "有意思（那个中国电影非常有意思…… That Chinese movie is very interesting…）",
+            "但是（这件衣服很好看，但是……有点儿贵。 This piece of clothing is nice, but a bit expensive.）",
+            "虽然（虽然今天天气很冷，但是…… Although the weather is very cold today, yet…）",
+            "次（我去过三次北京…… I've been to Beijing three times…）",
+            "玩儿（……去游乐园玩儿吧！ …let's go have fun at the amusement park!）",
+            "晴（雨停了，天晴了…… The rain stopped and the sky cleared up…）",
+            "百（……只要三百块钱。 …only costs 300 yuan.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Although I have only been to Beijing once, I like it very much.”",
+        "Translate into Chinese: “That movie is very interesting; I've already seen it twice.”",
+        "Translate into Chinese: “Tomorrow is a sunny day; let's go have fun in the park.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这件红色的外套只要两百块钱。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "下了一上午雨，下午终于天晴了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）他学汉语的时间不长，但是说得很好。"
+          },
+          " A. 虽然　B. 因为　C. 但是"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这本书我一共看过两（　）。"
+          },
+          " A. 次　B. 百　C. 晴"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这本故事书真（　），我一下子就看完了。"
+          },
+          " A. 有意思　B. 虽然　C. 玩儿"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "从学校到书店大概有四（　）米。"
+          },
+          " A. 百　B. 次　C. 晴"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "虽然今天下雨，所以我没去公园。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "虽然我只去过一次北京，但是我很喜欢那里。",
+          "那个电影很有意思，我已经看过两次了。",
+          "明天是晴天，我们去公园玩儿吧。",
+          "This red coat only costs 200 yuan.",
+          "It rained all morning, and the sky finally cleared up in the afternoon.",
+          "A. 虽然（虽然……，但是…… = although…, yet…）",
+          "A. 次（看过两次 = read/seen twice）",
+          "A. 有意思（真有意思 = really interesting）",
+          "A. 百（四百米 = 400 metres）",
+          "因为今天下雨，所以我没去公园。（或：虽然今天下雨，但是我还是去公园了。Do not mix 虽然 with 所以.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "你看过那个新电影吗？听说非常",
+            {
+              "blank": "（1）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "看过，我已经看了两",
+            {
+              "blank": "（2）"
+            },
+            "了！",
+            {
+              "blank": "（3）"
+            },
+            "电影票有点儿贵，",
+            {
+              "blank": "（4）"
+            },
+            "故事真的很好看。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "票多少钱一张？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "两张加起来差不多一",
+            {
+              "blank": "（5）"
+            },
+            "块。对了，明天天气怎么样？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "天气预报说明天是",
+            {
+              "blank": "（6）"
+            },
+            "天，我们可以去郊外",
+            {
+              "blank": "（7）"
+            },
+            "！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "有意思 · 次 · 虽然 · 但是 · 百 · 晴 · 玩儿"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王看过几次那个新电影？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）有意思　（2）次　（3）虽然　（4）但是　（5）百　（6）晴　（7）玩儿"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王已经看过两次了。"
+          },
+          "Xiao Wang has already seen it twice."
+        ]
+      }
+    }
+  ]
+}

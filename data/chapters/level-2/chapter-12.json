@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 2,
+  "id": "12",
+  "title": "你穿得太少了 (You're Wearing Too Little)",
+  "words": [
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "structural particle used after a verb or an adjective to introduce a complement of result or degree",
+      "shortMeaning": "complement particle",
+      "usage": [
+        [
+          "Links a verb to a description of how or to what degree it is done: ",
+          {
+            "pattern": "Verb + 得 + 很/太/不 + adj."
+          },
+          " (穿得太少了, 跑得很快, 写得很好)."
+        ],
+        "If the verb has an object, repeat the verb before 得: 他说汉语说得很流利 (or 汉语说得很流利).",
+        "Always neutral tone (de) here. Do not confuse with 的 (noun modifier) or 地 (adverbial before a verb)."
+      ],
+      "examples": [
+        {
+          "zh": "外面下雪了，你穿得太少了，快加件外套吧。",
+          "pinyin": "Wàimiàn xiàxuě le, nǐ chuān de tài shǎo le, kuài jiā jiàn wàitào ba.",
+          "en": "It's snowing outside and you're wearing too little—hurry and put on a coat."
+        },
+        {
+          "zh": "我姐姐做饭做得非常好，全家人都爱吃。",
+          "pinyin": "Wǒ jiějie zuòfàn zuò de fēicháng hǎo, quánjiā rén dōu ài chī.",
+          "en": "My older sister cooks really well; the whole family loves eating her food."
+        }
+      ]
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "wife",
+      "shortMeaning": "wife",
+      "usage": [
+        [
+          "Standard, polite word for 'wife': ",
+          {
+            "pattern": "我妻子"
+          },
+          " (my wife), 他的妻子 (his wife)."
+        ],
+        "Paired with 丈夫 (husband; Ch 3). In casual speech, people also say 老婆.",
+        "Note the neutral tone on the second syllable: qīzi."
+      ],
+      "examples": [
+        {
+          "zh": "我妻子是一名中学老师，她非常喜欢学生。",
+          "pinyin": "Wǒ qīzi shì yì míng zhōngxué lǎoshī, tā fēicháng xǐhuan xuésheng.",
+          "en": "My wife is a middle school teacher; she likes her students very much."
+        },
+        {
+          "zh": "王先生和他的妻子每天晚饭后都去公园散步。",
+          "pinyin": "Wáng xiānsheng hé tā de qīzi měi tiān wǎnfàn hòu dōu qù gōngyuán sànbù.",
+          "en": "Mr. Wang and his wife go for a walk in the park after dinner every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "snow",
+      "shortMeaning": "snow",
+      "usage": [
+        [
+          "Verb for snowing is ",
+          {
+            "pattern": "下"
+          },
+          ": 下雪 (to snow), 下大雪 (snow heavily), 下雪了 (It's snowing)."
+        ],
+        "Measure word for a snowfall is 场: 一场大雪 (a heavy snowfall).",
+        "Common collocations: 白雪 (white snow), 看雪 (watch the snow), 堆雪人 (build a snowman)."
+      ],
+      "examples": [
+        {
+          "zh": "北京冬天经常下雪，下雪以后外面非常漂亮。",
+          "pinyin": "Běijīng dōngtiān jīngcháng xiàxuě, xiàxuě yǐhòu wàimiàn fēicháng piàoliang.",
+          "en": "It often snows in Beijing in winter, and it looks very beautiful outside after it snows."
+        },
+        {
+          "zh": "昨晚下了一场大雪，早上地上全是白色的。",
+          "pinyin": "Zuówǎn xià le yì chǎng dàxuě, zǎoshang dìshang quán shì báisè de.",
+          "en": "It snowed heavily last night, and this morning the ground is completely white."
+        }
+      ]
+    },
+    {
+      "hanzi": "零",
+      "pinyin": "líng",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "zero",
+      "shortMeaning": "zero",
+      "usage": [
+        [
+          "Used in temperatures: ",
+          {
+            "pattern": "零度"
+          },
+          " (0°C), ",
+          {
+            "pattern": "零下五度"
+          },
+          " (-5°C, five degrees below zero)."
+        ],
+        "Used as a placeholder in multi-digit numbers: 一百零五 (105), 两千零二十六 (2026).",
+        "Also read digit by digit in phone and room numbers: 房间号是三零二 (Room 302)."
+      ],
+      "examples": [
+        {
+          "zh": "今天外面太冷了，气温只有零下五度。",
+          "pinyin": "Jīntiān wàimiàn tài lěng le, qìwēn zhǐ yǒu língxià wǔ dù.",
+          "en": "It's freezing outside today; the temperature is only minus five degrees."
+        },
+        {
+          "zh": "这件新外套打折以后只要一百零八块钱。",
+          "pinyin": "Zhè jiàn xīn wàitào dǎzhé yǐhòu zhǐ yào yìbǎi líng bā kuài qián.",
+          "en": "After the discount, this new coat only costs 108 yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "度",
+      "pinyin": "dù",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "degree (of temperature)",
+      "shortMeaning": "degree (temp.)",
+      "usage": [
+        [
+          "Standard unit for temperature (Celsius in China): ",
+          {
+            "pattern": "二十度"
+          },
+          " (20°C), 零下十度 (-10°C)."
+        ],
+        "Common weather question: 今天多少度？ (What's the temperature today?).",
+        "Also used for angles (九十度) and kilowatt-hours of electricity."
+      ],
+      "examples": [
+        {
+          "zh": "今天天气很暖和，有二十度，不用穿大衣。",
+          "pinyin": "Jīntiān tiānqì hěn nuǎnhuo, yǒu èrshí dù, bú yòng chuān dàyī.",
+          "en": "The weather is very warm today—it's twenty degrees, so there's no need to wear a heavy coat."
+        },
+        {
+          "zh": "昨天才五度，今天一下子降到零度了。",
+          "pinyin": "Zuótiān cái wǔ dù, jīntiān yíxiàzi jiàng dào líng dù le.",
+          "en": "Yesterday it was only five degrees, and today it suddenly dropped to zero degrees."
+        }
+      ]
+    },
+    {
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to wear, to put on (clothes, shoes, socks)",
+      "shortMeaning": "to wear (clothes)",
+      "usage": [
+        [
+          "Used for garments and footwear: ",
+          {
+            "pattern": "穿衣服"
+          },
+          " (wear clothes), 穿鞋 (wear shoes), 穿外套 (wear a coat)."
+        ],
+        "To describe ongoing state of wearing, add 着: 她穿着一件红裙子.",
+        "Note: accessories like glasses, hats, and watches use 戴, not 穿."
+      ],
+      "examples": [
+        {
+          "zh": "冬天外面很冷，出门要多穿一点儿衣服。",
+          "pinyin": "Dōngtiān wàimiàn hěn lěng, chūmén yào duō chuān yìdiǎnr yīfu.",
+          "en": "It's very cold outside in winter; wear more clothes when you go out."
+        },
+        {
+          "zh": "她今天穿了一条白色的裙子，非常漂亮。",
+          "pinyin": "Tā jīntiān chuān le yì tiáo báisè de qúnzi, fēicháng piàoliang.",
+          "en": "She wore a white dress today and looks very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to enter, to come in, to go in",
+      "shortMeaning": "to enter",
+      "usage": [
+        [
+          "Basic verb for moving inward: ",
+          {
+            "pattern": "请进"
+          },
+          " (Please come in), 进房间 (enter the room), 进来 (come in), 进去 (go in)."
+        ],
+        "Opposite is 出 (to go/come out; Ch 2).",
+        "Same pronunciation as 近 (jìn, 'near') in this chapter—note the different characters and parts of speech."
+      ],
+      "examples": [
+        {
+          "zh": "外面太冷了，快进房间暖和一下吧。",
+          "pinyin": "Wàimiàn tài lěng le, kuài jìn fángjiān nuǎnhuo yíxià ba.",
+          "en": "It's too cold outside—hurry into the room to warm up."
+        },
+        {
+          "zh": "上课铃响了，同学们都走进了教室。",
+          "pinyin": "Shàngkè líng xiǎng le, tóngxuémen dōu zǒu jìn le jiàoshì.",
+          "en": "The class bell rang, and the classmates all walked into the classroom."
+        }
+      ]
+    },
+    {
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "younger brother",
+      "shortMeaning": "younger brother",
+      "usage": [
+        [
+          "Refers to a younger brother: ",
+          {
+            "pattern": "我弟弟"
+          },
+          " (my younger brother), 小弟弟 (little brother)."
+        ],
+        "Compare with 哥哥 (older brother), 姐姐 (older sister), and 妹妹 (younger sister).",
+        "Note the neutral tone on the second syllable: dìdi."
+      ],
+      "examples": [
+        {
+          "zh": "我弟弟比我小两岁，他今年上高中。",
+          "pinyin": "Wǒ dìdi bǐ wǒ xiǎo liǎng suì, tā jīnnián shàng gāozhōng.",
+          "en": "My younger brother is two years younger than me; he is in high school this year."
+        },
+        {
+          "zh": "弟弟很喜欢踢足球，每天放学都要踢一会儿。",
+          "pinyin": "Dìdi hěn xǐhuan tī zúqiú, měi tiān fàngxué dōu yào tī yíhuìr.",
+          "en": "My younger brother loves playing football and plays for a while every day after school."
+        }
+      ]
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "near, close",
+      "shortMeaning": "near, close",
+      "usage": [
+        [
+          "Describes short distance: ",
+          {
+            "pattern": "很近"
+          },
+          " (very close), 离学校很近 (very close to school)."
+        ],
+        "Opposite is 远 (far; Ch 7). Also appears in 最近 (recently).",
+        "Same pronunciation as 进 (jìn, 'to enter') in this chapter, but 近 is an adjective meaning 'near'."
+      ],
+      "examples": [
+        {
+          "zh": "我家离公司很近，走路只要十分钟。",
+          "pinyin": "Wǒ jiā lí gōngsī hěn jìn, zǒulù zhǐ yào shí fēnzhōng.",
+          "en": "My home is very close to the company; it only takes ten minutes on foot."
+        },
+        {
+          "zh": "这家超市离地铁站很近，买东西非常方便。",
+          "pinyin": "Zhè jiā chāoshì lí dìtiězhàn hěn jìn, mǎi dōngxi fēicháng fāngbiàn.",
+          "en": "This supermarket is very close to the subway station, so shopping is very convenient."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "得 · 妻子 · 雪 · 零 · 度 · 穿 · 进 · 弟弟 · 近"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她汉语说",
+            {
+              "blank": ""
+            },
+            "非常流利，大家都很佩服她。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王先生和他的",
+            {
+              "blank": ""
+            },
+            "每天晚上一起去散步。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "北京冬天经常下",
+            {
+              "blank": ""
+            },
+            "，公园里一片白色。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天太冷了，外面气温是",
+            {
+              "blank": ""
+            },
+            "下三度。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春天天气很舒服，白天大概有二十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面刮大风了，快多",
+            {
+              "blank": ""
+            },
+            "一件厚外套吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "！快到房间里来坐吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "比我小三岁，今年上初中。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我家离学校很",
+            {
+              "blank": ""
+            },
+            "，走路五分钟就到了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "得（她汉语说得非常流利…… She speaks Chinese very fluently…）",
+            "妻子（王先生和他的妻子…… Mr. Wang and his wife…）",
+            "雪（北京冬天经常下雪…… It often snows in Beijing in winter…）",
+            "零（……气温是零下三度。 …the temperature is minus three degrees.）",
+            "度（……白天大概有二十度。 …about twenty degrees during the day.）",
+            "穿（……快多穿一件厚外套吧。 …hurry and put on a thick coat.）",
+            "进（请进！ Please come in!）",
+            "弟弟（我弟弟比我小三岁…… My younger brother is three years younger than me…）",
+            "近（我家离学校很近…… My home is very close to school…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “You're wearing too little; hurry and put on a coat.”",
+        "Translate into Chinese: “It's minus five degrees outside today.”",
+        "Translate into Chinese: “My home is very close to the company.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我姐姐做饭做得非常好。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "外面下雪了，快进房间暖和一下吧。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他跑（　）很快，得了第一名。"
+          },
+          " A. 得　B. 的　C. 地"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "上课了，同学们都走（　）了教室。"
+          },
+          " A. 进　B. 近　C. 穿"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "地铁站离我家很（　），走路只要三分钟。"
+          },
+          " A. 近　B. 进　C. 零"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天外面有二十五（　），不用穿外套。"
+          },
+          " A. 度　B. 雪　C. 零"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "他说汉语得非常好。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你穿得太少了，快加件外套吧。",
+          "今天外面零下五度。",
+          "我家离公司很近。",
+          "My older sister cooks really well.",
+          "It's snowing outside; hurry into the room to warm up.",
+          "A. 得（Verb + 得 + 很快 introduces a degree complement）",
+          "A. 进（走进教室 = walk into the classroom）",
+          "A. 近（离我家很近 = very close to my home）",
+          "A. 度（二十五度 = 25 degrees）",
+          "他说汉语说得非常好。（或：他汉语说得非常好。When a verb has an object, repeat the verb before 得 or place the object first.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "妻子",
+          "text": [
+            "外面下",
+            {
+              "blank": "（1）"
+            },
+            "了，今天气温只有",
+            {
+              "blank": "（2）"
+            },
+            "下两",
+            {
+              "blank": "（3）"
+            },
+            "，你",
+            {
+              "blank": "（4）"
+            },
+            {
+              "blank": "（5）"
+            },
+            "太少了！"
+          ]
+        },
+        {
+          "speaker": "丈夫",
+          "text": [
+            "没关系，我的公司离家很",
+            {
+              "blank": "（6）"
+            },
+            "，走几分钟就到了。"
+          ]
+        },
+        {
+          "speaker": "妻子",
+          "text": [
+            "那也要加件大衣！对了，我",
+            {
+              "blank": "（7）"
+            },
+            "一会儿要来我们家吃午饭。"
+          ]
+        },
+        {
+          "speaker": "丈夫",
+          "text": [
+            "好啊，快让他",
+            {
+              "blank": "（8）"
+            },
+            "屋暖和暖和，别在门外冻着了。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "雪 · 零 · 度 · 穿 · 得 · 近 · 弟弟 · 进"
+        },
+        ". Then answer: ",
+        {
+          "zh": "今天外面天气怎么样？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）雪　（2）零　（3）度　（4）穿　（5）得　（6）近　（7）弟弟　（8）进"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "外面下雪了，气温只有零下两度，很冷。"
+          },
+          "It's snowing outside, and the temperature is only minus two degrees—very cold."
+        ]
+      }
+    }
+  ]
+}
