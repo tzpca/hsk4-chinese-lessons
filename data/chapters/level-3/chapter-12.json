@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 2,
+  "id": "12",
+  "title": "把重要的东西放在我这儿吧 (Leave the Important Things with Me)",
+  "words": [
+    {
+      "hanzi": "太阳",
+      "pinyin": "tàiyáng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sun",
+      "shortMeaning": "sun",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "太阳出来了"
+          },
+          " (the sun has come out), ",
+          {
+            "pattern": "晒太阳"
+          },
+          " (bask in the sun)."
+        ],
+        "太阳 is the sun itself; 阳光 (yángguāng) is sunlight."
+      ],
+      "examples": [
+        {
+          "zh": "早上太阳从东边出来，傍晚从西边落下。",
+          "pinyin": "Zǎoshang tàiyáng cóng dōngbiān chūlái, bàngwǎn cóng xībiān luòxià.",
+          "en": "In the morning the sun rises in the east, and in the evening it sets in the west."
+        },
+        {
+          "zh": "今天太阳很好，我们去公园晒晒太阳吧。",
+          "pinyin": "Jīntiān tàiyáng hěn hǎo, wǒmen qù gōngyuán shàishai tàiyáng ba.",
+          "en": "The sun is lovely today—let's go to the park and bask in it."
+        }
+      ]
+    },
+    {
+      "hanzi": "西",
+      "pinyin": "xī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "west",
+      "shortMeaning": "west",
+      "usage": [
+        [
+          "Direction word: ",
+          {
+            "pattern": "西边"
+          },
+          " (xībian, the west side), ",
+          {
+            "pattern": "往西走"
+          },
+          " (walk west)."
+        ],
+        "Opposite of 东 (dōng, east). 西方 also means 'the West' as in Western countries."
+      ],
+      "examples": [
+        {
+          "zh": "火车站在城市的西边，坐地铁二十分钟就到。",
+          "pinyin": "Huǒchēzhàn zài chéngshì de xībian, zuò dìtiě èrshí fēnzhōng jiù dào.",
+          "en": "The train station is on the west side of the city, twenty minutes by subway."
+        },
+        {
+          "zh": "从这儿往西走，就能看到那家银行。",
+          "pinyin": "Cóng zhèr wǎng xī zǒu, jiù néng kàndào nà jiā yínháng.",
+          "en": "Walk west from here and you will see that bank."
+        }
+      ]
+    },
+    {
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to get angry; angry",
+      "shortMeaning": "to get angry",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "生 + person + 的气"
+          },
+          " or ",
+          {
+            "pattern": "对/跟 + person + 生气"
+          },
+          "."
+        ],
+        "Separable: 生他的气 (be angry with him). 别生气 (Don't be angry)."
+      ],
+      "examples": [
+        {
+          "zh": "我迟到了半个小时，妈妈有点儿生气。",
+          "pinyin": "Wǒ chídào le bàn ge xiǎoshí, māma yǒudiǎnr shēngqì.",
+          "en": "I was half an hour late, and Mom was a little angry."
+        },
+        {
+          "zh": "别生气了，我不是故意忘记的。",
+          "pinyin": "Bié shēngqì le, wǒ bú shì gùyì wàngjì de.",
+          "en": "Don't be angry—I didn't forget on purpose."
+        }
+      ]
+    },
+    {
+      "hanzi": "行李箱",
+      "pinyin": "xínglixiāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "suitcase, luggage",
+      "shortMeaning": "suitcase",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个行李箱 (a suitcase)."
+        ],
+        "行李 (xíngli) is luggage in general; 行李箱 is the suitcase itself."
+      ],
+      "examples": [
+        {
+          "zh": "我的行李箱太重了，你能帮我拿一下吗？",
+          "pinyin": "Wǒ de xínglixiāng tài zhòng le, nǐ néng bāng wǒ ná yíxià ma?",
+          "en": "My suitcase is too heavy—could you help me carry it for a moment?"
+        },
+        {
+          "zh": "出发以前，请检查一下行李箱里有没有护照。",
+          "pinyin": "Chūfā yǐqián, qǐng jiǎnchá yíxià xínglixiāng lǐ yǒu méiyǒu hùzhào.",
+          "en": "Before leaving, please check whether your passport is in the suitcase."
+        }
+      ]
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "oneself, self",
+      "shortMeaning": "oneself",
+      "usage": [
+        [
+          "Refers back to the subject: ",
+          {
+            "pattern": "我自己"
+          },
+          " (myself), ",
+          {
+            "pattern": "他自己"
+          },
+          " (himself)."
+        ],
+        "自己的 (one's own): 自己的包 (one's own bag)."
+      ],
+      "examples": [
+        {
+          "zh": "这些事情我自己能做好，不用担心。",
+          "pinyin": "Zhèxiē shìqing wǒ zìjǐ néng zuòhǎo, búyòng dānxīn.",
+          "en": "I can handle these things myself—no need to worry."
+        },
+        {
+          "zh": "请把自己的护照放在包里。",
+          "pinyin": "Qǐng bǎ zìjǐ de hùzhào fàng zài bāo lǐ.",
+          "en": "Please put your own passport in your bag."
+        }
+      ]
+    },
+    {
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bag",
+      "shortMeaning": "bag",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个包 (a bag)."
+        ],
+        "Common compounds: 书包 (schoolbag), 背包 (backpack), 钱包 (wallet)."
+      ],
+      "examples": [
+        {
+          "zh": "我的包里有护照和一张银行卡。",
+          "pinyin": "Wǒ de bāo lǐ yǒu hùzhào hé yì zhāng yínhángkǎ.",
+          "en": "There is a passport and a bank card in my bag."
+        },
+        {
+          "zh": "她买了一个新包，颜色很漂亮。",
+          "pinyin": "Tā mǎi le yí ge xīn bāo, yánsè hěn piàoliang.",
+          "en": "She bought a new bag, and the color is very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to discover, to find, to realize",
+      "shortMeaning": "to discover, to find",
+      "usage": [
+        [
+          "Takes a noun or a clause: ",
+          {
+            "pattern": "发现 + noun/clause"
+          },
+          " (发现护照不见了 discover that the passport is missing)."
+        ],
+        "Often used when noticing something unexpectedly."
+      ],
+      "examples": [
+        {
+          "zh": "到了机场，我才发现护照忘在家里了。",
+          "pinyin": "Dào le jīchǎng, wǒ cái fāxiàn hùzhào wàng zài jiālǐ le.",
+          "en": "Only after arriving at the airport did I realize I had left my passport at home."
+        },
+        {
+          "zh": "他发现行李箱旁边放着一个黑色的包。",
+          "pinyin": "Tā fāxiàn xínglixiāng pángbiān fàngzhe yí ge hēisè de bāo.",
+          "en": "He noticed a black bag sitting next to the suitcase."
+        }
+      ]
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "passport",
+      "shortMeaning": "passport",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "本"
+          },
+          " (běn): 一本护照 (a passport)."
+        ],
+        "Common verbs: 办护照 (apply for a passport), 带护照 (bring a passport)."
+      ],
+      "examples": [
+        {
+          "zh": "出国旅游一定要带护照。",
+          "pinyin": "Chūguó lǚyóu yídìng yào dài hùzhào.",
+          "en": "You must bring your passport when traveling abroad."
+        },
+        {
+          "zh": "我的护照在行李箱里，你帮我拿一下吧。",
+          "pinyin": "Wǒ de hùzhào zài xínglixiāng lǐ, nǐ bāng wǒ ná yíxià ba.",
+          "en": "My passport is in the suitcase—please get it for me."
+        }
+      ]
+    },
+    {
+      "hanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take off (of an airplane)",
+      "shortMeaning": "to take off",
+      "usage": [
+        [
+          "Used for planes: ",
+          {
+            "pattern": "飞机起飞"
+          },
+          " (the plane takes off)."
+        ],
+        "Opposite is 降落 (jiàngluò, to land)."
+      ],
+      "examples": [
+        {
+          "zh": "飞机十点起飞，我们八点到机场吧。",
+          "pinyin": "Fēijī shí diǎn qǐfēi, wǒmen bā diǎn dào jīchǎng ba.",
+          "en": "The plane takes off at ten—let's get to the airport at eight."
+        },
+        {
+          "zh": "飞机起飞以前，请大家系好安全带。",
+          "pinyin": "Fēijī qǐfēi yǐqián, qǐng dàjiā jìhǎo ānquándài.",
+          "en": "Before the plane takes off, please fasten your seat belts."
+        }
+      ]
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "driver",
+      "shortMeaning": "driver",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "位"
+          },
+          ": 一位司机 (a driver)."
+        ],
+        "Common compounds: 出租车司机 (taxi driver), 公共汽车司机 (bus driver)."
+      ],
+      "examples": [
+        {
+          "zh": "出租车司机帮我把行李箱放进了车里。",
+          "pinyin": "Chūzūchē sījī bāng wǒ bǎ xínglixiāng fàngjìn le chē lǐ.",
+          "en": "The taxi driver helped me put the suitcase into the car."
+        },
+        {
+          "zh": "司机说前面堵车，我们可能会晚一点儿到。",
+          "pinyin": "Sījī shuō qiánmiàn dǔchē, wǒmen kěnéng huì wǎn yìdiǎnr dào.",
+          "en": "The driver said there is a traffic jam ahead, so we may arrive a little late."
+        }
+      ]
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to teach",
+      "shortMeaning": "to teach",
+      "usage": [
+        [
+          "Pronounced jiāo as the verb 'teach': ",
+          {
+            "pattern": "教 + person + subject"
+          },
+          " (教我汉语 teach me Chinese)."
+        ],
+        "Different from 教 jiào in 教室/教育. 老师教我们写汉字。"
+      ],
+      "examples": [
+        {
+          "zh": "王老师教我们汉语，她讲得很清楚。",
+          "pinyin": "Wáng lǎoshī jiāo wǒmen Hànyǔ, tā jiǎng de hěn qīngchu.",
+          "en": "Teacher Wang teaches us Chinese, and she explains things very clearly."
+        },
+        {
+          "zh": "爷爷教我画画儿，我很喜欢。",
+          "pinyin": "Yéye jiāo wǒ huàhuàr, wǒ hěn xǐhuan.",
+          "en": "Grandpa teaches me to draw, and I like it very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to draw, to paint; drawing, painting",
+      "shortMeaning": "to draw; painting",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "画画儿"
+          },
+          " (huàhuàr, to draw/paint)."
+        ],
+        "As a noun: 一张画 (a painting), 中国画 (Chinese painting)."
+      ],
+      "examples": [
+        {
+          "zh": "妹妹喜欢画花，墙上挂着她画的画。",
+          "pinyin": "Mèimei xǐhuan huà huā, qiángshàng guàzhe tā huà de huà.",
+          "en": "My younger sister likes drawing flowers, and the pictures she drew are hanging on the wall."
+        },
+        {
+          "zh": "这张画是我自己画的，送给你吧。",
+          "pinyin": "Zhè zhāng huà shì wǒ zìjǐ huà de, sòng gěi nǐ ba.",
+          "en": "I painted this picture myself—please take it as a gift."
+        }
+      ]
+    },
+    {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to need; need",
+      "shortMeaning": "to need",
+      "usage": [
+        [
+          "Takes a noun or verb: ",
+          {
+            "pattern": "需要 + noun/verb"
+          },
+          " (需要帮助 need help, 需要休息 need to rest)."
+        ],
+        "Negated with 不: 不需要 (don't need)."
+      ],
+      "examples": [
+        {
+          "zh": "去机场需要一个小时，我们早点儿出发吧。",
+          "pinyin": "Qù jīchǎng xūyào yí ge xiǎoshí, wǒmen zǎodiǎnr chūfā ba.",
+          "en": "It takes an hour to get to the airport—let's leave a bit earlier."
+        },
+        {
+          "zh": "如果你需要帮助，可以给我打电话。",
+          "pinyin": "Rúguǒ nǐ xūyào bāngzhù, kěyǐ gěi wǒ dǎ diànhuà.",
+          "en": "If you need help, you can call me."
+        }
+      ]
+    },
+    {
+      "hanzi": "黑板",
+      "pinyin": "hēibǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "blackboard",
+      "shortMeaning": "blackboard",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "块"
+          },
+          " (kuài): 一块黑板 (a blackboard)."
+        ],
+        "Common phrases: 在黑板上写字 (write on the blackboard)."
+      ],
+      "examples": [
+        {
+          "zh": "老师在黑板上写了今天的作业。",
+          "pinyin": "Lǎoshī zài hēibǎn shàng xiě le jīntiān de zuòyè.",
+          "en": "The teacher wrote today's homework on the blackboard."
+        },
+        {
+          "zh": "请把黑板上的句子抄在本子上。",
+          "pinyin": "Qǐng bǎ hēibǎn shàng de jùzi chāo zài běnzi shàng.",
+          "en": "Please copy the sentences from the blackboard into your notebook."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早上",
+            {
+              "blank": ""
+            },
+            "从东边出来，晚上从",
+            {
+              "blank": ""
+            },
+            "边落下。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "了，我不是故意的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "太重了，我",
+            {
+              "blank": ""
+            },
+            "拿不动。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "到了机场我才",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "忘在",
+            {
+              "blank": ""
+            },
+            "里了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "飞机马上就要",
+            {
+              "blank": ""
+            },
+            "了，",
+            {
+              "blank": ""
+            },
+            "已经在门口等我们。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王老师",
+            {
+              "blank": ""
+            },
+            "我们",
+            {
+              "blank": ""
+            },
+            "画儿，今天在",
+            {
+              "blank": ""
+            },
+            "上画了一朵花。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "出国以前，你",
+            {
+              "blank": ""
+            },
+            "先办好护照。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "太阳；西（太阳从东边出来，从西边落下。 The sun rises in the east and sets in the west.）",
+            "生气（别生气了。 Don't be angry.）",
+            "行李箱；自己（行李箱太重了，我自己拿不动。 The suitcase is too heavy for me to carry myself.）",
+            "发现；护照；包（发现护照忘在包里了。 Realized the passport was left in the bag.）",
+            "起飞；司机（飞机马上起飞，司机在门口等。 The plane is about to take off; the driver is waiting at the door.）",
+            "教；画；黑板（教我们画画儿，在黑板上画了一朵花。 Teaches us to draw and drew a flower on the blackboard.）",
+            "需要（出国以前需要先办好护照。 Before going abroad you need to get a passport first.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Leave the important things with me.”",
+        "Translate into Chinese: “I discovered that my passport was in the suitcase.”",
+        "Translate into Chinese: “The plane takes off at ten.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "老师在黑板上教我们写汉字。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "如果你需要帮助，可以找司机。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "太阳从（　）边落下。"
+          },
+          " A. 西　B. 画　C. 包"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "别（　）了，我马上就去拿行李箱。"
+          },
+          " A. 起飞　B. 生气　C. 发现"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这张（　）是我自己画的。"
+          },
+          " A. 黑板　B. 画　C. 护照"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "把重要的东西放在我这儿吧。",
+          "我发现护照在行李箱里。",
+          "飞机十点起飞。",
+          "The teacher taught us to write Chinese characters on the blackboard.",
+          "If you need help, you can ask the driver.",
+          "A. 西（从西边落下 = sets in the west）",
+          "B. 生气（别生气了 = don't be angry）",
+          "B. 画（这张画 = this painting）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你怎么一个人站在这儿？",
+            {
+              "blank": "（1）"
+            },
+            "呢？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我刚才",
+            {
+              "blank": "（2）"
+            },
+            " ",
+            {
+              "blank": "（3）"
+            },
+            "不在",
+            {
+              "blank": "（4）"
+            },
+            "里，可能落在出租车上了。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "别着急，也别",
+            {
+              "blank": "（5）"
+            },
+            "。你给那位",
+            {
+              "blank": "（6）"
+            },
+            "打电话了吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "打了，他说一会儿送过来。对了，飞机几点",
+            {
+              "blank": "（7）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "还有两个小时。重要的东西你先放在我这儿，你",
+            {
+              "blank": "（8）"
+            },
+            "去喝杯水吧。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好。你看那边，",
+            {
+              "blank": "（9）"
+            },
+            "从",
+            {
+              "blank": "（10）"
+            },
+            "边落下去了，今天天气真好。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "行李箱 · 发现 · 护照 · 包 · 生气 · 司机 · 起飞 · 自己 · 太阳 · 西"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李的证件后来怎么样了？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）行李箱　（2）发现　（3）护照　（4）包　（5）生气　（6）司机　（7）起飞　（8）自己　（9）太阳　（10）西"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "司机说一会儿送过来。"
+          },
+          "The driver said he would bring it over in a little while."
+        ]
+      }
+    }
+  ]
+}

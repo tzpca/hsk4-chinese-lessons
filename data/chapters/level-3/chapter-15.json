@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": 2,
+  "id": "15",
+  "title": "其他都没什么问题 (Everything Else Is Fine)",
+  "words": [
+    {
+      "hanzi": "留学",
+      "pinyin": "liúxué",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to study abroad",
+      "shortMeaning": "to study abroad",
+      "usage": [
+        [
+          "Often with a place: ",
+          {
+            "pattern": "去 + country + 留学"
+          },
+          " (去中国留学 study in China)."
+        ],
+        "Noun form: 留学生 (liúxuéshēng, international student)."
+      ],
+      "examples": [
+        {
+          "zh": "她打算明年去中国留学，提高自己的汉语水平。",
+          "pinyin": "Tā dǎsuàn míngnián qù Zhōngguó liúxué, tígāo zìjǐ de Hànyǔ shuǐpíng.",
+          "en": "She plans to study in China next year to improve her Chinese."
+        },
+        {
+          "zh": "留学的时候，他认识了很多来自不同国家的朋友。",
+          "pinyin": "Liúxué de shíhou, tā rènshi le hěn duō láizì bùtóng guójiā de péngyou.",
+          "en": "While studying abroad, he met many friends from different countries."
+        }
+      ]
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "level, standard",
+      "shortMeaning": "level, standard",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "汉语水平"
+          },
+          " (Chinese level), ",
+          {
+            "pattern": "提高水平"
+          },
+          " (raise one's level)."
+        ],
+        "水平很高 (a high level), 水平一般 (an average level)."
+      ],
+      "examples": [
+        {
+          "zh": "经过一年的练习，他的汉语水平提高了很多。",
+          "pinyin": "Jīngguò yì nián de liànxí, tā de Hànyǔ shuǐpíng tígāo le hěn duō.",
+          "en": "After a year of practice, his Chinese level has improved a lot."
+        },
+        {
+          "zh": "这位老师的专业水平很高，学生们都很佩服他。",
+          "pinyin": "Zhè wèi lǎoshī de zhuānyè shuǐpíng hěn gāo, xuéshengmen dōu hěn pèifu tā.",
+          "en": "This teacher's professional level is very high, and the students all admire him."
+        }
+      ]
+    },
+    {
+      "hanzi": "提高",
+      "pinyin": "tígāo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to improve, to raise",
+      "shortMeaning": "to improve, to raise",
+      "usage": [
+        [
+          "Takes an abstract object: ",
+          {
+            "pattern": "提高 + 水平/能力"
+          },
+          " (improve one's level/ability)."
+        ],
+        "Do not use 提高 for physically lifting an object."
+      ],
+      "examples": [
+        {
+          "zh": "多听、多说，才能提高口语水平。",
+          "pinyin": "Duō tīng, duō shuō, cái néng tígāo kǒuyǔ shuǐpíng.",
+          "en": "Only by listening and speaking more can you improve your speaking level."
+        },
+        {
+          "zh": "每天练习半个小时，写作水平会慢慢提高。",
+          "pinyin": "Měitiān liànxí bàn ge xiǎoshí, xiězuò shuǐpíng huì mànmàn tígāo.",
+          "en": "If you practice half an hour every day, your writing level will gradually improve."
+        }
+      ]
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to practise; exercise, practice",
+      "shortMeaning": "to practise; practice",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "练习 + skill"
+          },
+          " (练习发音 practise pronunciation)."
+        ],
+        "As a noun: 做练习 (do exercises), 课后练习 (after-class exercises)."
+      ],
+      "examples": [
+        {
+          "zh": "请大家先听录音，然后做课本上的练习。",
+          "pinyin": "Qǐng dàjiā xiān tīng lùyīn, ránhòu zuò kèběn shàng de liànxí.",
+          "en": "Please listen to the recording first, and then do the exercises in the textbook."
+        },
+        {
+          "zh": "她每天练习写汉字，进步很快。",
+          "pinyin": "Tā měitiān liànxí xiě Hànzì, jìnbù hěn kuài.",
+          "en": "She practices writing Chinese characters every day and is making fast progress."
+        }
+      ]
+    },
+    {
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to complete, to finish",
+      "shortMeaning": "to complete",
+      "usage": [
+        [
+          "Takes a task as object: ",
+          {
+            "pattern": "完成 + 作业/工作/任务"
+          },
+          "."
+        ],
+        "More formal than 做完. 按时完成 (finish on time)."
+      ],
+      "examples": [
+        {
+          "zh": "我今天晚上一定要完成这篇练习。",
+          "pinyin": "Wǒ jīntiān wǎnshang yídìng yào wánchéng zhè piān liànxí.",
+          "en": "I must finish this exercise tonight."
+        },
+        {
+          "zh": "这项工作我们已经完成了，其他的明天再做。",
+          "pinyin": "Zhè xiàng gōngzuò wǒmen yǐjīng wánchéng le, qítā de míngtiān zài zuò.",
+          "en": "We have already finished this task; we'll do the rest tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "sentence",
+      "shortMeaning": "sentence",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个句子 (a sentence)."
+        ],
+        "Note the neutral second tone: jùzi. 造句 (make a sentence)."
+      ],
+      "examples": [
+        {
+          "zh": "请用这个词写一个句子。",
+          "pinyin": "Qǐng yòng zhège cí xiě yí ge jùzi.",
+          "en": "Please write a sentence using this word."
+        },
+        {
+          "zh": "这个句子有点儿长，我再读一遍。",
+          "pinyin": "Zhège jùzi yǒudiǎnr cháng, wǒ zài dú yí biàn.",
+          "en": "This sentence is a little long; I'll read it once more."
+        }
+      ]
+    },
+    {
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "other, the rest",
+      "shortMeaning": "other, the rest",
+      "usage": [
+        [
+          "Modifies a noun: ",
+          {
+            "pattern": "其他 + noun"
+          },
+          " (其他人 other people, 其他问题 other questions)."
+        ],
+        "其他都没什么问题 (Everything else is fine)."
+      ],
+      "examples": [
+        {
+          "zh": "这道题我不会，其他的我都会。",
+          "pinyin": "Zhè dào tí wǒ bú huì, qítā de wǒ dōu huì.",
+          "en": "I can't do this question, but I can do all the others."
+        },
+        {
+          "zh": "除了小王，其他同学都来了。",
+          "pinyin": "Chúle Xiǎo Wáng, qítā tóngxué dōu lái le.",
+          "en": "Except for Xiao Wang, all the other students came."
+        }
+      ]
+    },
+    {
+      "hanzi": "发",
+      "pinyin": "fā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to send",
+      "shortMeaning": "to send",
+      "usage": [
+        [
+          "Common objects: ",
+          {
+            "pattern": "发电子邮件"
+          },
+          " (send an email), ",
+          {
+            "pattern": "发消息"
+          },
+          " (send a message)."
+        ],
+        "Also 发烧 (have a fever), which is a different use."
+      ],
+      "examples": [
+        {
+          "zh": "请把作业发到我的电子邮件里。",
+          "pinyin": "Qǐng bǎ zuòyè fā dào wǒ de diànzǐyóujiàn lǐ.",
+          "en": "Please send the homework to my email."
+        },
+        {
+          "zh": "我给老师发了一条消息，问明天的安排。",
+          "pinyin": "Wǒ gěi lǎoshī fā le yì tiáo xiāoxi, wèn míngtiān de ānpái.",
+          "en": "I sent the teacher a message asking about tomorrow's schedule."
+        }
+      ]
+    },
+    {
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "requirement; to demand, to require",
+      "shortMeaning": "requirement; to require",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "按照要求"
+          },
+          " (according to the requirements)."
+        ],
+        "As a verb: 老师要求我们按时完成作业 (The teacher requires us to finish homework on time)."
+      ],
+      "examples": [
+        {
+          "zh": "老师要求我们每天练习写五个句子。",
+          "pinyin": "Lǎoshī yāoqiú wǒmen měitiān liànxí xiě wǔ ge jùzi.",
+          "en": "The teacher requires us to practice writing five sentences every day."
+        },
+        {
+          "zh": "这份工作的要求比较高，你要认真准备。",
+          "pinyin": "Zhè fèn gōngzuò de yāoqiú bǐjiào gāo, nǐ yào rènzhēn zhǔnbèi.",
+          "en": "The requirements for this job are fairly high, so you should prepare carefully."
+        }
+      ]
+    },
+    {
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pay attention to, to be careful",
+      "shortMeaning": "to pay attention",
+      "usage": [
+        [
+          "Takes a noun or verb: ",
+          {
+            "pattern": "注意 + noun/verb"
+          },
+          " (注意安全 pay attention to safety, 注意听 listen carefully)."
+        ],
+        "请注意 (please note / be careful)."
+      ],
+      "examples": [
+        {
+          "zh": "过马路的时候要注意安全。",
+          "pinyin": "Guò mǎlù de shíhou yào zhùyì ānquán.",
+          "en": "Pay attention to safety when crossing the street."
+        },
+        {
+          "zh": "请注意听老师讲句子的用法。",
+          "pinyin": "Qǐng zhùyì tīng lǎoshī jiǎng jùzi de yòngfǎ.",
+          "en": "Please listen carefully as the teacher explains how the sentence is used."
+        }
+      ]
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to go online, to surf the Internet",
+      "shortMeaning": "to go online",
+      "usage": [
+        [
+          "Separable in some uses: 上了一会儿网 (spent a while online)."
+        ],
+        "Common phrases: 上网查资料 (go online to look up information), 上网看新闻 (read the news online)."
+      ],
+      "examples": [
+        {
+          "zh": "我晚上喜欢上网看新闻。",
+          "pinyin": "Wǒ wǎnshang xǐhuan shàngwǎng kàn xīnwén.",
+          "en": "In the evening I like going online to read the news."
+        },
+        {
+          "zh": "遇到不懂的问题，可以上网查一查。",
+          "pinyin": "Yùdào bù dǒng de wèntí, kěyǐ shàngwǎng chá yi chá.",
+          "en": "If you run into a question you don't understand, you can look it up online."
+        }
+      ]
+    },
+    {
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "besides, apart from, except (除了……以外)",
+      "shortMeaning": "besides, except",
+      "usage": [
+        [
+          "Core patterns: ",
+          {
+            "pattern": "除了 + A + 以外，还/也 + B"
+          },
+          " (besides A, also B) and ",
+          {
+            "pattern": "除了 + A + 以外，都 + B"
+          },
+          " (except A, all B)."
+        ],
+        "以外 can be omitted in speech."
+      ],
+      "examples": [
+        {
+          "zh": "除了汉语以外，她还会说英语和法语。",
+          "pinyin": "Chúle Hànyǔ yǐwài, tā hái huì shuō Yīngyǔ hé Fǎyǔ.",
+          "en": "Besides Chinese, she can also speak English and French."
+        },
+        {
+          "zh": "除了周末以外，他每天都上网练习听力。",
+          "pinyin": "Chúle zhōumò yǐwài, tā měitiān dōu shàngwǎng liànxí tīnglì.",
+          "en": "Except on weekends, he goes online every day to practice listening."
+        }
+      ]
+    },
+    {
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "news",
+      "shortMeaning": "news",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          ": 一条新闻 (a news item)."
+        ],
+        "Common verbs: 看新闻 (watch/read the news), 听新闻 (listen to the news)."
+      ],
+      "examples": [
+        {
+          "zh": "爸爸每天早上都看新闻。",
+          "pinyin": "Bàba měitiān zǎoshang dōu kàn xīnwén.",
+          "en": "Dad reads the news every morning."
+        },
+        {
+          "zh": "这条新闻说，今年的文化节下个月举行。",
+          "pinyin": "Zhè tiáo xīnwén shuō, jīnnián de wénhuàjié xià ge yuè jǔxíng.",
+          "en": "This news item says that this year's culture festival will be held next month."
+        }
+      ]
+    },
+    {
+      "hanzi": "花",
+      "sense": "spend",
+      "pinyin": "huā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to spend (time or money)",
+      "shortMeaning": "to spend (time/money)",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "花 + time/money + verb"
+          },
+          " (花两个小时做作业 spend two hours on homework, 花一百块买书 spend 100 yuan on a book)."
+        ],
+        "(Note: 花 as the noun 'flower' was taught in Chapter 3.)"
+      ],
+      "examples": [
+        {
+          "zh": "我每天花一个小时练习汉语。",
+          "pinyin": "Wǒ měitiān huā yí ge xiǎoshí liànxí Hànyǔ.",
+          "en": "I spend an hour every day practicing Chinese."
+        },
+        {
+          "zh": "这本词典花了我八十块钱。",
+          "pinyin": "Zhè běn cídiǎn huā le wǒ bāshí kuài qián.",
+          "en": "This dictionary cost me eighty yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "极了",
+      "pinyin": "jíle",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "extremely (adjective + 极了)",
+      "shortMeaning": "extremely",
+      "usage": [
+        [
+          "Placed after an adjective or mental verb: ",
+          {
+            "pattern": "adj. + 极了"
+          },
+          " (好极了 extremely good, 高兴极了 extremely happy)."
+        ],
+        "The base form is 极 (jí). Do not put 很 before the adjective in this pattern."
+      ],
+      "examples": [
+        {
+          "zh": "听到这个好消息，她高兴极了。",
+          "pinyin": "Tīngdào zhège hǎo xiāoxi, tā gāoxìng jíle.",
+          "en": "When she heard the good news, she was extremely happy."
+        },
+        {
+          "zh": "今天的天气好极了，我们出去走走吧。",
+          "pinyin": "Jīntiān de tiānqì hǎo jíle, wǒmen chūqù zǒuzou ba.",
+          "en": "The weather today is extremely good—let's go out for a walk."
+        }
+      ]
+    },
+    {
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "festival, holiday",
+      "shortMeaning": "festival, holiday",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一个节日 (a festival)."
+        ],
+        "Common phrases: 传统节日 (traditional festival), 过节 (celebrate a festival)."
+      ],
+      "examples": [
+        {
+          "zh": "春节是中国最重要的节日。",
+          "pinyin": "Chūnjié shì Zhōngguó zuì zhòngyào de jiérì.",
+          "en": "Spring Festival is China's most important festival."
+        },
+        {
+          "zh": "节日的时候，街道上挂满了红灯笼。",
+          "pinyin": "Jiérì de shíhou, jiēdào shàng guàmǎn le hóng dēnglong.",
+          "en": "During festivals, the streets are hung full of red lanterns."
+        }
+      ]
+    },
+    {
+      "hanzi": "举行",
+      "pinyin": "jǔxíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to hold (a meeting, event, ceremony)",
+      "shortMeaning": "to hold (an event)",
+      "usage": [
+        [
+          "Takes an event as object: ",
+          {
+            "pattern": "举行 + 会议/比赛/活动"
+          },
+          "."
+        ],
+        "Often used in announcements: 会议在明天举行."
+      ],
+      "examples": [
+        {
+          "zh": "学校下星期要举行汉语比赛。",
+          "pinyin": "Xuéxiào xià xīngqī yào jǔxíng Hànyǔ bǐsài.",
+          "en": "The school will hold a Chinese competition next week."
+        },
+        {
+          "zh": "这次会议在图书馆举行，请大家准时参加。",
+          "pinyin": "Zhè cì huìyì zài túshūguǎn jǔxíng, qǐng dàjiā zhǔnshí cānjiā.",
+          "en": "This meeting will be held in the library; please attend on time."
+        }
+      ]
+    },
+    {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "world",
+      "shortMeaning": "world",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "全世界"
+          },
+          " (the whole world), ",
+          {
+            "pattern": "世界地图"
+          },
+          " (world map)."
+        ],
+        "世界上 (in the world)."
+      ],
+      "examples": [
+        {
+          "zh": "世界上有很多不同的文化和节日。",
+          "pinyin": "Shìjiè shàng yǒu hěn duō bùtóng de wénhuà hé jiérì.",
+          "en": "There are many different cultures and festivals in the world."
+        },
+        {
+          "zh": "他想去世界各地看看，了解不同的生活。",
+          "pinyin": "Tā xiǎng qù shìjiè gèdì kànkan, liǎojiě bùtóng de shēnghuó.",
+          "en": "He wants to visit places around the world and learn about different ways of life."
+        }
+      ]
+    },
+    {
+      "hanzi": "街道",
+      "pinyin": "jiēdào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "street",
+      "shortMeaning": "street",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          ": 一条街道 (a street)."
+        ],
+        "街道 is a bit more formal than 街 (jiē)."
+      ],
+      "examples": [
+        {
+          "zh": "这条街道很干净，两边种着很多树。",
+          "pinyin": "Zhè tiáo jiēdào hěn gānjìng, liǎngbiān zhòngzhe hěn duō shù.",
+          "en": "This street is very clean, with many trees planted on both sides."
+        },
+        {
+          "zh": "晚上街道上很热闹，很多人出来散步。",
+          "pinyin": "Wǎnshang jiēdào shàng hěn rènao, hěn duō rén chūlái sànbù.",
+          "en": "The street is lively at night, and many people come out for a walk."
+        }
+      ]
+    },
+    {
+      "hanzi": "各",
+      "pinyin": "gè",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "each, every",
+      "shortMeaning": "each, every",
+      "usage": [
+        [
+          "Before a noun or measure word: ",
+          {
+            "pattern": "各国"
+          },
+          " (each country), ",
+          {
+            "pattern": "各位"
+          },
+          " (everyone, polite)."
+        ],
+        "各 emphasizes individual members of a group."
+      ],
+      "examples": [
+        {
+          "zh": "来参加活动的有各国留学生。",
+          "pinyin": "Lái cānjiā huódòng de yǒu gè guó liúxuéshēng.",
+          "en": "International students from various countries came to the event."
+        },
+        {
+          "zh": "各位同学，请注意听明天的安排。",
+          "pinyin": "Gè wèi tóngxué, qǐng zhùyì tīng míngtiān de ānpái.",
+          "en": "Everyone, please listen carefully to tomorrow's arrangements."
+        }
+      ]
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "culture",
+      "shortMeaning": "culture",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "中国文化"
+          },
+          " (Chinese culture), ",
+          {
+            "pattern": "文化交流"
+          },
+          " (cultural exchange)."
+        ],
+        "了解文化 (learn about a culture)."
+      ],
+      "examples": [
+        {
+          "zh": "留学可以帮助我们了解不同国家的文化。",
+          "pinyin": "Liúxué kěyǐ bāngzhù wǒmen liǎojiě bùtóng guójiā de wénhuà.",
+          "en": "Studying abroad can help us understand the cultures of different countries."
+        },
+        {
+          "zh": "他对京剧和中国文化都很感兴趣。",
+          "pinyin": "Tā duì jīngjù hé Zhōngguó wénhuà dōu hěn gǎnxìngqù.",
+          "en": "He is very interested in both Peking opera and Chinese culture."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她明年去中国",
+            {
+              "blank": ""
+            },
+            "，想",
+            {
+              "blank": ""
+            },
+            "自己的汉语",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请每天",
+            {
+              "blank": ""
+            },
+            "写三个",
+            {
+              "blank": ""
+            },
+            "，然后",
+            {
+              "blank": ""
+            },
+            "作业。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这道题我做完了，",
+            {
+              "blank": ""
+            },
+            "的明天再做。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师",
+            {
+              "blank": ""
+            },
+            "我们把作业",
+            {
+              "blank": ""
+            },
+            "到邮箱，并且",
+            {
+              "blank": ""
+            },
+            "不要写错名字。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚上我喜欢",
+            {
+              "blank": ""
+            },
+            "看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "周末以外，我每天",
+            {
+              "blank": ""
+            },
+            "一个小时练习听力。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听到比赛的好消息，大家高兴",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个",
+            {
+              "blank": ""
+            },
+            "，学校要",
+            {
+              "blank": ""
+            },
+            "一场",
+            {
+              "blank": ""
+            },
+            "交流活动。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "国学生走在",
+            {
+              "blank": ""
+            },
+            "上，介绍自己国家的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "留学；提高；水平（去中国留学，提高汉语水平。 Study in China and improve Chinese level.）",
+            "练习；句子；完成（每天练习写三个句子，然后完成作业。 Practice writing three sentences every day, then finish the homework.）",
+            "其他（其他的明天再做。 Do the rest tomorrow.）",
+            "要求；发；注意（要求把作业发到邮箱，注意不要写错名字。 Requires sending homework to the mailbox, and be careful not to write the wrong name.）",
+            "上网；新闻（上网看新闻。 Go online to read the news.）",
+            "除了；花（除了周末以外，每天花一个小时。 Except weekends, spend an hour every day.）",
+            "极了（大家高兴极了。 Everyone was extremely happy.）",
+            "节日；举行；文化（这个节日，学校要举行文化交流活动。 During this festival, the school will hold a cultural exchange event.）",
+            "各；街道；文化（各国学生走在街道上，介绍自己国家的文化。 Students from various countries walk on the street and introduce their own cultures.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Everything else is fine.”",
+        "Translate into Chinese: “I spend an hour every day practicing Chinese.”",
+        "Translate into Chinese: “Besides Chinese, she can also speak English.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "学校下星期要举行汉语比赛。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "听到这个好消息，她高兴极了。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这本词典（　）了我八十块钱。"
+          },
+          " A. 花　B. 发　C. 举行"
+        ],
+        [
+          "Choose the correct pattern: ",
+          {
+            "zh": "天气好（　）！"
+          },
+          " A. 极了　B. 其他　C. 各"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）小王以外，别的同学都来了。"
+          },
+          " A. 除了　B. 注意　C. 完成"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "其他都没什么问题。",
+          "我每天花一个小时练习汉语。",
+          "除了汉语以外，她还会说英语。",
+          "The school will hold a Chinese competition next week.",
+          "When she heard the good news, she was extremely happy.",
+          "A. 花（花钱 = spend money）",
+          "A. 极了（好极了 = extremely good）",
+          "A. 除了（除了……以外 = except）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你明年还打算出国",
+            {
+              "blank": "（1）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "对，我想",
+            {
+              "blank": "（2）"
+            },
+            "口语",
+            {
+              "blank": "（3）"
+            },
+            "，所以每天",
+            {
+              "blank": "（4）"
+            },
+            "说汉语。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "作业写得怎么样了？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我已经",
+            {
+              "blank": "（5）"
+            },
+            "了大部分，",
+            {
+              "blank": "（6）"
+            },
+            "还有两个",
+            {
+              "blank": "（7）"
+            },
+            "没写完。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "老师",
+            {
+              "blank": "（8）"
+            },
+            "我们今晚把作业",
+            {
+              "blank": "（9）"
+            },
+            "给她，你",
+            {
+              "blank": "（10）"
+            },
+            "别忘了。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "好。晚上我再",
+            {
+              "blank": "（11）"
+            },
+            "查一下",
+            {
+              "blank": "（12）"
+            },
+            "，看看学校什么时候",
+            {
+              "blank": "（13）"
+            },
+            "活动。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "听说下个",
+            {
+              "blank": "（14）"
+            },
+            "有",
+            {
+              "blank": "（15）"
+            },
+            "交流，",
+            {
+              "blank": "（16）"
+            },
+            "国学生都会来，",
+            {
+              "blank": "（17）"
+            },
+            "上也会很热闹。大家一定高兴",
+            {
+              "blank": "（18）"
+            },
+            "！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "留学 · 提高 · 水平 · 练习 · 完成 · 其他 · 句子 · 要求 · 发 · 注意 · 上网 · 新闻 · 举行 · 节日 · 文化 · 各 · 街道 · 极了"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李为什么每天说汉语？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）留学　（2）提高　（3）水平　（4）练习　（5）完成　（6）其他　（7）句子　（8）要求　（9）发　（10）注意　（11）上网　（12）新闻　（13）举行　（14）节日　（15）文化　（16）各　（17）街道　（18）极了"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为他想把口语说得更好。"
+          },
+          "Because he wants to speak more fluently."
+        ]
+      }
+    }
+  ]
+}
