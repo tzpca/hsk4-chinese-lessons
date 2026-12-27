@@ -1,0 +1,893 @@
+{
+  "schemaVersion": 2,
+  "id": "08",
+  "title": "你去哪儿我就去哪儿 (Wherever You Go, I'll Go)",
+  "words": [
+    {
+      "hanzi": "又",
+      "sense": "again",
+      "pinyin": "yòu",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "again (for an action or event that has already happened again)",
+      "shortMeaning": "again (past)",
+      "usage": [
+        [
+          "Placed before a verb for a repeated action that has already occurred: ",
+          {
+            "pattern": "又 + verb + 了"
+          },
+          " (又下雨了 It rained again, 他又迟到了 He was late again)."
+        ],
+        "Contrast with 再 (zài, again in the future): 昨天去了，今天又去了 (already happened); 明天再去 (future). (Note: 又……又…… 'both ... and ...' was taught in Chapter 4.)"
+      ],
+      "examples": [
+        {
+          "zh": "昨天刚下过雨，今天早上怎么又下雨了？",
+          "pinyin": "Zuótiān gāng xiàguo yǔ, jīntiān zǎoshang zěnme yòu xiàyǔ le?",
+          "en": "It just rained yesterday—why did it rain again this morning?"
+        },
+        {
+          "zh": "这本小说太好看了，我又看了一遍。",
+          "pinyin": "Zhè běn xiǎoshuō tài hǎokàn le, wǒ yòu kàn le yí biàn.",
+          "en": "This novel is so good that I read it one more time."
+        }
+      ]
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "satisfied, pleased; to be satisfied with",
+      "shortMeaning": "satisfied",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "对 + person/thing + 很满意"
+          },
+          " (对结果很满意 very satisfied with the result)."
+        ],
+        "Negated with 不: 老板对这个方案不太满意 (The boss isn't very satisfied with this plan)."
+      ],
+      "examples": [
+        {
+          "zh": "我对新租的这套房子非常满意，既安静又方便。",
+          "pinyin": "Wǒ duì xīn zū de zhè tào fángzi fēicháng mǎnyì, jì ānjìng yòu fāngbiàn.",
+          "en": "I'm very satisfied with this newly rented apartment—it's both quiet and convenient."
+        },
+        {
+          "zh": "客人们对这家饭馆的菜和服务都很满意。",
+          "pinyin": "Kèrénmen duì zhè jiā fànguǎn de cài hé fúwù dōu hěn mǎnyì.",
+          "en": "The customers are all very satisfied with the food and service at this restaurant."
+        }
+      ]
+    },
+    {
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "elevator, lift",
+      "shortMeaning": "elevator",
+      "usage": [
+        [
+          "Common verbs: ",
+          {
+            "pattern": "坐电梯"
+          },
+          " (take the elevator), ",
+          {
+            "pattern": "等电梯"
+          },
+          " (wait for the elevator)."
+        ],
+        "Measure word is 部 (bù) or 台 (tái): 这栋楼有两部电梯 (This building has two elevators)."
+      ],
+      "examples": [
+        {
+          "zh": "办公室在十八层，我们坐电梯上去吧。",
+          "pinyin": "Bàngōngshì zài shíbā céng, wǒmen zuò diàntī shàngqù ba.",
+          "en": "The office is on the 18th floor—let's take the elevator up."
+        },
+        {
+          "zh": "上班高峰期，等电梯要花好几分钟。",
+          "pinyin": "Shàngbān gāofēngqī, děng diàntī yào huā hǎojǐ fēnzhōng.",
+          "en": "During the morning commute rush, waiting for the elevator takes several minutes."
+        }
+      ]
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for floors, storeys, layers",
+      "shortMeaning": "floor, storey, layer",
+      "usage": [
+        [
+          "Used for building floors: ",
+          {
+            "pattern": "number + 层"
+          },
+          " (一层 1st floor / ground floor, 十层 10th floor)."
+        ],
+        "Also used for layers of objects: 一层雪 (a layer of snow), 三层蛋糕 (a three-tier cake)."
+      ],
+      "examples": [
+        {
+          "zh": "请问洗手间在几层？——就在二层电梯旁边。",
+          "pinyin": "Qǐngwèn xǐshǒujiān zài jǐ céng? — Jiù zài èr céng diàntī pángbiān.",
+          "en": "Excuse me, which floor is the restroom on? — Right next to the elevator on the second floor."
+        },
+        {
+          "zh": "这栋大楼一共有二十五层。",
+          "pinyin": "Zhè dòng dàlóu yígòng yǒu èrshíwǔ céng.",
+          "en": "This building has twenty-five floors in total."
+        }
+      ]
+    },
+    {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "pos": [
+        "verb",
+        "adjective"
+      ],
+      "meaning": "to be afraid, to be scared of",
+      "shortMeaning": "to be afraid",
+      "usage": [
+        [
+          "Can stand alone or take a noun/verb object: ",
+          {
+            "pattern": "害怕 + noun/verb"
+          },
+          " (害怕黑 afraid of the dark, 害怕一个人走夜路 afraid of walking alone at night)."
+        ],
+        "Common reassurance: 别害怕 (Don't be afraid)."
+      ],
+      "examples": [
+        {
+          "zh": "小妹妹很害怕打雷，每次下雨都要妈妈陪着。",
+          "pinyin": "Xiǎo mèimei hěn hàipà dǎléi, měi cì xiàyǔ dōu yào māma péizhe.",
+          "en": "My little sister is scared of thunder and wants Mom to stay with her whenever it rains."
+        },
+        {
+          "zh": "别害怕，电梯很快就修好了。",
+          "pinyin": "Bié hàipà, diàntī hěn kuài jiù xiūhǎo le.",
+          "en": "Don't be afraid—the elevator will be fixed very soon."
+        }
+      ]
+    },
+    {
+      "hanzi": "熊猫",
+      "pinyin": "xióngmāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "panda",
+      "shortMeaning": "panda",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (zhī): 一只大熊猫 (a giant panda)."
+        ],
+        "Literally 'bear-cat' (熊 bear + 猫 cat)."
+      ],
+      "examples": [
+        {
+          "zh": "去四川旅游的时候，我第一次看到了大熊猫。",
+          "pinyin": "Qù Sìchuān lǚyóu de shíhou, wǒ dì-yī cì kàndào le dàxióngmāo.",
+          "en": "When I traveled to Sichuan, I saw giant pandas for the first time."
+        },
+        {
+          "zh": "动物园里的那只熊猫宝宝正在安静地吃竹子。",
+          "pinyin": "Dòngwùyuán lǐ de nà zhī xióngmāo bǎobao zhèngzài ānjìng de chī zhúzi.",
+          "en": "That baby panda at the zoo is quietly eating bamboo."
+        }
+      ]
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to meet (someone), to see each other",
+      "shortMeaning": "to meet",
+      "usage": [
+        [
+          "Separable verb (见 see + 面 face): ",
+          {
+            "pattern": "跟/和 + person + 见面"
+          },
+          " (meet with someone). Do NOT put a person after 见面."
+        ],
+        "Can insert a measure/duration: 见过一次面 (met once)."
+      ],
+      "examples": [
+        {
+          "zh": "明天下午三点，我们在地铁站门口见面吧。",
+          "pinyin": "Míngtiān xiàwǔ sān diǎn, wǒmen zài dìtiězhàn ménkǒu jiànmiàn ba.",
+          "en": "Let's meet at the subway station entrance at 3 p.m. tomorrow."
+        },
+        {
+          "zh": "我跟那位老朋友已经三年没见面了。",
+          "pinyin": "Wǒ gēn nà wèi lǎo péngyou yǐjīng sān nián méi jiànmiàn le.",
+          "en": "I haven't met up with that old friend for three years."
+        }
+      ]
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "quiet, peaceful",
+      "shortMeaning": "quiet",
+      "usage": [
+        [
+          "Describes places, environments, or people: ",
+          {
+            "pattern": "很安静"
+          },
+          " (very quiet), ",
+          {
+            "pattern": "安静一点儿"
+          },
+          " (be a little quieter)."
+        ],
+        "Often used as an adverbial: 安静地看书 (read quietly)."
+      ],
+      "examples": [
+        {
+          "zh": "图书馆里非常安静，大家都在认真学习。",
+          "pinyin": "Túshūguǎn lǐ fēicháng ānjìng, dàjiā dōu zài rènzhēn xuéxí.",
+          "en": "It is very quiet in the library; everyone is studying earnestly."
+        },
+        {
+          "zh": "请大家安静一下，会议马上就要开始了。",
+          "pinyin": "Qǐng dàjiā ānjìng yíxià, huìyì mǎshàng jiù yào kāishǐ le.",
+          "en": "Everyone please quiet down for a moment—the meeting is about to start."
+        }
+      ]
+    },
+    {
+      "hanzi": "可乐",
+      "pinyin": "kělè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cola, Coke",
+      "shortMeaning": "cola",
+      "usage": [
+        [
+          "Measure words: ",
+          {
+            "pattern": "瓶"
+          },
+          " (píng, bottle), ",
+          {
+            "pattern": "罐"
+          },
+          " (guàn, can), ",
+          {
+            "pattern": "杯"
+          },
+          " (bēi, glass): 一杯冰可乐 (a glass of iced cola)."
+        ],
+        "Transliteration of 'cola', short for 可口可乐 (Coca-Cola)."
+      ],
+      "examples": [
+        {
+          "zh": "天气太热了，我想喝一瓶冰可乐。",
+          "pinyin": "Tiānqì tài rè le, wǒ xiǎng hē yì píng bīng kělè.",
+          "en": "It's so hot—I want to drink a bottle of iced cola."
+        },
+        {
+          "zh": "可乐含糖太多，少喝一点儿对健康更好。",
+          "pinyin": "Kělè hántáng tài duō, shǎo hē yìdiǎnr duì jiànkāng gèng hǎo.",
+          "en": "Cola contains too much sugar; drinking less is better for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "a moment, a little while",
+      "shortMeaning": "a moment, a while",
+      "usage": [
+        [
+          "After a verb to mean 'for a little while': ",
+          {
+            "pattern": "verb + 一会儿"
+          },
+          " (等一会儿 wait a moment, 休息一会儿 rest a while)."
+        ],
+        [
+          "Before a verb to mean 'in a moment': ",
+          {
+            "pattern": "一会儿 + verb"
+          },
+          " (一会儿见 See you in a bit!). Note tone sandhi: yíhuìr."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "请你在沙发上坐一会儿，我马上去给你倒杯茶。",
+          "pinyin": "Qǐng nǐ zài shāfā shàng zuò yíhuìr, wǒ mǎshàng qù gěi nǐ dào bēi chá.",
+          "en": "Please sit on the sofa for a moment; I'll go pour you a cup of tea right away."
+        },
+        {
+          "zh": "他刚才出去买可乐了，一会儿就回来。",
+          "pinyin": "Tā gāngcái chūqù mǎi kělè le, yíhuìr jiù huílái.",
+          "en": "He just went out to buy cola and will be back in a moment."
+        }
+      ]
+    },
+    {
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "at once, immediately, right away",
+      "shortMeaning": "immediately, right away",
+      "usage": [
+        [
+          "Placed before a verb: ",
+          {
+            "pattern": "马上 + verb"
+          },
+          " (马上就来 coming right away, 马上开始 about to begin)."
+        ],
+        "Often paired with 就 (jiù): 火车马上就要开了 (The train is about to depart)."
+      ],
+      "examples": [
+        {
+          "zh": "我马上就到楼下了，你再等我两分钟。",
+          "pinyin": "Wǒ mǎshàng jiù dào lóuxià le, nǐ zài děng wǒ liǎng fēnzhōng.",
+          "en": "I'll be downstairs right away—wait two more minutes for me."
+        },
+        {
+          "zh": "一听说他生病了，朋友马上就去医院看他。",
+          "pinyin": "Yì tīngshuō tā shēngbìng le, péngyou mǎshàng jiù qù yīyuàn kàn tā.",
+          "en": "As soon as they heard he was sick, his friends went to the hospital to visit him right away."
+        }
+      ]
+    },
+    {
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "restroom, washroom, bathroom",
+      "shortMeaning": "restroom, washroom",
+      "usage": [
+        [
+          "Polite everyday term for a public or home restroom: ",
+          {
+            "pattern": "去洗手间"
+          },
+          " (go to the restroom)."
+        ],
+        "Literally 'hand-washing room' (洗手 wash hands + 间 room)."
+      ],
+      "examples": [
+        {
+          "zh": "请问，这家餐厅的洗手间在哪儿？",
+          "pinyin": "Qǐngwèn, zhè jiā cāntīng de xǐshǒujiān zài nǎr?",
+          "en": "Excuse me, where is the restroom in this restaurant?"
+        },
+        {
+          "zh": "我去一下洗手间，一会儿马上回来。",
+          "pinyin": "Wǒ qù yíxià xǐshǒujiān, yíhuìr mǎshàng huílái.",
+          "en": "I'm going to the restroom for a moment and will be right back."
+        }
+      ]
+    },
+    {
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "old (of people, animals, friendships); longstanding",
+      "shortMeaning": "old",
+      "usage": [
+        [
+          "Describes people, friendships, and places: ",
+          {
+            "pattern": "老人"
+          },
+          " (elderly person), ",
+          {
+            "pattern": "老朋友"
+          },
+          " (old friend), ",
+          {
+            "pattern": "老家"
+          },
+          " (hometown)."
+        ],
+        "For worn/used things, Chinese prefers 旧 (jiù, Ch 10) rather than 老."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷虽然老了，但是身体依然很健康。",
+          "pinyin": "Yéye suīrán lǎo le, dànshì shēntǐ yīrán hěn jiànkāng.",
+          "en": "Although Grandpa is old, his health is still very good."
+        },
+        {
+          "zh": "昨晚我跟几位大学老朋友一起吃了顿饭。",
+          "pinyin": "Zuówǎn wǒ gēn jǐ wèi dàxué lǎo péngyou yìqǐ chī le dùn fàn.",
+          "en": "Last night I had a meal with several old college friends."
+        }
+      ]
+    },
+    {
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "almost, nearly",
+      "shortMeaning": "almost, nearly",
+      "usage": [
+        [
+          "Placed before verbs, adjectives, or quantifiers: ",
+          {
+            "pattern": "几乎 + 都/每/没"
+          },
+          " (几乎每天 almost every day, 几乎忘了 almost forgot)."
+        ],
+        "Note first tone on 几: jīhū (not jǐ)."
+      ],
+      "examples": [
+        {
+          "zh": "他几乎每天早上都会去公园跑步半小时。",
+          "pinyin": "Tā jīhū měitiān zǎoshang dōu huì qù gōngyuán pǎobù bàn xiǎoshí.",
+          "en": "He goes jogging in the park for half an hour almost every morning."
+        },
+        {
+          "zh": "这几年城市的变化太大了，我几乎认不出来了。",
+          "pinyin": "Zhè jǐ nián chéngshì de biànhuà tài dà le, wǒ jīhū rènbuchūlái le.",
+          "en": "The city has changed so much over the past few years that I almost couldn't recognize it."
+        }
+      ]
+    },
+    {
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "change; to change",
+      "shortMeaning": "change; to change",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "变化很大"
+          },
+          " (a big change), ",
+          {
+            "pattern": "天气变化"
+          },
+          " (weather change)."
+        ],
+        "As a verb: 家乡变化得太快了 (My hometown has changed so fast)."
+      ],
+      "examples": [
+        {
+          "zh": "五年没回国，家乡的变化真大！",
+          "pinyin": "Wǔ nián méi huíguó, jiāxiāng de biànhuà zhēn dà!",
+          "en": "After five years abroad, the changes in my hometown are really huge!"
+        },
+        {
+          "zh": "春天的气温变化很快，出门记得多带件衣服。",
+          "pinyin": "Chūntiān de qìwēn biànhuà hěn kuài, chūmén jìde duō dài jiàn yīfu.",
+          "en": "Spring temperatures change quickly—remember to bring an extra layer when going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "pos": [
+        "adjective",
+        "noun"
+      ],
+      "meaning": "healthy; health",
+      "shortMeaning": "healthy; health",
+      "usage": [
+        [
+          "As an adjective: ",
+          {
+            "pattern": "身体健康"
+          },
+          " (in good health), ",
+          {
+            "pattern": "健康的饮食"
+          },
+          " (a healthy diet)."
+        ],
+        "As a noun: 注意健康 (pay attention to health), 祝你身体健康 (Wishing you good health)."
+      ],
+      "examples": [
+        {
+          "zh": "多吃蔬菜、多运动，对身体健康非常重要。",
+          "pinyin": "Duō chī shūcài, duō yùndòng, duì shēntǐ jiànkāng fēicháng zhòngyào.",
+          "en": "Eating more vegetables and exercising more are very important for good health."
+        },
+        {
+          "zh": "祝爷爷奶奶身体健康，天天开心！",
+          "pinyin": "Zhù yéye nǎinai shēntǐ jiànkāng, tiāntiān kāixīn!",
+          "en": "Wishing Grandpa and Grandma good health and happiness every day!"
+        }
+      ]
+    },
+    {
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "important",
+      "shortMeaning": "important",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "很重要"
+          },
+          " (very important), ",
+          {
+            "pattern": "重要的事"
+          },
+          " (an important matter), ",
+          {
+            "pattern": "对……很重要"
+          },
+          " (very important to ...)."
+        ],
+        "Negated with 不: 这件事不重要 (This matter isn't important)."
+      ],
+      "examples": [
+        {
+          "zh": "明天上午有一个很重要的会议，千万别迟到。",
+          "pinyin": "Míngtiān shàngwǔ yǒu yí ge hěn zhòngyào de huìyì, qiānwàn bié chídào.",
+          "en": "There is a very important meeting tomorrow morning—make sure not to be late."
+        },
+        {
+          "zh": "对我来说，家人的健康比什么都重要。",
+          "pinyin": "Duì wǒ láishuō, jiārén de jiànkāng bǐ shénme dōu zhòngyào.",
+          "en": "To me, my family's health is more important than anything else."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他昨天迟到了，今天怎么",
+            {
+              "blank": ""
+            },
+            "迟到了？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "经理对我们这次的表现非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "会议室在十二",
+            {
+              "blank": ""
+            },
+            "，我们坐",
+            {
+              "blank": ""
+            },
+            "上去吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "，这只小狗很温和，不会咬人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "去成都旅游，我最想看可爱的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "一点儿，宝宝刚睡着。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请先喝杯",
+            {
+              "blank": ""
+            },
+            "等",
+            {
+              "blank": ""
+            },
+            "，我去一下",
+            {
+              "blank": ""
+            },
+            "，",
+            {
+              "blank": ""
+            },
+            "就回来。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "十年没跟这位",
+            {
+              "blank": ""
+            },
+            "朋友",
+            {
+              "blank": ""
+            },
+            "了，他的样子",
+            {
+              "blank": ""
+            },
+            "没什么",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "好好休息，保持身体",
+            {
+              "blank": ""
+            },
+            "是最",
+            {
+              "blank": ""
+            },
+            "的事。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "又（今天怎么又迟到了？ Why was he late again today?）",
+            "满意（对我们的表现非常满意。 Very satisfied with our performance.）",
+            "层；电梯（在十二层，坐电梯上去。 On the 12th floor; take the elevator up.）",
+            "害怕（别害怕，这只小狗很温和。 Don't be afraid; this puppy is very gentle.）",
+            "熊猫（最想看可爱的熊猫。 Most want to see cute pandas.）",
+            "安静（请安静一点儿，宝宝刚睡着。 Please be a little quieter; the baby just fell asleep.）",
+            "可乐；一会儿；洗手间；马上（喝杯可乐等一会儿，去一下洗手间，马上就回来。 Have a glass of cola and wait a moment; I'll use the restroom and be right back.）",
+            "老；见面；几乎；变化（跟老朋友见面，几乎没什么变化。 Met an old friend; almost no change.）",
+            "健康；重要（保持身体健康是最重要的事。 Staying healthy is the most important thing.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “It rained yesterday, and today it rained again.”",
+        "Translate into Chinese: “I am very satisfied with this quiet apartment.”",
+        "Translate into Chinese: “Excuse me, which floor is the restroom on?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请等一会儿，我马上就下来。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "他几乎每天都锻炼，所以身体很健康。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "昨天我买了一本书，今天我（　）买了一本。"
+          },
+          " A. 再　B. 又　C. 更"
+        ],
+        [
+          "Choose the correct sentence: ",
+          {
+            "zh": "哪一句是对的？"
+          },
+          " A. 我明天想见面他。　B. 我明天想跟他见面。　C. 办公室在十二电梯。"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这几年家乡的（　）非常大。"
+          },
+          " A. 变化　B. 害怕　C. 马上"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "昨天下雨了，今天又下雨了。",
+          "我对这套安静的房子非常满意。",
+          "请问洗手间在几层？",
+          "Please wait a moment; I'll come down right away.",
+          "He exercises almost every day, so he is very healthy.",
+          "B. 又（again for an action that has already occurred; 再 is for future repetition）",
+          "B. 我明天想跟他见面。（见面 is a separable verb; do not put a person directly after it）",
+          "A. 变化（家乡的变化非常大 = the hometown has changed hugely）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            "好久没",
+            {
+              "blank": "（1）"
+            },
+            "了！这家茶馆在六",
+            {
+              "blank": "（2）"
+            },
+            "，我们坐",
+            {
+              "blank": "（3）"
+            },
+            "上去吧。"
+          ]
+        },
+        {
+          "speaker": "小刘",
+          "text": [
+            "太好了，这里环境真",
+            {
+              "blank": "（4）"
+            },
+            "，我很",
+            {
+              "blank": "（5）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "你先点杯茶或者",
+            {
+              "blank": "（6）"
+            },
+            "坐",
+            {
+              "blank": "（7）"
+            },
+            "，我去一下",
+            {
+              "blank": "（8）"
+            },
+            "，",
+            {
+              "blank": "（9）"
+            },
+            "回来。"
+          ]
+        },
+        {
+          "speaker": "小刘",
+          "text": [
+            "好的。哎，几年不见，你看起来",
+            {
+              "blank": "（10）"
+            },
+            "一点儿没变，气色真好！"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "哈哈，我现在特别注意身体",
+            {
+              "blank": "（11）"
+            },
+            "，觉得这比什么都",
+            {
+              "blank": "（12）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "见面 · 层 · 电梯 · 安静 · 满意 · 可乐 · 一会儿 · 洗手间 · 马上 · 几乎 · 健康 · 重要"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张和小刘今天约在什么地方？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）见面　（2）层　（3）电梯　（4）安静　（5）满意　（6）可乐　（7）一会儿　（8）洗手间　（9）马上　（10）几乎　（11）健康　（12）重要"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他们约在六层的一家茶馆。"
+          },
+          "They arranged to meet at a teahouse on the sixth floor."
+        ]
+      }
+    }
+  ]
+}

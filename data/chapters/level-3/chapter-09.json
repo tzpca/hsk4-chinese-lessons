@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 2,
+  "id": "09",
+  "title": "她的汉语说得跟中国人一样好 (She Speaks Chinese as Well as a Chinese Person)",
+  "words": [
+    {
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Chinese (language, especially written or general)",
+      "shortMeaning": "Chinese (language)",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "学中文"
+          },
+          " (study Chinese), ",
+          {
+            "pattern": "中文书"
+          },
+          " (Chinese book), ",
+          {
+            "pattern": "中文歌"
+          },
+          " (Chinese song)."
+        ],
+        "Interchangeable with 汉语 (Hànyǔ) in most everyday contexts; 中文 often highlights the written language or cultural media."
+      ],
+      "examples": [
+        {
+          "zh": "她来中国才两年，中文就已经说得非常流利了。",
+          "pinyin": "Tā lái Zhōngguó cái liǎng nián, Zhōngwén jiù yǐjīng shuō de fēicháng liúlì le.",
+          "en": "She has only been in China for two years, and she already speaks Chinese very fluently."
+        },
+        {
+          "zh": "书架上摆着很多中文小说和历史书。",
+          "pinyin": "Shūjià shàng bǎizhe hěn duō Zhōngwén xiǎoshuō hé lìshǐ shū.",
+          "en": "There are many Chinese novels and history books arranged on the bookshelf."
+        }
+      ]
+    },
+    {
+      "hanzi": "班",
+      "pinyin": "bān",
+      "pos": [
+        "noun",
+        "measure word"
+      ],
+      "meaning": "class (of students); shift, squad",
+      "shortMeaning": "class",
+      "usage": [
+        [
+          "Used for a school class or training class: ",
+          {
+            "pattern": "我们班"
+          },
+          " (our class), ",
+          {
+            "pattern": "汉语班"
+          },
+          " (Chinese class), ",
+          {
+            "pattern": "一个班"
+          },
+          " (one class)."
+        ],
+        "Also appears in 上班 (go to work), 下班 (get off work), and 航班 (flight)."
+      ],
+      "examples": [
+        {
+          "zh": "我们班一共有二十名学生，来自六个不同的国家。",
+          "pinyin": "Wǒmen bān yígòng yǒu èrshí míng xuésheng, láizì liù ge bùtóng de guójiā.",
+          "en": "Our class has twenty students in total, from six different countries."
+        },
+        {
+          "zh": "她是全班中文说得最好的同学。",
+          "pinyin": "Tā shì quánbān Zhōngwén shuō de zuì hǎo de tóngxué.",
+          "en": "She is the student in the whole class who speaks Chinese the best."
+        }
+      ]
+    },
+    {
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "same, alike, equal",
+      "shortMeaning": "same, alike",
+      "usage": [
+        [
+          "Core comparison pattern: ",
+          {
+            "pattern": "A + 跟/和 + B + 一样 (+ adj.)"
+          },
+          " (A is the same [adj.] as B: 她的汉语说得跟中国人一样好)."
+        ],
+        "Negated with 不: 这两件衣服的颜色不一样 (The colours of these two garments are not the same). Note tone sandhi: yíyàng."
+      ],
+      "examples": [
+        {
+          "zh": "她的中文说得跟中国人一样好。",
+          "pinyin": "Tā de Zhōngwén shuō de gēn Zhōngguórén yíyàng hǎo.",
+          "en": "She speaks Chinese just as well as a Chinese person."
+        },
+        {
+          "zh": "弟弟现在长得跟哥哥一样高了。",
+          "pinyin": "Dìdi xiànzài zhǎng de gēn gēge yíyàng gāo le.",
+          "en": "My younger brother has now grown to be as tall as my older brother."
+        }
+      ]
+    },
+    {
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "pos": [
+        "noun",
+        "adverb"
+      ],
+      "meaning": "last, final; finally, in the end",
+      "shortMeaning": "last; finally",
+      "usage": [
+        [
+          "As an adverb / time noun: ",
+          {
+            "pattern": "最后 + clause"
+          },
+          " (Finally, ... / In the end, ...)."
+        ],
+        "As a modifier: 最后一天 (the last day), 最后一个人 (the last person)."
+      ],
+      "examples": [
+        {
+          "zh": "经过大家的努力，我们班最后赢得了第一名。",
+          "pinyin": "Jīngguò dàjiā de nǔlì, wǒmen bān zuìhòu yíngdé le dì-yī míng.",
+          "en": "Through everyone's hard work, our class finally won first place."
+        },
+        {
+          "zh": "这是最后一班地铁，我们快上车吧！",
+          "pinyin": "Zhè shì zuìhòu yì bān dìtiě, wǒmen kuài shàngchē ba!",
+          "en": "This is the last subway train—let's hurry and get on!"
+        }
+      ]
+    },
+    {
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to feel relieved, to set one's mind at rest, not to worry",
+      "shortMeaning": "to feel relieved",
+      "usage": [
+        [
+          "Common reassurance: ",
+          {
+            "pattern": "放心吧！"
+          },
+          " (Don't worry / Rest assured!)."
+        ],
+        "Separable verb (放 put down + 心 heart): 放不下心 (can't stop worrying), 让人放心 (reassuring)."
+      ],
+      "examples": [
+        {
+          "zh": "放心吧，我一定会按时完成这项任务的。",
+          "pinyin": "Fàngxīn ba, wǒ yídìng huì ànshí wánchéng zhè xiàng rènwu de.",
+          "en": "Rest assured—I will definitely finish this task on time."
+        },
+        {
+          "zh": "听说你平安到家了，妈妈就放心了。",
+          "pinyin": "Tīngshuō nǐ píng'ān dàojiā le, māma jiù fàngxīn le.",
+          "en": "Hearing that you got home safely, Mom felt relieved."
+        }
+      ]
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "pos": [
+        "adverb",
+        "adjective"
+      ],
+      "meaning": "certainly, definitely; must; fixed, certain",
+      "shortMeaning": "certainly, must",
+      "usage": [
+        [
+          "Before a verb for certainty or strong resolve: ",
+          {
+            "pattern": "一定 + verb"
+          },
+          " (一定会成功 will definitely succeed, 一定要来 must come)."
+        ],
+        "Negated as 不一定 (bù yídìng, not necessarily). Note tone sandhi: yídìng."
+      ],
+      "examples": [
+        {
+          "zh": "只要每天坚持练习，你一定能学好中文。",
+          "pinyin": "Zhǐyào měitiān jiānchí liànxí, nǐ yídìng néng xuéhǎo Zhōngwén.",
+          "en": "As long as you keep practicing every day, you can definitely learn Chinese well."
+        },
+        {
+          "zh": "周末的聚会你一定要来参加啊！",
+          "pinyin": "Zhōumò de jùhuì nǐ yídìng yào lái cānjiā a!",
+          "en": "You must definitely come to the weekend gathering!"
+        }
+      ]
+    },
+    {
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to worry, to feel anxious",
+      "shortMeaning": "to worry",
+      "usage": [
+        [
+          "Can stand alone or take a noun/clause object: ",
+          {
+            "pattern": "别担心"
+          },
+          " (Don't worry), ",
+          {
+            "pattern": "担心 + person/clause"
+          },
+          " (担心孩子的健康 worry about the child's health)."
+        ],
+        "Opposite of 放心 (fàngxīn, feel relieved)."
+      ],
+      "examples": [
+        {
+          "zh": "别担心，这次考试不会太难的。",
+          "pinyin": "Bié dānxīn, zhè cì kǎoshì bú huì tài nán de.",
+          "en": "Don't worry—this exam won't be too hard."
+        },
+        {
+          "zh": "天这么晚了还没回来，家人都很担心你。",
+          "pinyin": "Tiān zhème wǎn le hái méi huílái, jiārén dōu hěn dānxīn nǐ.",
+          "en": "It's so late and you're still not back—everyone in the family is very worried about you."
+        }
+      ]
+    },
+    {
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "pos": [
+        "adverb",
+        "verb"
+      ],
+      "meaning": "fairly, rather, relatively; to compare",
+      "shortMeaning": "fairly, relatively",
+      "usage": [
+        [
+          "As an adverb of degree (milder than 很): ",
+          {
+            "pattern": "比较 + adj. / mental verb"
+          },
+          " (比较喜欢 rather like, 比较容易 fairly easy)."
+        ],
+        "Do NOT combine 比较 with 很 (say 比较好, never 比较很好)."
+      ],
+      "examples": [
+        {
+          "zh": "比起冬天，我比较喜欢暖和的春天。",
+          "pinyin": "Bǐqǐ dōngtiān, wǒ bǐjiào xǐhuan nuǎnhuo de chūntiān.",
+          "en": "Compared to winter, I rather prefer the warm spring."
+        },
+        {
+          "zh": "这篇文章写得比较简单，初学者也能看懂。",
+          "pinyin": "Zhè piān wénzhāng xiě de bǐjiào jiǎndān, chūxuézhě yě néng kàndǒng.",
+          "en": "This article is written fairly simply, so even beginners can understand it."
+        }
+      ]
+    },
+    {
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to understand, to know well, to find out about",
+      "shortMeaning": "to understand, know well",
+      "usage": [
+        [
+          "Used for deep familiarity with a person, place, culture, or situation: ",
+          {
+            "pattern": "对 + topic + 很了解"
+          },
+          " or ",
+          {
+            "pattern": "了解 + person/topic"
+          },
+          "."
+        ],
+        "Unlike 认识 (to be acquainted with), 了解 means knowing someone or something thoroughly."
+      ],
+      "examples": [
+        {
+          "zh": "他在中国生活了十年，对中国文化非常了解。",
+          "pinyin": "Tā zài Zhōngguó shēnghuó le shí nián, duì Zhōngguó wénhuà fēicháng liǎojiě.",
+          "en": "He lived in China for ten years and understands Chinese culture very well."
+        },
+        {
+          "zh": "做决定以前，我们先多了解一下情况吧。",
+          "pinyin": "Zuò juédìng yǐqián, wǒmen xiān duō liǎojiě yíxià qíngkuàng ba.",
+          "en": "Before making a decision, let's first learn more about the situation."
+        }
+      ]
+    },
+    {
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "first, in advance, before doing something else",
+      "shortMeaning": "first",
+      "usage": [
+        [
+          "Core sequence pattern: ",
+          {
+            "pattern": "先 + A，再/然后 + B"
+          },
+          " (first do A, then do B: 先吃饭，再看电影)."
+        ],
+        "Placed before the verb: 请先坐下 (Please sit down first)."
+      ],
+      "examples": [
+        {
+          "zh": "你先休息一会儿，晚饭马上就好。",
+          "pinyin": "Nǐ xiān xiūxi yíhuìr, wǎnfàn mǎshàng jiù hǎo.",
+          "en": "Rest for a while first; dinner will be ready right away."
+        },
+        {
+          "zh": "学写汉字要先学会正确的笔顺。",
+          "pinyin": "Xué xiě Hànzì yào xiān xuéhuì zhèngquè de bǐshùn.",
+          "en": "When learning to write Chinese characters, you should first learn the correct stroke order."
+        }
+      ]
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "middle, centre; between",
+      "shortMeaning": "middle, between",
+      "usage": [
+        [
+          "Location patterns: ",
+          {
+            "pattern": "在 + A 和 B + 中间"
+          },
+          " (between A and B), ",
+          {
+            "pattern": "在……中间"
+          },
+          " (in the middle of ...)."
+        ],
+        "Can also refer to the middle of a period of time: 中间休息十分钟 (take a ten-minute break in the middle)."
+      ],
+      "examples": [
+        {
+          "zh": "照片中间站着的那位就是我们的中文老师。",
+          "pinyin": "Zhàopiàn zhōngjiān zhànzhe de nà wèi jiùshì wǒmen de Zhōngwén lǎoshī.",
+          "en": "The person standing in the middle of the photo is our Chinese teacher."
+        },
+        {
+          "zh": "银行在超市和书店的中间，很好找。",
+          "pinyin": "Yínháng zài chāoshì hé shūdiàn de zhōngjiān, hěn hǎozhǎo.",
+          "en": "The bank is between the supermarket and the bookstore—it's very easy to find."
+        }
+      ]
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to participate in, to take part in, to attend",
+      "shortMeaning": "to participate in",
+      "usage": [
+        [
+          "Takes an activity, event, competition, or organization as object: ",
+          {
+            "pattern": "参加 + 比赛/活动/会议/聚会"
+          },
+          "."
+        ],
+        "Do NOT use 参加 with a place (say 去公园, not 参加公园)."
+      ],
+      "examples": [
+        {
+          "zh": "下个月的中文演讲比赛，你想参加吗？",
+          "pinyin": "Xià ge yuè de Zhōngwén yǎnjiǎng bǐsài, nǐ xiǎng cānjiā ma?",
+          "en": "Do you want to take part in next month's Chinese speech competition?"
+        },
+        {
+          "zh": "今天有五十多位朋友来参加他的婚礼。",
+          "pinyin": "Jīntiān yǒu wǔshí duō wèi péngyou lái cānjiā tā de hūnlǐ.",
+          "en": "More than fifty friends came to attend his wedding today."
+        }
+      ]
+    },
+    {
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to influence, to affect; influence, effect",
+      "shortMeaning": "to influence; influence",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "影响 + noun"
+          },
+          " (影响学习 affect studies, 影响健康 affect health)."
+        ],
+        [
+          "As a noun: ",
+          {
+            "pattern": "对……有影响"
+          },
+          " (have an impact on ...: 这位老师对我的影响很大)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "晚上看手机太久会影响睡眠。",
+          "pinyin": "Wǎnshang kàn shǒujī tài jiǔ huì yǐngxiǎng shuìmián.",
+          "en": "Looking at your phone too long at night will affect your sleep."
+        },
+        {
+          "zh": "中学时的一位语文老师对我影响很大。",
+          "pinyin": "Zhōngxué shí de yí wèi yǔwén lǎoshī duì wǒ yǐngxiǎng hěn dà.",
+          "en": "A language teacher from middle school had a huge influence on me."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们",
+            {
+              "blank": ""
+            },
+            "有三位外国同学，他们的",
+            {
+              "blank": ""
+            },
+            "说得跟本地人",
+            {
+              "blank": ""
+            },
+            "流利。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "填写这张表格，然后交给前台。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "，医生说爷爷的病不严重，大家都可以",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "只要认真准备，明天面试你",
+            {
+              "blank": ""
+            },
+            "能通过！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家饭馆的菜",
+            {
+              "blank": ""
+            },
+            "清淡，很适合老人吃。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我对这座城市还不太",
+            {
+              "blank": ""
+            },
+            "，刚搬来两个星期。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "图书馆就在体育馆和宿舍楼",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "虽然前面遇到了很多困难，但是我们",
+            {
+              "blank": ""
+            },
+            "还是顺利完成了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天临时加班，",
+            {
+              "blank": ""
+            },
+            "了我的计划，所以我没能",
+            {
+              "blank": ""
+            },
+            "下午的讨论。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "班；中文；一样（我们班有三位外国同学，中文说得跟本地人一样流利。 Three foreign students in our class speak Chinese as fluently as locals.）",
+            "先（请先填写这张表格。 Please fill out this form first.）",
+            "担心；放心（别担心，大家都可以放心了。 Don't worry; everyone can feel relieved.）",
+            "一定（明天面试你一定能通过！ You will definitely pass tomorrow's interview!）",
+            "比较（菜比较清淡。 The dishes are fairly light.）",
+            "了解（对这座城市还不太了解。 Don't know this city very well yet.）",
+            "中间（在体育馆和宿舍楼中间。 Between the gym and the dorm building.）",
+            "最后（我们最后还是顺利完成了。 In the end we still finished smoothly.）",
+            "影响；参加（昨天临时加班，影响了我的计划，所以我没能参加下午的讨论。 Overtime yesterday affected my plans, so I couldn't attend the afternoon discussion.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “She speaks Chinese as well as a Chinese person.”",
+        "Translate into Chinese: “Don't worry—I will definitely come to participate in the competition.”",
+        "Translate into Chinese: “The bank is right between the supermarket and the park.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "请先休息一会儿，最后我们再一起讨论。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "睡眠不好会影响白天的工作效率。"
+          }
+        ],
+        [
+          "Choose the correct sentence: ",
+          {
+            "zh": "哪一句是对的？"
+          },
+          " A. 这本书比较很有意思。　B. 这本书比较有意思。　C. 这本书跟那本一样很有意思。"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他在北京住了八年，对北京非常（　）。"
+          },
+          " A. 了解　B. 参加　C. 中间"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "听说火车平安到达了，全家人都（　）了。"
+          },
+          " A. 担心　B. 影响　C. 放心"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "她的中文说得跟中国人一样好。（or 她的汉语说得跟中国人一样好。）",
+          "别担心，我一定会来参加比赛的。",
+          "银行就在超市和公园的中间。",
+          "Please rest for a moment first, and finally we'll discuss together.",
+          "Poor sleep will affect daytime work efficiency.",
+          "B. 这本书比较有意思。（do not combine 比较 or 一样 with 很）",
+          "A. 了解（对北京非常了解 = knows Beijing very well）",
+          "C. 放心（全家人都放心了 = the whole family felt relieved）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "下周我们",
+            {
+              "blank": "（1）"
+            },
+            "要组织一场",
+            {
+              "blank": "（2）"
+            },
+            "歌唱活动，你打算",
+            {
+              "blank": "（3）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "安娜",
+          "text": [
+            "我很想报名，但是有点儿",
+            {
+              "blank": "（4）"
+            },
+            "自己唱不好。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "别紧张！你发音跟母语者",
+            {
+              "blank": "（5）"
+            },
+            "标准，而且这首歌的节奏",
+            {
+              "blank": "（6）"
+            },
+            "慢，很容易学。"
+          ]
+        },
+        {
+          "speaker": "安娜",
+          "text": [
+            "真的吗？那我",
+            {
+              "blank": "（7）"
+            },
+            "多听几遍，好好",
+            {
+              "blank": "（8）"
+            },
+            "一下歌词的意思。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "对，",
+            {
+              "blank": "（9）"
+            },
+            "吧！每天练十分钟，不会",
+            {
+              "blank": "（10）"
+            },
+            "正常学习的，",
+            {
+              "blank": "（11）"
+            },
+            "你",
+            {
+              "blank": "（12）"
+            },
+            "会唱得特别棒！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "班 · 中文 · 参加 · 担心 · 一样 · 比较 · 先 · 了解 · 放心 · 影响 · 最后 · 一定"
+        },
+        ". Then answer: ",
+        {
+          "zh": "安娜一开始为什么犹豫要不要报名？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）班　（2）中文　（3）参加　（4）担心　（5）一样　（6）比较　（7）先　（8）了解　（9）放心　（10）影响　（11）最后　（12）一定"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为她有点儿担心自己唱不好。"
+          },
+          "Because she was a little worried she wouldn't sing well."
+        ]
+      }
+    }
+  ]
+}

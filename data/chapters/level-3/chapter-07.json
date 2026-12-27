@@ -1,0 +1,680 @@
+{
+  "schemaVersion": 2,
+  "id": "07",
+  "title": "我跟她都认识五年了 (I've Known Her for Five Years)",
+  "words": [
+    {
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "colleague, coworker",
+      "shortMeaning": "colleague",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "位"
+          },
+          ": 一位同事 (a colleague), 以前的同事 (a former colleague)."
+        ],
+        "Parallel to 同学 (classmate): 同 (same) + 事 (work/affair)."
+      ],
+      "examples": [
+        {
+          "zh": "她是我以前的同事，我们都认识五年了。",
+          "pinyin": "Tā shì wǒ yǐqián de tóngshì, wǒmen dōu rènshi wǔ nián le.",
+          "en": "She is a former colleague of mine; we've known each other for five years."
+        },
+        {
+          "zh": "下班以后，我打算跟几个同事一起去吃晚饭。",
+          "pinyin": "Xiàbān yǐhòu, wǒ dǎsuàn gēn jǐ ge tóngshì yìqǐ qù chī wǎnfàn.",
+          "en": "After work, I plan to go have dinner with a few colleagues."
+        }
+      ]
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "before, ago; in the past",
+      "shortMeaning": "before, in the past",
+      "usage": [
+        [
+          "Two positions: standalone ",
+          {
+            "pattern": "以前 + clause"
+          },
+          " (in the past) or after a time/event ",
+          {
+            "pattern": "time/verb + 以前"
+          },
+          " (三天以前 three days ago, 睡觉以前 before going to bed)."
+        ],
+        "Opposite is 以后 (yǐhòu, after / later)."
+      ],
+      "examples": [
+        {
+          "zh": "我以前在银行工作，现在在一家科技公司上班。",
+          "pinyin": "Wǒ yǐqián zài yínháng gōngzuò, xiànzài zài yì jiā kējì gōngsī shàngbān.",
+          "en": "I used to work at a bank, and now I work at a tech company."
+        },
+        {
+          "zh": "晚上八点以前，请你把这份文件发给我。",
+          "pinyin": "Wǎnshang bā diǎn yǐqián, qǐng nǐ bǎ zhè fèn wénjiàn fā gěi wǒ.",
+          "en": "Please send me this document before 8 p.m."
+        }
+      ]
+    },
+    {
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bank",
+      "shortMeaning": "bank",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "家"
+          },
+          " (jiā): 一家银行 (a bank)."
+        ],
+        "Note the pronunciation of 行 here is háng (trade/firm), not xíng (walk/OK). Common phrases: 银行卡 (bank card), 去银行取钱 (go to the bank to withdraw money)."
+      ],
+      "examples": [
+        {
+          "zh": "我姐姐在一家大银行工作，每天都很忙。",
+          "pinyin": "Wǒ jiějie zài yì jiā dà yínháng gōngzuò, měitiān dōu hěn máng.",
+          "en": "My older sister works at a big bank and is busy every day."
+        },
+        {
+          "zh": "请问附近有银行吗？我想去换一点儿现金。",
+          "pinyin": "Qǐngwèn fùjìn yǒu yínháng ma? Wǒ xiǎng qù huàn yìdiǎnr xiànjīn.",
+          "en": "Excuse me, is there a bank nearby? I want to exchange some cash."
+        }
+      ]
+    },
+    {
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "long (of time), for a long time",
+      "shortMeaning": "long (time)",
+      "usage": [
+        [
+          "Used only for duration of time (never physical length, which is 长): ",
+          {
+            "pattern": "很久"
+          },
+          " (a very long time), ",
+          {
+            "pattern": "多久"
+          },
+          " (how long)."
+        ],
+        "Common greeting: 好久不见 (Hǎojiǔ bú jiàn, Long time no see!)."
+      ],
+      "examples": [
+        {
+          "zh": "你学汉语学了多久了？——已经学了两年了。",
+          "pinyin": "Nǐ xué Hànyǔ xué le duō jiǔ le? — Yǐjīng xué le liǎng nián le.",
+          "en": "How long have you been studying Chinese? — I've been studying it for two years."
+        },
+        {
+          "zh": "让你等了这么久，真不好意思！",
+          "pinyin": "Ràng nǐ děng le zhème jiǔ, zhēn bù hǎoyìsi!",
+          "en": "I'm really sorry to have kept you waiting so long!"
+        }
+      ]
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎnxìngqù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be interested in",
+      "shortMeaning": "to be interested in",
+      "usage": [
+        [
+          "Core pattern: ",
+          {
+            "pattern": "对 + topic + 感兴趣"
+          },
+          " (对音乐感兴趣 be interested in music, 对中国历史很感兴趣 be very interested in Chinese history)."
+        ],
+        "Negated with 不: 我对足球不太感兴趣 (I'm not very interested in football)."
+      ],
+      "examples": [
+        {
+          "zh": "她对中国文化特别感兴趣，经常看中文电影。",
+          "pinyin": "Tā duì Zhōngguó wénhuà tèbié gǎnxìngqù, jīngcháng kàn Zhōngwén diànyǐng.",
+          "en": "She is especially interested in Chinese culture and often watches Chinese movies."
+        },
+        {
+          "zh": "如果你对这个活动感兴趣，欢迎一起参加！",
+          "pinyin": "Rúguǒ nǐ duì zhège huódòng gǎnxìngqù, huānyíng yìqǐ cānjiā!",
+          "en": "If you're interested in this activity, you're welcome to join us!"
+        }
+      ]
+    },
+    {
+      "hanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to get married",
+      "shortMeaning": "to get married",
+      "usage": [
+        [
+          "Separable verb (结 tie + 婚 marriage): ",
+          {
+            "pattern": "跟/和 + person + 结婚"
+          },
+          " (marry someone). Do NOT put the spouse directly after 结婚."
+        ],
+        "Duration of marriage: 他们结婚十年了 (They have been married for ten years)."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥打算今年秋天跟他的女朋友结婚。",
+          "pinyin": "Wǒ gēge dǎsuàn jīnnián qiūtiān gēn tā de nǚpéngyou jiéhūn.",
+          "en": "My older brother plans to marry his girlfriend this autumn."
+        },
+        {
+          "zh": "他们结婚已经八年了，感情一直很好。",
+          "pinyin": "Tāmen jiéhūn yǐjīng bā nián le, gǎnqíng yìzhí hěn hǎo.",
+          "en": "They have already been married for eight years, and their relationship has always been great."
+        }
+      ]
+    },
+    {
+      "hanzi": "欢迎",
+      "pinyin": "huānyíng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to welcome",
+      "shortMeaning": "to welcome",
+      "usage": [
+        [
+          "Common polite expressions: ",
+          {
+            "pattern": "欢迎光临"
+          },
+          " (Welcome to our shop/restaurant), ",
+          {
+            "pattern": "欢迎来 + place"
+          },
+          " (Welcome to ...)."
+        ],
+        "Also followed by a verb phrase: 欢迎大家参加今天的会议 (Welcome everyone to today's meeting)."
+      ],
+      "examples": [
+        {
+          "zh": "欢迎你来北京玩儿，有时间一定要来我家坐坐！",
+          "pinyin": "Huānyíng nǐ lái Běijīng wánr, yǒu shíjiān yídìng yào lái wǒ jiā zuòzuo!",
+          "en": "Welcome to Beijing—when you have time, you must come visit my home!"
+        },
+        {
+          "zh": "同学们热烈欢迎这位新来的老师。",
+          "pinyin": "Tóngxuémen rèliè huānyíng zhè wèi xīn lái de lǎoshī.",
+          "en": "The students warmly welcomed this newly arrived teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be late, to arrive late",
+      "shortMeaning": "to be late",
+      "usage": [
+        [
+          "Used for arriving late to class, work, or an appointment: ",
+          {
+            "pattern": "迟到了"
+          },
+          " (arrived late), ",
+          {
+            "pattern": "迟到 + duration"
+          },
+          " (迟到十分钟 ten minutes late)."
+        ],
+        "Negated with 别/没: 明天开会别迟到 (Don't be late for tomorrow's meeting)."
+      ],
+      "examples": [
+        {
+          "zh": "今天路上堵车，所以我上班迟到了十分钟。",
+          "pinyin": "Jīntiān lùshang dǔchē, suǒyǐ wǒ shàngbān chídào le shí fēnzhōng.",
+          "en": "There was a traffic jam today, so I was ten minutes late for work."
+        },
+        {
+          "zh": "早点儿出发吧，电影七点半开始，我们别迟到了。",
+          "pinyin": "Zǎodiǎnr chūfā ba, diànyǐng qī diǎn bàn kāishǐ, wǒmen bié chídào le.",
+          "en": "Let's leave a bit early; the movie starts at 7:30 and we shouldn't be late."
+        }
+      ]
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "half",
+      "shortMeaning": "half",
+      "usage": [
+        [
+          "Before a measure word for 'half a ...': ",
+          {
+            "pattern": "半 + m.w. + noun"
+          },
+          " (半个小时 half an hour, 半天 half a day)."
+        ],
+        [
+          "After a measure word for '... and a half': ",
+          {
+            "pattern": "number + m.w. + 半"
+          },
+          " (一个半小时 one and a half hours, 七点半 7:30)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "现在是八点半，会议九点开始。",
+          "pinyin": "Xiànzài shì bā diǎn bàn, huìyì jiǔ diǎn kāishǐ.",
+          "en": "It is 8:30 now, and the meeting starts at 9:00."
+        },
+        {
+          "zh": "从我家到公司坐地铁大概要半个小时。",
+          "pinyin": "Cóng wǒ jiā dào gōngsī zuò dìtiě dàgài yào bàn ge xiǎoshí.",
+          "en": "Taking the subway from my home to the company takes about half an hour."
+        }
+      ]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to pick up, to meet (someone); to answer (a phone)",
+      "shortMeaning": "to pick up; to answer",
+      "usage": [
+        [
+          "Common uses: ",
+          {
+            "pattern": "接 + person"
+          },
+          " (去机场接朋友 pick up a friend at the airport, 接孩子 pick up kids from school)."
+        ],
+        "Also 接电话 (answer the phone)."
+      ],
+      "examples": [
+        {
+          "zh": "下午五点我要去学校接孩子回家。",
+          "pinyin": "Xiàwǔ wǔ diǎn wǒ yào qù xuéxiào jiē háizi huíjiā.",
+          "en": "At 5 p.m. I have to go to school to pick up the kids and bring them home."
+        },
+        {
+          "zh": "你到了火车站给我打电话，我开车去接你。",
+          "pinyin": "Nǐ dào le huǒchēzhàn gěi wǒ dǎ diànhuà, wǒ kāichē qù jiē nǐ.",
+          "en": "Call me when you arrive at the train station, and I'll drive over to pick you up."
+        }
+      ]
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "quarter (of an hour, 15 minutes)",
+      "shortMeaning": "quarter hour",
+      "usage": [
+        [
+          "Used in telling time: ",
+          {
+            "pattern": "点 + 一刻"
+          },
+          " (:15, a quarter past) and ",
+          {
+            "pattern": "点 + 三刻"
+          },
+          " (:45, three quarters past)."
+        ],
+        "For :30, use 半 (bàn), never 两刻."
+      ],
+      "examples": [
+        {
+          "zh": "火车九点一刻出发，我们八点半到车站吧。",
+          "pinyin": "Huǒchē jiǔ diǎn yí kè chūfā, wǒmen bā diǎn bàn dào chēzhàn ba.",
+          "en": "The train departs at 9:15; let's get to the station at 8:30."
+        },
+        {
+          "zh": "现在已经十点三刻了，快准备吃午饭吧。",
+          "pinyin": "Xiànzài yǐjīng shí diǎn sān kè le, kuài zhǔnbèi chī wǔfàn ba.",
+          "en": "It's already 10:45—let's get ready to eat lunch soon."
+        }
+      ]
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be short of, to lack (especially in telling time: 'to' the hour)",
+      "shortMeaning": "to be short of (time)",
+      "usage": [
+        [
+          "Telling time before the hour: ",
+          {
+            "pattern": "差 + minutes + hour"
+          },
+          " (差五分八点 7:55, 差一刻九点 8:45)."
+        ],
+        "Also means 'to be short by': 还差十块钱 (still short by ten yuan)."
+      ],
+      "examples": [
+        {
+          "zh": "现在差十分八点，再不走就要迟到了！",
+          "pinyin": "Xiànzài chà shí fēn bā diǎn, zài bù zǒu jiù yào chídào le!",
+          "en": "It's ten to eight now—if we don't leave right away we'll be late!"
+        },
+        {
+          "zh": "差一刻十点，我们去楼下接客人吧。",
+          "pinyin": "Chà yí kè shí diǎn, wǒmen qù lóuxià jiē kèrén ba.",
+          "en": "It's a quarter to ten—let's go downstairs to meet the guests."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小张是我",
+            {
+              "blank": ""
+            },
+            "的",
+            {
+              "blank": ""
+            },
+            "，我们一起在",
+            {
+              "blank": ""
+            },
+            "工作过三年。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你们认识多",
+            {
+              "blank": ""
+            },
+            "了？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我对中国书法很",
+            {
+              "blank": ""
+            },
+            "，周末常去练习。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "听说他们下个月就要",
+            {
+              "blank": ""
+            },
+            "了，真为他们高兴！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "大家来到我们学校参观！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现在",
+            {
+              "blank": ""
+            },
+            "五分九点，快跑，别",
+            {
+              "blank": ""
+            },
+            "了！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "电影七点",
+            {
+              "blank": ""
+            },
+            "（7:30）开始，我七点一",
+            {
+              "blank": ""
+            },
+            "（7:15）去楼下",
+            {
+              "blank": ""
+            },
+            "你。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "以前；同事；银行（以前的同事，一起在银行工作过三年。 Former colleague; we worked at a bank together for three years.）",
+            "久（你们认识多久了？ How long have you known each other?）",
+            "感兴趣（对中国书法很感兴趣。 Very interested in Chinese calligraphy.）",
+            "结婚（下个月就要结婚了。 Getting married next month.）",
+            "欢迎（欢迎大家来到我们学校参观！ Welcome everyone to visit our school!）",
+            "差；迟到（差五分九点，别迟到了！ Five to nine—don't be late!）",
+            "半；刻；接（七点半开始，七点一刻去楼下接你。 Starts at 7:30; I'll pick you up downstairs at 7:15.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I have known her for five years.”",
+        "Translate into Chinese: “He is very interested in Chinese history.”",
+        "Translate into Chinese: “It is a quarter to nine now—don't be late!”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我以前在银行工作，后来换了新公司。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "下午五点半我要去机场接一位同事。"
+          }
+        ],
+        [
+          "Choose the correct way to say 8:15: ",
+          {
+            "zh": "8:15 中文怎么说？"
+          },
+          " A. 八点半　B. 八点一刻　C. 差一刻八点"
+        ],
+        [
+          "Choose the correct sentence: ",
+          {
+            "zh": "哪一句是对的？"
+          },
+          " A. 他想结婚她。　B. 他想跟她结婚。　C. 她很感兴趣音乐。"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "从这儿走到车站大概要（　）个小时。"
+          },
+          " A. 半　B. 刻　C. 久"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我跟她都认识五年了。（or 我认识她已经五年了。）",
+          "他对中国历史很感兴趣。",
+          "现在差一刻九点，别迟到了！",
+          "I used to work at a bank, and later switched to a new company.",
+          "At 5:30 p.m. I have to go to the airport to pick up a colleague.",
+          "B. 八点一刻（一刻 = 15 minutes; 差一刻八点 is 7:45）",
+          "B. 他想跟她结婚。（结婚 and 感兴趣 do not take direct objects）",
+          "A. 半（半个小时 = half an hour）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你",
+            {
+              "blank": "（1）"
+            },
+            "在",
+            {
+              "blank": "（2）"
+            },
+            "工作的时候，认识那位姓陈的",
+            {
+              "blank": "（3）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "当然认识！我们认识很",
+            {
+              "blank": "（4）"
+            },
+            "了，她下周就要",
+            {
+              "blank": "（5）"
+            },
+            "了，还请我参加婚礼呢。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "真好！对了，今晚有个摄影展，你不是对摄影很",
+            {
+              "blank": "（6）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "太好了，几点开始？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "七点",
+            {
+              "blank": "（7）"
+            },
+            "（7:30）。现在",
+            {
+              "blank": "（8）"
+            },
+            "一",
+            {
+              "blank": "（9）"
+            },
+            "七点，我开车去",
+            {
+              "blank": "（10）"
+            },
+            "你，我们别",
+            {
+              "blank": "（11）"
+            },
+            "了！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "以前 · 银行 · 同事 · 久 · 结婚 · 感兴趣 · 半 · 差 · 刻 · 接 · 迟到"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王和小李今晚打算去哪儿？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）以前　（2）银行　（3）同事　（4）久　（5）结婚　（6）感兴趣　（7）半　（8）差　（9）刻　（10）接　（11）迟到"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他们今晚打算去看摄影展。"
+          },
+          "They plan to go to a photography exhibition tonight."
+        ]
+      }
+    }
+  ]
+}
