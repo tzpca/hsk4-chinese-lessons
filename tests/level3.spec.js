@@ -228,4 +228,83 @@ test.describe("Level 3 popover guards and variant disambiguation", () => {
     await expect(page.locator(".word-popover")).toBeVisible();
     await expect(page.locator(".word-popover")).toContainText("spend");
   });
+
+  test("AC-6: 既……又…… resolves 又 to Ch 04 sense:both, and the Ch 08 answer-key 又（…又…） resolves to sense:again", async ({ page }) => {
+    // Ch 08, 满意 example: 我对新租的这套房子非常满意，既安静又方便。
+    await open(page, l3Path("08"), ".word-ref");
+    const jiYou = page.locator("section.word .example .zh", { hasText: "既安静又方便" }).locator('.word-ref[data-word="又"]');
+    await expect(jiYou).toHaveCount(1);
+    await expect(jiYou).toHaveAttribute("data-flag-id", "又:both");
+    await jiYou.click();
+    await expect(page.locator(".word-popover")).toBeVisible();
+    await expect(page.locator(".word-popover")).toContainText("both");
+    await expect(page.locator(".word-popover .word-popover-source")).toHaveText("Chapter 4");
+
+    // Ch 10 Exercise A answer key: 骑；方便（每天骑车上班，既环保又方便。 …）
+    await open(page, l3Path("10"), ".word-ref");
+    await page.locator("section.exercises details.answers").evaluateAll((els) => els.forEach((d) => { d.open = true; }));
+    const jiHuanbao = page.locator("section.exercises details.answers li", { hasText: "既环保又方便" }).locator('.word-ref[data-word="又"]');
+    await expect(jiHuanbao).toHaveCount(1);
+    await expect(jiHuanbao).toHaveAttribute("data-flag-id", "又:both");
+
+    // Ch 08 Exercise A answer key: 又（今天怎么又迟到了？ Why was he late again today?）
+    await open(page, l3Path("08"), ".word-ref");
+    await page.locator("section.exercises details.answers").evaluateAll((els) => els.forEach((d) => { d.open = true; }));
+    const keyItem = page.locator("section.exercises details.answers li", { hasText: "又（今天怎么又迟到了？" });
+    const keyRefs = keyItem.locator('.word-ref[data-word="又"]');
+    expect(await keyRefs.count()).toBeGreaterThanOrEqual(1);
+    for (let i = 0; i < (await keyRefs.count()); i++) {
+      await expect(keyRefs.nth(i)).toHaveAttribute("data-flag-id", "又:again");
+    }
+    await keyRefs.first().click();
+    await expect(page.locator(".word-popover")).toBeVisible();
+    await expect(page.locator(".word-popover")).toContainText("again");
+    await expect(page.locator(".word-popover .word-popover-source")).toHaveText("Chapter 8");
+  });
+
+  test("AC-8: LEVEL_GUARDS['3'] blocks 还 (hái), 长 (cháng) and surname 马/张 in notes and text", async ({ page }) => {
+    const linkedIn = (selector, text, word) =>
+      page.locator(selector, { hasText: text }).locator('.word-ref[data-word="' + word + '"]');
+
+    // 还 (hái) must not link to Ch 11 还 huán
+    await open(page, l3Path("07"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "还差十块钱" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "还差十块钱", "还")).toHaveCount(0);
+
+    await open(page, l3Path("15"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "以外，还/也" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "以外，还/也", "还")).toHaveCount(0);
+
+    await open(page, l3Path("18"), ".word-ref");
+    await page.locator("section.exercises details.answers").evaluateAll((els) => els.forEach((d) => { d.open = true; }));
+    await expect(page.getByText("还帮他准备材料").first()).toBeAttached();
+    await expect(linkedIn("section.exercises details.answers :is(li, p)", "还帮他准备材料", "还")).toHaveCount(0);
+
+    await open(page, l3Path("11"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "adverb 还 (hái" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "adverb 还 (hái", "还")).toHaveCount(0);
+
+    // 长 (cháng) must not link to Ch 16 长 zhǎng
+    await open(page, l3Path("05"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "长裙" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "长裙", "长")).toHaveCount(0);
+
+    await open(page, l3Path("07"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "which is 长" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "which is 长", "长")).toHaveCount(0);
+
+    await open(page, l3Path("16"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "adjective 长 (cháng" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "adjective 长 (cháng", "长")).toHaveCount(0);
+
+    await open(page, l3Path("19"), ".word-ref");
+    await expect(page.locator("section.word .usage li", { hasText: "Opposite of 长 (cháng" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "Opposite of 长 (cháng", "长")).toHaveCount(0);
+
+    // Surnames in Ch 19 usage notes
+    await expect(page.locator("section.word .usage li", { hasText: "马老师" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "马老师", "马")).toHaveCount(0);
+    await expect(page.locator("section.word .usage li", { hasText: "张先生" })).toHaveCount(1);
+    await expect(linkedIn("section.word .usage li", "张先生", "张")).toHaveCount(0);
+  });
 });
