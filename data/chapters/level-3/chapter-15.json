@@ -152,8 +152,8 @@
       ],
       "examples": [
         {
-          "zh": "我今天晚上一定要完成这篇练习。",
-          "pinyin": "Wǒ jīntiān wǎnshang yídìng yào wánchéng zhè piān liànxí.",
+          "zh": "我今天晚上一定要完成这份练习。",
+          "pinyin": "Wǒ jīntiān wǎnshang yídìng yào wánchéng zhè fèn liànxí.",
           "en": "I must finish this exercise tonight."
         },
         {
@@ -249,9 +249,9 @@
       ],
       "examples": [
         {
-          "zh": "请把作业发到我的电子邮件里。",
-          "pinyin": "Qǐng bǎ zuòyè fā dào wǒ de diànzǐyóujiàn lǐ.",
-          "en": "Please send the homework to my email."
+          "zh": "请用电子邮件把作业发给我。",
+          "pinyin": "Qǐng yòng diànzǐyóujiàn bǎ zuòyè fā gěi wǒ.",
+          "en": "Please send me the homework by email."
         },
         {
           "zh": "我给老师发了一条消息，问明天的安排。",
@@ -939,11 +939,11 @@
             {
               "blank": "（5）"
             },
-            "了大部分，",
+            "了",
             {
               "blank": "（6）"
             },
-            "还有两个",
+            "作业，只剩两个",
             {
               "blank": "（7）"
             },
