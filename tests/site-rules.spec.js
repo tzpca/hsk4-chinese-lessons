@@ -5,7 +5,8 @@ function pages() {
   const out = [
     ["home", "index.html", "#chapter-list .chapter-card"],
     ["home level 4", "index.html?level=4", "#chapter-list .chapter-card"],
-    ["home level 2", "index.html?level=2", "#chapter-list .chapter-card"]
+    ["home level 2", "index.html?level=2", "#chapter-list .chapter-card"],
+    ["home level 3", "index.html?level=3", "#chapter-list .chapter-card"]
   ];
   for (const c of chapters()) {
     out.push(["lesson chapter " + c.id, lessonPath(c.id), "section.word"]);
@@ -13,9 +14,14 @@ function pages() {
   for (const c of chapters("2")) {
     out.push(["Level 2 lesson chapter " + c.id, "lesson.html?level=2&chapter=" + c.id, "section.word"]);
   }
+  for (const c of chapters("3")) {
+    out.push(["Level 3 lesson chapter " + c.id, "lesson.html?level=3&chapter=" + c.id, "section.word"]);
+  }
   out.push(
     ["Level 2 flash cards chapter deck", "flashcards.html?level=2&deck=chapter&chapter=01", ".flash-card"],
-    ["Level 2 flash cards all deck", "flashcards.html?level=2&deck=all", ".flash-card"]
+    ["Level 2 flash cards all deck", "flashcards.html?level=2&deck=all", ".flash-card"],
+    ["Level 3 flash cards chapter deck", "flashcards.html?level=3&deck=chapter&chapter=01", ".flash-card"],
+    ["Level 3 flash cards all deck", "flashcards.html?level=3&deck=all", ".flash-card"]
   );
   out.push(
     ["flash cards chapter deck", "flashcards.html?level=4&deck=chapter&chapter=01", ".flash-card"],

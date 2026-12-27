@@ -67,7 +67,7 @@ export function levelUniqueWordCount(levelId = defaultLevelId) {
   const seen = new Set();
   for (const w of levelWords(levelId)) {
     const hz = String(w.hanzi || "").trim();
-    if (hz) seen.add(hz + "\0" + normPinyin(w.pinyin));
+    if (hz) seen.add(hz + "\0" + normPinyin(w.pinyin) + "\0" + String(w.sense || "").trim().toLowerCase());
   }
   return seen.size;
 }

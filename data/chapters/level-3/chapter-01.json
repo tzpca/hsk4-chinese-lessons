@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 2,
+  "id": "01",
+  "title": "周末你有什么打算 (What Are Your Plans for the Weekend?)",
+  "words": [
+    {
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "weekend",
+      "shortMeaning": "weekend",
+      "usage": [
+        [
+          "Placed before or after the subject as a time expression: ",
+          {
+            "pattern": "周末 + subject + verb"
+          },
+          " or ",
+          {
+            "pattern": "subject + 周末 + verb"
+          },
+          "."
+        ],
+        "Common phrases: 这个周末 (this weekend), 上个周末 (last weekend), 周末愉快 (have a nice weekend)."
+      ],
+      "examples": [
+        {
+          "zh": "周末你有什么打算？",
+          "pinyin": "Zhōumò nǐ yǒu shénme dǎsuàn?",
+          "en": "What are your plans for the weekend?"
+        },
+        {
+          "zh": "这个周末我想在家好好休息。",
+          "pinyin": "Zhège zhōumò wǒ xiǎng zài jiā hǎohāo xiūxi.",
+          "en": "This weekend I want to get a good rest at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuàn",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to plan, to intend; plan",
+      "shortMeaning": "to plan; plan",
+      "usage": [
+        [
+          "As a verb before another verb: ",
+          {
+            "pattern": "打算 + verb phrase"
+          },
+          " (to plan to do something)."
+        ],
+        "As a noun: 有什么打算 (what plans do you have?), 没有打算 (have no plan).",
+        "Negated with 没(有) or 不: 我没打算去 (I don't plan to go)."
+      ],
+      "examples": [
+        {
+          "zh": "我打算周末和朋友一起去爬山。",
+          "pinyin": "Wǒ dǎsuàn zhōumò hé péngyou yìqǐ qù páshān.",
+          "en": "I plan to go hiking with friends this weekend."
+        },
+        {
+          "zh": "毕业以后你有什么打算？",
+          "pinyin": "Bìyè yǐhòu nǐ yǒu shénme dǎsuàn?",
+          "en": "What plans do you have after graduation?"
+        }
+      ]
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "modal particle used at the end of a sentence for confirmation, agreement, or softening a question",
+      "shortMeaning": "modal particle",
+      "usage": [
+        [
+          "Placed at the end of a sentence to make the tone warmer, livelier, or more conversational: ",
+          {
+            "pattern": "好啊"
+          },
+          " (Sure! / Sounds great!), ",
+          {
+            "pattern": "是啊"
+          },
+          " (Yes, indeed!)."
+        ],
+        "In questions, softens the tone and shows friendly interest: 你去哪儿啊？ (Where are you going?)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我们去看电影吧！——好啊！",
+          "pinyin": "Zhōumò wǒmen qù kàn diànyǐng ba! — Hǎo a!",
+          "en": "Let's go see a movie this weekend! — Sure!"
+        },
+        {
+          "zh": "今天的天气真好啊！",
+          "pinyin": "Jīntiān de tiānqì zhēn hǎo a!",
+          "en": "The weather today is really nice!"
+        }
+      ]
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "pos": [
+        "preposition",
+        "conjunction"
+      ],
+      "meaning": "with; and",
+      "shortMeaning": "with",
+      "usage": [
+        [
+          "As a preposition introducing a companion or listener: ",
+          {
+            "pattern": "A + 跟 + B + (一起) + verb"
+          },
+          " (A does something with B)."
+        ],
+        "Very common in spoken Mandarin: 跟我来 (come with me), 跟朋友聊天 (chat with friends), 跟老师说 (tell the teacher)."
+      ],
+      "examples": [
+        {
+          "zh": "星期六我打算跟同学一起去图书馆。",
+          "pinyin": "Xīngqīliù wǒ dǎsuàn gēn tóngxué yìqǐ qù túshūguǎn.",
+          "en": "On Saturday I plan to go to the library with classmates."
+        },
+        {
+          "zh": "你跟妈妈说了这件事吗？",
+          "pinyin": "Nǐ gēn māma shuō le zhè jiàn shì ma?",
+          "en": "Did you tell Mom about this matter?"
+        }
+      ]
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "always, all the time, continuously; straight (ahead)",
+      "shortMeaning": "always; straight",
+      "usage": [
+        [
+          "Before a verb to show an action continues without stopping: ",
+          {
+            "pattern": "一直 + verb"
+          },
+          " (一直下雨, 一直工作)."
+        ],
+        "Also means 'straight ahead' for directions: 一直往前走 (walk straight ahead)."
+      ],
+      "examples": [
+        {
+          "zh": "昨天晚上他一直在玩儿游戏。",
+          "pinyin": "Zuótiān wǎnshang tā yìzhí zài wánr yóuxì.",
+          "en": "Last night he was playing games the whole time."
+        },
+        {
+          "zh": "从这儿一直往前走，就能看见地铁站。",
+          "pinyin": "Cóng zhèr yìzhí wǎng qián zǒu, jiù néng kànjiàn dìtiězhàn.",
+          "en": "Walk straight ahead from here, and you'll see the subway station."
+        }
+      ]
+    },
+    {
+      "hanzi": "游戏",
+      "pinyin": "yóuxì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "game",
+      "shortMeaning": "game",
+      "usage": [
+        [
+          "Common verb collocations: ",
+          {
+            "pattern": "玩(儿)游戏"
+          },
+          " (to play games), ",
+          {
+            "pattern": "做游戏"
+          },
+          " (to play a group game)."
+        ],
+        "Common compounds: 电脑游戏 (computer game), 手机游戏 (mobile game)."
+      ],
+      "examples": [
+        {
+          "zh": "别一直玩儿游戏了，快写作业吧。",
+          "pinyin": "Bié yìzhí wánr yóuxì le, kuài xiě zuòyè ba.",
+          "en": "Stop playing games nonstop—hurry up and do your homework."
+        },
+        {
+          "zh": "孩子们在院子里高兴地做游戏。",
+          "pinyin": "Háizimen zài yuànzi lǐ gāoxìng de zuò yóuxì.",
+          "en": "The children are happily playing games in the courtyard."
+        }
+      ]
+    },
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "homework, school assignment",
+      "shortMeaning": "homework",
+      "usage": [
+        [
+          "Common verb collocations: ",
+          {
+            "pattern": "写作业"
+          },
+          " / ",
+          {
+            "pattern": "做作业"
+          },
+          " (to do homework), ",
+          {
+            "pattern": "交作业"
+          },
+          " (to hand in homework)."
+        ],
+        "Often modified by a subject: 汉语作业 (Chinese homework), 数学作业 (math homework)."
+      ],
+      "examples": [
+        {
+          "zh": "我写完作业以后再跟你一起去看电影。",
+          "pinyin": "Wǒ xiě wán zuòyè yǐhòu zài gēn nǐ yìqǐ qù kàn diànyǐng.",
+          "en": "After I finish my homework, I'll go see a movie with you."
+        },
+        {
+          "zh": "今天的汉语作业不多，半个小时就做完了。",
+          "pinyin": "Jīntiān de Hànyǔ zuòyè bù duō, bàn ge xiǎoshí jiù zuò wán le.",
+          "en": "There isn't much Chinese homework today; I finished it in half an hour."
+        }
+      ]
+    },
+    {
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "worried, anxious, in a hurry",
+      "shortMeaning": "worried, anxious",
+      "usage": [
+        [
+          "Often used to reassure someone: ",
+          {
+            "pattern": "别着急"
+          },
+          " (Don't worry / Take your time)."
+        ],
+        "Note the pronunciation of 着 here is zháo (not zhe)."
+      ],
+      "examples": [
+        {
+          "zh": "别着急，离考试还有两个星期呢。",
+          "pinyin": "Bié zháojí, lí kǎoshì hái yǒu liǎng ge xīngqī ne.",
+          "en": "Don't worry—the exam is still two weeks away."
+        },
+        {
+          "zh": "找不到护照，他非常着急。",
+          "pinyin": "Zhǎo bú dào hùzhào, tā fēicháng zháojí.",
+          "en": "He couldn't find his passport and was very anxious."
+        }
+      ]
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to review, to revise",
+      "shortMeaning": "to review",
+      "usage": [
+        [
+          "Takes a study topic as its object: ",
+          {
+            "pattern": "复习 + object"
+          },
+          " (复习生词, 复习课文, 复习功课)."
+        ],
+        "Often paired with 考试 (exam): 复习准备考试 (review to prepare for an exam)."
+      ],
+      "examples": [
+        {
+          "zh": "下周要考试了，我这几天一直在复习。",
+          "pinyin": "Xià zhōu yào kǎoshì le, wǒ zhè jǐ tiān yìzhí zài fùxí.",
+          "en": "There's an exam next week, so I've been reviewing these past few days."
+        },
+        {
+          "zh": "每天晚上花二十分钟复习生词很有用。",
+          "pinyin": "Měitiān wǎnshang huā èrshí fēnzhōng fùxí shēngcí hěn yǒuyòng.",
+          "en": "Spending twenty minutes reviewing new words every evening is very useful."
+        }
+      ]
+    },
+    {
+      "hanzi": "南方",
+      "pinyin": "nánfāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "south, southern part (especially southern China)",
+      "shortMeaning": "south, southern part",
+      "usage": [
+        [
+          "Refers to the southern region of a country: ",
+          {
+            "pattern": "中国南方"
+          },
+          " (southern China), ",
+          {
+            "pattern": "南方人"
+          },
+          " (southerner)."
+        ],
+        "Short standalone form is 南 (nán, south), parallel to 北方 (běifāng, north) and 北 (běi)."
+      ],
+      "examples": [
+        {
+          "zh": "中国南方冬天一般不太冷。",
+          "pinyin": "Zhōngguó nánfāng dōngtiān yìbān bú tài lěng.",
+          "en": "Winters in southern China are generally not too cold."
+        },
+        {
+          "zh": "她是在南方长大的，非常喜欢吃米饭。",
+          "pinyin": "Tā shì zài nánfāng zhǎngdà de, fēicháng xǐhuan chī mǐfàn.",
+          "en": "She grew up in the south and really likes eating rice."
+        }
+      ]
+    },
+    {
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "north, northern part (especially northern China)",
+      "shortMeaning": "north, northern part",
+      "usage": [
+        [
+          "Refers to the northern region of a country: ",
+          {
+            "pattern": "中国北方"
+          },
+          " (northern China), ",
+          {
+            "pattern": "北方菜"
+          },
+          " (northern Chinese cuisine)."
+        ],
+        "Often contrasted with 南方 (nánfāng, south)."
+      ],
+      "examples": [
+        {
+          "zh": "北方冬天常常下雪，比南方冷得多。",
+          "pinyin": "Běifāng dōngtiān chángcháng xiàxuě, bǐ nánfāng lěng de duō.",
+          "en": "It often snows in the north in winter; it is much colder than the south."
+        },
+        {
+          "zh": "很多北方人喜欢吃饺子和面条。",
+          "pinyin": "Hěn duō běifāngrén xǐhuan chī jiǎozi hé miàntiáo.",
+          "en": "Many northerners like eating dumplings and noodles."
+        }
+      ]
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "bread",
+      "shortMeaning": "bread",
+      "usage": [
+        [
+          "Common measure words: ",
+          {
+            "pattern": "一片面包"
+          },
+          " (a slice of bread), ",
+          {
+            "pattern": "一块面包"
+          },
+          " (a piece of bread), ",
+          {
+            "pattern": "一个面包"
+          },
+          " (a bread roll / loaf)."
+        ],
+        "Common compound: 面包店 (bakery)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上喝一杯牛奶，吃两片面包。",
+          "pinyin": "Wǒ měitiān zǎoshang hē yì bēi niúnǎi, chī liǎng piàn miànbāo.",
+          "en": "Every morning I drink a glass of milk and eat two slices of bread."
+        },
+        {
+          "zh": "我们带点儿面包和水果在路上吃吧。",
+          "pinyin": "Wǒmen dài diǎnr miànbāo hé shuǐguǒ zài lùshang chī ba.",
+          "en": "Let's bring some bread and fruit to eat on the way."
+        }
+      ]
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to bring, to take along, to carry",
+      "shortMeaning": "to bring, to carry",
+      "usage": [
+        [
+          "Used for carrying items or taking someone along: ",
+          {
+            "pattern": "带 + object"
+          },
+          " (带地图, 带雨伞, 带手机)."
+        ],
+        "Common reminders: 别忘了带…… (don't forget to bring…), 记得带…… (remember to bring…)."
+      ],
+      "examples": [
+        {
+          "zh": "外面要下雨了，别忘了带伞。",
+          "pinyin": "Wàimiàn yào xiàyǔ le, bié wàng le dài sǎn.",
+          "en": "It's about to rain outside—don't forget to bring an umbrella."
+        },
+        {
+          "zh": "去旅游的时候，我喜欢带着相机和地图。",
+          "pinyin": "Qù lǚyóu de shíhou, wǒ xǐhuan dàizhe xiàngjī hé dìtú.",
+          "en": "When I travel, I like to carry a camera and a map."
+        }
+      ]
+    },
+    {
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "map",
+      "shortMeaning": "map",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "张"
+          },
+          " (zhāng): 一张地图 (a map), 一张中国地图 (a map of China)."
+        ],
+        "Common verbs: 看地图 (look at a map), 带地图 (bring a map), 查地图 (check a map)."
+      ],
+      "examples": [
+        {
+          "zh": "第一次去那个城市，带上地图会方便很多。",
+          "pinyin": "Dì-yī cì qù nàge chéngshì, dàishàng dìtú huì fāngbiàn hěn duō.",
+          "en": "For your first visit to that city, bringing a map will be much more convenient."
+        },
+        {
+          "zh": "请你看看地图，我们的宾馆在哪个方向？",
+          "pinyin": "Qǐng nǐ kànkan dìtú, wǒmen de bīnguǎn zài nǎge fāngxiàng?",
+          "en": "Please look at the map—which direction is our hotel?"
+        }
+      ]
+    },
+    {
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to move (house or heavy objects)",
+      "shortMeaning": "to move",
+      "usage": [
+        [
+          "Used for moving house: ",
+          {
+            "pattern": "搬家"
+          },
+          " (to move house), ",
+          {
+            "pattern": "搬到 + place"
+          },
+          " (to move to a place)."
+        ],
+        "Also used for carrying heavy objects: 搬桌子 (move a table), 搬箱子 (carry a box)."
+      ],
+      "examples": [
+        {
+          "zh": "我们下个月打算搬到离公司近一点儿的地方。",
+          "pinyin": "Wǒmen xià ge yuè dǎsuàn bān dào lí gōngsī jìn yìdiǎnr de dìfang.",
+          "en": "Next month we plan to move to a place closer to the company."
+        },
+        {
+          "zh": "这张桌子太重了，你能帮我搬一下吗？",
+          "pinyin": "Zhè zhāng zhuōzi tài zhòng le, nǐ néng bāng wǒ bān yíxià ma?",
+          "en": "This table is too heavy—could you help me move it?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "你有什么计划？想不想一起去公园？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "今年夏天去云南旅游。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天我们去吃火锅吧！——好",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下课以后，我",
+            {
+              "blank": ""
+            },
+            "朋友去喝咖啡。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从早上到现在，外面",
+            {
+              "blank": ""
+            },
+            "在下雨。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "弟弟每天写完",
+            {
+              "blank": ""
+            },
+            "才可以玩儿电脑",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "别",
+            {
+              "blank": ""
+            },
+            "，时间还早，慢慢走就行。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "考试前一定要认真",
+            {
+              "blank": ""
+            },
+            "学过的生词。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "中国的",
+            {
+              "blank": ""
+            },
+            "冬天常常下雪，而",
+            {
+              "blank": ""
+            },
+            "比较暖和。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "早饭我吃了一片",
+            {
+              "blank": ""
+            },
+            "，喝了一杯牛奶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "出门的时候别忘了",
+            {
+              "blank": ""
+            },
+            "手机和",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他们一家上个星期",
+            {
+              "blank": ""
+            },
+            "到新房子去了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "周末（周末你有什么计划？ What are your plans for the weekend?）",
+            "打算（我打算今年夏天去云南旅游。 I plan to travel to Yunnan this summer.）",
+            "啊（好啊！ Sure! / Sounds great!）",
+            "跟（我跟朋友去喝咖啡。 I'm going for coffee with a friend.）",
+            "一直（外面一直在下雨。 It has been raining nonstop outside.）",
+            "作业；游戏（写完作业才可以玩儿电脑游戏。 He can only play computer games after finishing homework.）",
+            "着急（别着急，时间还早。 Don't worry, it's still early.）",
+            "复习（认真复习学过的生词。 Carefully review the vocabulary you studied.）",
+            "北方；南方（中国的北方冬天常常下雪，而南方比较暖和。 Northern China often gets snow in winter, while the south is warmer.）",
+            "面包（吃了一片面包。 Ate a slice of bread.）",
+            "带；地图（别忘了带手机和地图。 Don't forget to bring your phone and map.）",
+            "搬（搬到新房子去了。 Moved into a new house.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “What are your plans for this weekend?”",
+        "Translate into Chinese: “Don't worry—let's review together.”",
+        "Translate into Chinese: “Remember to bring a map and some bread.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "他昨天晚上一直在写作业。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们下个星期要搬到北方去工作。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个箱子太重了，我一个人（　）不动。"
+          },
+          " A. 搬　B. 带　C. 复习"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "周末我打算（　）妈妈一起去超市。"
+          },
+          " A. 一直　B. 跟　C. 啊"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "马上要考试了，别玩儿（　）了。"
+          },
+          " A. 面包　B. 地图　C. 游戏"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我打算去旅游一直。"
+          },
+          " Write a natural sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "这个周末你有什么打算？",
+          "别着急，我们一起复习吧。",
+          "记得带一张地图和一点儿面包。",
+          "He was doing homework the whole time last night.",
+          "Next week we are moving to the north for work.",
+          "A. 搬（搬不动 = cannot lift/move something heavy）",
+          "B. 跟（跟妈妈一起 = together with Mom）",
+          "C. 游戏（玩儿游戏 = play games）",
+          "我一直打算去旅游。（一直 is an adverb and goes before the verb 打算, not at the end.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            {
+              "blank": "（1）"
+            },
+            "你有什么",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "下周有汉语考试，我得在家",
+            {
+              "blank": "（3）"
+            },
+            "，还要写完",
+            {
+              "blank": "（4）"
+            },
+            "。你呢？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "我要帮朋友",
+            {
+              "blank": "（5）"
+            },
+            "家，他刚从",
+            {
+              "blank": "（6）"
+            },
+            "来到北京。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "太好了！那你别忘了",
+            {
+              "blank": "（7）"
+            },
+            "点儿",
+            {
+              "blank": "（8）"
+            },
+            "和水，干活儿会饿的。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "好",
+            {
+              "blank": "（9）"
+            },
+            "！下午忙完以后，我",
+            {
+              "blank": "（10）"
+            },
+            "你一起复习吧。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "周末 · 打算 · 复习 · 作业 · 搬 · 南方 · 带 · 面包 · 啊 · 跟"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张这个周末要做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）周末　（2）打算　（3）复习　（4）作业　（5）搬　（6）南方　（7）带　（8）面包　（9）啊　（10）跟"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他要帮朋友搬家，下午忙完以后跟小丽一起复习。"
+          },
+          "He is going to help his friend move house, and after finishing in the afternoon he will review with Xiao Li."
+        ]
+      }
+    }
+  ]
+}

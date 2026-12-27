@@ -148,7 +148,7 @@
 
   /* Flags ("Flag for review"), shared by the home page and the flash card page.
      Stored in localStorage["chinese-lessons.flags"] as { "<levelId>:<hanzi>": true },
-     or { "<levelId>:<hanzi>:<pinyin>": true } for a homograph (see wordFlagId).
+     or { "<levelId>:<hanzi>:<pinyin>": true } for a homograph, or { "<levelId>:<hanzi>:<sense>": true } for a same-reading multi-sense entry (see wordFlagId).
      If storage is unavailable, flags live in memory for the current page visit. */
   var FLAGS_KEY = "chinese-lessons.flags";
   var memoryFlags = null;
@@ -271,9 +271,11 @@
   }
 
   /* Identity of a word within its level, used for deduplication and as the flag id. */
-  function wordFlagId(hanzi, pinyin, homographs) {
+  function wordFlagId(hanzi, pinyin, homographs, sense) {
     var hz = String(hanzi || "").trim();
-    return homographs && homographs[hz] ? hz + ":" + normPinyin(pinyin) : hz;
+    if (homographs && homographs[hz]) return hz + ":" + normPinyin(pinyin);
+    var s = String(sense || "").trim().toLowerCase();
+    return s ? hz + ":" + s : hz;
   }
 
   window.ChineseLessons = {

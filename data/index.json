@@ -34,6 +34,19 @@
       ]
     },
     {
+      "id": "3",
+      "label": "Level 3",
+      "labelZh": "第三级",
+      "kicker": "Chinese Level 3",
+      "chapters": [
+        { "id": "01", "file": "chapters/level-3/chapter-01.json" },
+        { "id": "02", "file": "chapters/level-3/chapter-02.json" },
+        { "id": "03", "file": "chapters/level-3/chapter-03.json" },
+        { "id": "04", "file": "chapters/level-3/chapter-04.json" },
+        { "id": "05", "file": "chapters/level-3/chapter-05.json" }
+      ]
+    },
+    {
       "id": "4",
       "label": "Level 4",
       "labelZh": "第四级",

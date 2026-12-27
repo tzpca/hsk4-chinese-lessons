@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 2,
+  "id": "03",
+  "title": "桌子上放着很多饮料 (There Are Many Drinks on the Table)",
+  "words": [
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "or (used in questions to offer choices)",
+      "shortMeaning": "or (in questions)",
+      "usage": [
+        [
+          "Connects alternatives in a question: ",
+          {
+            "pattern": "A + 还是 + B？"
+          },
+          " (喝茶还是喝咖啡？)."
+        ],
+        "Contrast with 或者 (huòzhě, or in statements): questions use 还是, declarative statements use 或者."
+      ],
+      "examples": [
+        {
+          "zh": "你想喝茶还是喝咖啡？",
+          "pinyin": "Nǐ xiǎng hē chá háishi hē kāfēi?",
+          "en": "Would you like to drink tea or coffee?"
+        },
+        {
+          "zh": "周末我们去爬山还是去公园？",
+          "pinyin": "Zhōumò wǒmen qù páshān háishi qù gōngyuán?",
+          "en": "Should we go hiking or go to the park this weekend?"
+        }
+      ]
+    },
+    {
+      "hanzi": "爬山",
+      "pinyin": "páshān",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to climb a mountain, to go hiking",
+      "shortMeaning": "to hike, climb a mountain",
+      "usage": [
+        [
+          "Separable verb (爬 climb + 山 mountain): ",
+          {
+            "pattern": "去爬山"
+          },
+          " (go hiking), ",
+          {
+            "pattern": "爬了一次山"
+          },
+          " (went hiking once)."
+        ],
+        "Do not put a direct object after 爬山."
+      ],
+      "examples": [
+        {
+          "zh": "秋天天气凉快，最适合去爬山。",
+          "pinyin": "Qiūtiān tiānqì liángkuai, zuì shìhé qù páshān.",
+          "en": "Autumn weather is cool and best suited for going hiking."
+        },
+        {
+          "zh": "明天早起去爬山，记得穿一双舒服的鞋。",
+          "pinyin": "Míngtiān zǎoqǐ qù páshān, jìde chuān yì shuāng shūfu de xié.",
+          "en": "We're getting up early tomorrow to go hiking—remember to wear a comfortable pair of shoes."
+        }
+      ]
+    },
+    {
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "careful; to be careful, to watch out",
+      "shortMeaning": "careful; watch out",
+      "usage": [
+        [
+          "Used as a warning or reminder: ",
+          {
+            "pattern": "小心！"
+          },
+          " (Watch out!), ",
+          {
+            "pattern": "小心 + noun / verb"
+          },
+          " (小心路滑 watch out for the slippery road)."
+        ],
+        "Can also modify a verb: 小心一点儿 (be a little more careful)."
+      ],
+      "examples": [
+        {
+          "zh": "刚下过雨，山路很滑，走路要小心。",
+          "pinyin": "Gāng xiàguo yǔ, shānlù hěn huá, zǒulù yào xiǎoxīn.",
+          "en": "It just rained and the mountain path is slippery; be careful when walking."
+        },
+        {
+          "zh": "茶很烫，喝的时候小心一点儿。",
+          "pinyin": "Chá hěn tàng, hē de shíhou xiǎoxīn yìdiǎnr.",
+          "en": "The tea is very hot—be careful when drinking it."
+        }
+      ]
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for long, narrow things and for pants, skirts, roads, rivers, fish, etc.",
+      "shortMeaning": "m.w. for long things, pants",
+      "usage": [
+        [
+          "Pattern: ",
+          {
+            "pattern": "number + 条 + noun"
+          },
+          " (一条裤子 a pair of pants, 一条裙子 a skirt, 一条路 a road, 一条鱼 a fish)."
+        ],
+        "Note that pants and skirts take 条, whereas shirts take 件 (jiàn)."
+      ],
+      "examples": [
+        {
+          "zh": "这条裤子我穿着很舒服。",
+          "pinyin": "Zhè tiáo kùzi wǒ chuānzhe hěn shūfu.",
+          "en": "These pants feel very comfortable on me."
+        },
+        {
+          "zh": "我家附近有一条很漂亮的小河。",
+          "pinyin": "Wǒ jiā fùjìn yǒu yì tiáo hěn piàoliang de xiǎohé.",
+          "en": "There is a very pretty little river near my home."
+        }
+      ]
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "pants, trousers",
+      "shortMeaning": "pants, trousers",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          " (tiáo): 一条裤子 (a pair of pants), 两条裤子 (two pairs of pants)."
+        ],
+        "Common phrases: 长裤 (long pants), 短裤 (shorts), 牛仔裤 (jeans)."
+      ],
+      "examples": [
+        {
+          "zh": "我打算去商场买一条黑色的裤子。",
+          "pinyin": "Wǒ dǎsuàn qù shāngchǎng mǎi yì tiáo hēisè de kùzi.",
+          "en": "I plan to go to the mall to buy a pair of black pants."
+        },
+        {
+          "zh": "这条裤子有点儿长，有小一号的吗？",
+          "pinyin": "Zhè tiáo kùzi yǒudiǎnr cháng, yǒu xiǎo yí hào de ma?",
+          "en": "These pants are a little long—do you have one size smaller?"
+        }
+      ]
+    },
+    {
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to remember",
+      "shortMeaning": "to remember",
+      "usage": [
+        [
+          "Followed by a noun, clause, or verb phrase: ",
+          {
+            "pattern": "记得 + object / verb"
+          },
+          " (记得带伞 remember to bring an umbrella)."
+        ],
+        "Negated with 不: 我不记得他的名字了 (I don't remember his name anymore)."
+      ],
+      "examples": [
+        {
+          "zh": "你记得我们第一次见面是在哪儿吗？",
+          "pinyin": "Nǐ jìde wǒmen dì-yī cì jiànmiàn shì zài nǎr ma?",
+          "en": "Do you remember where we met for the first time?"
+        },
+        {
+          "zh": "出门前记得把窗户关上。",
+          "pinyin": "Chūmén qián jìde bǎ chuānghu guānshàng.",
+          "en": "Remember to close the windows before going out."
+        }
+      ]
+    },
+    {
+      "hanzi": "衬衫",
+      "pinyin": "chènshān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "shirt, button-down shirt",
+      "shortMeaning": "shirt",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "件"
+          },
+          " (jiàn): 一件衬衫 (a shirt), 一件白衬衫 (a white shirt)."
+        ],
+        "Common verb: 穿衬衫 (wear a shirt)."
+      ],
+      "examples": [
+        {
+          "zh": "他今天穿了一件白色的衬衫，看起来很精神。",
+          "pinyin": "Tā jīntiān chuān le yí jiàn báisè de chènshān, kàn qǐlái hěn jīngshen.",
+          "en": "He wore a white shirt today and looks very sharp."
+        },
+        {
+          "zh": "这件衬衫多少钱？——二百八十元。",
+          "pinyin": "Zhè jiàn chènshān duōshao qián? — Èrbǎi bāshí yuán.",
+          "en": "How much is this shirt? — 280 yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "pos": [
+        "measure word",
+        "noun"
+      ],
+      "meaning": "yuan (formal unit of Chinese currency)",
+      "shortMeaning": "yuan (currency)",
+      "usage": [
+        [
+          "Follows a number for prices: ",
+          {
+            "pattern": "number + 元"
+          },
+          " (五十元 50 yuan, 二百元 200 yuan)."
+        ],
+        "Used in writing, price tags, and formal speech; in casual speech 块 (kuài) is more common."
+      ],
+      "examples": [
+        {
+          "zh": "这件衬衫三百二十元，那条裤子二百元。",
+          "pinyin": "Zhè jiàn chènshān sānbǎi èrshí yuán, nà tiáo kùzi èrbǎi yuán.",
+          "en": "This shirt is 320 yuan, and those pants are 200 yuan."
+        },
+        {
+          "zh": "两瓶饮料一共十元。",
+          "pinyin": "Liǎng píng yǐnliào yígòng shí yuán.",
+          "en": "The two bottles of drinks are ten yuan in total."
+        }
+      ]
+    },
+    {
+      "hanzi": "新鲜",
+      "pinyin": "xīnxiān",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "fresh (of food, fruit, air, flowers)",
+      "shortMeaning": "fresh",
+      "usage": [
+        [
+          "Describes food, produce, flowers, or air: ",
+          {
+            "pattern": "新鲜的水果"
+          },
+          " (fresh fruit), ",
+          {
+            "pattern": "新鲜空气"
+          },
+          " (fresh air)."
+        ],
+        "Can also mean 'novel / new' for an experience or idea."
+      ],
+      "examples": [
+        {
+          "zh": "这家超市的蔬菜和水果每天都很新鲜。",
+          "pinyin": "Zhè jiā chāoshì de shūcài hé shuǐguǒ měitiān dōu hěn xīnxiān.",
+          "en": "The vegetables and fruit at this supermarket are very fresh every day."
+        },
+        {
+          "zh": "早上公园里的空气特别新鲜。",
+          "pinyin": "Zǎoshang gōngyuán lǐ de kōngqì tèbié xīnxiān.",
+          "en": "The air in the park is especially fresh in the morning."
+        }
+      ]
+    },
+    {
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "sweet",
+      "shortMeaning": "sweet",
+      "usage": [
+        [
+          "Describes the taste of fruit, desserts, or drinks: ",
+          {
+            "pattern": "很甜"
+          },
+          " (very sweet), ",
+          {
+            "pattern": "不太甜"
+          },
+          " (not too sweet)."
+        ],
+        "Also used for a sweet smile (笑得很甜) or sound sleep (睡得很甜)."
+      ],
+      "examples": [
+        {
+          "zh": "这个西瓜又新鲜又甜，你快尝尝。",
+          "pinyin": "Zhège xīguā yòu xīnxiān yòu tián, nǐ kuài chángchang.",
+          "en": "This watermelon is both fresh and sweet—try some right away."
+        },
+        {
+          "zh": "我不喜欢太甜的饮料，来一杯绿茶吧。",
+          "pinyin": "Wǒ bù xǐhuan tài tián de yǐnliào, lái yì bēi lǜchá ba.",
+          "en": "I don't like drinks that are too sweet—I'll have a cup of green tea."
+        }
+      ]
+    },
+    {
+      "hanzi": "只",
+      "pinyin": "zhǐ",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "only, merely, just",
+      "shortMeaning": "only",
+      "usage": [
+        [
+          "Placed before a verb or verb phrase: ",
+          {
+            "pattern": "只 + verb"
+          },
+          " (只有 only have, 只想 only want, 只喝茶 only drink tea)."
+        ],
+        "Pronounced zhǐ (3rd tone) here; distinct from the measure word 只 (zhī, 1st tone) for animals and certain objects."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上只放着两瓶水和一杯果汁。",
+          "pinyin": "Zhuōzi shàng zhǐ fàngzhe liǎng píng shuǐ hé yì bēi guǒzhī.",
+          "en": "There are only two bottles of water and a glass of juice on the table."
+        },
+        {
+          "zh": "我只买了一条裤子，没买衬衫。",
+          "pinyin": "Wǒ zhǐ mǎi le yì tiáo kùzi, méi mǎi chènshān.",
+          "en": "I only bought a pair of pants, not a shirt."
+        }
+      ]
+    },
+    {
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to put, to place",
+      "shortMeaning": "to put, to place",
+      "usage": [
+        [
+          "Common pattern with location: ",
+          {
+            "pattern": "把 + object + 放在 + place"
+          },
+          " or ",
+          {
+            "pattern": "place + 放着 + object"
+          },
+          " (桌子上放着饮料)."
+        ],
+        "Also used in 放假 (have a holiday/vacation) and 放心 (feel relieved)."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上放着很多饮料和新鲜的水果。",
+          "pinyin": "Zhuōzi shàng fàngzhe hěn duō yǐnliào hé xīnxiān de shuǐguǒ.",
+          "en": "There are many drinks and fresh fruit placed on the table."
+        },
+        {
+          "zh": "请把你的行李放在房间里面吧。",
+          "pinyin": "Qǐng bǎ nǐ de xíngli fàng zài fángjiān lǐmiàn ba.",
+          "en": "Please put your luggage inside the room."
+        }
+      ]
+    },
+    {
+      "hanzi": "饮料",
+      "pinyin": "yǐnliào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "drink, beverage",
+      "shortMeaning": "drink, beverage",
+      "usage": [
+        [
+          "Common measure words: ",
+          {
+            "pattern": "瓶"
+          },
+          " (píng, bottle), ",
+          {
+            "pattern": "杯"
+          },
+          " (bēi, cup/glass), ",
+          {
+            "pattern": "种"
+          },
+          " (zhǒng, kind)."
+        ],
+        "General term covering juice, soda, iced tea, etc.: 喝饮料 (have a drink), 冷饮料 (cold drink)."
+      ],
+      "examples": [
+        {
+          "zh": "冰箱里有很多饮料，你想喝什么自己拿。",
+          "pinyin": "Bīngxiāng lǐ yǒu hěn duō yǐnliào, nǐ xiǎng hē shénme zìjǐ ná.",
+          "en": "There are lots of drinks in the fridge—help yourself to whatever you want."
+        },
+        {
+          "zh": "少喝一点儿甜饮料，多喝白开水对身体好。",
+          "pinyin": "Shǎo hē yìdiǎnr tián yǐnliào, duō hē báikāishuǐ duì shēntǐ hǎo.",
+          "en": "Drink less sweet beverages and more plain boiled water—it's good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "or (used in statements)",
+      "shortMeaning": "or (in statements)",
+      "usage": [
+        [
+          "Connects alternatives in a declarative statement: ",
+          {
+            "pattern": "A + 或者 + B"
+          },
+          " (喝茶或者喝咖啡都可以)."
+        ],
+        "Do not use 或者 in a direct choice question; use 还是 (háishi) instead."
+      ],
+      "examples": [
+        {
+          "zh": "周末我打算去爬山，或者在家看看书。",
+          "pinyin": "Zhōumò wǒ dǎsuàn qù páshān, huòzhě zài jiā kànkan shū.",
+          "en": "This weekend I plan to go hiking, or stay home and read."
+        },
+        {
+          "zh": "茶或者咖啡都可以，我不挑。",
+          "pinyin": "Chá huòzhě kāfēi dōu kěyǐ, wǒ bù tiāo.",
+          "en": "Either tea or coffee is fine; I'm not picky."
+        }
+      ]
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "comfortable; feeling well",
+      "shortMeaning": "comfortable",
+      "usage": [
+        [
+          "Describes clothes, chairs, weather, or physical well-being: ",
+          {
+            "pattern": "很舒服"
+          },
+          " (very comfortable)."
+        ],
+        "不舒服 (bù shūfu) is the standard way to say 'not feeling well / unwell'."
+      ],
+      "examples": [
+        {
+          "zh": "这件棉衬衫穿起来特别舒服。",
+          "pinyin": "Zhè jiàn mián chènshān chuān qǐlái tèbié shūfu.",
+          "en": "This cotton shirt is especially comfortable to wear."
+        },
+        {
+          "zh": "你脸色不太好，是不是哪里不舒服？",
+          "pinyin": "Nǐ liǎnsè bú tài hǎo, shì bu shì nǎlǐ bù shūfu?",
+          "en": "You don't look very well—are you feeling unwell somewhere?"
+        }
+      ]
+    },
+    {
+      "hanzi": "花",
+      "sense": "flower",
+      "pinyin": "huā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "flower, blossom",
+      "shortMeaning": "flower",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "朵"
+          },
+          " (duǒ, blossom) or ",
+          {
+            "pattern": "束"
+          },
+          " (shù, bouquet): 一朵花 (a flower), 一束鲜花 (a bouquet of fresh flowers)."
+        ],
+        "Common compounds: 鲜花 (fresh flowers), 花园 (garden), 开花 (to bloom). (Note: 花 as the verb 'to spend time/money' is taught separately in Chapter 15.)"
+      ],
+      "examples": [
+        {
+          "zh": "春天来了，公园里的花都开了。",
+          "pinyin": "Chūntiān lái le, gōngyuán lǐ de huā dōu kāi le.",
+          "en": "Spring has arrived, and all the flowers in the park have bloomed."
+        },
+        {
+          "zh": "桌子上放着一瓶刚买的新鲜花。",
+          "pinyin": "Zhuōzi shàng fàngzhe yì píng gāng mǎi de xīnxiān huā.",
+          "en": "There is a vase of freshly bought flowers on the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "green",
+      "shortMeaning": "green",
+      "usage": [
+        [
+          "Used directly before a noun or as ",
+          {
+            "pattern": "绿色"
+          },
+          " (lǜsè, green colour): 绿茶 (green tea), 绿色的树叶 (green leaves)."
+        ],
+        "Note the ü vowel in pinyin: lǜ (always written with two dots)."
+      ],
+      "examples": [
+        {
+          "zh": "夏天到了，山上的树都变绿了。",
+          "pinyin": "Xiàtiān dào le, shānshàng de shù dōu biàn lǜ le.",
+          "en": "Summer is here, and the trees on the mountain have all turned green."
+        },
+        {
+          "zh": "她穿了一条绿色的裙子，非常好看。",
+          "pinyin": "Tā chuān le yì tiáo lǜsè de qúnzi, fēicháng hǎokàn.",
+          "en": "She wore a green dress; it looks very pretty."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你喜欢喝绿茶",
+            {
+              "blank": ""
+            },
+            "红茶？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末我打算去",
+            {
+              "blank": ""
+            },
+            "，",
+            {
+              "blank": ""
+            },
+            "在家看电影。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "路很滑，骑车的时候要",
+            {
+              "blank": ""
+            },
+            "一点儿。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我买了一件白",
+            {
+              "blank": ""
+            },
+            "和一",
+            {
+              "blank": ""
+            },
+            "黑",
+            {
+              "blank": ""
+            },
+            "，一共三百",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "桌子上",
+            {
+              "blank": ""
+            },
+            "着几瓶冰",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的草莓很",
+            {
+              "blank": ""
+            },
+            "，吃起来也很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这家店",
+            {
+              "blank": ""
+            },
+            "卖水果，不卖蔬菜。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这双鞋穿着很",
+            {
+              "blank": ""
+            },
+            "，适合走路。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "花园里的草变",
+            {
+              "blank": ""
+            },
+            "了，红",
+            {
+              "blank": ""
+            },
+            "也开了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "还是（你喜欢喝绿茶还是红茶？ Do you like green tea or black tea?）",
+            "爬山；或者（去爬山，或者在家看电影。 Go hiking, or watch a movie at home.）",
+            "小心（骑车的时候要小心一点儿。 Be careful when riding a bike.）",
+            "衬衫；条；裤子；元（一件白衬衫和一条黑裤子，一共三百元。 A white shirt and a pair of black pants, 300 yuan in total.）",
+            "记得；放；饮料（我记得桌子上放着几瓶冰饮料。 I remember there are several bottles of cold drinks on the table.）",
+            "新鲜；甜（草莓很新鲜，吃起来也很甜。 The strawberries are fresh and sweet.）",
+            "只（这家店只卖水果。 This shop only sells fruit.）",
+            "舒服（这双鞋穿着很舒服。 These shoes are very comfortable to wear.）",
+            "绿；花（草变绿了，红花也开了。 The grass turned green and the red flowers bloomed too.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Would you like to drink tea or juice?”",
+        "Translate into Chinese: “Tea or juice is fine.”",
+        "Translate into Chinese: “There are many fresh flowers on the table.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这条裤子穿着特别舒服。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我只记得他的姓，不记得他的名字。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天晚上你去（　）我去？"
+          },
+          " A. 或者　B. 还是　C. 只"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天（　）后天去都可以。"
+          },
+          " A. 或者　B. 还是　C. 只"
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "我买了一（　）绿色的裤子。"
+          },
+          " A. 件　B. 条　C. 把"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你想喝茶还是喝果汁？",
+          "喝茶或者喝果汁都可以。",
+          "桌子上放着很多新鲜的花。",
+          "These pants are especially comfortable to wear.",
+          "I only remember his surname, not his given name.",
+          "B. 还是（choice questions use 还是）",
+          "A. 或者（statements use 或者, not 还是）",
+          "B. 条（一条裤子 = a pair of pants）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "桌子上有这么多",
+            {
+              "blank": "（1）"
+            },
+            "！你喜欢喝果汁",
+            {
+              "blank": "（2）"
+            },
+            "绿茶？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "果汁太",
+            {
+              "blank": "（3）"
+            },
+            "了，我",
+            {
+              "blank": "（4）"
+            },
+            "喝茶。来一杯",
+            {
+              "blank": "（5）"
+            },
+            "茶吧。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "好！周末我们去",
+            {
+              "blank": "（6）"
+            },
+            "，",
+            {
+              "blank": "（7）"
+            },
+            "去植物园看",
+            {
+              "blank": "（8）"
+            },
+            "，你觉得怎么样？"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "去爬山吧，山上空气",
+            {
+              "blank": "（9）"
+            },
+            "，走一走很",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "饮料 · 还是 · 甜 · 只 · 绿 · 爬山 · 或者 · 花 · 新鲜 · 舒服"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小张为什么选绿茶不选果汁？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）饮料　（2）还是　（3）甜　（4）只　（5）绿　（6）爬山　（7）或者　（8）花　（9）新鲜　（10）舒服"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为果汁太甜了，他只喝茶。"
+          },
+          "Because juice is too sweet, and he only drinks tea."
+        ]
+      }
+    }
+  ]
+}

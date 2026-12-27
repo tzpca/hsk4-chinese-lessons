@@ -105,7 +105,7 @@
         var hz = String(w.hanzi || "").trim();
         if (!hz) return;
         /* Same hanzi + same pinyin counts once; a homograph with another reading counts separately. */
-        var key = H.wordFlagId(hz, w.pinyin, homographs);
+        var key = H.wordFlagId(hz, w.pinyin, homographs, w.sense);
         if (seen[key]) return;
         seen[key] = true;
         total++;

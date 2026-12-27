@@ -1,0 +1,871 @@
+{
+  "schemaVersion": 2,
+  "id": "02",
+  "title": "他什么时候回来 (When Will He Come Back?)",
+  "words": [
+    {
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "leg",
+      "shortMeaning": "leg",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          " (tiáo): 两条腿 (two legs), 一条腿 (one leg)."
+        ],
+        "Common phrases: 腿疼 (leg hurts), 腿酸 (legs are sore)."
+      ],
+      "examples": [
+        {
+          "zh": "昨天爬山爬得太久，今天两条腿都很疼。",
+          "pinyin": "Zuótiān páshān pá de tài jiǔ, jīntiān liǎng tiáo tuǐ dōu hěn téng.",
+          "en": "I hiked for too long yesterday, so both of my legs hurt today."
+        },
+        {
+          "zh": "坐飞机坐了十个小时，站起来活动一下腿吧。",
+          "pinyin": "Zuò fēijī zuò le shí ge xiǎoshí, zhàn qǐlái huódòng yíxià tuǐ ba.",
+          "en": "After sitting on the plane for ten hours, let's stand up and stretch our legs."
+        }
+      ]
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "painful, sore; to hurt, to ache",
+      "shortMeaning": "to hurt, painful",
+      "usage": [
+        [
+          "Placed after a body part: ",
+          {
+            "pattern": "body part + 疼"
+          },
+          " (头疼, 腿疼, 脚疼, 牙疼)."
+        ],
+        "Often modified by 很 or 有点儿: 我的脚有点儿疼 (My foot hurts a little)."
+      ],
+      "examples": [
+        {
+          "zh": "你头疼吗？要不要喝杯热水休息一下？",
+          "pinyin": "Nǐ tóu téng ma? Yào bu yào hē bēi rèshuǐ xiūxi yíxià?",
+          "en": "Does your head hurt? Would you like to drink a cup of hot water and rest?"
+        },
+        {
+          "zh": "她昨天摔了一跤，现在腿还疼呢。",
+          "pinyin": "Tā zuótiān shuāi le yì jiāo, xiànzài tuǐ hái téng ne.",
+          "en": "She took a fall yesterday, and her leg still hurts now."
+        }
+      ]
+    },
+    {
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "foot",
+      "shortMeaning": "foot",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (zhī) or ",
+          {
+            "pattern": "双"
+          },
+          " (shuāng, pair): 一只脚 (one foot), 一双脚 (a pair of feet)."
+        ],
+        "Common phrases: 脚疼 (foot hurts), 洗脚 (wash one's feet), 光脚 (barefoot)."
+      ],
+      "examples": [
+        {
+          "zh": "这双新鞋有点儿小，穿着脚疼。",
+          "pinyin": "Zhè shuāng xīn xié yǒudiǎnr xiǎo, chuānzhe jiǎo téng.",
+          "en": "This pair of new shoes is a bit small; my feet hurt when I wear them."
+        },
+        {
+          "zh": "走了两个小时的路，我的脚都累了。",
+          "pinyin": "Zǒu le liǎng ge xiǎoshí de lù, wǒ de jiǎo dōu lèi le.",
+          "en": "After walking for two hours, my feet are tired."
+        }
+      ]
+    },
+    {
+      "hanzi": "树",
+      "pinyin": "shù",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tree",
+      "shortMeaning": "tree",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "棵"
+          },
+          " (kē): 一棵树 (a tree), 两棵大树 (two big trees)."
+        ],
+        "Common phrases: 树下 (under the tree), 树叶 (tree leaves), 种树 (plant trees)."
+      ],
+      "examples": [
+        {
+          "zh": "公园里有很多高大的树。",
+          "pinyin": "Gōngyuán lǐ yǒu hěn duō gāodà de shù.",
+          "en": "There are many tall trees in the park."
+        },
+        {
+          "zh": "天这么热，我们去树下坐一会儿吧。",
+          "pinyin": "Tiān zhème rè, wǒmen qù shù xià zuò yíhuìr ba.",
+          "en": "It's so hot—let's go sit under the tree for a while."
+        }
+      ]
+    },
+    {
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "easy",
+      "shortMeaning": "easy",
+      "usage": [
+        [
+          "Used before a verb: ",
+          {
+            "pattern": "容易 + verb"
+          },
+          " (容易懂 easy to understand, 容易感冒 easy to catch a cold)."
+        ],
+        "Opposite is 难 (nán, difficult). Negated: 不容易 (not easy)."
+      ],
+      "examples": [
+        {
+          "zh": "这道题很容易，我一分钟就做出来了。",
+          "pinyin": "Zhè dào tí hěn róngyì, wǒ yì fēnzhōng jiù zuò chūlái le.",
+          "en": "This question is very easy; I solved it in one minute."
+        },
+        {
+          "zh": "学好一门外语真不容易。",
+          "pinyin": "Xué hǎo yì mén wàiyǔ zhēn bù róngyì.",
+          "en": "Learning a foreign language well is really not easy."
+        }
+      ]
+    },
+    {
+      "hanzi": "难",
+      "pinyin": "nán",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "difficult, hard",
+      "shortMeaning": "difficult, hard",
+      "usage": [
+        [
+          "Used alone as a predicate or before a verb: ",
+          {
+            "pattern": "难 + verb"
+          },
+          " (难写 hard to write, 难懂 hard to understand)."
+        ],
+        "Opposite is 容易 (róngyì, easy)."
+      ],
+      "examples": [
+        {
+          "zh": "我觉得写汉字比说汉语难一点儿。",
+          "pinyin": "Wǒ juéde xiě Hànzì bǐ shuō Hànyǔ nán yìdiǎnr.",
+          "en": "I think writing Chinese characters is a bit harder than speaking Chinese."
+        },
+        {
+          "zh": "其实这个问题不难，你再想想。",
+          "pinyin": "Qíshí zhège wèntí bù nán, nǐ zài xiǎngxiang.",
+          "en": "Actually this problem isn't hard—think about it again."
+        }
+      ]
+    },
+    {
+      "hanzi": "太太",
+      "pinyin": "tàitai",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Mrs.; wife (polite)",
+      "shortMeaning": "Mrs.; wife",
+      "usage": [
+        [
+          "After a surname as a polite title: ",
+          {
+            "pattern": "surname + 太太"
+          },
+          " (王太太 Mrs. Wang, 李太太 Mrs. Li)."
+        ],
+        "Also used politely to refer to someone's wife: 你太太 (your wife), 经理太太 (the manager's wife)."
+      ],
+      "examples": [
+        {
+          "zh": "王经理和王太太下个月要去上海出差。",
+          "pinyin": "Wáng jīnglǐ hé Wáng tàitai xià ge yuè yào qù Shànghǎi chūchāi.",
+          "en": "Manager Wang and Mrs. Wang are going to Shanghai on a business trip next month."
+        },
+        {
+          "zh": "请问，您太太今天一起来了吗？",
+          "pinyin": "Qǐngwèn, nín tàitai jīntiān yìqǐ lái le ma?",
+          "en": "Excuse me, did your wife come along today?"
+        }
+      ]
+    },
+    {
+      "hanzi": "秘书",
+      "pinyin": "mìshū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "secretary",
+      "shortMeaning": "secretary",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "位"
+          },
+          " (polite) or ",
+          {
+            "pattern": "个"
+          },
+          ": 一位秘书 (a secretary)."
+        ],
+        "Common phrases: 经理秘书 (the manager's secretary), 当秘书 (work as a secretary)."
+      ],
+      "examples": [
+        {
+          "zh": "经理不在，你可以把文件交给他的秘书。",
+          "pinyin": "Jīnglǐ bú zài, nǐ kěyǐ bǎ wénjiàn jiāo gěi tā de mìshū.",
+          "en": "The manager isn't here; you can hand the documents to his secretary."
+        },
+        {
+          "zh": "小周是新来的秘书，工作非常认真。",
+          "pinyin": "Xiǎo Zhōu shì xīn lái de mìshū, gōngzuò fēicháng rènzhēn.",
+          "en": "Xiao Zhou is the newly hired secretary; she works very conscientiously."
+        }
+      ]
+    },
+    {
+      "hanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "manager",
+      "shortMeaning": "manager",
+      "usage": [
+        [
+          "Often follows a surname as a title: ",
+          {
+            "pattern": "surname + 经理"
+          },
+          " (张经理 Manager Zhang, 周经理 Manager Zhou)."
+        ],
+        "Common phrases: 公司经理 (company manager), 经理办公室 (manager's office)."
+      ],
+      "examples": [
+        {
+          "zh": "周经理去北京开会了，星期五回来。",
+          "pinyin": "Zhōu jīnglǐ qù Běijīng kāihuì le, xīngqīwǔ huílái.",
+          "en": "Manager Zhou went to Beijing for a meeting and will return on Friday."
+        },
+        {
+          "zh": "经理让我把这封邮件发给客户。",
+          "pinyin": "Jīnglǐ ràng wǒ bǎ zhè fēng yóujiàn fā gěi kèhù.",
+          "en": "The manager asked me to send this email to the client."
+        }
+      ]
+    },
+    {
+      "hanzi": "办公室",
+      "pinyin": "bàngōngshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "office",
+      "shortMeaning": "office",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "间"
+          },
+          " (jiān) or ",
+          {
+            "pattern": "个"
+          },
+          ": 一间办公室 (an office)."
+        ],
+        "Common phrases: 在办公室 (in the office), 经理办公室 (manager's office), 老师办公室 (teachers' office)."
+      ],
+      "examples": [
+        {
+          "zh": "我的办公室在三楼，上来以后往右拐。",
+          "pinyin": "Wǒ de bàngōngshì zài sān lóu, shànglái yǐhòu wǎng yòu guǎi.",
+          "en": "My office is on the third floor; turn right after coming up."
+        },
+        {
+          "zh": "已经七点了，办公室里还有人在加班。",
+          "pinyin": "Yǐjīng qī diǎn le, bàngōngshì lǐ hái yǒu rén zài jiābān.",
+          "en": "It's already seven o'clock, and there are still people working overtime in the office."
+        }
+      ]
+    },
+    {
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for vehicles (cars, bikes, buses, etc.)",
+      "shortMeaning": "m.w. for vehicles",
+      "usage": [
+        [
+          "Used with wheeled vehicles: ",
+          {
+            "pattern": "number + 辆 + vehicle"
+          },
+          " (一辆车, 两辆自行车, 一辆公共汽车)."
+        ],
+        "Do not use 辆 for trains (列 liè), planes (架 jià), or boats (条 tiáo / 艘 sōu)."
+      ],
+      "examples": [
+        {
+          "zh": "楼下停着一辆白色的汽车。",
+          "pinyin": "Lóuxià tíngzhe yí liàng báisè de qìchē.",
+          "en": "A white car is parked downstairs."
+        },
+        {
+          "zh": "他刚买了一辆新自行车，每天骑车上班。",
+          "pinyin": "Tā gāng mǎi le yí liàng xīn zìxíngchē, měitiān qíchē shàngbān.",
+          "en": "He just bought a new bicycle and rides it to work every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "building; floor, storey",
+      "shortMeaning": "building; floor",
+      "usage": [
+        [
+          "For a floor number: ",
+          {
+            "pattern": "number + 楼"
+          },
+          " (一楼 ground/first floor, 五楼 fifth floor)."
+        ],
+        "Common directional compounds: 楼上 (upstairs), 楼下 (downstairs), 上楼 (go upstairs), 下楼 (go downstairs), 大楼 (tall building)."
+      ],
+      "examples": [
+        {
+          "zh": "图书馆在二楼，我们上楼吧。",
+          "pinyin": "Túshūguǎn zài èr lóu, wǒmen shànglóu ba.",
+          "en": "The library is on the second floor—let's go upstairs."
+        },
+        {
+          "zh": "楼下新开了一家面包店，味道很不错。",
+          "pinyin": "Lóuxià xīn kāi le yì jiā miànbāodiàn, wèidao hěn búcuò.",
+          "en": "A new bakery just opened downstairs, and the taste is really good."
+        }
+      ]
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take, to hold, to fetch, to bring",
+      "shortMeaning": "to take, to hold",
+      "usage": [
+        [
+          "Used for holding or picking up something in one's hand: ",
+          {
+            "pattern": "拿 + object"
+          },
+          " (拿伞, 拿杯子, 拿着书)."
+        ],
+        "Common directional phrases: 拿来 (bring over), 拿走 (take away), 拿出来 (take out)."
+      ],
+      "examples": [
+        {
+          "zh": "外面下雨了，我回办公室拿一把伞。",
+          "pinyin": "Wàimiàn xiàyǔ le, wǒ huí bàngōngshì ná yì bǎ sǎn.",
+          "en": "It's raining outside; I'll go back to the office to grab an umbrella."
+        },
+        {
+          "zh": "她手里拿着一本书，正准备上楼。",
+          "pinyin": "Tā shǒulǐ názhe yì běn shū, zhèng zhǔnbèi shànglóu.",
+          "en": "She is holding a book in her hand and getting ready to go upstairs."
+        }
+      ]
+    },
+    {
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for objects with a handle or that can be grasped (umbrellas, chairs, keys, knives)",
+      "shortMeaning": "m.w. for handled objects",
+      "usage": [
+        [
+          "Pattern: ",
+          {
+            "pattern": "number + 把 + noun"
+          },
+          " (一把伞 an umbrella, 一把椅子 a chair, 一把钥匙 a key)."
+        ],
+        "Note: here 把 is a measure word; it is distinct from the grammatical preposition 把 used to move an object before the verb."
+      ],
+      "examples": [
+        {
+          "zh": "我买了一把黑色的雨伞。",
+          "pinyin": "Wǒ mǎi le yì bǎ hēisè de yǔsǎn.",
+          "en": "I bought a black umbrella."
+        },
+        {
+          "zh": "房间里放着两把椅子和一张桌子。",
+          "pinyin": "Fángjiān lǐ fàngzhe liǎng bǎ yǐzi hé yì zhāng zhuōzi.",
+          "en": "There are two chairs and a table in the room."
+        }
+      ]
+    },
+    {
+      "hanzi": "伞",
+      "pinyin": "sǎn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "umbrella",
+      "shortMeaning": "umbrella",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "把"
+          },
+          " (bǎ): 一把伞 (an umbrella)."
+        ],
+        "Common verbs: 打伞 (hold/use an umbrella), 带伞 (bring an umbrella), 雨伞 (rain umbrella)."
+      ],
+      "examples": [
+        {
+          "zh": "天阴了，出门的时候记得带一把伞。",
+          "pinyin": "Tiān yīn le, chūmén de shíhou jìde dài yì bǎ sǎn.",
+          "en": "It's overcast—remember to bring an umbrella when you go out."
+        },
+        {
+          "zh": "你的伞忘在办公室门口了。",
+          "pinyin": "Nǐ de sǎn wàng zài bàngōngshì ménkǒu le.",
+          "en": "You left your umbrella at the office doorway."
+        }
+      ]
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "fat, overweight, chubby",
+      "shortMeaning": "fat, overweight",
+      "usage": [
+        [
+          "Used for people and animals (not meat, which uses 肥 féi): ",
+          {
+            "pattern": "胖了"
+          },
+          " (gained weight)."
+        ],
+        "Opposite is 瘦 (shòu, thin)."
+      ],
+      "examples": [
+        {
+          "zh": "最近吃得太多、运动太少，我胖了五斤。",
+          "pinyin": "Zuìjìn chī de tài duō, yùndòng tài shǎo, wǒ pàng le wǔ jīn.",
+          "en": "Lately I've been eating too much and exercising too little, so I've gained 2.5 kilos."
+        },
+        {
+          "zh": "其实你一点儿也不胖，不用减肥。",
+          "pinyin": "Qíshí nǐ yìdiǎnr yě bú pàng, búyòng jiǎnféi.",
+          "en": "Actually you aren't overweight at all—you don't need to diet."
+        }
+      ]
+    },
+    {
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "actually, in fact",
+      "shortMeaning": "actually, in fact",
+      "usage": [
+        [
+          "Placed before or after the subject to clarify or gently contrast with an assumption: ",
+          {
+            "pattern": "其实 + clause"
+          },
+          "."
+        ],
+        "Very common in everyday speech to soften a disagreement."
+      ],
+      "examples": [
+        {
+          "zh": "看起来很难，其实做起来很容易。",
+          "pinyin": "Kàn qǐlái hěn nán, qíshí zuò qǐlái hěn róngyì.",
+          "en": "It looks very difficult, but actually it's very easy to do."
+        },
+        {
+          "zh": "他看起来很严肃，其实人非常热情。",
+          "pinyin": "Tā kàn qǐlái hěn yánsù, qíshí rén fēicháng rèqíng.",
+          "en": "He looks very serious, but in fact he is very warm."
+        }
+      ]
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "thin, slim",
+      "shortMeaning": "thin, slim",
+      "usage": [
+        [
+          "Used for people, animals, and lean meat (瘦肉): ",
+          {
+            "pattern": "瘦了"
+          },
+          " (lost weight / got thinner)."
+        ],
+        "Opposite is 胖 (pàng, overweight)."
+      ],
+      "examples": [
+        {
+          "zh": "好久不见，你怎么瘦了这么多？",
+          "pinyin": "Hǎojiǔ bú jiàn, nǐ zěnme shòu le zhème duō?",
+          "en": "Long time no see—how did you get so much thinner?"
+        },
+        {
+          "zh": "他每天早上跑步，现在比去年瘦多了。",
+          "pinyin": "Tā měitiān zǎoshang pǎobù, xiànzài bǐ qùnián shòu duō le.",
+          "en": "He runs every morning and is much slimmer now than last year."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "昨天跑了五公里，今天我的",
+            {
+              "blank": ""
+            },
+            "和",
+            {
+              "blank": ""
+            },
+            "都很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学校门口有几棵很高的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个汉字看起来很",
+            {
+              "blank": ""
+            },
+            "，写两遍就觉得很",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周",
+            {
+              "blank": ""
+            },
+            "和周",
+            {
+              "blank": ""
+            },
+            "刚刚走出大楼。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请把这份资料交给",
+            {
+              "blank": ""
+            },
+            "，她在四",
+            {
+              "blank": ""
+            },
+            "的",
+            {
+              "blank": ""
+            },
+            "里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "路边停着一",
+            {
+              "blank": ""
+            },
+            "红色的汽车。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "快下雨了，你去",
+            {
+              "blank": ""
+            },
+            "一",
+            {
+              "blank": ""
+            },
+            "",
+            {
+              "blank": ""
+            },
+            "吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "他一点儿也不",
+            {
+              "blank": ""
+            },
+            "，反而有点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "腿；脚；疼（腿和脚都很疼。 Both my legs and feet hurt a lot.）",
+            "树（几棵很高的树。 Several very tall trees.）",
+            "难；容易（看起来很难，写两遍就觉得很容易了。 Looks hard, feels easy after writing it twice.）",
+            "经理；太太（周经理和周太太。 Manager Zhou and Mrs. Zhou.）",
+            "秘书；楼；办公室（交给秘书，她在四楼的办公室里。 Hand it to the secretary; she's in the fourth-floor office.）",
+            "辆（一辆红色的汽车。 A red car.）",
+            "拿；把；伞（拿一把伞。 Grab an umbrella.）",
+            "其实；胖；瘦（其实他一点儿也不胖，反而有点儿瘦。 Actually he isn't fat at all; on the contrary he's a bit thin.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “My legs hurt a little today.”",
+        "Translate into Chinese: “The manager's office is on the third floor.”",
+        "Translate into Chinese: “Actually, learning Chinese is not that difficult.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "楼下停着两辆自行车。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "请你帮我拿一把伞下来。"
+          }
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "我买了一（　）新伞。"
+          },
+          " A. 辆　B. 把　C. 楼"
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "爸爸开着一（　）黑色的车。"
+          },
+          " A. 把　B. 棵　C. 辆"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她每天坚持游泳，比以前（　）多了。"
+          },
+          " A. 瘦　B. 疼　C. 难"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我今天腿有点儿疼。",
+          "经理的办公室在三楼。",
+          "其实学汉语没那么难。",
+          "Two bicycles are parked downstairs.",
+          "Please help me bring an umbrella downstairs.",
+          "B. 把（一把伞 = an umbrella）",
+          "C. 辆（一辆车 = a car）",
+          "A. 瘦（瘦多了 = much slimmer）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小李",
+          "text": [
+            "请问，王",
+            {
+              "blank": "（1）"
+            },
+            "在",
+            {
+              "blank": "（2）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "秘书",
+          "text": [
+            "他刚下",
+            {
+              "blank": "（3）"
+            },
+            "了，去接王",
+            {
+              "blank": "（4）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "那他什么时候回来？我有点儿急事。"
+          ]
+        },
+        {
+          "speaker": "秘书",
+          "text": [
+            "大概半个小时。外面下雨了，你",
+            {
+              "blank": "（5）"
+            },
+            "一",
+            {
+              "blank": "（6）"
+            },
+            "",
+            {
+              "blank": "（7）"
+            },
+            "再走吧。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "谢谢你！",
+            {
+              "blank": "（8）"
+            },
+            "我的车就停在楼下那棵大",
+            {
+              "blank": "（9）"
+            },
+            "旁边，走几步就到了。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "经理 · 办公室 · 楼 · 太太 · 拿 · 把 · 伞 · 其实 · 树"
+        },
+        ". Then answer: ",
+        {
+          "zh": "王经理去做什么了？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）经理　（2）办公室　（3）楼　（4）太太　（5）拿　（6）把　（7）伞　（8）其实　（9）树"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "他下楼去接王太太了。"
+          },
+          "He went downstairs to pick up Mrs. Wang."
+        ]
+      }
+    }
+  ]
+}
