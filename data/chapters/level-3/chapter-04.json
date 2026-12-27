@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 2,
+  "id": "04",
+  "title": "她总是笑着跟客人说话 (She Always Talks to Customers with a Smile)",
+  "words": [
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "pos": [
+        "noun",
+        "verb"
+      ],
+      "meaning": "match, competition, game; to compete",
+      "shortMeaning": "match, competition",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "场"
+          },
+          " (chǎng): 一场比赛 (a match), 足球比赛 (football match), 汉语比赛 (Chinese competition)."
+        ],
+        "Common verbs: 参加比赛 (take part in a competition), 看比赛 (watch a match)."
+      ],
+      "examples": [
+        {
+          "zh": "明天下午学校有一场篮球比赛。",
+          "pinyin": "Míngtiān xiàwǔ xuéxiào yǒu yì chǎng lánqiú bǐsài.",
+          "en": "There is a basketball game at school tomorrow afternoon."
+        },
+        {
+          "zh": "为了这次比赛，他每天都很努力地练习。",
+          "pinyin": "Wèile zhè cì bǐsài, tā měitiān dōu hěn nǔlì de liànxí.",
+          "en": "For this competition, he practices very hard every day."
+        }
+      ]
+    },
+    {
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "photo, photograph",
+      "shortMeaning": "photo",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "张"
+          },
+          " (zhāng): 一张照片 (a photo), 几张照片 (several photos)."
+        ],
+        "Common verbs: 拍照片 (take photos), 看照片 (look at photos)."
+      ],
+      "examples": [
+        {
+          "zh": "这张照片是去年夏天我们在海边拍的。",
+          "pinyin": "Zhè zhāng zhàopiàn shì qùnián xiàtiān wǒmen zài hǎibiān pāi de.",
+          "en": "This photo was taken by the seaside last summer."
+        },
+        {
+          "zh": "墙上挂着很多一家人的照片。",
+          "pinyin": "Qiángshàng guàzhe hěn duō yìjiārén de zhàopiàn.",
+          "en": "Many family photos are hanging on the wall."
+        }
+      ]
+    },
+    {
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grade, year (in school)",
+      "shortMeaning": "grade (in school)",
+      "usage": [
+        [
+          "Preceded by a number: ",
+          {
+            "pattern": "一年级"
+          },
+          " (first grade / first year), ",
+          {
+            "pattern": "三年级"
+          },
+          " (third grade)."
+        ],
+        "Asking someone's grade: 你上几年级？ (What grade are you in?)."
+      ],
+      "examples": [
+        {
+          "zh": "我妹妹今年上小学三年级了。",
+          "pinyin": "Wǒ mèimei jīnnián shàng xiǎoxué sān niánjí le.",
+          "en": "My younger sister is in third grade of elementary school this year."
+        },
+        {
+          "zh": "他是我们年级汉语说得最好的学生。",
+          "pinyin": "Tā shì wǒmen niánjí Hànyǔ shuō de zuì hǎo de xuésheng.",
+          "en": "He is the student who speaks Chinese best in our grade."
+        }
+      ]
+    },
+    {
+      "hanzi": "又",
+      "sense": "both",
+      "pinyin": "yòu",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "both ... and ... (used in pairs to link two coexisting qualities or states)",
+      "shortMeaning": "both ... and ...",
+      "usage": [
+        [
+          "Core correlative pattern: ",
+          {
+            "pattern": "又 + adj./verb A + 又 + adj./verb B"
+          },
+          " (又聪明又热情 both smart and warm, 又便宜又好吃 both cheap and tasty)."
+        ],
+        "The two qualities should match in tone (both positive or both negative). (Note: 又 meaning 'again' for a repeated past action is taught in Chapter 8.)"
+      ],
+      "examples": [
+        {
+          "zh": "这个孩子又聪明又努力，老师很喜欢他。",
+          "pinyin": "Zhège háizi yòu cōngming yòu nǔlì, lǎoshī hěn xǐhuan tā.",
+          "en": "This child is both smart and hard-working; the teacher likes him very much."
+        },
+        {
+          "zh": "这家超市的水果又新鲜又便宜。",
+          "pinyin": "Zhè jiā chāoshì de shuǐguǒ yòu xīnxiān yòu piányi.",
+          "en": "The fruit at this supermarket is both fresh and inexpensive."
+        }
+      ]
+    },
+    {
+      "hanzi": "聪明",
+      "pinyin": "cōngming",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "clever, smart, intelligent",
+      "shortMeaning": "clever, smart",
+      "usage": [
+        [
+          "Describes people, animals, or ideas: ",
+          {
+            "pattern": "很聪明"
+          },
+          " (very smart), ",
+          {
+            "pattern": "聪明的孩子"
+          },
+          " (a clever child)."
+        ],
+        "Note the neutral second tone in standard speech: cōngming."
+      ],
+      "examples": [
+        {
+          "zh": "她非常聪明，学什么都很快。",
+          "pinyin": "Tā fēicháng cōngming, xué shénme dōu hěn kuài.",
+          "en": "She is very smart and learns everything quickly."
+        },
+        {
+          "zh": "那只小狗很聪明，能听懂主人的话。",
+          "pinyin": "Nà zhī xiǎogǒu hěn cōngming, néng tīngdǒng zhǔrén de huà.",
+          "en": "That puppy is very clever and can understand its owner's words."
+        }
+      ]
+    },
+    {
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "warm, enthusiastic, friendly, hospitable",
+      "shortMeaning": "warm, enthusiastic",
+      "usage": [
+        [
+          "Describes a person's attitude toward others: ",
+          {
+            "pattern": "对 + person + 很热情"
+          },
+          " (very warm toward someone)."
+        ],
+        "Common phrases: 热情地欢迎 (warmly welcome), 对客人很热情 (very friendly to guests/customers)."
+      ],
+      "examples": [
+        {
+          "zh": "这家饭馆的服务员对客人都非常热情。",
+          "pinyin": "Zhè jiā fànguǎn de fúwùyuán duì kèrén dōu fēicháng rèqíng.",
+          "en": "The servers at this restaurant are all very warm toward customers."
+        },
+        {
+          "zh": "四川人很热情，每次去那儿我都觉得很开心。",
+          "pinyin": "Sìchuānrén hěn rèqíng, měi cì qù nàr wǒ dōu juéde hěn kāixīn.",
+          "en": "People from Sichuan are very hospitable; every time I go there I feel happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "hard-working; to work hard, to make great efforts",
+      "shortMeaning": "hard-working; work hard",
+      "usage": [
+        [
+          "As an adverbial before a verb: ",
+          {
+            "pattern": "努力 + verb"
+          },
+          " (努力学习 study hard, 努力工作 work hard)."
+        ],
+        "Also as a predicate adjective: 他学习非常努力 (He studies very hard)."
+      ],
+      "examples": [
+        {
+          "zh": "只要努力学习，你的汉语一定会越来越好。",
+          "pinyin": "Zhǐyào nǔlì xuéxí, nǐ de Hànyǔ yídìng huì yuèláiyuè hǎo.",
+          "en": "As long as you study hard, your Chinese will definitely get better and better."
+        },
+        {
+          "zh": "小王工作一直很努力，经理对他很满意。",
+          "pinyin": "Xiǎo Wáng gōngzuò yìzhí hěn nǔlì, jīnglǐ duì tā hěn mǎnyì.",
+          "en": "Xiao Wang has always worked very hard, and the manager is very satisfied with him."
+        }
+      ]
+    },
+    {
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "always",
+      "shortMeaning": "always",
+      "usage": [
+        [
+          "Placed before a verb or adjective: ",
+          {
+            "pattern": "总是 + verb"
+          },
+          " (总是笑着说话, 总是迟到)."
+        ],
+        "Often describes a consistent habit or repeated pattern."
+      ],
+      "examples": [
+        {
+          "zh": "她总是笑着跟客人说话，大家都很喜欢她。",
+          "pinyin": "Tā zǒngshì xiàozhe gēn kèrén shuōhuà, dàjiā dōu hěn xǐhuan tā.",
+          "en": "She always talks to customers with a smile, and everyone likes her."
+        },
+        {
+          "zh": "哥哥早上总是六点半起床跑步。",
+          "pinyin": "Gēge zǎoshang zǒngshì liù diǎn bàn qǐchuáng pǎobù.",
+          "en": "My older brother always gets up at 6:30 in the morning to go running."
+        }
+      ]
+    },
+    {
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to answer, to reply; answer",
+      "shortMeaning": "to answer; answer",
+      "usage": [
+        [
+          "Takes a question as its object: ",
+          {
+            "pattern": "回答 + 问题"
+          },
+          " (answer a question)."
+        ],
+        "Can also be a noun: 你的回答很正确 (Your answer is very accurate)."
+      ],
+      "examples": [
+        {
+          "zh": "老师问了一个问题，小明马上站起来回答。",
+          "pinyin": "Lǎoshī wèn le yí ge wèntí, Xiǎo Míng mǎshàng zhàn qǐlái huídá.",
+          "en": "The teacher asked a question, and Xiao Ming immediately stood up to answer."
+        },
+        {
+          "zh": "请你认真听，然后回答这三个问题。",
+          "pinyin": "Qǐng nǐ rènzhēn tīng, ránhòu huídá zhè sān ge wèntí.",
+          "en": "Please listen carefully, and then answer these three questions."
+        }
+      ]
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to stand",
+      "shortMeaning": "to stand",
+      "usage": [
+        [
+          "Common complements: ",
+          {
+            "pattern": "站起来"
+          },
+          " (stand up), ",
+          {
+            "pattern": "站着"
+          },
+          " (standing), ",
+          {
+            "pattern": "站在 + place"
+          },
+          " (stand at a place)."
+        ],
+        "Also appears as a noun suffix for stations: 地铁站 (subway station), 火车站 (train station)."
+      ],
+      "examples": [
+        {
+          "zh": "她站在门口热情地欢迎客人。",
+          "pinyin": "Tā zhàn zài ménkǒu rèqíng de huānyíng kèrén.",
+          "en": "She stood at the doorway warmly welcoming the guests."
+        },
+        {
+          "zh": "坐了一上午，站起来走一走吧。",
+          "pinyin": "Zuò le yí shàngwǔ, zhàn qǐlái zǒu yi zǒu ba.",
+          "en": "We've been sitting all morning—let's stand up and walk around a bit."
+        }
+      ]
+    },
+    {
+      "hanzi": "饿",
+      "pinyin": "è",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "hungry",
+      "shortMeaning": "hungry",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "饿了"
+          },
+          " (got hungry), ",
+          {
+            "pattern": "很饿"
+          },
+          " (very hungry), ",
+          {
+            "pattern": "饿死了"
+          },
+          " (starving, colloquial)."
+        ],
+        "Opposite is 饱 (bǎo, full)."
+      ],
+      "examples": [
+        {
+          "zh": "我早上没吃早饭，现在饿极了。",
+          "pinyin": "Wǒ zǎoshang méi chī zǎofàn, xiànzài è jíle.",
+          "en": "I didn't eat breakfast this morning; I'm starving now."
+        },
+        {
+          "zh": "你饿不饿？桌子上还有一块蛋糕。",
+          "pinyin": "Nǐ è bu è? Zhuōzi shàng hái yǒu yí kuài dàngāo.",
+          "en": "Are you hungry? There is still a piece of cake on the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "supermarket",
+      "shortMeaning": "supermarket",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "家"
+          },
+          " (jiā): 一家超市 (a supermarket)."
+        ],
+        "Short for 超级市场 (chāojí shìchǎng); 超市 is the standard everyday word."
+      ],
+      "examples": [
+        {
+          "zh": "下班以后我去超市买点儿水果和面包。",
+          "pinyin": "Xiàbān yǐhòu wǒ qù chāoshì mǎi diǎnr shuǐguǒ hé miànbāo.",
+          "en": "After work I'll go to the supermarket to buy some fruit and bread."
+        },
+        {
+          "zh": "我家楼下就有一家大超市，买东西很方便。",
+          "pinyin": "Wǒ jiā lóuxià jiù yǒu yì jiā dà chāoshì, mǎi dōngxi hěn fāngbiàn.",
+          "en": "There is a big supermarket right downstairs from my home, so shopping is very convenient."
+        }
+      ]
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cake",
+      "shortMeaning": "cake",
+      "usage": [
+        [
+          "Measure words: ",
+          {
+            "pattern": "个"
+          },
+          " (a whole cake) or ",
+          {
+            "pattern": "块"
+          },
+          " (a slice/piece of cake): 一个生日蛋糕 (a birthday cake), 一块蛋糕 (a piece of cake)."
+        ],
+        "Common verbs: 吃蛋糕 (eat cake), 买蛋糕 (buy a cake), 做蛋糕 (bake/make a cake)."
+      ],
+      "examples": [
+        {
+          "zh": "明天是妈妈的生日，我去买一个水果蛋糕。",
+          "pinyin": "Míngtiān shì māma de shēngrì, wǒ qù mǎi yí ge shuǐguǒ dàngāo.",
+          "en": "Tomorrow is Mom's birthday; I'll go buy a fruit cake."
+        },
+        {
+          "zh": "这块巧克力蛋糕又香又甜。",
+          "pinyin": "Zhè kuài qiǎokèlì dàngāo yòu xiāng yòu tián.",
+          "en": "This piece of chocolate cake is both fragrant and sweet."
+        }
+      ]
+    },
+    {
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "young",
+      "shortMeaning": "young",
+      "usage": [
+        [
+          "Describes people in their teens, twenties, or thirties (not babies or young children, who are 小): ",
+          {
+            "pattern": "年轻人"
+          },
+          " (young people)."
+        ],
+        "Opposite is 老 (lǎo, old)."
+      ],
+      "examples": [
+        {
+          "zh": "那位经理很年轻，今年才三十岁。",
+          "pinyin": "Nà wèi jīnglǐ hěn niánqīng, jīnnián cái sānshí suì.",
+          "en": "That manager is very young—he is only thirty this year."
+        },
+        {
+          "zh": "现在很多年轻人都喜欢在网上买东西。",
+          "pinyin": "Xiànzài hěn duō niánqīngrén dōu xǐhuan zài wǎngshàng mǎi dōngxi.",
+          "en": "Nowadays many young people like shopping online."
+        }
+      ]
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "serious, earnest, conscientious, careful",
+      "shortMeaning": "serious, conscientious",
+      "usage": [
+        [
+          "Used as a predicate or adverbial: ",
+          {
+            "pattern": "认真(地) + verb"
+          },
+          " (认真听课 listen attentively in class, 认真工作 work conscientiously)."
+        ],
+        "Often paired with 努力 (hard-working): 她学习又认真又努力。"
+      ],
+      "examples": [
+        {
+          "zh": "上课时他总是认真听老师讲课。",
+          "pinyin": "Shàngkè shí tā zǒngshì rènzhēn tīng lǎoshī jiǎngkè.",
+          "en": "In class he always listens attentively to the teacher's lecture."
+        },
+        {
+          "zh": "这份报告请你再认真检查一遍。",
+          "pinyin": "Zhè fèn bàogào qǐng nǐ zài rènzhēn jiǎnchá yí biàn.",
+          "en": "Please check this report carefully one more time."
+        }
+      ]
+    },
+    {
+      "hanzi": "客人",
+      "pinyin": "kèrén",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "guest, visitor; customer",
+      "shortMeaning": "guest, customer",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "位"
+          },
+          " (polite) or ",
+          {
+            "pattern": "个"
+          },
+          ": 一位客人 (a guest/customer)."
+        ],
+        "Used both for visitors at home (家里来客人了) and customers at shops, restaurants, or hotels."
+      ],
+      "examples": [
+        {
+          "zh": "今天晚上家里要来客人，妈妈正在做饭。",
+          "pinyin": "Jīntiān wǎnshang jiālǐ yào lái kèrén, māma zhèngzài zuòfàn.",
+          "en": "Guests are coming over tonight, and Mom is cooking."
+        },
+        {
+          "zh": "服务员总是笑着跟每一位客人打招呼。",
+          "pinyin": "Fúwùyuán zǒngshì xiàozhe gēn měi yí wèi kèrén dǎ zhāohu.",
+          "en": "The server always greets every customer with a smile."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "星期六有一场足球",
+            {
+              "blank": ""
+            },
+            "，我们一起去看吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这是我在北京拍的",
+            {
+              "blank": ""
+            },
+            "，给你看看。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "弟弟今年上二",
+            {
+              "blank": ""
+            },
+            "，写字非常",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个小女孩",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            " ",
+            {
+              "blank": ""
+            },
+            "，见了人就笑。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "小李",
+            {
+              "blank": ""
+            },
+            "每天第一个到办公室，工作很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请",
+            {
+              "blank": ""
+            },
+            "起来",
+            {
+              "blank": ""
+            },
+            "老师的问题。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我有点儿",
+            {
+              "blank": ""
+            },
+            "了，去",
+            {
+              "blank": ""
+            },
+            "买一块",
+            {
+              "blank": ""
+            },
+            "吃吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "那位",
+            {
+              "blank": ""
+            },
+            "的服务员对",
+            {
+              "blank": ""
+            },
+            "非常有礼貌。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "比赛（一场足球比赛。 A football match.）",
+            "照片（在北京拍的照片。 Photos taken in Beijing.）",
+            "年级；认真（上二年级，学习非常认真。 In second grade and studies very earnestly.）",
+            "又；聪明；又；热情（又聪明又热情。 Both smart and warm.）",
+            "总是；努力（总是第一个到办公室，工作很努力。 Always first to the office and works very hard.）",
+            "站；回答（请站起来回答老师的问题。 Please stand up to answer the teacher's question.）",
+            "饿；超市；蛋糕（有点儿饿了，去超市买一块蛋糕。 A bit hungry, going to the supermarket to buy a piece of cake.）",
+            "年轻；客人（那位年轻的服务员对客人非常有礼貌。 That young server is very polite to customers.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “She always talks to customers with a smile.”",
+        "Translate into Chinese: “This cake is both fresh and sweet.”",
+        "Translate into Chinese: “He stood up and answered the teacher's question.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "那位年轻的老师工作非常认真。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我饿了，去超市买点儿东西吃吧。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她（　）聪明（　）努力。"
+          },
+          " A. 又……又……　B. 还是……还是……　C. 只……只……"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "明天下午我们班有一场篮球（　）。"
+          },
+          " A. 照片　B. 比赛　C. 年级"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "四川人对（　）非常热情。"
+          },
+          " A. 客人　B. 蛋糕　C. 超市"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "她总是笑着跟客人说话。",
+          "这个蛋糕又新鲜又甜。",
+          "他站起来回答了老师的问题。",
+          "That young teacher works very conscientiously.",
+          "I'm hungry—let's go to the supermarket to buy something to eat.",
+          "A. 又……又……（links two coexisting positive qualities）",
+          "B. 比赛（篮球比赛 = basketball match）",
+          "A. 客人（对客人非常热情 = very warm toward guests/customers）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你看这张",
+            {
+              "blank": "（1）"
+            },
+            "，左边那个",
+            {
+              "blank": "（2）"
+            },
+            "的女孩是谁？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "她是我妹妹，今年上大学二",
+            {
+              "blank": "（3）"
+            },
+            "，在一家咖啡店打工。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "她看起来很",
+            {
+              "blank": "（4）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "是啊，她",
+            {
+              "blank": "（5）"
+            },
+            "笑着跟",
+            {
+              "blank": "（6）"
+            },
+            "说话，工作",
+            {
+              "blank": "（7）"
+            },
+            "",
+            {
+              "blank": "（8）"
+            },
+            "",
+            {
+              "blank": "（9）"
+            },
+            "",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "我有点儿",
+            {
+              "blank": "（11）"
+            },
+            "了，我们去她店里吃块",
+            {
+              "blank": "（12）"
+            },
+            "吧！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "照片 · 年轻 · 年级 · 热情 · 总是 · 客人 · 又 · 认真 · 努力 · 饿 · 蛋糕（又 used twice）"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小丽的妹妹今年上几年级？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）照片　（2）年轻　（3）年级　（4）热情　（5）总是　（6）客人　（7）又　（8）认真　（9）又　（10）努力　（11）饿　（12）蛋糕"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "她今年上大学二年级。"
+          },
+          "She is a second-year university student this year."
+        ]
+      }
+    }
+  ]
+}

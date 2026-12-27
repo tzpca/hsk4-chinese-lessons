@@ -24,7 +24,7 @@ test.describe("Level 2 landing page and switcher", () => {
     test("the Level 2 | Level 4 switcher marks Level " + level + " and switches to Level " + other, { tag: ["@mobile", "@small"] }, async ({ page }) => {
       await open(page, "index.html?level=" + level, "#chapter-list .chapter-card");
       const pills = page.locator(".level-nav .level-pill");
-      await expect(pills).toHaveText(["Level 2", "Level 4"]);
+      await expect(pills).toHaveText(["Level 2", "Level 3", "Level 4"]);
       await expect(page.locator(".level-nav .level-pill", { hasText: "Level " + level })).toHaveAttribute("aria-current", "page");
       await expect(page.locator(".level-nav .level-pill", { hasText: "Level " + other })).not.toHaveAttribute("aria-current", "page");
       await page.locator(".level-nav .level-pill", { hasText: "Level " + other }).click();

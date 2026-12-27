@@ -188,6 +188,12 @@
       left: { "得": "我", "着": "冻" },
       right: { "对": "了，！" },
       forms: { "对": ["对 (correct)"], "门": ["你门的时候"] }
+    },
+    "3": {
+      names: [],
+      left: {},
+      right: {},
+      forms: {}
     }
   };
 
@@ -280,6 +286,7 @@
         var entry = {
           hanzi: hz,
           pinyin: String(w.pinyin || ""),
+          sense: String(w.sense || "").trim().toLowerCase(),
           pos: Array.isArray(w.pos) ? w.pos : (w.pos ? [w.pos] : []),
           meaning: String(w.meaning || ""),
           usage: Array.isArray(w.usage) ? w.usage : [],
@@ -294,22 +301,25 @@
         if (hz.length >= 2 && hz.length > maxMultiLen) maxMultiLen = hz.length;
       });
     });
-    /* variants[hz]: one entry per distinct pinyin, only for homographs (more than one reading). */
+    /* homographs[hz]: true when hanzi has more than one distinct pinyin in this level.
+       variants[hz]: one entry per distinct flagId when >1 exists (homographs or multi-sense entries). */
     var variants = {};
     var homographs = {};
+    Object.keys(all).forEach(function (hz) {
+      var pySeen = {};
+      all[hz].forEach(function (e) { pySeen[H.normPinyin(e.pinyin)] = true; });
+      if (Object.keys(pySeen).length > 1) homographs[hz] = true;
+    });
     Object.keys(all).forEach(function (hz) {
       var seen = {};
       var list = [];
       all[hz].forEach(function (e) {
-        var py = H.normPinyin(e.pinyin);
-        if (seen[py]) return;
-        seen[py] = true;
+        e.flagId = H.wordFlagId(e.hanzi, e.pinyin, homographs, e.sense);
+        if (seen[e.flagId]) return;
+        seen[e.flagId] = true;
         list.push(e);
       });
-      if (list.length > 1) {
-        variants[hz] = list;
-        homographs[hz] = true;
-      }
+      if (list.length > 1) variants[hz] = list;
     });
     return { map: map, variants: variants, homographs: homographs, maxLen: maxLen, maxMultiLen: maxMultiLen };
   }
@@ -320,6 +330,24 @@
   var CHANG_PREV = ["很", "多", "太", "更", "不", "真", "最", "好", "时间"];
   var CHANG_NEXT = ["短", "期", "头发", "裙", "裤", "城", "江", "一点", "的"];
 
+  var ZHI_MW_PREV = "一两三四五六七八九十几这那每半";
+  var ZHI_MW_NEXT = ["猫", "狗", "鸟", "鞋", "手", "眼", "耳朵", "船", "鸡", "鸭", "羊", "熊"];
+  var ZHI_ADV_NEXT = "有是要能会好想看去吃喝学买用剩差带放在爱说做穿拿";
+  var HUA_SPEND_NEXT = ["了", "着", "过", "时间", "钱", "很多", "不少", "多少", "一", "两", "半", "几", "精力", "心思"];
+  var HUA_SPEND_PREV = "多少没不要能会";
+  var HUA_FLOWER_PREV = ["一朵", "种", "买", "送", "鲜", "红", "白", "黄", "开", "赏"];
+  var HUA_FLOWER_NEXT = "朵园瓶茶香开儿";
+  var KOU_MW_PREV = "一两三四五六七八九十几每半大";
+  var KOU_MW_NEXT = ["人", "水", "饭", "茶", "菜", "气", "咖啡", "啤酒"];
+  var KOU_MOUTH_FORMS = ["张口", "闭口", "开口", "口渴", "口腔", "口音", "门口", "出口", "入口"];
+
+  function endsWithAny(str, list) {
+    return list.some(function (c) { return str.length >= c.length && str.slice(-c.length) === c; });
+  }
+  function startsWithAny(str, list) {
+    return list.some(function (c) { return str.slice(0, c.length) === c; });
+  }
+
   function variantByPinyin(list, pinyin) {
     var py = H.normPinyin(pinyin);
     for (var i = 0; i < list.length; i++) {
@@ -328,21 +356,47 @@
     return null;
   }
 
+  function variantBySense(list, sense) {
+    var s = String(sense || "").trim().toLowerCase();
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].sense === s) return list[i];
+    }
+    return null;
+  }
+
   function resolveVariant(text, m, variants, container, currentChapterId) {
     var list = variants[m.word];
     if (!list || !list.length) return null;
-    /* 0. 长 followed by an explicit reading label ("长 as zhǎng", "长 cháng", "长 is cháng")
-       uses that labelled reading, even inside the other reading's word card. */
+    var after = text.slice(m.end);
+    var before = text.slice(0, m.start);
+    var next = text.charAt(m.end);
+    var prev = m.start > 0 ? text.charAt(m.start - 1) : "";
+
+    /* 0. Explicit pinyin label immediately following a homograph overrides the own-card rule. */
     if (m.word === "长") {
-      var label = text.slice(m.end).match(/^\s*(?:is\s+|as\s+)?(cháng|zhǎng)\b/);
+      var label = after.match(/^\s*(?:is\s+|as\s+)?(cháng|zhǎng)\b/);
       if (label) {
         var labelled = variantByPinyin(list, label[1]);
         if (labelled) return labelled;
       }
     }
-    /* 1. Inside the word card of one of the readings, use that card's reading. */
+    if (m.word === "只") {
+      var zLabel = after.match(/^\s*(?:is\s+|as\s+)?(zhǐ|zhī)\b/);
+      if (zLabel) {
+        var zLabelled = variantByPinyin(list, zLabel[1]);
+        if (zLabelled) return zLabelled;
+      }
+    }
+
+    /* 1. Inside the word card of one of the entries, match by chapter + anchor (works for both
+       different-reading homographs and same-reading multi-sense pairs), then by pinyin. */
     var section = container && container.closest ? container.closest("section.word") : null;
     if (section) {
+      if (section.id && currentChapterId) {
+        for (var si = 0; si < list.length; si++) {
+          if (String(list[si].chapterId) === String(currentChapterId) && list[si].anchor === section.id) return list[si];
+        }
+      }
       var head = section.querySelector(".word-head .hanzi");
       var py = section.querySelector(".word-head .pinyin");
       if (head && py && head.textContent.trim() === m.word) {
@@ -350,20 +404,59 @@
         if (own) return own;
       }
     }
+
+    /* 2. Local context cues and chapter fallbacks. */
     if (m.word === "长") {
-      var next = text.charAt(m.end);
-      var prev = m.start > 0 ? text.charAt(m.start - 1) : "";
-      var after = text.slice(m.end);
-      var before = text.slice(0, m.start);
       var zhang = variantByPinyin(list, "zhǎng");
       var chang = variantByPinyin(list, "cháng");
-      /* 2. Local cues. */
       if (zhang && ((next && ZHANG_NEXT.indexOf(next) !== -1) || (prev && ZHANG_PREV.indexOf(prev) !== -1))) return zhang;
-      if (chang && (CHANG_PREV.some(function (c) { return before.slice(-c.length) === c && before.length >= c.length; }) ||
-          CHANG_NEXT.some(function (c) { return after.slice(0, c.length) === c; }))) return chang;
-      /* 3. Fallback: Chapter 13 teaches zhǎng; elsewhere cháng. */
+      if (chang && (endsWithAny(before, CHANG_PREV) || startsWithAny(after, CHANG_NEXT))) return chang;
       if (String(currentChapterId) === "13" && zhang) return zhang;
       if (chang) return chang;
+    }
+    if (m.word === "只") {
+      var zhiMw = variantByPinyin(list, "zhī");
+      var zhiAdv = variantByPinyin(list, "zhǐ");
+      if (zhiMw && ((prev && ZHI_MW_PREV.indexOf(prev) !== -1) || startsWithAny(after, ZHI_MW_NEXT))) return zhiMw;
+      if (zhiAdv && next && ZHI_ADV_NEXT.indexOf(next) !== -1) return zhiAdv;
+      if (String(currentChapterId) === "18" && zhiMw) return zhiMw;
+      if (zhiAdv) return zhiAdv;
+    }
+    if (m.word === "花") {
+      var spend = variantBySense(list, "spend");
+      var flower = variantBySense(list, "flower");
+      if (spend && (startsWithAny(after, HUA_SPEND_NEXT) || (prev && HUA_SPEND_PREV.indexOf(prev) !== -1))) return spend;
+      if (flower && (endsWithAny(before, HUA_FLOWER_PREV) || (next && HUA_FLOWER_NEXT.indexOf(next) !== -1))) return flower;
+      if (String(currentChapterId) === "15" && spend) return spend;
+      if (flower) return flower;
+    }
+    if (m.word === "又") {
+      var both = variantBySense(list, "both");
+      var again = variantBySense(list, "again");
+      var clauseLeft = before.slice(-8).replace(/^.*[，。！？；,.!?;]/, "");
+      var clauseRight = after.slice(0, 8).replace(/[，。！？；,.!?;].*$/, "");
+      if (both && (clauseLeft.indexOf("又") !== -1 || clauseRight.indexOf("又") !== -1)) return both;
+      if (again && next && HAN.test(next)) {
+        if (String(currentChapterId) === "04" && both) return both;
+        return again;
+      }
+      if (String(currentChapterId) === "08" && again) return again;
+      if (String(currentChapterId) === "04" && both) return both;
+      if (again) return again;
+    }
+    if (m.word === "口") {
+      var mw = variantBySense(list, "mw");
+      var mouth = variantBySense(list, "mouth");
+      if (mouth) {
+        for (var ki = 0; ki < KOU_MOUTH_FORMS.length; ki++) {
+          var kf = KOU_MOUTH_FORMS[ki];
+          var kp = kf.indexOf("口");
+          if (m.start - kp >= 0 && text.substr(m.start - kp, kf.length) === kf) return mouth;
+        }
+      }
+      if (mw && ((prev && KOU_MW_PREV.indexOf(prev) !== -1) || startsWithAny(after, KOU_MW_NEXT))) return mw;
+      if (String(currentChapterId) === "17" && mouth) return mouth;
+      if (mw) return mw;
     }
     return list[0];
   }
@@ -377,14 +470,14 @@
     if (flagId && dict.variants && dict.variants[word]) {
       var list = dict.variants[word];
       for (var i = 0; i < list.length; i++) {
-        if (H.wordFlagId(word, list[i].pinyin, dict.homographs) === flagId) return list[i];
+        if (flagIdOf(list[i], dict) === flagId) return list[i];
       }
     }
     return dict.map[word] || null;
   }
 
   function flagIdOf(entry, dict) {
-    return H.wordFlagId(entry.hanzi, entry.pinyin, dict && dict.homographs);
+    return entry.flagId || H.wordFlagId(entry.hanzi, entry.pinyin, dict && dict.homographs, entry.sense);
   }
 
   /* ---------- DOM linking ---------- */
@@ -471,7 +564,7 @@
       matches.forEach(function (m) {
         if (!Object.prototype.hasOwnProperty.call(dict.variants, m.word)) return;
         var entry = resolveVariant(text, m, dict.variants, container, state.currentChapterId);
-        if (entry) m.flagId = H.wordFlagId(m.word, entry.pinyin, dict.homographs);
+        if (entry) m.flagId = flagIdOf(entry, dict);
       });
     }
 

@@ -83,7 +83,7 @@
 
   function makeCard(w, chapterId) {
     var hz = hanziOf(w);
-    return { word: w, chapterId: chapterId, hanzi: hz, flagId: H.wordFlagId(hz, w && w.pinyin, homographs) };
+    return { word: w, chapterId: chapterId, hanzi: hz, flagId: H.wordFlagId(hz, w && w.pinyin, homographs, w && w.sense) };
   }
 
   function chapterCards(id) {

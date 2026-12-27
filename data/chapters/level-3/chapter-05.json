@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 2,
+  "id": "05",
+  "title": "我最近越来越胖了 (I've Been Getting More and More Overweight Recently)",
+  "words": [
+    {
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to have a fever, to run a temperature",
+      "shortMeaning": "to have a fever",
+      "usage": [
+        [
+          "Separable verb (发 develop + 烧 fever): ",
+          {
+            "pattern": "发烧了"
+          },
+          " (have a fever), ",
+          {
+            "pattern": "发高烧"
+          },
+          " (have a high fever)."
+        ],
+        "Often appears with 感冒 (catch a cold): 感冒发烧了 (caught a cold and have a fever)."
+      ],
+      "examples": [
+        {
+          "zh": "她昨天晚上发烧了，今天没来上班。",
+          "pinyin": "Tā zuótiān wǎnshang fāshāo le, jīntiān méi lái shàngbān.",
+          "en": "She had a fever last night and didn't come to work today."
+        },
+        {
+          "zh": "你发烧到三十九度了，快去医院看看吧。",
+          "pinyin": "Nǐ fāshāo dào sānshíjiǔ dù le, kuài qù yīyuàn kànkan ba.",
+          "en": "Your fever is up to 39 degrees—hurry and go to the hospital to get checked."
+        }
+      ]
+    },
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "for; for the sake of",
+      "shortMeaning": "for",
+      "usage": [
+        [
+          "Placed before a verb to introduce the beneficiary or purpose: ",
+          {
+            "pattern": "为 + person/goal + verb"
+          },
+          " (为你高兴 happy for you, 为身体着想 for the sake of health)."
+        ],
+        "Pronounced wèi (4th tone) as this preposition."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈每天早起为我们做早饭。",
+          "pinyin": "Māma měitiān zǎoqǐ wèi wǒmen zuò zǎofàn.",
+          "en": "Mom gets up early every day to make breakfast for us."
+        },
+        {
+          "zh": "听说你考试通过了，我真为你高兴！",
+          "pinyin": "Tīngshuō nǐ kǎoshì tōngguò le, wǒ zhēn wèi nǐ gāoxìng!",
+          "en": "I heard you passed the exam—I'm really happy for you!"
+        }
+      ]
+    },
+    {
+      "hanzi": "照顾",
+      "pinyin": "zhàogu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to take care of, to look after",
+      "shortMeaning": "to take care of",
+      "usage": [
+        [
+          "Takes a person, pet, or oneself as object: ",
+          {
+            "pattern": "照顾 + person/pet"
+          },
+          " (照顾孩子, 照顾病人, 照顾好自己)."
+        ],
+        "Note the neutral second tone: zhàogu."
+      ],
+      "examples": [
+        {
+          "zh": "生病的时候要多喝水，好好照顾自己。",
+          "pinyin": "Shēngbìng de shíhou yào duō hē shuǐ, hǎohāo zhàogu zìjǐ.",
+          "en": "When you're sick, drink plenty of water and take good care of yourself."
+        },
+        {
+          "zh": "奶奶住院了，爸爸请假去医院照顾她。",
+          "pinyin": "Nǎinai zhùyuàn le, bàba qǐngjià qù yīyuàn zhàogu tā.",
+          "en": "Grandma is in the hospital, so Dad took leave to go look after her."
+        }
+      ]
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to need (commonly in 不用, don't need to); to use",
+      "shortMeaning": "to need; to use",
+      "usage": [
+        [
+          "In the negative ",
+          {
+            "pattern": "不用 + verb"
+          },
+          " (búyòng, no need to / don't have to): 不用谢 (You're welcome), 不用去医院 (no need to go to the hospital)."
+        ],
+        "Also means 'to use': 用手机 (use a phone), 用筷子 (use chopsticks)."
+      ],
+      "examples": [
+        {
+          "zh": "不用担心，我吃过药已经好多了。",
+          "pinyin": "Búyòng dānxīn, wǒ chīguo yào yǐjīng hǎo duō le.",
+          "en": "No need to worry—I've taken medicine and already feel much better."
+        },
+        {
+          "zh": "她喜欢用中文写日记。",
+          "pinyin": "Tā xǐhuan yòng Zhōngwén xiě rìjì.",
+          "en": "She likes writing her diary in Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to catch a cold; a cold",
+      "shortMeaning": "to catch a cold; cold",
+      "usage": [
+        [
+          "As a verb: ",
+          {
+            "pattern": "感冒了"
+          },
+          " (caught a cold / have a cold)."
+        ],
+        "As a noun: 感冒药 (cold medicine), 重感冒 (a bad cold)."
+      ],
+      "examples": [
+        {
+          "zh": "最近天气变化很大，小心别感冒了。",
+          "pinyin": "Zuìjìn tiānqì biànhuà hěn dà, xiǎoxīn bié gǎnmào le.",
+          "en": "The weather has been changing a lot recently—be careful not to catch a cold."
+        },
+        {
+          "zh": "我有点儿感冒，回家吃点儿感冒药休息一下。",
+          "pinyin": "Wǒ yǒudiǎnr gǎnmào, huíjiā chī diǎnr gǎnmàoyào xiūxi yíxià.",
+          "en": "I have a bit of a cold; I'll go home, take some cold medicine, and rest."
+        }
+      ]
+    },
+    {
+      "hanzi": "季节",
+      "pinyin": "jìjié",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "season",
+      "shortMeaning": "season",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          ": 一年有四个季节 (There are four seasons in a year)."
+        ],
+        "Common phrases: 最喜欢的季节 (favourite season), 旅游的季节 (travel season)."
+      ],
+      "examples": [
+        {
+          "zh": "一年有四个季节，你最喜欢哪个季节？",
+          "pinyin": "Yì nián yǒu sì ge jìjié, nǐ zuì xǐhuan nǎge jìjié?",
+          "en": "There are four seasons in a year—which season do you like most?"
+        },
+        {
+          "zh": "春天是北京风比较大的季节。",
+          "pinyin": "Chūntiān shì Běijīng fēng bǐjiào dà de jìjié.",
+          "en": "Spring is a relatively windy season in Beijing."
+        }
+      ]
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "of course, certainly, naturally",
+      "shortMeaning": "of course",
+      "usage": [
+        [
+          "Can stand alone as an enthusiastic 'of course!': ",
+          {
+            "pattern": "当然！"
+          },
+          " / ",
+          {
+            "pattern": "当然可以！"
+          },
+          " (Of course you can!)."
+        ],
+        "Before a verb or subject: 我当然记得你 (Of course I remember you)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我能跟你一起去吗？——当然可以！",
+          "pinyin": "Zhōumò wǒ néng gēn nǐ yìqǐ qù ma? — Dāngrán kěyǐ!",
+          "en": "Can I go with you this weekend? — Of course you can!"
+        },
+        {
+          "zh": "每天多吃蔬菜、多运动，身体当然会更健康。",
+          "pinyin": "Měitiān duō chī shūcài, duō yùndòng, shēntǐ dāngrán huì gèng jiànkāng.",
+          "en": "If you eat more vegetables and exercise more every day, your body will naturally be healthier."
+        }
+      ]
+    },
+    {
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "spring, springtime",
+      "shortMeaning": "spring",
+      "usage": [
+        [
+          "Used as a time word or noun: ",
+          {
+            "pattern": "春天来了"
+          },
+          " (spring has come), ",
+          {
+            "pattern": "在春天"
+          },
+          " (in spring)."
+        ],
+        "Short form is 春 (chūn), used in compounds like 春节 (Chūnjié, Spring Festival) and 春夏秋冬 (the four seasons)."
+      ],
+      "examples": [
+        {
+          "zh": "我最喜欢春天，因为草绿了，花也开了。",
+          "pinyin": "Wǒ zuì xǐhuan chūntiān, yīnwèi cǎo lǜ le, huā yě kāi le.",
+          "en": "I like spring the most, because the grass turns green and the flowers bloom."
+        },
+        {
+          "zh": "春天的天气一天比一天暖和。",
+          "pinyin": "Chūntiān de tiānqì yì tiān bǐ yì tiān nuǎnhuo.",
+          "en": "Spring weather gets warmer day by day."
+        }
+      ]
+    },
+    {
+      "hanzi": "草",
+      "pinyin": "cǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "grass",
+      "shortMeaning": "grass",
+      "usage": [
+        [
+          "Common compounds: ",
+          {
+            "pattern": "小草"
+          },
+          " (little grass), ",
+          {
+            "pattern": "草地"
+          },
+          " (lawn, meadow), ",
+          {
+            "pattern": "花草"
+          },
+          " (flowers and plants)."
+        ],
+        "Measure word for a single blade is 根 (gēn) or 棵 (kē); for a patch of grass, 片 (piàn)."
+      ],
+      "examples": [
+        {
+          "zh": "春天到了，公园里的小草都变绿了。",
+          "pinyin": "Chūntiān dào le, gōngyuán lǐ de xiǎocǎo dōu biàn lǜ le.",
+          "en": "Spring has arrived, and the grass in the park has all turned green."
+        },
+        {
+          "zh": "孩子们在草地上开心地跑来跑去。",
+          "pinyin": "Háizimen zài cǎodì shàng kāixīn de pǎo lái pǎo qù.",
+          "en": "The children are happily running around on the lawn."
+        }
+      ]
+    },
+    {
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "summer, summertime",
+      "shortMeaning": "summer",
+      "usage": [
+        [
+          "Used as a time word or noun: ",
+          {
+            "pattern": "今年夏天"
+          },
+          " (this summer), ",
+          {
+            "pattern": "夏天很热"
+          },
+          " (summer is very hot)."
+        ],
+        "Short form is 夏 (xià), used in compounds like 夏季 (xiàjì, summer season) and 春夏 (spring and summer)."
+      ],
+      "examples": [
+        {
+          "zh": "夏天虽然很热，但是可以穿漂亮的裙子。",
+          "pinyin": "Xiàtiān suīrán hěn rè, dànshì kěyǐ chuān piàoliang de qúnzi.",
+          "en": "Although summer is very hot, you can wear pretty dresses."
+        },
+        {
+          "zh": "今年夏天我打算去海边游泳。",
+          "pinyin": "Jīnnián xiàtiān wǒ dǎsuàn qù hǎibiān yóuyǒng.",
+          "en": "This summer I plan to go swimming at the beach."
+        }
+      ]
+    },
+    {
+      "hanzi": "裙子",
+      "pinyin": "qúnzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "skirt, dress",
+      "shortMeaning": "skirt, dress",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "条"
+          },
+          " (tiáo): 一条裙子 (a skirt/dress), 一条红裙子 (a red dress)."
+        ],
+        "Common compounds: 连衣裙 (one-piece dress), 短裙 (short skirt), 长裙 (long skirt/dress)."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈给我买了一条白色的裙子。",
+          "pinyin": "Māma gěi wǒ mǎi le yì tiáo báisè de qúnzi.",
+          "en": "Mom bought me a white dress."
+        },
+        {
+          "zh": "夏天女孩子们都喜欢穿裙子。",
+          "pinyin": "Xiàtiān nǚháizimen dōu xǐhuan chuān qúnzi.",
+          "en": "In summer, girls all like wearing skirts and dresses."
+        }
+      ]
+    },
+    {
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "pos": [
+        "noun",
+        "adverb"
+      ],
+      "meaning": "recently, lately; in the near future",
+      "shortMeaning": "recently, lately",
+      "usage": [
+        [
+          "Placed before or after the subject: ",
+          {
+            "pattern": "最近 + subject + verb"
+          },
+          " or ",
+          {
+            "pattern": "subject + 最近 + verb"
+          },
+          "."
+        ],
+        "Common greeting: 你最近怎么样？ (How have you been lately?)."
+      ],
+      "examples": [
+        {
+          "zh": "我最近工作很忙，常常加班到晚上九点。",
+          "pinyin": "Wǒ zuìjìn gōngzuò hěn máng, chángcháng jiābān dào wǎnshang jiǔ diǎn.",
+          "en": "I've been very busy with work lately and often work overtime until 9 p.m."
+        },
+        {
+          "zh": "你最近身体怎么样？感冒好了吗？",
+          "pinyin": "Nǐ zuìjìn shēntǐ zěnmeyàng? Gǎnmào hǎo le ma?",
+          "en": "How is your health lately? Have you recovered from your cold?"
+        }
+      ]
+    },
+    {
+      "hanzi": "越",
+      "pinyin": "yuè",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "more, to a greater degree (especially in 越来越, more and more)",
+      "shortMeaning": "more (越来越)",
+      "usage": [
+        [
+          "Core pattern 1: ",
+          {
+            "pattern": "越来越 + adj. / mental verb"
+          },
+          " (越来越胖 getting fatter and fatter, 越来越好 getting better and better). Do NOT add 很 after 越来越."
+        ],
+        [
+          "Core pattern 2: ",
+          {
+            "pattern": "越 + A + 越 + B"
+          },
+          " (the more A, the more B: 雨越下越大 the rain is falling harder and harder)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我最近吃得太多，越来越胖了。",
+          "pinyin": "Wǒ zuìjìn chī de tài duō, yuèláiyuè pàng le.",
+          "en": "I've been eating too much lately and getting more and more overweight."
+        },
+        {
+          "zh": "天气越来越暖和，春天快来了。",
+          "pinyin": "Tiānqì yuèláiyuè nuǎnhuo, chūntiān kuài lái le.",
+          "en": "The weather is getting warmer and warmer—spring is almost here."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我昨天淋了雨，今天有点儿",
+            {
+              "blank": ""
+            },
+            "，还有点儿",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "谢谢你一直这么耐心地",
+            {
+              "blank": ""
+            },
+            "我。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "不",
+            {
+              "blank": ""
+            },
+            "客气，朋友之间",
+            {
+              "blank": ""
+            },
+            "应该互相帮助！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "奶奶每天",
+            {
+              "blank": ""
+            },
+            "我们做好吃的饭菜。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "一年有四个",
+            {
+              "blank": ""
+            },
+            "，我最喜欢",
+            {
+              "blank": ""
+            },
+            "和",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春天来了，公园里的",
+            {
+              "blank": ""
+            },
+            "都绿了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "姐姐买了一条漂亮的蓝",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "他的汉语说得",
+            {
+              "blank": ""
+            },
+            "来",
+            {
+              "blank": ""
+            },
+            "好了。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "感冒；发烧（有点儿感冒，还有点儿发烧。 Have a bit of a cold and a slight fever.）",
+            "照顾（耐心地照顾我。 Patiently take care of me.）",
+            "用；当然（不用客气，当然应该互相帮助！ You're welcome; of course friends should help each other!）",
+            "为（为我们做好吃的饭菜。 Makes delicious meals for us.）",
+            "季节；春天；夏天（四个季节，最喜欢春天和夏天。 Four seasons; like spring and summer most.）",
+            "草（公园里的草都绿了。 The grass in the park has turned green.）",
+            "裙子（一条漂亮的蓝裙子。 A pretty blue skirt/dress.）",
+            "最近；越；越（最近他的汉语说得越来越好了。 Recently his Chinese has been getting better and better.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I've been getting more and more overweight recently.”",
+        "Translate into Chinese: “You don't need to worry—I'll take good care of myself.”",
+        "Translate into Chinese: “Of course I like spring, because the grass turns green.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "她感冒发烧了，今天在家休息。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "夏天可以穿漂亮的裙子。"
+          }
+        ],
+        [
+          "Choose the correct sentence: ",
+          {
+            "zh": "天气（　）。"
+          },
+          " A. 越来越很热　B. 越来越热　C. 很越来越热"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "一年有四个（　）。"
+          },
+          " A. 季节　B. 裙子　C. 最近"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "大家都很（　）你高兴！"
+          },
+          " A. 用　B. 为　C. 越"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我最近越来越胖了。",
+          "不用担心，我会好好照顾自己的。",
+          "我当然喜欢春天，因为草变绿了。",
+          "She caught a cold and has a fever, so she is resting at home today.",
+          "In summer you can wear pretty skirts/dresses.",
+          "B. 越来越热（never put 很 before or after 越来越）",
+          "A. 季节（四个季节 = four seasons）",
+          "B. 为（为你高兴 = happy for you）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "你",
+            {
+              "blank": "（1）"
+            },
+            "怎么没去跑步？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "前两天",
+            {
+              "blank": "（2）"
+            },
+            "了，还有点儿",
+            {
+              "blank": "（3）"
+            },
+            "，一直在家休息。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "那现在好点儿了吗？要不要我去看你、",
+            {
+              "blank": "（4）"
+            },
+            "你？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "不",
+            {
+              "blank": "（5）"
+            },
+            "了，谢谢！我已经好多了，天气也",
+            {
+              "blank": "（6）"
+            },
+            "来",
+            {
+              "blank": "（7）"
+            },
+            "暖和了。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "是啊，",
+            {
+              "blank": "（8）"
+            },
+            "快到了，小",
+            {
+              "blank": "（9）"
+            },
+            "都绿了。你最喜欢哪个",
+            {
+              "blank": "（10）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            {
+              "blank": "（11）"
+            },
+            "是",
+            {
+              "blank": "（12）"
+            },
+            "啦，我喜欢去海边游泳！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "最近 · 感冒 · 发烧 · 照顾 · 用 · 越 · 春天 · 草 · 季节 · 当然 · 夏天（越 used twice）"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王前两天为什么没去跑步？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）最近　（2）感冒　（3）发烧　（4）照顾　（5）用　（6）越　（7）越　（8）春天　（9）草　（10）季节　（11）当然　（12）夏天"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为他感冒发烧了，一直在家休息。"
+          },
+          "Because he caught a cold and had a fever, so he was resting at home."
+        ]
+      }
+    }
+  ]
+}
