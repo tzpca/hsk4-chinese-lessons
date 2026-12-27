@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 2,
+  "id": "02",
+  "title": "我每天六点起床 (I Get Up at Six Every Day)",
+  "words": [
+    {
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to fall ill, to be sick",
+      "shortMeaning": "to be sick",
+      "usage": [
+        [
+          "A verb-object phrase (生 + 病): ",
+          {
+            "pattern": "他生病了"
+          },
+          " (He got sick / is sick)."
+        ],
+        "生病 already contains its object (病), so do not put another noun after it: say 他生病了, not 他生病了感冒。",
+        "Often used with 去医院 (go to the hospital) and 吃药 (take medicine)."
+      ],
+      "examples": [
+        {
+          "zh": "他昨天生病了，今天在家休息。",
+          "pinyin": "Tā zuótiān shēngbìng le, jīntiān zài jiā xiūxi.",
+          "en": "He fell ill yesterday and is resting at home today."
+        },
+        {
+          "zh": "天气冷了，多穿点儿衣服，别生病。",
+          "pinyin": "Tiānqì lěng le, duō chuān diǎnr yīfu, bié shēngbìng.",
+          "en": "It's gotten cold; wear more clothes so you don't get sick."
+        }
+      ]
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "every, each",
+      "shortMeaning": "every, each",
+      "usage": [
+        [
+          "Used directly before time nouns like 天 and 年 without a measure word: ",
+          {
+            "pattern": "每天"
+          },
+          " (every day), 每年 (every year)."
+        ],
+        [
+          "Before regular nouns, use a measure word: ",
+          {
+            "pattern": "每 + measure word + noun"
+          },
+          " (每个人, 每个星期, 每本书)."
+        ],
+        "Often paired with 都 (all) before the verb: 我每天都六点起床。"
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上六点起床，然后去跑步。",
+          "pinyin": "Wǒ měi tiān zǎoshang liù diǎn qǐchuáng, ránhòu qù pǎobù.",
+          "en": "I get up at six every morning and then go for a run."
+        },
+        {
+          "zh": "我们班每个同学都很喜欢上汉语课。",
+          "pinyin": "Wǒmen bān měi gè tóngxué dōu hěn xǐhuan shàng Hànyǔ kè.",
+          "en": "Every classmate in our class likes having Chinese class very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "morning",
+      "shortMeaning": "morning",
+      "usage": [
+        [
+          "Refers to early morning (roughly 6–9 a.m.): ",
+          {
+            "pattern": "早上好"
+          },
+          " (Good morning), 今天早上 (this morning)."
+        ],
+        "Compare with 上午 (late morning, roughly 9 a.m.–noon).",
+        "Note the neutral tone on the second syllable: zǎoshang."
+      ],
+      "examples": [
+        {
+          "zh": "每天早上我都要喝一杯热牛奶。",
+          "pinyin": "Měi tiān zǎoshang wǒ dōu yào hē yì bēi rè niúnǎi.",
+          "en": "Every morning I have a glass of warm milk."
+        },
+        {
+          "zh": "今天早上天气很凉快，适合在外面走走。",
+          "pinyin": "Jīntiān zǎoshang tiānqì hěn liángkuai, shìhé zài wàimiàn zǒuzou.",
+          "en": "This morning the weather is very cool, good for walking outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to run, to jog",
+      "shortMeaning": "to run, to jog",
+      "usage": [
+        [
+          "A verb-object phrase (跑 + 步): ",
+          {
+            "pattern": "去跑步"
+          },
+          " (go for a run / go jogging)."
+        ],
+        "Duration can be placed between 跑 and 步 or after: 跑了半个小时步 / 跑步半个小时。",
+        "Common healthy-habit collocation: 每天早上跑步 (jog every morning)."
+      ],
+      "examples": [
+        {
+          "zh": "爸爸每天早上都在公园里跑步。",
+          "pinyin": "Bàba měi tiān zǎoshang dōu zài gōngyuán lǐ pǎobù.",
+          "en": "Dad jogs in the park every morning."
+        },
+        {
+          "zh": "我喜欢跑步，因为跑步对身体很好。",
+          "pinyin": "Wǒ xǐhuan pǎobù, yīnwèi pǎobù duì shēntǐ hěn hǎo.",
+          "en": "I like running because running is very good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to get up, to get out of bed",
+      "shortMeaning": "to get up",
+      "usage": [
+        [
+          "Literally 'rise from bed' (起 + 床): ",
+          {
+            "pattern": "六点起床"
+          },
+          " (get up at six)."
+        ],
+        "Time goes before 起床: 你每天几点起床？ (What time do you get up every day?).",
+        "Opposite daily-routine verb is 睡觉 (to go to sleep)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天六点起床，七点去学校。",
+          "pinyin": "Wǒ měi tiān liù diǎn qǐchuáng, qī diǎn qù xuéxiào.",
+          "en": "I get up at six every day and go to school at seven."
+        },
+        {
+          "zh": "星期天不用上班，我可以晚一点儿起床。",
+          "pinyin": "Xīngqītiān bú yòng shàngbān, wǒ kěyǐ wǎn yìdiǎnr qǐchuáng.",
+          "en": "I don't have to go to work on Sunday, so I can get up a little later."
+        }
+      ]
+    },
+    {
+      "hanzi": "药",
+      "pinyin": "yào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "medicine",
+      "shortMeaning": "medicine",
+      "usage": [
+        [
+          "In Chinese, you 'eat' medicine, not 'drink' or 'take' it: ",
+          {
+            "pattern": "吃药"
+          },
+          " (to take medicine)."
+        ],
+        "Common combinations: 买药 (buy medicine), 感冒药 (cold medicine), 中药 (Chinese medicine).",
+        "Pronounced yào (4th tone)—same pronunciation as 要 (to want), so context distinguishes them."
+      ],
+      "examples": [
+        {
+          "zh": "医生说这个药每天吃三次，饭后吃。",
+          "pinyin": "Yīshēng shuō zhège yào měi tiān chī sān cì, fàn hòu chī.",
+          "en": "The doctor said to take this medicine three times a day, after meals."
+        },
+        {
+          "zh": "你生病了，快去喝点儿热水、吃点儿药吧。",
+          "pinyin": "Nǐ shēngbìng le, kuài qù hē diǎnr rèshuǐ, chī diǎnr yào ba.",
+          "en": "You're sick—go drink some hot water and take some medicine."
+        }
+      ]
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "body; health",
+      "shortMeaning": "body; health",
+      "usage": [
+        [
+          "Means both physical body and general health: ",
+          {
+            "pattern": "身体很好"
+          },
+          " (in good health)."
+        ],
+        "Common greeting for older relatives: 爷爷，您最近身体好吗？",
+        "Common collocations: 锻炼身体 (work out / keep fit), 对身体好 (good for one's health)."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷今年八十岁了，但是身体非常好。",
+          "pinyin": "Yéye jīnnián bāshí suì le, dànshì shēntǐ fēicháng hǎo.",
+          "en": "Grandpa is eighty years old this year, yet his health is very good."
+        },
+        {
+          "zh": "每天多运动，对你的身体很有好处。",
+          "pinyin": "Měi tiān duō yùndòng, duì nǐ de shēntǐ hěn yǒu hǎochu.",
+          "en": "Exercising more every day is very good for your health."
+        }
+      ]
+    },
+    {
+      "hanzi": "出院",
+      "pinyin": "chūyuàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to leave the hospital, to be discharged from hospital",
+      "shortMeaning": "leave hospital",
+      "usage": [
+        [
+          "Literally 'exit the hospital' (出 + 院): ",
+          {
+            "pattern": "明天出院"
+          },
+          " (be discharged tomorrow)."
+        ],
+        "Opposite is 住院 (to be hospitalized).",
+        "Used specifically for finishing a hospital stay, not for leaving after a quick clinic visit."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷的身体好了，医生说他明天就可以出院了。",
+          "pinyin": "Yéye de shēntǐ hǎo le, yīshēng shuō tā míngtiān jiù kěyǐ chūyuàn le.",
+          "en": "Grandpa is better now; the doctor says he can leave the hospital tomorrow."
+        },
+        {
+          "zh": "他出院以后，在家休息了一个星期。",
+          "pinyin": "Tā chūyuàn yǐhòu, zài jiā xiūxi le yí gè xīngqī.",
+          "en": "After leaving the hospital, he rested at home for a week."
+        }
+      ]
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to come out, to go out",
+      "shortMeaning": "to go/come out",
+      "usage": [
+        [
+          "Basic verb for moving outward: ",
+          {
+            "pattern": "出门"
+          },
+          " (go out the door), 出去 (go out), 出来 (come out)."
+        ],
+        "Also used in 出院 (leave the hospital) and 出租车 (taxi).",
+        "Opposite of 进 (to enter, to go in)."
+      ],
+      "examples": [
+        {
+          "zh": "外面下雨了，你出门的时候记得带伞。",
+          "pinyin": "Wàimiàn xiàyǔ le, nǐ chūmén de shíhou jìde dài sǎn.",
+          "en": "It's raining outside; remember to take an umbrella when you go out."
+        },
+        {
+          "zh": "他刚刚出去了，一会儿就回来。",
+          "pinyin": "Tā gānggāng chūqù le, yíhuìr jiù huílái.",
+          "en": "He just went out and will be back in a moment."
+        }
+      ]
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "tall, high",
+      "shortMeaning": "tall, high",
+      "usage": [
+        [
+          "Describes height of people or objects: ",
+          {
+            "pattern": "很高"
+          },
+          " (very tall), ",
+          {
+            "pattern": "一米八高"
+          },
+          " (1.8 metres tall)."
+        ],
+        [
+          "Used to ask someone's height: ",
+          {
+            "pattern": "你多高？"
+          },
+          " (How tall are you?)."
+        ],
+        "Opposite is 矮 (short in height) or 低 (low)."
+      ],
+      "examples": [
+        {
+          "zh": "我哥哥很高，有一米八五。",
+          "pinyin": "Wǒ gēge hěn gāo, yǒu yì mǐ bāwǔ.",
+          "en": "My older brother is very tall—he's 1.85 metres."
+        },
+        {
+          "zh": "这座山太高了，我们慢慢往上爬吧。",
+          "pinyin": "Zhè zuò shān tài gāo le, wǒmen mànmàn wǎng shàng pá ba.",
+          "en": "This mountain is very high; let's climb up slowly."
+        }
+      ]
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "metre",
+      "shortMeaning": "metre",
+      "usage": [
+        [
+          "Standard metric unit of length/height: ",
+          {
+            "pattern": "一米八"
+          },
+          " (1.8 metres), 一百米 (100 metres)."
+        ],
+        "When stating height, Chinese often says 一米七五 (1.75 m) without needing 零 or 点.",
+        "Note: 米 can also mean 'rice' (大米, 米饭), but in this chapter it is the unit 'metre'."
+      ],
+      "examples": [
+        {
+          "zh": "大卫今年二十岁，身高一米八。",
+          "pinyin": "Dàwèi jīnnián èrshí suì, shēngāo yì mǐ bā.",
+          "en": "David is twenty years old this year and 1.8 metres tall."
+        },
+        {
+          "zh": "从我家到地铁站只有三百米，走过去很快。",
+          "pinyin": "Cóng wǒ jiā dào dìtiězhàn zhǐ yǒu sānbǎi mǐ, zǒu guòqù hěn kuài.",
+          "en": "It's only 300 metres from my home to the subway station, so walking there is very quick."
+        }
+      ]
+    },
+    {
+      "hanzi": "知道",
+      "pinyin": "zhīdao",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to know",
+      "shortMeaning": "to know",
+      "usage": [
+        [
+          "Used for knowing facts, information, or answers: ",
+          {
+            "pattern": "我知道"
+          },
+          " (I know), 我不知道 (I don't know)."
+        ],
+        "Compare with 认识 (to know a person or recognize a character): 我认识他, 我知道他的名字。",
+        "Note the neutral tone on the second syllable: zhīdao."
+      ],
+      "examples": [
+        {
+          "zh": "你知道明天几点上课吗？",
+          "pinyin": "Nǐ zhīdao míngtiān jǐ diǎn shàngkè ma?",
+          "en": "Do you know what time class starts tomorrow?"
+        },
+        {
+          "zh": "对不起，我不知道火车站在哪里。",
+          "pinyin": "Duìbuqǐ, wǒ bù zhīdao huǒchēzhàn zài nǎli.",
+          "en": "Sorry, I don't know where the train station is."
+        }
+      ]
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to rest, to take a rest",
+      "shortMeaning": "to rest",
+      "usage": [
+        [
+          "Used for taking a break or resting when tired or sick: ",
+          {
+            "pattern": "休息一下"
+          },
+          " (take a short rest)."
+        ],
+        "Common combinations: 好好休息 (get a good rest), 在家休息 (rest at home), 休息十分钟。",
+        "Note the neutral tone on the second syllable: xiūxi."
+      ],
+      "examples": [
+        {
+          "zh": "你工作了一上午，快坐下来休息一下吧。",
+          "pinyin": "Nǐ gōngzuò le yí shàngwǔ, kuài zuò xiàlái xiūxi yíxià ba.",
+          "en": "You've worked all morning—sit down and take a short rest."
+        },
+        {
+          "zh": "周末的时候，我想在家好好休息两天。",
+          "pinyin": "Zhōumò de shíhou, wǒ xiǎng zài jiā hǎohǎo xiūxi liǎng tiān.",
+          "en": "On the weekend, I want to have a good two-day rest at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "busy",
+      "shortMeaning": "busy",
+      "usage": [
+        [
+          "Describes a busy person or schedule: ",
+          {
+            "pattern": "很忙"
+          },
+          " (very busy), 最近忙不忙？ (Have you been busy lately?)."
+        ],
+        "Never use 是 before 忙: say 我很忙, not 我是忙。",
+        "Can also be used in 忙着 + verb (busy doing something)."
+      ],
+      "examples": [
+        {
+          "zh": "我最近工作很忙，没有时间看电影。",
+          "pinyin": "Wǒ zuìjìn gōngzuò hěn máng, méiyǒu shíjiān kàn diànyǐng.",
+          "en": "I've been very busy with work lately and haven't had time to watch movies."
+        },
+        {
+          "zh": "你明天上午忙不忙？如果不忙，我们一起喝咖啡吧。",
+          "pinyin": "Nǐ míngtiān shàngwǔ máng bu máng? Rúguǒ bù máng, wǒmen yìqǐ hē kāfēi ba.",
+          "en": "Are you busy tomorrow morning? If you're not busy, let's get coffee together."
+        }
+      ]
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "time",
+      "shortMeaning": "time",
+      "usage": [
+        [
+          "Refers to a period or amount of time: ",
+          {
+            "pattern": "有时间"
+          },
+          " (have time), 没有时间 (have no time)."
+        ],
+        "Common phrases: 很长时间 (a long time), 几点了 asks the clock time, while 什么时间 asks 'when'.",
+        "Never used with 个: say 一段时间 (a period of time), not 一个时间。"
+      ],
+      "examples": [
+        {
+          "zh": "明天下午我有时间，可以和你一起去书店。",
+          "pinyin": "Míngtiān xiàwǔ wǒ yǒu shíjiān, kěyǐ hé nǐ yìqǐ qù shūdiàn.",
+          "en": "I have time tomorrow afternoon and can go to the bookstore with you."
+        },
+        {
+          "zh": "时间不早了，我们早点儿回家吧。",
+          "pinyin": "Shíjiān bù zǎo le, wǒmen zǎodiǎnr huíjiā ba.",
+          "en": "It's getting late; let's go home early."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "生病 · 每 · 早上 · 跑步 · 起床 · 药 · 身体 · 出院 · 出 · 高 · 米 · 知道 · 休息 · 忙 · 时间"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他昨天",
+            {
+              "blank": ""
+            },
+            "了，今天去医院看医生了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "天都要学一个小时汉语。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天",
+            {
+              "blank": ""
+            },
+            "我喝了一杯热牛奶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爸爸喜欢在公园里",
+            {
+              "blank": ""
+            },
+            "，锻炼身体。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我平时六点半",
+            {
+              "blank": ""
+            },
+            "，七点吃早饭。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "医生说这个",
+            {
+              "blank": ""
+            },
+            "每天饭后吃一次。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爷爷今年八十岁了，但是",
+            {
+              "blank": ""
+            },
+            "非常好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "奶奶病好了，明天上午就可以",
+            {
+              "blank": ""
+            },
+            "回家了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "外面下雨了，你",
+            {
+              "blank": ""
+            },
+            "门的时候别忘了带伞。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我哥哥很",
+            {
+              "blank": ""
+            },
+            "，有一米八五。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "从我家到学校只有五百",
+            {
+              "blank": ""
+            },
+            "，走路很快。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，你",
+            {
+              "blank": ""
+            },
+            "去医院怎么走吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你走了一上午，快坐下来",
+            {
+              "blank": ""
+            },
+            "一下吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这星期工作太",
+            {
+              "blank": ""
+            },
+            "了，我每天都要加班。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "周末你有",
+            {
+              "blank": ""
+            },
+            "吗？我们一起去看电影吧。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "生病（他昨天生病了…… He fell ill yesterday…）",
+            "每（我每天都要学一个小时汉语。 I study Chinese for an hour every day.）",
+            "早上（今天早上我喝了一杯热牛奶。 This morning I drank a glass of warm milk.）",
+            "跑步（爸爸喜欢在公园里跑步…… Dad likes jogging in the park…）",
+            "起床（我平时六点半起床…… I usually get up at 6:30…）",
+            "药（医生说这个药每天饭后吃一次。 The doctor said to take this medicine once a day after meals.）",
+            "身体（……但是身体非常好。 …yet his health is very good.）",
+            "出院（……明天上午就可以出院回家了。 …can leave the hospital and go home tomorrow morning.）",
+            "出（……你出门的时候别忘了带伞。 …don't forget to take an umbrella when you go out.）",
+            "高（我哥哥很高…… My older brother is very tall…）",
+            "米（……只有五百米…… …only 500 metres…）",
+            "知道（……你知道去医院怎么走吗？ …do you know how to get to the hospital?）",
+            "休息（……快坐下来休息一下吧。 …sit down and take a rest.）",
+            "忙（这星期工作太忙了…… Work is so busy this week…）",
+            "时间（周末你有时间吗？ Do you have time on the weekend?）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I get up at six every morning.”",
+        "Translate into Chinese: “He was sick yesterday, so he is resting at home today.”",
+        "Translate into Chinese: “I'm very busy lately and don't have time to watch movies.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "医生说爷爷明天就可以出院了。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "你哥哥多高？他有一米八。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "生病了要按时（　）药。"
+          },
+          " A. 吃　B. 喝　C. 看"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我（　）他的名字，但是不认识他。"
+          },
+          " A. 知道　B. 休息　C. 起床"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们班（　）个学生都很努力。"
+          },
+          " A. 每　B. 高　C. 出"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "从这里到公园大概有三百（　）。"
+          },
+          " A. 米　B. 药　C. 时间"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我今天是很忙。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我每天早上六点起床。",
+          "他昨天生病了，今天在家休息。",
+          "我最近很忙，没有时间看电影。",
+          "The doctor says Grandpa can leave the hospital tomorrow.",
+          "How tall is your older brother? He is 1.8 metres tall.",
+          "A. 吃（吃药 = to take medicine）",
+          "A. 知道（知道 is used for facts like a name; 认识 is for knowing a person）",
+          "A. 每（每个学生 = every student）",
+          "A. 米（三百米 = 300 metres）",
+          "我今天很忙。（Do not use 是 before adjectives like 忙.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            "你最近工作是不是很",
+            {
+              "blank": "（1）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "对，每天都有很多事，不过我",
+            {
+              "blank": "（2）"
+            },
+            "天",
+            {
+              "blank": "（3）"
+            },
+            "六点",
+            {
+              "blank": "（4）"
+            },
+            "，然后去公园",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "难怪你的",
+            {
+              "blank": "（6）"
+            },
+            "这么好！对了，小李怎么样了？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "他上星期",
+            {
+              "blank": "（7）"
+            },
+            "住院了，现在好多了，明天就可以",
+            {
+              "blank": "（8）"
+            },
+            "了。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "太好了！周末你有",
+            {
+              "blank": "（9）"
+            },
+            "吗？我们一起去看看他吧。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "好啊，让他回家以后多",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "忙 · 每 · 早上 · 起床 · 跑步 · 身体 · 生病 · 出院 · 时间 · 休息"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小王每天早上做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）忙　（2）每　（3）早上　（4）起床　（5）跑步　（6）身体　（7）生病　（8）出院　（9）时间　（10）休息"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小王每天早上六点起床，然后去公园跑步。"
+          },
+          "Xiao Wang gets up at six every morning and then goes jogging in the park."
+        ]
+      }
+    }
+  ]
+}

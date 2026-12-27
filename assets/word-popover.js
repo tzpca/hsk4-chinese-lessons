@@ -166,7 +166,7 @@
       }
     }
     matches.sort(function (a, b) { return a.start - b.start; });
-    matches = matches.filter(function (m) { return !isBlockedSingle(text, m); });
+    matches = matches.filter(function (m) { return !isBlockedSingle(text, m, dict); });
     return matches;
   }
 
@@ -179,22 +179,46 @@
   var SKIP_RIGHT = { "火": "车", "刚": "好" };    // 火车; 刚好
   var SKIP_FORMS = { "空": ["两空", "在空里"] }; // kòng "blank"
 
-  function isBlockedSingle(text, m) {
+  /* Level-specific guards. The tables above were audited for Level 4 only, so they apply
+     only on Level 4 pages. Other levels use LEVEL_GUARDS[levelId] (Level 2 is filled in
+     after the full Level 2 audit). */
+  var LEVEL_GUARDS = {
+    "2": { names: [], left: {}, right: {}, forms: {} }
+  };
+
+  function guardsFor(dict) {
+    var levelId = dict && dict.levelId ? String(dict.levelId) : "4";
+    if (levelId === "4") return { names: NAME_FORMS, left: SKIP_LEFT, right: SKIP_RIGHT, forms: SKIP_FORMS };
+    return LEVEL_GUARDS[levelId] || { names: [], left: {}, right: {}, forms: {} };
+  }
+
+  /* The Level 4 得 rule fits 得 dé "to get". It applies only when this level's 得 entry is dé,
+     so a level that teaches 得 de (Level 2, Chapter 12) keeps its particle links. */
+  function deGuardApplies(dict) {
+    var entry = dict && dict.map ? dict.map["得"] : null;
+    return !!entry && H.normPinyin(entry.pinyin) === "dé";
+  }
+
+  function isBlockedSingle(text, m, dict) {
     if (m.end - m.start !== 1) return false;
     var w = m.word;
     var prev = m.start > 0 ? text.charAt(m.start - 1) : "";
     var next = text.charAt(m.end);
-    if (w === "得") {
+    var guards = guardsFor(dict);
+    if (w === "得" && deGuardApplies(dict)) {
       if (!HAN.test(prev) && !HAN.test(next)) return false; // cited alone or answer label
       if (next && DE_GET_NEXT.indexOf(next) !== -1) return false;
       return true;                                         // particle de, modal děi
     }
-    for (var i = 0; i < NAME_FORMS.length; i++) {
-      if (NAME_FORMS[i].charAt(1) === w && prev === NAME_FORMS[i].charAt(0)) return true;
+    var names = guards.names || [];
+    for (var i = 0; i < names.length; i++) {
+      if (names[i].charAt(1) === w && prev === names[i].charAt(0)) return true;
     }
-    if (SKIP_LEFT[w] && prev && SKIP_LEFT[w].indexOf(prev) !== -1) return true;
-    if (SKIP_RIGHT[w] && next && SKIP_RIGHT[w].indexOf(next) !== -1) return true;
-    var forms = SKIP_FORMS[w] || [];
+    var left = guards.left || {};
+    var right = guards.right || {};
+    if (left[w] && prev && left[w].indexOf(prev) !== -1) return true;
+    if (right[w] && next && right[w].indexOf(next) !== -1) return true;
+    var forms = (guards.forms || {})[w] || [];
     for (var f = 0; f < forms.length; f++) {
       for (var k = forms[f].indexOf(w); k !== -1; k = forms[f].indexOf(w, k + 1)) {
         if (m.start - k >= 0 && text.substr(m.start - k, forms[f].length) === forms[f]) return true;
@@ -240,14 +264,15 @@
 
   function buildDictionary(records) {
     var map = {};
+    var all = {};      /* every entry per hanzi, in chapter order */
     var maxLen = 0;
     var maxMultiLen = 0;
     records.forEach(function (rec) {
       var words = Array.isArray(rec.words) ? rec.words : [];
       words.forEach(function (w, i) {
         var hz = String((w && w.hanzi) || "").trim();
-        if (!hz || Object.prototype.hasOwnProperty.call(map, hz)) return;
-        map[hz] = {
+        if (!hz) return;
+        var entry = {
           hanzi: hz,
           pinyin: String(w.pinyin || ""),
           pos: Array.isArray(w.pos) ? w.pos : (w.pos ? [w.pos] : []),
@@ -256,11 +281,96 @@
           chapterId: rec.chapterId,
           anchor: "w" + (i + 1)
         };
+        if (!all[hz]) all[hz] = [];
+        all[hz].push(entry);
+        if (Object.prototype.hasOwnProperty.call(map, hz)) return;
+        map[hz] = entry;
         if (hz.length > maxLen) maxLen = hz.length;
         if (hz.length >= 2 && hz.length > maxMultiLen) maxMultiLen = hz.length;
       });
     });
-    return { map: map, maxLen: maxLen, maxMultiLen: maxMultiLen };
+    /* variants[hz]: one entry per distinct pinyin, only for homographs (more than one reading). */
+    var variants = {};
+    var homographs = {};
+    Object.keys(all).forEach(function (hz) {
+      var seen = {};
+      var list = [];
+      all[hz].forEach(function (e) {
+        var py = H.normPinyin(e.pinyin);
+        if (seen[py]) return;
+        seen[py] = true;
+        list.push(e);
+      });
+      if (list.length > 1) {
+        variants[hz] = list;
+        homographs[hz] = true;
+      }
+    });
+    return { map: map, variants: variants, homographs: homographs, maxLen: maxLen, maxMultiLen: maxMultiLen };
+  }
+
+  /* Picks the reading of a homograph (Level 2 长 cháng / zhǎng) for one match. */
+  var ZHANG_NEXT = "大高得胖瘦成出";
+  var ZHANG_PREV = "生成";
+  var CHANG_PREV = ["很", "多", "太", "更", "不", "真", "最", "好", "时间"];
+  var CHANG_NEXT = ["短", "期", "头发", "裙", "裤", "城", "江", "一点", "的"];
+
+  function variantByPinyin(list, pinyin) {
+    var py = H.normPinyin(pinyin);
+    for (var i = 0; i < list.length; i++) {
+      if (H.normPinyin(list[i].pinyin) === py) return list[i];
+    }
+    return null;
+  }
+
+  function resolveVariant(text, m, variants, container, currentChapterId) {
+    var list = variants[m.word];
+    if (!list || !list.length) return null;
+    /* 1. Inside the word card of one of the readings, use that card's reading. */
+    var section = container && container.closest ? container.closest("section.word") : null;
+    if (section) {
+      var head = section.querySelector(".word-head .hanzi");
+      var py = section.querySelector(".word-head .pinyin");
+      if (head && py && head.textContent.trim() === m.word) {
+        var own = variantByPinyin(list, py.textContent);
+        if (own) return own;
+      }
+    }
+    if (m.word === "长") {
+      var next = text.charAt(m.end);
+      var prev = m.start > 0 ? text.charAt(m.start - 1) : "";
+      var after = text.slice(m.end);
+      var before = text.slice(0, m.start);
+      var zhang = variantByPinyin(list, "zhǎng");
+      var chang = variantByPinyin(list, "cháng");
+      /* 2. Local cues. */
+      if (zhang && ((next && ZHANG_NEXT.indexOf(next) !== -1) || (prev && ZHANG_PREV.indexOf(prev) !== -1))) return zhang;
+      if (chang && (CHANG_PREV.some(function (c) { return before.slice(-c.length) === c && before.length >= c.length; }) ||
+          CHANG_NEXT.some(function (c) { return after.slice(0, c.length) === c; }))) return chang;
+      /* 3. Fallback: Chapter 13 teaches zhǎng; elsewhere cháng. */
+      if (String(currentChapterId) === "13" && zhang) return zhang;
+      if (chang) return chang;
+    }
+    return list[0];
+  }
+
+  /* The dictionary entry a linked button opens: the resolved homograph reading, else the first entry. */
+  function entryForButton(btn) {
+    var word = btn.getAttribute("data-word");
+    var dict = state.dict;
+    if (!dict) return null;
+    var flagId = btn.getAttribute("data-flag-id");
+    if (flagId && dict.variants && dict.variants[word]) {
+      var list = dict.variants[word];
+      for (var i = 0; i < list.length; i++) {
+        if (H.wordFlagId(word, list[i].pinyin, dict.homographs) === flagId) return list[i];
+      }
+    }
+    return dict.map[word] || null;
+  }
+
+  function flagIdOf(entry, dict) {
+    return H.wordFlagId(entry.hanzi, entry.pinyin, dict && dict.homographs);
   }
 
   /* ---------- DOM linking ---------- */
@@ -330,6 +440,7 @@
       tabindex: "0"
     }, text));
     if (match.part) btn.setAttribute("aria-label", text + " (" + match.word + ")");
+    if (match.flagId) btn.setAttribute("data-flag-id", match.flagId);
     return btn;
   }
 
@@ -341,6 +452,14 @@
     if (!matches.length) return;
     var minStart = isDialogueContainer(container) ? speakerPrefixLength(text) : 0;
     matches = matches.filter(function (m) { return m.start >= minStart; });
+    /* Homographs: choose the reading for this context and remember it on the button. */
+    if (dict.variants) {
+      matches.forEach(function (m) {
+        if (!Object.prototype.hasOwnProperty.call(dict.variants, m.word)) return;
+        var entry = resolveVariant(text, m, dict.variants, container, state.currentChapterId);
+        if (entry) m.flagId = H.wordFlagId(m.word, entry.pinyin, dict.homographs);
+      });
+    }
 
     /* Apply from the end so earlier offsets stay valid. A match may span several text nodes. */
     for (var mi = matches.length - 1; mi >= 0; mi--) {
@@ -451,7 +570,7 @@
 
   function updateFlagButton(entry) {
     var btn = state.popover.querySelector(".flag-btn");
-    var on = H.isFlagged(state.levelId, entry.hanzi);
+    var on = H.isFlagged(state.levelId, flagIdOf(entry, state.dict));
     btn.textContent = on ? "★ Flagged for review" : "☆ Flag for review";
     btn.setAttribute("aria-pressed", on ? "true" : "false");
   }
@@ -474,6 +593,7 @@
     if (entry.chapterId === state.currentChapterId) jump.setAttribute("href", "#" + entry.anchor);
     else jump.setAttribute("href", H.lessonUrl(state.levelId, entry.chapterId) + "#" + entry.anchor);
     pop.setAttribute("data-word", entry.hanzi);
+    state.popoverEntry = entry;
   }
 
   function positionPopover() {
@@ -516,8 +636,7 @@
   }
 
   function openPopover(btn) {
-    var word = btn.getAttribute("data-word");
-    var entry = state.dict && state.dict.map[word];
+    var entry = entryForButton(btn);
     if (!entry) return;
     if (!state.popover) buildPopover();
     if (state.anchor && state.anchor !== btn) setExpanded(state.anchor, false);
@@ -608,10 +727,10 @@
       return;
     }
     if (t.closest(".flag-btn")) {
-      var word = state.popover.getAttribute("data-word");
-      var entry = state.dict.map[word];
+      var entry = state.popoverEntry;
       if (!entry) return;
-      H.setFlag(state.levelId, entry.hanzi, !H.isFlagged(state.levelId, entry.hanzi));
+      var fid = flagIdOf(entry, state.dict);
+      H.setFlag(state.levelId, fid, !H.isFlagged(state.levelId, fid));
       updateFlagButton(entry);
       return;
     }
@@ -636,7 +755,7 @@
   function onStorage(e) {
     if (e.key !== H.flagsKey && e.key !== null) return;
     if (!state.popover || state.popover.hidden) return;
-    var entry = state.dict.map[state.popover.getAttribute("data-word")];
+    var entry = state.popoverEntry;
     if (entry) updateFlagButton(entry);
   }
 
@@ -690,6 +809,7 @@
       });
       if (!includedCurrent) records.push({ chapterId: state.currentChapterId, words: chapter.words });
       state.dict = buildDictionary(records);
+      state.dict.levelId = state.levelId;
       linkLesson(main, state.dict);
       attachUI(main);
     }).catch(function () {

@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 2,
+  "id": "04",
+  "title": "这个工作是他帮我介绍的 (He Recommended Me for This Job)",
+  "words": [
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "birthday",
+      "shortMeaning": "birthday",
+      "usage": [
+        [
+          "Most common greeting: ",
+          {
+            "pattern": "生日快乐！"
+          },
+          " (Happy birthday!)."
+        ],
+        "Used with 过 for celebrating: 过生日 (celebrate a birthday), 生日礼物 (birthday gift).",
+        "Asking someone's birthday: 你的生日是几月几号？"
+      ],
+      "examples": [
+        {
+          "zh": "今天是妈妈的生日，我们买了一个大蛋糕。",
+          "pinyin": "Jīntiān shì māma de shēngrì, wǒmen mǎi le yí gè dà dàngāo.",
+          "en": "Today is Mum's birthday; we bought a big cake."
+        },
+        {
+          "zh": "祝你生日快乐，天天开心！",
+          "pinyin": "Zhù nǐ shēngrì kuàilè, tiāntiān kāixīn!",
+          "en": "Wishing you a happy birthday and happiness every day!"
+        }
+      ]
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "happy, glad",
+      "shortMeaning": "happy, joyful",
+      "usage": [
+        [
+          "Used in holiday and birthday wishes: ",
+          {
+            "pattern": "生日快乐"
+          },
+          " (Happy birthday), ",
+          {
+            "pattern": "新年快乐"
+          },
+          " (Happy New Year)."
+        ],
+        "Can also describe a cheerful life or time: 快乐的一天 (a happy day), 过得很快乐 (live happily).",
+        "Compare with 高兴 (glad/pleased about a specific event); 快乐 is broader and used in greetings."
+      ],
+      "examples": [
+        {
+          "zh": "祝你生日快乐，身体健康！",
+          "pinyin": "Zhù nǐ shēngrì kuàilè, shēntǐ jiànkāng!",
+          "en": "Wishing you a happy birthday and good health!"
+        },
+        {
+          "zh": "和好朋友在一起，我觉得非常快乐。",
+          "pinyin": "Hé hǎo péngyou zài yìqǐ, wǒ juéde fēicháng kuàilè.",
+          "en": "Being together with good friends makes me feel very happy."
+        }
+      ]
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": [
+        "preposition",
+        "verb"
+      ],
+      "meaning": "to, for (used after a verb); to give",
+      "shortMeaning": "to, for; to give",
+      "usage": [
+        [
+          "Used right after a verb to introduce the recipient: ",
+          {
+            "pattern": "Verb + 给 + person"
+          },
+          " (送给我, 卖给他, 介绍给你)."
+        ],
+        [
+          "Also used before a verb to mean 'for/to someone': ",
+          {
+            "pattern": "给我打电话"
+          },
+          " (call me), 给你买咖啡 (buy coffee for you)."
+        ],
+        "As a main verb, means 'to give': 请给我一杯水 (Please give me a glass of water)."
+      ],
+      "examples": [
+        {
+          "zh": "这本书是我朋友送给我的。",
+          "pinyin": "Zhè běn shū shì wǒ péngyou sòng gěi wǒ de.",
+          "en": "This book was given to me by my friend."
+        },
+        {
+          "zh": "晚上回家以后，记得给我打个电话。",
+          "pinyin": "Wǎnshang huíjiā yǐhòu, jìde gěi wǒ dǎ ge diànhuà.",
+          "en": "After you get home tonight, remember to give me a call."
+        }
+      ]
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to receive, to take, to accept; to answer (the phone); to pick up (someone)",
+      "shortMeaning": "to answer; to pick up",
+      "usage": [
+        [
+          "To answer a phone call: ",
+          {
+            "pattern": "接电话"
+          },
+          " (answer the phone)."
+        ],
+        [
+          "To pick someone up: ",
+          {
+            "pattern": "去机场接朋友"
+          },
+          " (go to the airport to pick up a friend)."
+        ],
+        "Also means to catch: 接球 (catch a ball)."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我刚才在开会，没接你的电话。",
+          "pinyin": "Duìbuqǐ, wǒ gāngcái zài kāihuì, méi jiē nǐ de diànhuà.",
+          "en": "Sorry, I was in a meeting just now and didn't answer your phone call."
+        },
+        {
+          "zh": "今天晚上七点，我要去火车站接我姐姐。",
+          "pinyin": "Jīntiān wǎnshang qī diǎn, wǒ yào qù huǒchēzhàn jiē wǒ jiějie.",
+          "en": "At seven o'clock tonight, I'm going to the train station to pick up my older sister."
+        }
+      ]
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "evening, night",
+      "shortMeaning": "evening, night",
+      "usage": [
+        [
+          "Refers to the evening or nighttime: ",
+          {
+            "pattern": "今天晚上"
+          },
+          " (tonight), ",
+          {
+            "pattern": "昨天晚上"
+          },
+          " (last night)."
+        ],
+        "Common greeting: 晚上好 (Good evening). Time words go before or right after the subject.",
+        "Note the neutral tone on the second syllable: wǎnshang."
+      ],
+      "examples": [
+        {
+          "zh": "今天晚上我们一起去吃晚饭吧。",
+          "pinyin": "Jīntiān wǎnshang wǒmen yìqǐ qù chī wǎnfàn ba.",
+          "en": "Let's go have dinner together tonight."
+        },
+        {
+          "zh": "我每天晚上十一点睡觉，看电视不看到太晚。",
+          "pinyin": "Wǒ měi tiān wǎnshang shíyī diǎn shuìjiào, kàn diànshì bú kàndào tài wǎn.",
+          "en": "I go to sleep at eleven every night and don't watch TV too late."
+        }
+      ]
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to ask",
+      "shortMeaning": "to ask",
+      "usage": [
+        [
+          "To ask someone a question: ",
+          {
+            "pattern": "问 + person + question"
+          },
+          " (问老师一个问题)."
+        ],
+        "Polite way to start a question: 请问 (Excuse me, may I ask…).",
+        "Compare with 回答 (to answer)."
+      ],
+      "examples": [
+        {
+          "zh": "有不懂的地方，你可以随时问老师。",
+          "pinyin": "Yǒu bù dǒng de dìfang, nǐ kěyǐ suíshí wèn lǎoshī.",
+          "en": "If there's anything you don't understand, you can ask the teacher anytime."
+        },
+        {
+          "zh": "请问，去地铁站怎么走？",
+          "pinyin": "Qǐngwèn, qù dìtiězhàn zěnme zǒu?",
+          "en": "Excuse me, how do I get to the subway station?"
+        }
+      ]
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "very, extremely",
+      "shortMeaning": "very, extremely",
+      "usage": [
+        [
+          "Placed before an adjective or mental verb: ",
+          {
+            "pattern": "非常 + adj. / mental verb"
+          },
+          " (非常好, 非常喜欢, 非常感谢)."
+        ],
+        "Stronger than 很 (very), similar to 'extremely' or 'really very'.",
+        "Do not combine with 很: say 非常漂亮, not 非常很漂亮。"
+      ],
+      "examples": [
+        {
+          "zh": "非常感谢你帮我介绍这份工作！",
+          "pinyin": "Fēicháng gǎnxiè nǐ bāng wǒ jièshào zhè fèn gōngzuò!",
+          "en": "Thank you very much for helping recommend me for this job!"
+        },
+        {
+          "zh": "北京的秋天非常舒服，不冷也不热。",
+          "pinyin": "Běijīng de qiūtiān fēicháng shūfu, bù lěng yě bú rè.",
+          "en": "Autumn in Beijing is extremely comfortable—neither cold nor hot."
+        }
+      ]
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to begin, to start",
+      "shortMeaning": "to begin, to start",
+      "usage": [
+        [
+          "Used before a verb or as the main verb: ",
+          {
+            "pattern": "开始 + verb"
+          },
+          " (开始学习, 开始工作), 电影开始了 (The movie has started)."
+        ],
+        [
+          "Common pattern for starting from a point: ",
+          {
+            "pattern": "从 + time/place + 开始"
+          },
+          " (从明天开始)."
+        ],
+        "Opposite is 结束 (to end, to finish)."
+      ],
+      "examples": [
+        {
+          "zh": "我是从去年九月开始学汉语的。",
+          "pinyin": "Wǒ shì cóng qùnián Jiǔyuè kāishǐ xué Hànyǔ de.",
+          "en": "I started learning Chinese in September last year."
+        },
+        {
+          "zh": "八点了，我们现在开始上课吧。",
+          "pinyin": "Bā diǎn le, wǒmen xiànzài kāishǐ shàngkè ba.",
+          "en": "It's eight o'clock; let's start class now."
+        }
+      ]
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "already",
+      "shortMeaning": "already",
+      "usage": [
+        [
+          "Placed before the verb and almost always paired with 了 at the end: ",
+          {
+            "pattern": "已经 + verb / time + 了"
+          },
+          "."
+        ],
+        "Common examples: 已经十点了 (It's already ten o'clock), 我已经吃过饭了 (I have already eaten).",
+        "Never place 已经 at the end of a sentence."
+      ],
+      "examples": [
+        {
+          "zh": "现在已经晚上十点了，快回家吧。",
+          "pinyin": "Xiànzài yǐjīng wǎnshang shí diǎn le, kuài huíjiā ba.",
+          "en": "It's already ten o'clock at night; hurry and go home."
+        },
+        {
+          "zh": "我在这个公司已经工作两年了。",
+          "pinyin": "Wǒ zài zhège gōngsī yǐjīng gōngzuò liǎng nián le.",
+          "en": "I have already worked at this company for two years."
+        }
+      ]
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "long",
+      "shortMeaning": "long",
+      "usage": [
+        [
+          "Describes physical length or duration of time: ",
+          {
+            "pattern": "很长"
+          },
+          " (very long), ",
+          {
+            "pattern": "很长时间"
+          },
+          " (a long time)."
+        ],
+        "Opposite is 短 (short). Common phrases: 长头发 (long hair), 这条路很长 (this road is very long).",
+        "Polyphone note: here 长 is cháng (2nd tone, 'long'); in Chapter 13 you will also learn 长 as zhǎng (3rd tone, 'to grow')."
+      ],
+      "examples": [
+        {
+          "zh": "这条路非常长，走路要半个小时。",
+          "pinyin": "Zhè tiáo lù fēicháng cháng, zǒulù yào bàn gè xiǎoshí.",
+          "en": "This road is very long; it takes half an hour on foot."
+        },
+        {
+          "zh": "我在北京已经住了很长时间了。",
+          "pinyin": "Wǒ zài Běijīng yǐjīng zhù le hěn cháng shíjiān le.",
+          "en": "I have already lived in Beijing for a very long time."
+        }
+      ]
+    },
+    {
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "two",
+      "shortMeaning": "two",
+      "usage": [
+        [
+          "Used before measure words and 千/百: ",
+          {
+            "pattern": "两 + measure word + noun"
+          },
+          " (两个人, 两本书, 两点, 两年, 两千)."
+        ],
+        "Use 二 (not 两) when counting (一、二、三), in dates/months (二月), and in numbers like 十二 or 二十。",
+        "Note: 两点 is 2 o'clock; 两个小时 is two hours."
+      ],
+      "examples": [
+        {
+          "zh": "我在中国已经学习两年汉语了。",
+          "pinyin": "Wǒ zài Zhōngguó yǐjīng xuéxí liǎng nián Hànyǔ le.",
+          "en": "I have already studied Chinese in China for two years."
+        },
+        {
+          "zh": "今天下午两点，我们有两个会要开。",
+          "pinyin": "Jīntiān xiàwǔ liǎng diǎn, wǒmen yǒu liǎng gè huì yào kāi.",
+          "en": "At two o'clock this afternoon, we have two meetings to attend."
+        }
+      ]
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to help, to assist",
+      "shortMeaning": "to help",
+      "usage": [
+        [
+          "Common pivotal pattern: ",
+          {
+            "pattern": "帮 + person + verb"
+          },
+          " (帮我介绍一下, 帮妈妈做饭)."
+        ],
+        "Also used in 帮忙 (help out): 请帮个忙 (Please do me a favor).",
+        "Short, everyday spoken form of 帮助 (which appears in Chapter 10)."
+      ],
+      "examples": [
+        {
+          "zh": "这个工作是他帮我介绍的，我非常感谢他。",
+          "pinyin": "Zhège gōngzuò shì tā bāng wǒ jièshào de, wǒ fēicháng gǎnxiè tā.",
+          "en": "He helped recommend me for this job; I am very grateful to him."
+        },
+        {
+          "zh": "你能帮我拿一下这个箱子吗？",
+          "pinyin": "Nǐ néng bāng wǒ ná yíxià zhège xiāngzi ma?",
+          "en": "Can you help me hold this suitcase for a moment?"
+        }
+      ]
+    },
+    {
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to introduce, to recommend",
+      "shortMeaning": "to introduce",
+      "usage": [
+        [
+          "To introduce someone or something: ",
+          {
+            "pattern": "介绍一下"
+          },
+          " (introduce briefly), 介绍给 + person (introduce to someone)."
+        ],
+        "Self-introduction: 我来介绍一下自己 (Let me introduce myself).",
+        "Also means to recommend a job, book, or person: 帮我介绍工作 (help recommend a job to me)."
+      ],
+      "examples": [
+        {
+          "zh": "我来介绍一下，这位是我们的新老师王老师。",
+          "pinyin": "Wǒ lái jièshào yíxià, zhè wèi shì wǒmen de xīn lǎoshī Wáng lǎoshī.",
+          "en": "Let me introduce you: this is our new teacher, Teacher Wang."
+        },
+        {
+          "zh": "你能不能给我介绍一本好看的中文书？",
+          "pinyin": "Nǐ néng bu néng gěi wǒ jièshào yì běn hǎokàn de Zhōngwén shū?",
+          "en": "Could you recommend a good Chinese book to me?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "生日 · 快乐 · 给 · 接 · 晚上 · 问 · 非常 · 开始 · 已经 · 长 · 两 · 帮 · 介绍"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天是妈妈的",
+            {
+              "blank": ""
+            },
+            "，我们买了一个大蛋糕。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "祝你新年",
+            {
+              "blank": ""
+            },
+            "，身体健康！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这本书是老师送",
+            {
+              "blank": ""
+            },
+            "我的礼物。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "刚才我在洗澡，没",
+            {
+              "blank": ""
+            },
+            "你的电话。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天",
+            {
+              "blank": ""
+            },
+            "七点，我们一起去吃晚饭吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "有不懂的问题，你可以随时",
+            {
+              "blank": ""
+            },
+            "老师。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "北京的秋天",
+            {
+              "blank": ""
+            },
+            "舒服，不冷也不热。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "八点了，我们现在",
+            {
+              "blank": ""
+            },
+            "上课吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "现在",
+            {
+              "blank": ""
+            },
+            "十一点了，快去睡觉吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这条路很",
+            {
+              "blank": ""
+            },
+            "，走路要走半个小时。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在中国住了",
+            {
+              "blank": ""
+            },
+            "年了，很喜欢这里。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个箱子太重了，你能",
+            {
+              "blank": ""
+            },
+            "我拿一下吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我来",
+            {
+              "blank": ""
+            },
+            "一下，这位是我的好朋友小李。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "生日（今天是妈妈的生日…… Today is Mum's birthday…）",
+            "快乐（祝你新年快乐…… Wishing you a Happy New Year…）",
+            "给（这本书是老师送给我的礼物。 This book is a gift the teacher gave to me.）",
+            "接（……没接你的电话。 …didn't answer your phone call.）",
+            "晚上（今天晚上七点…… At seven o'clock tonight…）",
+            "问（……你可以随时问老师。 …you can ask the teacher anytime.）",
+            "非常（北京的秋天非常舒服…… Autumn in Beijing is extremely comfortable…）",
+            "开始（……我们现在开始上课吧。 …let's start class now.）",
+            "已经（现在已经十一点了…… It's already eleven o'clock…）",
+            "长（这条路很长…… This road is very long…）",
+            "两（我在中国住了两年了…… I have lived in China for two years…）",
+            "帮（……你能帮我拿一下吗？ …can you help me hold it for a moment?）",
+            "介绍（我来介绍一下…… Let me introduce you…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “He helped recommend me for this job.”",
+        "Translate into Chinese: “Happy birthday! This book is for you.”",
+        "Translate into Chinese: “I have already lived in Beijing for two years.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "对不起，我刚才在开会，没接你的电话。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我是从去年九月开始学汉语的。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们班有（　）个新同学。"
+          },
+          " A. 两　B. 二　C. 长"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他（　）吃过晚饭了。"
+          },
+          " A. 已经　B. 非常　C. 开始"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这块手表是爸爸送（　）我的。"
+          },
+          " A. 给　B. 问　C. 接"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我来（　）一下，这位是王老师。"
+          },
+          " A. 介绍　B. 快乐　C. 晚上"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我在这家公司工作二个年了。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "这个工作是他帮我介绍的。",
+          "生日快乐！这本书送给你。",
+          "我在北京已经住了两年了。",
+          "Sorry, I was in a meeting just now and didn't answer your call.",
+          "I started learning Chinese in September last year.",
+          "A. 两（use 两 before measure words like 个）",
+          "A. 已经（已经……了 = already）",
+          "A. 给（送给我 = give to me）",
+          "A. 介绍（介绍一下 = briefly introduce）",
+          "我在这家公司工作两年了。（Use 两 before 年, and 年 does not take 个.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小张",
+          "text": [
+            "小李，你什么时候",
+            {
+              "blank": "（1）"
+            },
+            "在这个公司工作的？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我",
+            {
+              "blank": "（2）"
+            },
+            "在这里工作",
+            {
+              "blank": "（3）"
+            },
+            "年了，时间过得真快。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "你喜欢这份工作吗？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            {
+              "blank": "（4）"
+            },
+            "喜欢！这个工作是王老师",
+            {
+              "blank": "（5）"
+            },
+            "我",
+            {
+              "blank": "（6）"
+            },
+            "的。"
+          ]
+        },
+        {
+          "speaker": "小张",
+          "text": [
+            "对了，今天",
+            {
+              "blank": "（7）"
+            },
+            "你有空吗？今天是我妹妹的",
+            {
+              "blank": "（8）"
+            },
+            "，我们想请大家吃饭。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "太好了！我先买个礼物送",
+            {
+              "blank": "（9）"
+            },
+            "她，祝她",
+            {
+              "blank": "（10）"
+            },
+            "！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "开始 · 已经 · 两 · 非常 · 帮 · 介绍 · 晚上 · 生日 · 给 · 快乐"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小李的工作是谁帮他介绍的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）开始　（2）已经　（3）两　（4）非常　（5）帮　（6）介绍　（7）晚上　（8）生日　（9）给　（10）快乐"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "是王老师帮他介绍的。"
+          },
+          "Teacher Wang helped recommend him for it."
+        ]
+      }
+    }
+  ]
+}
