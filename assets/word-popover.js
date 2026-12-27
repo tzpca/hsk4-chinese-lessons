@@ -191,6 +191,8 @@
     },
     "3": {
       names: ["小张"],
+      /* Surname + title forms where the surname is the first character (马老师, 张先生). */
+      surnames: ["马老师", "小马", "张先生"],
       left: {
         "长": "儿又条二长",
         "过": "下吃作",
@@ -198,14 +200,14 @@
         "包": "面"
       },
       right: {
-        "还": "要疼放在没晴请不高很到出会打戴提",
-        "长": "头长一",
+        "还": "要疼放在没晴请不高很到出会打戴提差帮/",
+        "长": "头长一裙",
         "种": "着",
         "把": "文这窗你门道美本借灯空会水书自黑教桌香作长理盘错问"
       },
       forms: {
-        "还": ["还 hái"],
-        "长": ["长 cháng"],
+        "还": ["还 hái", "还 (hái", "还(hái"],
+        "长": ["长 cháng", "长 (cháng", "长(cháng", "which is 长", "adjective 长", "Opposite of 长"],
         "发": ["发，你差点儿"]
       }
     }
@@ -238,6 +240,10 @@
     var names = guards.names || [];
     for (var i = 0; i < names.length; i++) {
       if (names[i].charAt(1) === w && prev === names[i].charAt(0)) return true;
+    }
+    var surnames = guards.surnames || [];
+    for (var s = 0; s < surnames.length; s++) {
+      if (surnames[s].charAt(0) === w && text.substr(m.start, surnames[s].length) === surnames[s]) return true;
     }
     var left = guards.left || {};
     var right = guards.right || {};
@@ -447,9 +453,12 @@
     if (m.word === "又") {
       var both = variantBySense(list, "both");
       var again = variantBySense(list, "again");
-      var clauseLeft = before.slice(-8).replace(/^.*[，。！？；,.!?;]/, "");
-      var clauseRight = after.slice(0, 8).replace(/[，。！？；,.!?;].*$/, "");
-      if (both && (clauseLeft.indexOf("又") !== -1 || clauseRight.indexOf("又") !== -1)) return both;
+      /* Parentheses also end a clause, so an answer-key headword 又 followed by a gloss in
+         （…） that contains 又 (又（今天怎么又迟到了？…）) is not read as a 又……又…… pair. */
+      var clauseLeft = before.slice(-8).replace(/^.*[，。！？；,.!?;（）()]/, "");
+      var clauseRight = after.slice(0, 8).replace(/[，。！？；,.!?;（）()].*$/, "");
+      /* 既……又…… is the same "both ... and ..." correlative as 又……又……. */
+      if (both && (clauseLeft.indexOf("又") !== -1 || clauseRight.indexOf("又") !== -1 || clauseLeft.indexOf("既") !== -1)) return both;
       if (again && next && HAN.test(next)) {
         if (String(currentChapterId) === "04" && both) return both;
         return again;
