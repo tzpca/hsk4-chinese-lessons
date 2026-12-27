@@ -11,6 +11,19 @@
   "defaultLevel": "4",
   "levels": [
     {
+      "id": "2",
+      "label": "Level 2",
+      "labelZh": "第二级",
+      "kicker": "Chinese Level 2",
+      "chapters": [
+        { "id": "01", "file": "chapters/level-2/chapter-01.json" },
+        { "id": "02", "file": "chapters/level-2/chapter-02.json" },
+        { "id": "03", "file": "chapters/level-2/chapter-03.json" },
+        { "id": "04", "file": "chapters/level-2/chapter-04.json" },
+        { "id": "05", "file": "chapters/level-2/chapter-05.json" }
+      ]
+    },
+    {
       "id": "4",
       "label": "Level 4",
       "labelZh": "第四级",

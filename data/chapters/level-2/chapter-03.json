@@ -1,0 +1,938 @@
+{
+  "schemaVersion": 2,
+  "id": "03",
+  "title": "左边那个红色的是我的 (The Red One on the Left Is Mine)",
+  "words": [
+    {
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "watch, wristwatch",
+      "shortMeaning": "wristwatch",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "块"
+          },
+          ": 一块手表 (a watch), 这块手表真好看。"
+        ],
+        "Literally 'hand clock/meter' (手 + 表). To wear a watch is 戴手表。",
+        "Common everyday phrase: 看手表 (look at one's watch)."
+      ],
+      "examples": [
+        {
+          "zh": "这块手表是爸爸送给我的生日礼物。",
+          "pinyin": "Zhè kuài shǒubiǎo shì bàba sòng gěi wǒ de shēngrì lǐwù.",
+          "en": "This watch is a birthday gift Dad gave me."
+        },
+        {
+          "zh": "桌子上那块红色的手表是谁的？",
+          "pinyin": "Zhuōzi shàng nà kuài hóngsè de shǒubiǎo shì shéi de?",
+          "en": "Whose red watch is that on the table?"
+        }
+      ]
+    },
+    {
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "pos": [
+        "numeral"
+      ],
+      "meaning": "thousand",
+      "shortMeaning": "thousand",
+      "usage": [
+        [
+          "Used directly after digits: ",
+          {
+            "pattern": "一千"
+          },
+          " (1,000), ",
+          {
+            "pattern": "两千"
+          },
+          " (2,000—usually 两, not 二)."
+        ],
+        "For 1,005 or 2,050, insert 零: 一千零五, 两千零五十。",
+        "Often used with prices and distances: 这块手表三千块 (This watch is 3,000 yuan)."
+      ],
+      "examples": [
+        {
+          "zh": "这台新电脑要四千块钱。",
+          "pinyin": "Zhè tái xīn diànnǎo yào sìqiān kuài qián.",
+          "en": "This new computer costs 4,000 yuan."
+        },
+        {
+          "zh": "我们学校有两千多名学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu liǎngqiān duō míng xuésheng.",
+          "en": "Our school has over two thousand students."
+        }
+      ]
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "newspaper",
+      "shortMeaning": "newspaper",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "份"
+          },
+          " (a copy/issue) or ",
+          {
+            "pattern": "张"
+          },
+          " (a sheet): 一份报纸。"
+        ],
+        "The verb for reading a newspaper is 看: 看报纸 (to read the newspaper).",
+        "Common collocation: 送报纸 (deliver newspapers), 买报纸 (buy a newspaper)."
+      ],
+      "examples": [
+        {
+          "zh": "爷爷每天早上都一边喝茶一边看报纸。",
+          "pinyin": "Yéye měi tiān zǎoshang dōu yìbiān hē chá yìbiān kàn bàozhǐ.",
+          "en": "Grandpa drinks tea while reading the newspaper every morning."
+        },
+        {
+          "zh": "桌子上有今天的报纸，你看一下吧。",
+          "pinyin": "Zhuōzi shàng yǒu jīntiān de bàozhǐ, nǐ kàn yíxià ba.",
+          "en": "Today's newspaper is on the table; take a look at it."
+        }
+      ]
+    },
+    {
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to send, to deliver; to give (as a gift)",
+      "shortMeaning": "to deliver; to give",
+      "usage": [
+        [
+          "To deliver something: ",
+          {
+            "pattern": "送报纸"
+          },
+          " (deliver newspapers), ",
+          {
+            "pattern": "送牛奶"
+          },
+          " (deliver milk)."
+        ],
+        [
+          "To give as a gift: ",
+          {
+            "pattern": "送给 + person + gift"
+          },
+          " (送给我一块手表)."
+        ],
+        "Also means to see someone off: 我送你去机场 (I'll see you off to the airport)."
+      ],
+      "examples": [
+        {
+          "zh": "每天早上七点，有人来我家送牛奶和报纸。",
+          "pinyin": "Měi tiān zǎoshang qī diǎn, yǒurén lái wǒ jiā sòng niúnǎi hé bàozhǐ.",
+          "en": "Every morning at seven, someone comes to my home to deliver milk and newspapers."
+        },
+        {
+          "zh": "朋友生日的时候，我送了他一本书。",
+          "pinyin": "Péngyou shēngrì de shíhou, wǒ sòng le tā yì běn shū.",
+          "en": "For my friend's birthday, I gave him a book."
+        }
+      ]
+    },
+    {
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "pos": [
+        "numeral-measure"
+      ],
+      "meaning": "used after a verb to indicate a brief action or an attempt",
+      "shortMeaning": "a bit, briefly",
+      "usage": [
+        [
+          "Softens a request or makes an action sound brief and casual: ",
+          {
+            "pattern": "Verb + 一下"
+          },
+          " (看一下, 等一下, 休息一下)."
+        ],
+        "Equivalent to 'take a quick look', 'wait a moment', or 'have a try'.",
+        "Note tone sandhi: 一 changes to 2nd tone (yí) before 4th-tone xià."
+      ],
+      "examples": [
+        {
+          "zh": "请等一下，我去房间拿本书。",
+          "pinyin": "Qǐng děng yíxià, wǒ qù fángjiān ná běn shū.",
+          "en": "Please wait a moment; I'll go to the room to get a book."
+        },
+        {
+          "zh": "这件衣服真好看，我可以试一下吗？",
+          "pinyin": "Zhè jiàn yīfu zhēn hǎokàn, wǒ kěyǐ shì yíxià ma?",
+          "en": "This piece of clothing is really nice; may I try it on?"
+        }
+      ]
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "milk",
+      "shortMeaning": "milk",
+      "usage": [
+        [
+          "Literally 'cow milk' (牛 + 奶). Measure words: ",
+          {
+            "pattern": "杯"
+          },
+          " (a glass), ",
+          {
+            "pattern": "瓶"
+          },
+          " (a bottle), ",
+          {
+            "pattern": "盒"
+          },
+          " (a carton)."
+        ],
+        "Common combinations: 喝牛奶 (drink milk), 热牛奶 (warm milk), 送牛奶 (deliver milk).",
+        "Often paired with 面包 (bread) or 鸡蛋 (eggs) for breakfast."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上都喝一杯热牛奶。",
+          "pinyin": "Wǒ měi tiān zǎoshang dōu hē yì bēi rè niúnǎi.",
+          "en": "I drink a glass of warm milk every morning."
+        },
+        {
+          "zh": "冰箱里没有牛奶了，我去超市买两盒。",
+          "pinyin": "Bīngxiāng lǐ méiyǒu niúnǎi le, wǒ qù chāoshì mǎi liǎng hé.",
+          "en": "There's no milk left in the fridge; I'll go to the supermarket to buy two cartons."
+        }
+      ]
+    },
+    {
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "room",
+      "shortMeaning": "room",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "个"
+          },
+          " or ",
+          {
+            "pattern": "间"
+          },
+          ": 一个房间, 两间房间。"
+        ],
+        "Used for rooms in a house or hotel: 我的房间 (my room), 房间里很干净 (the room is very clean).",
+        "Often followed by 里 (inside): 在房间里学习 (study in the room)."
+      ],
+      "examples": [
+        {
+          "zh": "我的房间不大，但是非常干净。",
+          "pinyin": "Wǒ de fángjiān bú dà, dànshì fēicháng gānjìng.",
+          "en": "My room isn't big, but it's very clean."
+        },
+        {
+          "zh": "他在房间里看书，没有在客厅。",
+          "pinyin": "Tā zài fángjiān lǐ kànshū, méiyǒu zài kètīng.",
+          "en": "He is reading in the room, not in the living room."
+        }
+      ]
+    },
+    {
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "husband",
+      "shortMeaning": "husband",
+      "usage": [
+        [
+          "Standard, polite word for 'husband': ",
+          {
+            "pattern": "我丈夫"
+          },
+          " (my husband), 她的丈夫 (her husband)."
+        ],
+        "Paired with 妻子 (wife). In casual speech, people also say 老公.",
+        "Note the neutral tone on the second syllable: zhàngfu."
+      ],
+      "examples": [
+        {
+          "zh": "我丈夫在医院工作，他是一名医生。",
+          "pinyin": "Wǒ zhàngfu zài yīyuàn gōngzuò, tā shì yì míng yīshēng.",
+          "en": "My husband works at a hospital; he is a doctor."
+        },
+        {
+          "zh": "她和她丈夫都很喜欢旅游。",
+          "pinyin": "Tā hé tā zhàngfu dōu hěn xǐhuan lǚyóu.",
+          "en": "Both she and her husband love traveling."
+        }
+      ]
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "beside, next to",
+      "shortMeaning": "beside, next to",
+      "usage": [
+        [
+          "Placed after the reference noun: ",
+          {
+            "pattern": "Noun + 旁边"
+          },
+          " (桌子旁边, 学校旁边)."
+        ],
+        [
+          "Used with 在 or 有: ",
+          {
+            "pattern": "医院旁边有一个公园"
+          },
+          " (There is a park next to the hospital)."
+        ],
+        "Describes being right beside something without specifying left or right."
+      ],
+      "examples": [
+        {
+          "zh": "学校旁边有一家很好吃的饭馆。",
+          "pinyin": "Xuéxiào pángbiān yǒu yì jiā hěn hǎochī de fànguǎn.",
+          "en": "There is a restaurant with very good food next to the school."
+        },
+        {
+          "zh": "坐在我旁边的那个人是我的新同学。",
+          "pinyin": "Zuò zài wǒ pángbiān de nàge rén shì wǒ de xīn tóngxué.",
+          "en": "The person sitting next to me is my new classmate."
+        }
+      ]
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "really, indeed",
+      "shortMeaning": "really, indeed",
+      "usage": [
+        [
+          "Used in exclamations before an adjective: ",
+          {
+            "pattern": "真 + adj."
+          },
+          " (真好看！ 真冷！ 真好吃！)."
+        ],
+        "Expresses genuine feeling or surprise—stronger and more emotional than 很。",
+        "Usually not used in neutral questions; say 今天冷不冷？ rather than 今天真冷吗？"
+      ],
+      "examples": [
+        {
+          "zh": "今天的天气真好，我们去公园走走吧！",
+          "pinyin": "Jīntiān de tiānqì zhēn hǎo, wǒmen qù gōngyuán zǒuzou ba!",
+          "en": "Today's weather is really nice; let's go for a walk in the park!"
+        },
+        {
+          "zh": "这件新衣服你穿着真漂亮！",
+          "pinyin": "Zhè jiàn xīn yīfu nǐ chuān zhe zhēn piàoliang!",
+          "en": "You look really great wearing this new outfit!"
+        }
+      ]
+    },
+    {
+      "hanzi": "粉色",
+      "pinyin": "fěnsè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "pink (color)",
+      "shortMeaning": "pink (noun)",
+      "usage": [
+        [
+          "The color noun 'pink': ",
+          {
+            "pattern": "我最喜欢粉色"
+          },
+          " (I like pink best)."
+        ],
+        [
+          "Before a noun, add 的: ",
+          {
+            "pattern": "粉色的衣服"
+          },
+          ", 粉色的杯子。"
+        ],
+        "Compare with the one-syllable adjective 粉, which can modify nouns directly or follow 很/浅。"
+      ],
+      "examples": [
+        {
+          "zh": "我妹妹很喜欢粉色，她的书包是粉色的。",
+          "pinyin": "Wǒ mèimei hěn xǐhuan fěnsè, tā de shūbāo shì fěnsè de.",
+          "en": "My younger sister likes pink very much; her schoolbag is pink."
+        },
+        {
+          "zh": "春天公园里的桃花是粉色的，非常好看。",
+          "pinyin": "Chūntiān gōngyuán lǐ de táohuā shì fěnsè de, fēicháng hǎokàn.",
+          "en": "The peach blossoms in the park in spring are pink and very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "粉",
+      "pinyin": "fěn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "pink",
+      "shortMeaning": "pink (adj.)",
+      "usage": [
+        [
+          "One-syllable adjective form of 粉色: ",
+          {
+            "pattern": "浅粉"
+          },
+          " (light pink), 粉花 (pink flowers)."
+        ],
+        "Used in everyday speech with degree adverbs: 这件裙子有点儿粉。",
+        "Also appears in 粉色 (pink) and 粉红色 (pinkish red)."
+      ],
+      "examples": [
+        {
+          "zh": "这件裙子有点儿粉，不像红色那么深。",
+          "pinyin": "Zhè jiàn qúnzi yǒudiǎnr fěn, bú xiàng hóngsè nàme shēn.",
+          "en": "This dress is a bit pink, not as dark as red."
+        },
+        {
+          "zh": "她买了一双浅粉的鞋子，配白裙子很好看。",
+          "pinyin": "Tā mǎi le yì shuāng qiǎnfěn de xiézi, pèi bái qúnzi hěn hǎokàn.",
+          "en": "She bought a pair of light pink shoes; they look great with a white dress."
+        }
+      ]
+    },
+    {
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "color",
+      "shortMeaning": "color",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "种"
+          },
+          ": 这种颜色 (this color), 很多种颜色 (many colors)."
+        ],
+        [
+          "Common question: ",
+          {
+            "pattern": "你最喜欢什么颜色？"
+          },
+          " (What color do you like best?)."
+        ],
+        "Often used when shopping: 这件衣服还有别的颜色吗？"
+      ],
+      "examples": [
+        {
+          "zh": "你最喜欢什么颜色？红色还是粉色？",
+          "pinyin": "Nǐ zuì xǐhuan shénme yánsè? Hóngsè háishi fěnsè?",
+          "en": "What color do you like best—red or pink?"
+        },
+        {
+          "zh": "这件衣服的颜色真好看，我很喜欢。",
+          "pinyin": "Zhè jiàn yīfu de yánsè zhēn hǎokàn, wǒ hěn xǐhuan.",
+          "en": "The color of this piece of clothing is really nice; I like it a lot."
+        }
+      ]
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "left side",
+      "shortMeaning": "left side",
+      "usage": [
+        [
+          "Used on its own or after a noun: ",
+          {
+            "pattern": "在左边"
+          },
+          " (on the left), ",
+          {
+            "pattern": "桌子左边"
+          },
+          " (to the left of the table)."
+        ],
+        "Common specifier phrase: 左边那个 (that one on the left).",
+        "Opposite is 右边 (right side). Note the neutral tone: zuǒbian."
+      ],
+      "examples": [
+        {
+          "zh": "左边那个红色的杯子是我的。",
+          "pinyin": "Zuǒbian nàge hóngsè de bēizi shì wǒ de.",
+          "en": "That red cup on the left is mine."
+        },
+        {
+          "zh": "银行在商店的左边，很容易找到。",
+          "pinyin": "Yínháng zài shāngdiàn de zuǒbian, hěn róngyì zhǎodào.",
+          "en": "The bank is to the left of the store; it's very easy to find."
+        }
+      ]
+    },
+    {
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "red (color)",
+      "shortMeaning": "red (noun)",
+      "usage": [
+        [
+          "The color noun 'red': ",
+          {
+            "pattern": "红色的"
+          },
+          " (red one), 红色的手表 (a red watch)."
+        ],
+        "In Chinese culture, 红色 symbolizes good fortune and celebration, especially at New Year.",
+        "Compare with the one-syllable adjective 红 (红苹果, 很红)."
+      ],
+      "examples": [
+        {
+          "zh": "过年的时候，很多中国人喜欢穿红色的衣服。",
+          "pinyin": "Guònián de shíhou, hěn duō Zhōngguórén xǐhuan chuān hóngsè de yīfu.",
+          "en": "At New Year, many Chinese people like to wear red clothes."
+        },
+        {
+          "zh": "桌子上左边那个红色的本子是老师的。",
+          "pinyin": "Zhuōzi shàng zuǒbian nàge hóngsè de běnzi shì lǎoshī de.",
+          "en": "That red notebook on the left side of the table is the teacher's."
+        }
+      ]
+    },
+    {
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "red",
+      "shortMeaning": "red (adj.)",
+      "usage": [
+        [
+          "One-syllable adjective form of 红色: ",
+          {
+            "pattern": "红苹果"
+          },
+          " (red apple), 很红 (very red)."
+        ],
+        "Often used in 又大又红 (big and red) or 脸红了 (blushed / face turned red).",
+        "Unlike 红色, 红 does not need 的 before short nouns like 红花 or 红茶。"
+      ],
+      "examples": [
+        {
+          "zh": "这个苹果又大又红，一定很甜。",
+          "pinyin": "Zhège píngguǒ yòu dà yòu hóng, yídìng hěn tián.",
+          "en": "This apple is big and red; it must be very sweet."
+        },
+        {
+          "zh": "秋天到了，公园里的树叶都变红了。",
+          "pinyin": "Qiūtiān dào le, gōngyuán lǐ de shùyè dōu biàn hóng le.",
+          "en": "Autumn has arrived, and the leaves in the park have all turned red."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "手表 · 千 · 报纸 · 送 · 一下 · 牛奶 · 房间 · 丈夫 · 旁边 · 真 · 粉色 · 粉 · 颜色 · 左边 · 红色 · 红"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这块",
+            {
+              "blank": ""
+            },
+            "是爸爸送给我的生日礼物。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这台新电脑要三",
+            {
+              "blank": ""
+            },
+            "块钱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "爷爷每天早上都一边喝茶一边看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "每天早上有人来我家",
+            {
+              "blank": ""
+            },
+            "报纸。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请等",
+            {
+              "blank": ""
+            },
+            "，我马上去拿书包。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上都要喝一杯热",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "不大，但是非常干净。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "在医院工作，他是一名医生。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "坐在我",
+            {
+              "blank": ""
+            },
+            "的那个人是我的同学。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天的天气",
+            {
+              "blank": ""
+            },
+            "好，不冷也不热！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "春天公园里的桃花是",
+            {
+              "blank": ""
+            },
+            "的，比红色浅，非常可爱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件裙子有点儿",
+            {
+              "blank": ""
+            },
+            "，不像红色那么深。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你最喜欢什么",
+            {
+              "blank": ""
+            },
+            "？红色还是粉色？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "那个杯子是我的，右边那个是他的。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "过年的时候，中国人最喜欢穿",
+            {
+              "blank": ""
+            },
+            "的衣服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个苹果又大又",
+            {
+              "blank": ""
+            },
+            "，一定很好吃。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "手表（这块手表是爸爸送给我的生日礼物。 This watch is a birthday gift Dad gave me.）",
+            "千（这台新电脑要三千块钱。 This new computer costs 3,000 yuan.）",
+            "报纸（……一边喝茶一边看报纸。 …drinks tea while reading the newspaper.）",
+            "送（……有人来我家送报纸。 …someone comes to my home to deliver newspapers.）",
+            "一下（请等一下…… Please wait a moment…）",
+            "牛奶（……喝一杯热牛奶。 …drink a glass of warm milk.）",
+            "房间（我的房间不大…… My room isn't big…）",
+            "丈夫（我丈夫在医院工作…… My husband works at a hospital…）",
+            "旁边（坐在我旁边的那个人…… The person sitting next to me…）",
+            "真（今天的天气真好…… Today's weather is really nice…）",
+            "粉色（春天公园里的桃花是粉色的，比红色浅，非常可爱。 The peach blossoms in the park in spring are pink, lighter than red, and very cute.）",
+            "粉（这件裙子有点儿粉，不像红色那么深。 This dress is a bit pink, not as dark as red.）",
+            "颜色（你最喜欢什么颜色？ What color do you like best?）",
+            "左边（左边那个杯子是我的，右边那个是他的。 The cup on the left is mine; the one on the right is his.）",
+            "红色（……喜欢穿红色的衣服。 …like to wear red clothes.）",
+            "红（这个苹果又大又红…… This apple is big and red…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “That red cup on the left is mine.”",
+        "Translate into Chinese: “Please wait a moment; I'll go to the room to get it.”",
+        "Translate into Chinese: “What color do you like best?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "每天早上有人来我家送牛奶和报纸。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这块手表真好看，但是要三千块钱。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这（　）手表是爸爸买给我的。"
+          },
+          " A. 块　B. 本　C. 杯"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "学校（　）有一家书店。"
+          },
+          " A. 旁边　B. 一下　C. 颜色"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这台电脑要（　）千块钱。"
+          },
+          " A. 两　B. 二　C. 真"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这件衣服你穿着（　）漂亮！"
+          },
+          " A. 真　B. 送　C. 千"
+        ],
+        [
+          "Explain the difference between ",
+          {
+            "zh": "红色"
+          },
+          " and ",
+          {
+            "zh": "红"
+          },
+          " in one or two sentences."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "左边那个红色的杯子是我的。",
+          "请等一下，我去房间拿。",
+          "你最喜欢什么颜色？",
+          "Every morning someone comes to my home to deliver milk and newspapers.",
+          "This watch is really nice, but it costs 3,000 yuan.",
+          "A. 块（一块手表 = one watch）",
+          "A. 旁边（学校旁边 = next to the school）",
+          "A. 两（两千 = 2,000; use 两 before 千）",
+          "A. 真（真漂亮 = really pretty）",
+          "红色 is the noun 'red (color)' and takes 的 before a noun (红色的衣服); 红 is the one-syllable adjective 'red' and can go directly before short nouns (红苹果) or after degree adverbs (又大又红)."
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "小王，你昨天买的",
+            {
+              "blank": "（1）"
+            },
+            "在哪里？让我看",
+            {
+              "blank": "（2）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "在我的",
+            {
+              "blank": "（3）"
+            },
+            "里，桌子",
+            {
+              "blank": "（4）"
+            },
+            "那个",
+            {
+              "blank": "（5）"
+            },
+            "的就是。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "哇，这个",
+            {
+              "blank": "（6）"
+            },
+            {
+              "blank": "（7）"
+            },
+            "好看！多少钱买的？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "不是我买的，是我",
+            {
+              "blank": "（8）"
+            },
+            {
+              "blank": "（9）"
+            },
+            "给我的生日礼物，大概要两",
+            {
+              "blank": "（10）"
+            },
+            "块。"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": "他对你太好了！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "手表 · 一下 · 房间 · 左边 · 红色 · 颜色 · 真 · 丈夫 · 送 · 千"
+        },
+        ". Then answer: ",
+        {
+          "zh": "这块手表是谁送给小王的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）手表　（2）一下　（3）房间　（4）左边　（5）红色　（6）颜色　（7）真　（8）丈夫　（9）送　（10）千"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "是小王的丈夫送给她的生日礼物。"
+          },
+          "It was a birthday gift from Xiao Wang's husband."
+        ]
+      }
+    }
+  ]
+}

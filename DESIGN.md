@@ -33,6 +33,8 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
+│       ├── level-2/
+│       │   └── chapter-01.json … chapter-05.json # Level 2 Chapters 1 to 5 content
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1 content
 │       │   ├── chapter-02.json # Level 4 Chapter 2 content
@@ -90,12 +92,13 @@ On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 20 to
 
 ## Levels and URLs
 
-- The manifest lists levels in display order. Each level has an `id` (`"4"`), a `label` (`Level 4`), optional `labelZh` (`第四级`, stored for future use, not rendered yet), optional `kicker` (`Chinese Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
+- The manifest lists levels in display order: Level 2 (`id: "2"`) first, then Level 4 (`id: "4"`). `defaultLevel` stays `"4"`, so `index.html`, legacy `lesson.html?chapter=NN` links and `lessons/chapter-01.html` still open Level 4. Each level has an `id` (`"2"`, `"4"`), a `label` (`Level 4`), optional `labelZh` (`第四级`, stored for future use, not rendered yet), optional `kicker` (`Chinese Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
 - Chapter files live in a per-level folder (`data/chapters/level-4/chapter-01.json`), so chapters with the same number in different levels never collide.
 - Home: `index.html` (default level) or `index.html?level=<id>`. Lesson: `lesson.html?level=<id>&chapter=<NN>`. Legacy `lesson.html?chapter=<NN>` uses `defaultLevel`.
 - `?level=` is trimmed and compared case-insensitively; an empty value counts as absent. Level and chapter values from the URL are only matched against manifest values and never used to build file paths.
 - The level selector is a navigation list of links, not ARIA tabs: every level is a real URL that works with keyboard, middle-click and new tabs without script. The current level is marked with `aria-current="page"`.
 - The selector is shown even when only one level exists, so the multi-level structure is visible and grows automatically.
+- With Level 2 and Level 4 published, the selector shows a **Level 2 | Level 4** pill switcher on desktop and mobile. `index.html?level=2` lists Level 2 chapters with Level 2 labels ("Flash cards · Level 2", "Review all Level 2 words (N)"), and Level 2 lesson and flash card pages show "← All Level 2 chapters" and Level 2 kickers, titles and footers.
 - Site-wide branding ("Chinese Lessons", "中文练习", "Chinese Practice Lessons") does not name a level. Level labels appear in the selector, the level heading, lesson kickers/titles/meta/footers and level back-links.
 
 ## Stroke order & writing practice
@@ -146,6 +149,10 @@ Notation: required unless marked optional. "RichText" is defined below.
   },
   "defaultLevel": "4",            // optional; level used when ?level= is absent; falls back to levels[0]
   "levels": [                        // required, 1+, display order in the level selector
+    {
+      "id": "2",                     // Level 2, listed first; chapters in data/chapters/level-2/
+      "chapters": [ { "id": "01", "file": "chapters/level-2/chapter-01.json" } /* … */ ]
+    },
     {
       "id": "4",                     // unique, digits /^[1-9][0-9]*$/ as a string, used in URLs (?level=4); folder is level-<id>
       "label": "Level 4",              // pills, level heading, back-links, lesson title/meta/footer
@@ -445,6 +452,18 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 - **Pinyin**: `flashcards.html` loads `pinyin-toggle.js` in `<head>` without `defer` and has the same header button in the sticky header. The back reuses `.word-head .pinyin` and `.example .py`, so the existing `html.pinyin-off` rule hides them; the front never shows pinyin.
 - **Header and links**: the brand links to `index.html`; the header link reads "← All <level label> chapters" (generic "← All chapters" when the level is unknown). When a chapter deck is active, "Back to Chapter N" under the controls links to `lesson.html?level=<levelId>&chapter=<id>`. The title is "Flash cards · <deck name> · <level label> · Chinese Lessons". Without JavaScript the page shows "This page needs JavaScript to show flash cards." with a link to the chapters.
 
+## Homographs and flag keys
+
+`assets/common.js` provides shared helpers:
+
+- `H.normPinyin(p)`: `String(p || "").trim().toLowerCase()`.
+- `H.homographsOf(chapters)`: scans a level's chapters (each `{ words }` or `{ chapter: { words } }`) and returns `{ [hanzi]: true }` for every `hanzi` that appears with more than one distinct `normPinyin` in that level.
+- `H.wordFlagId(hanzi, pinyin, homographs)`: returns `hanzi + ":" + normPinyin(pinyin)` when `homographs[hanzi]` is set, otherwise `hanzi`.
+
+Flags are stored as `"<levelId>:<flagId>"`. A word repeated with the same pronunciation (Level 4 省 `shěng`, Chapters 13 and 14) is not a homograph, so it stays one card with the key `4:省`, and flags saved before this change keep working. Level 2 长 is a true homograph: `cháng` ("long", Chapter 4) and `zhǎng` ("to grow", Chapter 13). Once Chapter 13 is published, the all-level deck shows two 长 cards with independent keys `2:长:cháng` and `2:长:zhǎng`. With only Chapters 1 to 5 published, 长 has one reading and keeps the plain key `2:长`.
+
+The flash card page (`assets/flashcards.js`) and the landing flash card panel (`assets/index.js`) deduplicate the level-wide decks and counts by this flag id, and read and write flags with it. `levelUniqueWordCount()` in `tests/data.js` deduplicates by `(hanzi, normPinyin)` to match.
+
 ## Word popovers
 
 `assets/word-popover.js` (classic script, `defer`, loaded after `assets/lesson.js` on `lesson.html` only) turns occurrences of the current level's published learning words in lesson text into buttons that open a small popover. The home page and flash card page are unchanged.
@@ -486,6 +505,10 @@ A chapter file may carry an optional top-level `dialogues` array, placed between
 **Trigger.** Each match becomes a `<button type="button" class="word-ref" data-word="…">` with a subtle dotted underline. Because Chrome lays out a normal inline `<button>` as an atomic inline-block that cannot break between characters, the button uses `display: contents`, so a linked word wraps like plain text. Chrome does not focus a `display: contents` button, so the text sits in an inner `<span class="word-ref-text" tabindex="0">`, which is the tab stop, draws the underline and focus outline, and opens the popover on Enter or Space. For separable parts `data-word` is 开玩笑 and the span has an `aria-label` such as "开 (开玩笑)". One small difference remains: Chrome adds 1/64 px at each text-node boundary, so at 390 px one Chapter 6 exercise item that ends exactly at the right edge wraps one character earlier and becomes one line taller.
 
 **Popover.** One shared non-modal `div.word-popover[role="dialog"]` is created on first use. It shows, in order: characters, pinyin (hidden by `html.pinyin-off`), part-of-speech chips, meaning, the first usage note as plain text (shortened past 140 characters), "Chapter N", the flash card style flag button, and "Jump to word card →". At widths of 640 px and above it is a fixed floating card below the word (above it if needed), clamped 8 px inside the viewport; it repositions on scroll and resize and closes if the word scrolls out of view. Below 640 px it is a bottom sheet with a light backdrop; the backdrop sits below the sticky header so the Pinyin button stays usable. Only one popover exists. It closes on the close button, Escape, a pointer press outside it, or a tap on the backdrop. Pressing the Pinyin button does not close it. Opening another word replaces the content; activating the open word again closes it. Escape and the close button return focus to the word.
+
+**Level-scoped context guards.** The single-character context guards (`得` `dé` versus particle `de`, the names 小刚 and 小云, and the 干, 擦, 火, 刚 and 空 contexts) were audited for Level 4. They apply only on Level 4 pages (`levelId === "4"`, also the default when no level is set), so they cannot suppress valid Level 2 words. The `得` rule additionally applies only when the level's `得` entry is `dé`, so Level 2 Chapter 12 `得` `de` keeps its particle links. Other levels use `LEVEL_GUARDS[levelId]`; `LEVEL_GUARDS["2"]` starts empty and is filled after the full Level 2 popover audit.
+
+**Homographs.** `buildDictionary(records)` keeps the first entry per `hanzi` in `map` and, when a `hanzi` has more than one distinct pinyin, lists one entry per reading in `variants[hz]` and marks `homographs[hz]`. For such a match the reading is chosen from context: inside the word card of one reading, that card's pinyin is used; for 长, `zhǎng` cues (followed by 大, 高, 得, 胖, 瘦, 成 or 出, or preceded by 生 or 成) and `cháng` cues (preceded by 很, 多, 太, 更, 不, 真, 最, 好 or 时间, or followed by 短, 期, 头发, 裙, 裤, 城, 江, 一点 or 的) decide, otherwise Chapter 13 falls back to `zhǎng` and other chapters to `cháng`. The button stores `data-word` and `data-flag-id` (for example `长:cháng`), and the popover shows that reading and uses its flag key.
 
 **Flags and jump links.** The flag button uses `H.isFlagged` / `H.setFlag` and `localStorage["chinese-lessons.flags"]` with key `"<levelId>:<hanzi>"`, the same as the flash cards, and refreshes on `storage` events. The jump link uses the existing word-card anchors: `#wN` in the current chapter (closes the popover, smooth-scrolls to the card below the sticky header, updates the hash with `history.replaceState`), or `lesson.html?level=<level>&chapter=NN#wN` for a word from another chapter.
 
@@ -596,3 +619,4 @@ The site is a personal reference tool and should not be indexed.
 | 2026-12-24 | Add Level 4 Chapters 14 to 16 from textbook Lessons 14 to 16 (32, 31 and 31 words; 499 entries and 498 distinct words in Level 4, because 省 is listed in both Chapter 13 and Chapter 14) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 16) and previous/next update from the manifest, with no code or test changes. Both 省 entries are kept as listed; the level-wide flash card decks and the landing panel count show 省 once, and the popover dictionary uses the Chapter 13 entry. |
 | 2026-12-24 | Add Level 4 Chapters 17 to 20 from textbook Lessons 17 to 20 (30, 32, 32 and 30 words; 623 entries and 622 distinct words in Level 4) by appending them to the level's chapter list in data/index.json; the landing list, "Latest chapter" (now Chapter 20) and previous/next update from the manifest. Add context guards to word-popover.js that remove 90 false single-character links across 得, 干, 刚, 云, 擦, 火 and 空 found by the Chapters 1 to 20 audit, and add Playwright checks for those contexts, the surviving valid links and all 20 chapters. |
 | 2026-12-25 | Stop linking 刚 inside 刚好 (Chapter 2, 正好 usage note) by adding `"刚": "好"` to the popover context guards; 我刚 and the other valid 刚 links are unchanged. |
+| 2026-12-27 | Add Level 2 Chapters 1 to 5 (12, 15, 16, 13 and 14 words; 70 words) in data/chapters/level-2/ and list Level 2 before Level 4 in data/index.json, keeping defaultLevel "4" so index.html, legacy lesson.html?chapter=NN and lessons/chapter-01.html still open Level 4. The level selector shows a Level 2 | Level 4 switcher. Flash cards, the landing flash card panel and popover flags use homograph-aware flag ids: a word with more than one pronunciation in a level (Level 2 长 cháng / zhǎng) gets one card and key per reading (2:长:cháng, 2:长:zhǎng), while same-pronunciation repeats (Level 4 省) keep one card and the existing key 4:省. Scope the Level 4 popover context guards to Level 4 and gate the 得 rule on the level's 得 being dé, and add an empty LEVEL_GUARDS["2"] table for the later Level 2 audit. |

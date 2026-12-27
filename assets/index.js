@@ -96,16 +96,20 @@
     var list = document.getElementById("chapter-list");
     if (!list || !chapters.length) return;
     var id = String(level.id || "");
+    var homographs = H.homographsOf(chapters);
     var seen = {};
     var total = 0;
     var flagged = 0;
     chapters.forEach(function (c) {
       c.chapter.words.forEach(function (w) {
         var hz = String(w.hanzi || "").trim();
-        if (!hz || seen[hz]) return;
-        seen[hz] = true;
+        if (!hz) return;
+        /* Same hanzi + same pinyin counts once; a homograph with another reading counts separately. */
+        var key = H.wordFlagId(hz, w.pinyin, homographs);
+        if (seen[key]) return;
+        seen[key] = true;
         total++;
-        if (H.isFlagged(id, hz)) flagged++;
+        if (H.isFlagged(id, key)) flagged++;
       });
     });
     var name = levelLabel(level);

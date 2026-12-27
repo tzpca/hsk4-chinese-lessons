@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 2,
+  "id": "01",
+  "title": "九月去北京旅游最好 (September Is the Best Time to Visit Beijing)",
+  "words": [
+    {
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to travel, to take a trip",
+      "shortMeaning": "to travel",
+      "usage": [
+        [
+          "Used for traveling for pleasure: ",
+          {
+            "pattern": "去 + place + 旅游"
+          },
+          " (to go to a place to travel)."
+        ],
+        "Often paired with time or companions: 九月去北京旅游, 和朋友一起旅游。",
+        "Can also act as a noun in phrases like 旅游的时候 (when traveling)."
+      ],
+      "examples": [
+        {
+          "zh": "九月去北京旅游最好，天气不冷也不热。",
+          "pinyin": "Jiǔyuè qù Běijīng lǚyóu zuì hǎo, tiānqì bù lěng yě bú rè.",
+          "en": "September is the best time to travel to Beijing; the weather is neither cold nor hot."
+        },
+        {
+          "zh": "今年夏天，我想和家人一起去上海旅游。",
+          "pinyin": "Jīnnián xiàtiān, wǒ xiǎng hé jiārén yìqǐ qù Shànghǎi lǚyóu.",
+          "en": "This summer, I want to travel to Shanghai with my family."
+        }
+      ]
+    },
+    {
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to think, to feel",
+      "shortMeaning": "to think, to feel",
+      "usage": [
+        [
+          "Expresses a personal opinion or feeling: ",
+          {
+            "pattern": "我觉得 + clause"
+          },
+          " (I think / I feel that…)."
+        ],
+        "Unlike 想 (to want to / to plan to), 觉得 introduces an impression or judgment: 我觉得今天有点儿冷。",
+        "Negated with 不: 我不觉得累 (I don't feel tired)."
+      ],
+      "examples": [
+        {
+          "zh": "我觉得这家饭馆的菜很好吃。",
+          "pinyin": "Wǒ juéde zhè jiā fànguǎn de cài hěn hǎochī.",
+          "en": "I think the food at this restaurant is very delicious."
+        },
+        {
+          "zh": "你觉得学汉语难不难？",
+          "pinyin": "Nǐ juéde xué Hànyǔ nán bu nán?",
+          "en": "Do you think learning Chinese is difficult or not?"
+        }
+      ]
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "most, to the greatest extent",
+      "shortMeaning": "most",
+      "usage": [
+        [
+          "Forms the superlative before an adjective or mental verb: ",
+          {
+            "pattern": "最 + adj. / verb"
+          },
+          " (最好, 最喜欢)."
+        ],
+        "Do not add 很 before or after 最: say 最好, not 很最好 or 最很好。",
+        "Common everyday combinations: 最好 (best), 最大 (biggest), 最喜欢 (like best)."
+      ],
+      "examples": [
+        {
+          "zh": "在所有水果里，我最喜欢吃苹果。",
+          "pinyin": "Zài suǒyǒu shuǐguǒ lǐ, wǒ zuì xǐhuan chī píngguǒ.",
+          "en": "Among all fruits, I like eating apples the most."
+        },
+        {
+          "zh": "明天上午去医院最好，那时候人少。",
+          "pinyin": "Míngtiān shàngwǔ qù yīyuàn zuì hǎo, nà shíhou rén shǎo.",
+          "en": "Tomorrow morning is the best time to go to the hospital; there are fewer people then."
+        }
+      ]
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "why",
+      "shortMeaning": "why",
+      "usage": [
+        [
+          "Asks for a reason: ",
+          {
+            "pattern": "Subject + 为什么 + verb"
+          },
+          " or ",
+          {
+            "pattern": "为什么 + Subject + verb"
+          },
+          "."
+        ],
+        "Notice the word order: 为什么 can go right before the subject or right after it.",
+        "Answers often explain the reason directly or start with 因为 (because)."
+      ],
+      "examples": [
+        {
+          "zh": "你今天为什么没去学校？",
+          "pinyin": "Nǐ jīntiān wèishénme méi qù xuéxiào?",
+          "en": "Why didn't you go to school today?"
+        },
+        {
+          "zh": "为什么九月去北京最好？",
+          "pinyin": "Wèishénme Jiǔyuè qù Běijīng zuì hǎo?",
+          "en": "Why is September the best time to go to Beijing?"
+        }
+      ]
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "also, too",
+      "shortMeaning": "also, too",
+      "usage": [
+        [
+          "Always placed before the verb or adjective, never at the end of a sentence: ",
+          {
+            "pattern": "Subject + 也 + verb / adj."
+          },
+          "."
+        ],
+        [
+          "In negative pairs, ",
+          {
+            "pattern": "不……也不……"
+          },
+          " means 'neither… nor…': 不冷也不热。"
+        ],
+        "When used with 都 (all), 也 always comes first: 我们也都喜欢喝茶。"
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢喝茶，我妈妈也很喜欢喝茶。",
+          "pinyin": "Wǒ xǐhuan hē chá, wǒ māma yě hěn xǐhuan hē chá.",
+          "en": "I like drinking tea, and my mother also likes drinking tea very much."
+        },
+        {
+          "zh": "今天天气很好，不冷也不热。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo, bù lěng yě bú rè.",
+          "en": "The weather is very nice today—neither cold nor hot."
+        }
+      ]
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "sport; to take physical exercise, to work out",
+      "shortMeaning": "sport; to exercise",
+      "usage": [
+        [
+          "As a verb, means to exercise: ",
+          {
+            "pattern": "去运动"
+          },
+          " (go exercise), 每天运动半个小时。"
+        ],
+        [
+          "As a noun, means sport or exercise: ",
+          {
+            "pattern": "做运动"
+          },
+          " (do exercise), 你最喜欢什么运动？"
+        ],
+        "Used for general physical activity, while specific sports use verbs like 踢足球 or 跑步。"
+      ],
+      "examples": [
+        {
+          "zh": "你最喜欢什么运动？",
+          "pinyin": "Nǐ zuì xǐhuan shénme yùndòng?",
+          "en": "What sport do you like the most?"
+        },
+        {
+          "zh": "下午我们去公园运动一下吧。",
+          "pinyin": "Xiàwǔ wǒmen qù gōngyuán yùndòng yíxià ba.",
+          "en": "Let's go to the park to get some exercise this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "踢足球",
+      "pinyin": "tīzúqiú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to play football, to play soccer",
+      "shortMeaning": "play football",
+      "usage": [
+        [
+          "A verb-object phrase: ",
+          {
+            "pattern": "踢"
+          },
+          " (to kick) + ",
+          {
+            "pattern": "足球"
+          },
+          " (football/soccer)."
+        ],
+        "Because it is verb + object, time or modifiers can go in the middle: 踢了一个小时足球。",
+        "Compare with ball sports played with hands, which use 打 (e.g., 打篮球)."
+      ],
+      "examples": [
+        {
+          "zh": "周末我常常和朋友一起踢足球。",
+          "pinyin": "Zhōumò wǒ chángcháng hé péngyou yìqǐ tī zúqiú.",
+          "en": "On weekends I often play football with my friends."
+        },
+        {
+          "zh": "明天下午学校有比赛，他要去踢足球。",
+          "pinyin": "Míngtiān xiàwǔ xuéxiào yǒu bǐsài, tā yào qù tī zúqiú.",
+          "en": "There is a match at school tomorrow afternoon, and he is going to play football."
+        }
+      ]
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "together",
+      "shortMeaning": "together",
+      "usage": [
+        [
+          "Placed right before the verb: ",
+          {
+            "pattern": "A 和 B + 一起 + verb"
+          },
+          " (A and B do something together)."
+        ],
+        "Can also be used with a plural subject: 我们一起去吃饭吧 (Let's go eat together).",
+        "Note tone sandhi: 一 is 4th tone (yì) before 3rd-tone qǐ."
+      ],
+      "examples": [
+        {
+          "zh": "晚上我们一起去吃中国菜吧。",
+          "pinyin": "Wǎnshang wǒmen yìqǐ qù chī Zhōngguó cài ba.",
+          "en": "Let's go eat Chinese food together tonight."
+        },
+        {
+          "zh": "我和小王常常一起学习汉语。",
+          "pinyin": "Wǒ hé Xiǎo Wáng chángcháng yìqǐ xuéxí Hànyǔ.",
+          "en": "Xiao Wang and I often study Chinese together."
+        }
+      ]
+    },
+    {
+      "hanzi": "要",
+      "pinyin": "yào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to want to, would like to",
+      "shortMeaning": "to want to",
+      "usage": [
+        [
+          "Before a verb, expresses a desire or plan: ",
+          {
+            "pattern": "要 + verb"
+          },
+          " (我要买一本书)."
+        ],
+        [
+          "Before a noun, means to want or order something: ",
+          {
+            "pattern": "我要一杯茶"
+          },
+          " (I'd like a cup of tea)."
+        ],
+        "Negated with 不想 (don't want to) for desires; 不要 usually means 'don't' (prohibition)."
+      ],
+      "examples": [
+        {
+          "zh": "明天我要去商店买一些水果。",
+          "pinyin": "Míngtiān wǒ yào qù shāngdiàn mǎi yìxiē shuǐguǒ.",
+          "en": "Tomorrow I want to go to the store to buy some fruit."
+        },
+        {
+          "zh": "我要一碗米饭和一杯热茶。",
+          "pinyin": "Wǒ yào yì wǎn mǐfàn hé yì bēi rè chá.",
+          "en": "I would like a bowl of rice and a cup of hot tea."
+        }
+      ]
+    },
+    {
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "new",
+      "shortMeaning": "new",
+      "usage": [
+        [
+          "Used directly before a noun without 的 for short phrases: ",
+          {
+            "pattern": "新衣服"
+          },
+          ", 新书, 新朋友。"
+        ],
+        "With degree adverbs, add 的 before a noun: 一本很新的书 (a very new book).",
+        "Opposite is 旧 (old, for things) or 老 (old, for people and long-time friends)."
+      ],
+      "examples": [
+        {
+          "zh": "我昨天买了一件新衣服。",
+          "pinyin": "Wǒ zuótiān mǎi le yí jiàn xīn yīfu.",
+          "en": "I bought a new piece of clothing yesterday."
+        },
+        {
+          "zh": "这个星期我们班来了一位新老师。",
+          "pinyin": "Zhège xīngqī wǒmen bān lái le yí wèi xīn lǎoshī.",
+          "en": "A new teacher came to our class this week."
+        }
+      ]
+    },
+    {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "it",
+      "shortMeaning": "it",
+      "usage": [
+        [
+          "Refers to animals and non-human things: ",
+          {
+            "pattern": "它"
+          },
+          " (it), 它们 (they, for things/animals)."
+        ],
+        "Pronounced the exact same as 他 (he) and 她 (she): tā (1st tone).",
+        "Very common when talking about pets: 这只小猫很可爱，它叫花花。"
+      ],
+      "examples": [
+        {
+          "zh": "我家有一只小狗，它很喜欢跑步。",
+          "pinyin": "Wǒ jiā yǒu yì zhī xiǎogǒu, tā hěn xǐhuan pǎobù.",
+          "en": "My family has a little dog; it loves running."
+        },
+        {
+          "zh": "那只小猫在哪里？它在椅子下面睡觉呢。",
+          "pinyin": "Nà zhī xiǎomāo zài nǎli? Tā zài yǐzi xiàmian shuìjiào ne.",
+          "en": "Where is that kitten? It is sleeping under the chair."
+        }
+      ]
+    },
+    {
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "eye",
+      "shortMeaning": "eye",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "只"
+          },
+          " (一只眼睛, one eye) or ",
+          {
+            "pattern": "双"
+          },
+          " (一双大眼睛, a pair of big eyes)."
+        ],
+        "Note the neutral tone on the second syllable: yǎnjing (not yǎnjīng).",
+        "Do not confuse with 眼镜 (yǎnjìng, eyeglasses), which has a 4th-tone second syllable."
+      ],
+      "examples": [
+        {
+          "zh": "这只小猫的眼睛又大又亮，非常可爱。",
+          "pinyin": "Zhè zhī xiǎomāo de yǎnjing yòu dà yòu liàng, fēicháng kě'ài.",
+          "en": "This kitten's eyes are big and bright—very cute."
+        },
+        {
+          "zh": "看电脑看了很长时间，我的眼睛有点儿累。",
+          "pinyin": "Kàn diànnǎo kàn le hěn cháng shíjiān, wǒ de yǎnjing yǒudiǎnr lèi.",
+          "en": "After looking at the computer for a long time, my eyes are a little tired."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "旅游 · 觉得 · 最 · 为什么 · 也 · 运动 · 踢足球 · 一起 · 要 · 新 · 它 · 眼睛"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "九月去北京",
+            {
+              "blank": ""
+            },
+            "最好，天气很舒服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "这家店的菜很好吃。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "在所有水果里，我",
+            {
+              "blank": ""
+            },
+            "喜欢吃苹果。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你今天",
+            {
+              "blank": ""
+            },
+            "没去上课？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我喜欢喝茶，我哥哥",
+            {
+              "blank": ""
+            },
+            "喜欢喝茶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你平时最喜欢做什么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "星期天下午，他们常去操场",
+            {
+              "blank": ""
+            },
+            "，一踢就是两个小时。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "晚上我们",
+            {
+              "blank": ""
+            },
+            "去吃中国菜吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "服务员，我",
+            {
+              "blank": ""
+            },
+            "一杯热茶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我昨天在商店买了一件",
+            {
+              "blank": ""
+            },
+            "衣服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我家有一只小猫，",
+            {
+              "blank": ""
+            },
+            "非常可爱。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "看了很久电脑，我的",
+            {
+              "blank": ""
+            },
+            "有点儿累。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "旅游（九月去北京旅游最好…… September is the best time to travel to Beijing…）",
+            "觉得（我觉得这家店的菜很好吃。 I think the food at this restaurant is very delicious.）",
+            "最（……我最喜欢吃苹果。 …I like eating apples the most.）",
+            "为什么（你今天为什么没去上课？ Why didn't you go to class today?）",
+            "也（……我哥哥也喜欢喝茶。 …my older brother also likes drinking tea.）",
+            "运动（你平时最喜欢做什么运动？ What sport/exercise do you usually like doing most?）",
+            "踢足球（……他们常去操场踢足球，一踢就是两个小时。 …they often go to the sports field to play football, and once they start they play for two hours.）",
+            "一起（晚上我们一起去吃中国菜吧。 Let's go eat Chinese food together tonight.）",
+            "要（服务员，我要一杯热茶。 Waiter, I'd like a cup of hot tea.）",
+            "新（……买了一件新衣服。 …bought a new piece of clothing.）",
+            "它（……它非常可爱。 …it is very cute.）",
+            "眼睛（……我的眼睛有点儿累。 …my eyes are a little tired.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “September is the best time to travel to Beijing.”",
+        "Translate into Chinese: “Why didn't you go to school today?”",
+        "Translate into Chinese: “Let's play football together tomorrow afternoon.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我觉得今天不冷也不热。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这只小猫的眼睛又大又亮。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我妹妹（　）喜欢吃苹果。"
+          },
+          " A. 也　B. 它　C. 新"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "他买了一本（　）书。"
+          },
+          " A. 最　B. 新　C. 要"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "在所有运动里，我（　）喜欢踢足球。"
+          },
+          " A. 最　B. 为什么　C. 一起"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我家有一只小狗，（　）今年两岁了。"
+          },
+          " A. 它　B. 觉得　C. 眼睛"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "我喜欢喝茶，我朋友喜欢喝茶也。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "九月去北京旅游最好。",
+          "你今天为什么没去学校？",
+          "明天下午我们一起踢足球吧。",
+          "I think today is neither cold nor hot.",
+          "This kitten's eyes are big and bright.",
+          "A. 也（也 goes before the verb 喜欢）",
+          "B. 新（新书 = new book）",
+          "A. 最（最喜欢 = like the most）",
+          "A. 它（它 refers to an animal, 小狗）",
+          "我喜欢喝茶，我朋友也喜欢喝茶。（也 always comes before the verb, never at the end of a sentence.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小王",
+          "text": [
+            "你今年想去哪里",
+            {
+              "blank": "（1）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我",
+            {
+              "blank": "（2）"
+            },
+            "去北京。你",
+            {
+              "blank": "（3）"
+            },
+            "几月去北京",
+            {
+              "blank": "（4）"
+            },
+            "好？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "九月很舒服，天气不冷",
+            {
+              "blank": "（5）"
+            },
+            "不热。"
+          ]
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "那我们九月",
+            {
+              "blank": "（6）"
+            },
+            "去，好吗？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "好啊！对了，今天下午你做什么？"
+        },
+        {
+          "speaker": "小李",
+          "text": [
+            "我去公园",
+            {
+              "blank": "（7）"
+            },
+            "，和朋友",
+            {
+              "blank": "（8）"
+            },
+            "。你来吗？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": "我今天买了一双新鞋，正好去试试！"
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "旅游 · 要 · 觉得 · 最 · 也 · 一起 · 运动 · 踢足球"
+        },
+        ". Then answer: ",
+        {
+          "zh": "为什么小王说九月去北京最好？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）旅游　（2）要　（3）觉得　（4）最　（5）也　（6）一起　（7）运动　（8）踢足球"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为九月北京的天气不冷也不热。"
+          },
+          "Because in September the weather in Beijing is neither cold nor hot."
+        ]
+      }
+    }
+  ]
+}

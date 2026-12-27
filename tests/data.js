@@ -44,13 +44,30 @@ export function levelWordCount(levelId = defaultLevelId) {
   return chapters(levelId).reduce((n, c) => n + c.words.length, 0);
 }
 
-// Distinct hanzi of the level, matching the site: the all-words and flagged decks and the
-// landing "Review all ... words (N)" count show a repeated hanzi only once (first occurrence).
+export function normPinyin(p) {
+  return String(p || "").trim().toLowerCase();
+}
+
+// Hanzi taught with more than one distinct pinyin in the level (Level 2 长: cháng and zhǎng).
+export function homographsOf(levelId = defaultLevelId) {
+  const readings = new Map();
+  for (const w of levelWords(levelId)) {
+    const hz = String(w.hanzi || "").trim();
+    if (!hz) continue;
+    if (!readings.has(hz)) readings.set(hz, new Set());
+    readings.get(hz).add(normPinyin(w.pinyin));
+  }
+  return new Set([...readings].filter(([, set]) => set.size > 1).map(([hz]) => hz));
+}
+
+// Distinct words of the level, matching the site: the all-words and flagged decks and the
+// landing "Review all ... words (N)" count show a repeated hanzi with the same pinyin only once
+// (first occurrence), while a homograph keeps one entry per reading. Deduplicated by (hanzi, normPinyin).
 export function levelUniqueWordCount(levelId = defaultLevelId) {
   const seen = new Set();
   for (const w of levelWords(levelId)) {
     const hz = String(w.hanzi || "").trim();
-    if (hz) seen.add(hz);
+    if (hz) seen.add(hz + "\0" + normPinyin(w.pinyin));
   }
   return seen.size;
 }

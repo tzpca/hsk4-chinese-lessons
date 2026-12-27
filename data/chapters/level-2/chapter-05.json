@@ -1,0 +1,831 @@
+{
+  "schemaVersion": 2,
+  "id": "05",
+  "title": "就买这件吧 (Let's Just Buy This One)",
+  "words": [
+    {
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "outside",
+      "shortMeaning": "outside",
+      "usage": [
+        [
+          "Refers to the outdoor area or the exterior of a place: ",
+          {
+            "pattern": "在外面"
+          },
+          " (outside), 外面很冷 (It's cold outside)."
+        ],
+        "Common collocations: 去外面吃饭 (go eat out), 房间外面 (outside the room).",
+        "Opposite is 里面 (inside)."
+      ],
+      "examples": [
+        {
+          "zh": "外面下雨了，我们今天在家吃饭吧。",
+          "pinyin": "Wàimiàn xiàyǔ le, wǒmen jīntiān zài jiā chīfàn ba.",
+          "en": "It's raining outside; let's eat at home today."
+        },
+        {
+          "zh": "房间里有点儿热，我们去外面走走吧。",
+          "pinyin": "Fángjiān lǐ yǒudiǎnr rè, wǒmen qù wàimiàn zǒuzou ba.",
+          "en": "It's a bit warm in the room; let's go walk outside."
+        }
+      ]
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to intend, to plan; to prepare",
+      "shortMeaning": "to plan; to prepare",
+      "usage": [
+        [
+          "Before a verb, means 'to plan / intend to': ",
+          {
+            "pattern": "准备 + verb"
+          },
+          " (准备去旅游, 准备买衣服)."
+        ],
+        [
+          "Before a noun, means 'to prepare': ",
+          {
+            "pattern": "准备晚饭"
+          },
+          " (prepare dinner), 准备考试 (prepare for an exam)."
+        ],
+        "Common completion phrase: 准备好了 (all ready)."
+      ],
+      "examples": [
+        {
+          "zh": "你周末准备做什么？",
+          "pinyin": "Nǐ zhōumò zhǔnbèi zuò shénme?",
+          "en": "What do you plan to do this weekend?"
+        },
+        {
+          "zh": "妈妈正在厨房准备晚饭呢。",
+          "pinyin": "Māma zhèngzài chúfáng zhǔnbèi wǎnfàn ne.",
+          "en": "Mum is preparing dinner in the kitchen right now."
+        }
+      ]
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "used to indicate a conclusion or resolution; just, then",
+      "shortMeaning": "just, then",
+      "usage": [
+        [
+          "Expresses a decision made on the spot: ",
+          {
+            "pattern": "就 + verb + 吧"
+          },
+          " (就买这件吧, 就吃鱼吧)."
+        ],
+        "Always placed right before the verb, never before the subject.",
+        "Also used for emphasis or earliness: 他七点就来了 (He came as early as seven)."
+      ],
+      "examples": [
+        {
+          "zh": "这件衣服颜色不错，也不贵，就买这件吧。",
+          "pinyin": "Zhè jiàn yīfu yánsè búcuò, yě bú guì, jiù mǎi zhè jiàn ba.",
+          "en": "This piece of clothing is a nice color and not expensive—let's just buy this one."
+        },
+        {
+          "zh": "今天不想做饭，我们就在外面吃吧。",
+          "pinyin": "Jīntiān bù xiǎng zuòfàn, wǒmen jiù zài wàimiàn chī ba.",
+          "en": "I don't feel like cooking today; let's just eat out."
+        }
+      ]
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "fish",
+      "shortMeaning": "fish",
+      "usage": [
+        [
+          "Measure word for whole fish is ",
+          {
+            "pattern": "条"
+          },
+          ": 一条鱼 (one fish)."
+        ],
+        "Common everyday dishes and phrases: 吃鱼 (eat fish), 做鱼 (cook fish), 鱼汤 (fish soup).",
+        "In Chinese culture, 鱼 (yú) sounds like 余 (surplus), so fish is a favorite New Year dish."
+      ],
+      "examples": [
+        {
+          "zh": "这家饭馆的鱼做得非常好吃。",
+          "pinyin": "Zhè jiā fànguǎn de yú zuò de fēicháng hǎochī.",
+          "en": "The fish at this restaurant is cooked deliciously."
+        },
+        {
+          "zh": "爸爸今天去超市买了一条新鲜的鱼。",
+          "pinyin": "Bàba jīntiān qù chāoshì mǎi le yì tiáo xīnxiān de yú.",
+          "en": "Dad went to the supermarket today and bought a fresh fish."
+        }
+      ]
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "modal particle used at the end of a sentence to indicate a suggestion, request, or consultation",
+      "shortMeaning": "suggestion particle",
+      "usage": [
+        [
+          "Softens a suggestion into 'let's…' or 'how about…': ",
+          {
+            "pattern": "我们走吧！"
+          },
+          " (Let's go!), 就买这件吧 (Let's just buy this one)."
+        ],
+        "Used at the end of a statement to seek confirmation: 你是王老师吧？ (You're Teacher Wang, right?).",
+        "Always pronounced in the neutral tone: ba."
+      ],
+      "examples": [
+        {
+          "zh": "外面太热了，我们在家喝茶吧。",
+          "pinyin": "Wàimiàn tài rè le, wǒmen zài jiā hē chá ba.",
+          "en": "It's too hot outside; let's drink tea at home."
+        },
+        {
+          "zh": "你累了一天，早点儿休息吧。",
+          "pinyin": "Nǐ lèi le yì tiān, zǎodiǎnr xiūxi ba.",
+          "en": "You've been tired all day—get some rest early."
+        }
+      ]
+    },
+    {
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for clothes (upper-body garments) and other items",
+      "shortMeaning": "item (clothes/matters)",
+      "usage": [
+        [
+          "Used for tops, coats, and general clothes: ",
+          {
+            "pattern": "一件衣服"
+          },
+          ", 这件衬衫 (this shirt), 那件外套 (that coat)."
+        ],
+        "Also used for matters/things and luggage: 一件事 (one matter), 一件行李 (a piece of luggage).",
+        "Note: trousers/skirts use 条 (一条裤子, 一条裙子), not 件。"
+      ],
+      "examples": [
+        {
+          "zh": "我昨天在商店买了两件新衣服。",
+          "pinyin": "Wǒ zuótiān zài shāngdiàn mǎi le liǎng jiàn xīn yīfu.",
+          "en": "I bought two new pieces of clothing at the store yesterday."
+        },
+        {
+          "zh": "这件红色的衣服真好看，你试一下吧。",
+          "pinyin": "Zhè jiàn hóngsè de yīfu zhēn hǎokàn, nǐ shì yíxià ba.",
+          "en": "This red piece of clothing is really nice; try it on."
+        }
+      ]
+    },
+    {
+      "hanzi": "还",
+      "pinyin": "hái",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "passably, fairly, rather; still",
+      "shortMeaning": "fairly; still",
+      "usage": [
+        [
+          "Before positive adjectives, means 'passably / fairly / pretty': ",
+          {
+            "pattern": "还可以"
+          },
+          " (not bad), ",
+          {
+            "pattern": "还不错"
+          },
+          " (pretty good), 还好 (okay)."
+        ],
+        "Also means 'still' (他还在公司) or 'in addition' (我还想买一本书).",
+        "Always placed before the verb or adjective."
+      ],
+      "examples": [
+        {
+          "zh": "今天的考试我觉得还可以，不太难。",
+          "pinyin": "Jīntiān de kǎoshì wǒ juéde hái kěyǐ, bú tài nán.",
+          "en": "I thought today's exam was okay—not too hard."
+        },
+        {
+          "zh": "这家店的咖啡还不错，价格也不贵。",
+          "pinyin": "Zhè jiā diàn de kāfēi hái búcuò, jiàgé yě bú guì.",
+          "en": "The coffee at this shop is pretty good, and the price isn't expensive either."
+        }
+      ]
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "pos": [
+        "adjective",
+        "verb"
+      ],
+      "meaning": "not bad, passable; can, may",
+      "shortMeaning": "not bad; can, may",
+      "usage": [
+        [
+          "As an adjective (often with 还), means 'passable / not bad': ",
+          {
+            "pattern": "还可以"
+          },
+          " (pretty okay, not bad)."
+        ],
+        [
+          "As a modal verb, asks or grants permission: ",
+          {
+            "pattern": "我可以进来吗？"
+          },
+          " (May I come in?)."
+        ],
+        "In this chapter, pay special attention to the everyday comment 还可以 ('not bad / okay')."
+      ],
+      "examples": [
+        {
+          "zh": "这件衣服的大小还可以，就是颜色有点儿深。",
+          "pinyin": "Zhè jiàn yīfu de dàxiǎo hái kěyǐ, jiùshì yánsè yǒudiǎnr shēn.",
+          "en": "The size of this piece of clothing is okay, just the color is a bit dark."
+        },
+        {
+          "zh": "请问，我可以坐在这里吗？",
+          "pinyin": "Qǐngwèn, wǒ kěyǐ zuò zài zhèlǐ ma?",
+          "en": "Excuse me, may I sit here?"
+        }
+      ]
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "pretty good, not bad",
+      "shortMeaning": "pretty good",
+      "usage": [
+        [
+          "Literally 'not wrong', used as a warm compliment meaning 'pretty good / nice': ",
+          {
+            "pattern": "真不错"
+          },
+          ", ",
+          {
+            "pattern": "还不错"
+          },
+          "."
+        ],
+        "Common before nouns with 的: 一个不错的主意 (a pretty good idea), 一家不错的饭馆。",
+        "Note tone sandhi: 不 changes to 2nd tone (bú) before 4th-tone cuò."
+      ],
+      "examples": [
+        {
+          "zh": "你写的汉字真不错，越来越好看了！",
+          "pinyin": "Nǐ xiě de Hànzì zhēn búcuò, yuèláiyuè hǎokàn le!",
+          "en": "The Chinese characters you write are really good—they're getting nicer and nicer!"
+        },
+        {
+          "zh": "今天天气不错，我们去公园运动吧。",
+          "pinyin": "Jīntiān tiānqì búcuò, wǒmen qù gōngyuán yùndòng ba.",
+          "en": "The weather is pretty nice today; let's go exercise in the park."
+        }
+      ]
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "test, exam; to take an exam",
+      "shortMeaning": "test, exam",
+      "usage": [
+        [
+          "As a noun: ",
+          {
+            "pattern": "汉语考试"
+          },
+          " (Chinese exam), 准备考试 (prepare for an exam)."
+        ],
+        [
+          "As a verb: ",
+          {
+            "pattern": "明天考试"
+          },
+          " (have an exam tomorrow), 考得不错 (did well on the exam)."
+        ],
+        "Measure word for an exam as a noun is 次 (一次考试) or 场。"
+      ],
+      "examples": [
+        {
+          "zh": "下星期一我们有汉语考试，我这几天在好好复习。",
+          "pinyin": "Xià xīngqīyī wǒmen yǒu Hànyǔ kǎoshì, wǒ zhè jǐ tiān zài hǎohǎo fùxí.",
+          "en": "Next Monday we have a Chinese exam, so I've been reviewing carefully these past few days."
+        },
+        {
+          "zh": "今天的考试不难，我觉得考得还不错。",
+          "pinyin": "Jīntiān de kǎoshì bù nán, wǒ juéde kǎo de hái búcuò.",
+          "en": "Today's exam wasn't hard; I think I did pretty well."
+        }
+      ]
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "meaning",
+      "shortMeaning": "meaning",
+      "usage": [
+        [
+          "Asking what a word or sentence means: ",
+          {
+            "pattern": "……是什么意思？"
+          },
+          " (What does … mean?)."
+        ],
+        "Also appears in common expressions: 有意思 (interesting), 不好意思 (excuse me / embarrassed).",
+        "Note the neutral tone on the second syllable: yìsi."
+      ],
+      "examples": [
+        {
+          "zh": "请问，这个词是什么意思？",
+          "pinyin": "Qǐngwèn, zhège cí shì shénme yìsi?",
+          "en": "Excuse me, what does this word mean?"
+        },
+        {
+          "zh": "我明白你的意思了，明天我一定早点儿到。",
+          "pinyin": "Wǒ míngbai nǐ de yìsi le, míngtiān wǒ yídìng zǎodiǎnr dào.",
+          "en": "I understand what you mean; I'll definitely arrive a little earlier tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "coffee",
+      "shortMeaning": "coffee",
+      "usage": [
+        [
+          "Measure word is ",
+          {
+            "pattern": "杯"
+          },
+          ": 一杯咖啡 (a cup of coffee), 热咖啡 (hot coffee)."
+        ],
+        "A loanword from English 'coffee', both syllables 1st tone: kāfēi.",
+        "Common phrases: 喝咖啡 (drink coffee), 咖啡馆 / 咖啡店 (café / coffee shop)."
+      ],
+      "examples": [
+        {
+          "zh": "我每天早上上班以前都要喝一杯咖啡。",
+          "pinyin": "Wǒ měi tiān zǎoshang shàngbān yǐqián dōu yào hē yì bēi kāfēi.",
+          "en": "Every morning before going to work, I want to drink a cup of coffee."
+        },
+        {
+          "zh": "晚上喝太多咖啡对睡眠不好。",
+          "pinyin": "Wǎnshang hē tài duō kāfēi duì shuìmián bù hǎo.",
+          "en": "Drinking too much coffee at night is not good for sleep."
+        }
+      ]
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "to, for, toward (used before a noun or pronoun)",
+      "shortMeaning": "to, for (prep.)",
+      "usage": [
+        [
+          "Introduces the target affected by an action or quality: ",
+          {
+            "pattern": "对 + noun + 很好 / 不好"
+          },
+          " (对身体好, 对学习有帮助)."
+        ],
+        [
+          "Also used with people: ",
+          {
+            "pattern": "对我很好"
+          },
+          " (very kind to me), 对大家说 (say to everyone)."
+        ],
+        "Note: 对 also means 'correct' as an adjective, but here it is the preposition 'to / for'."
+      ],
+      "examples": [
+        {
+          "zh": "每天跑步对身体非常好。",
+          "pinyin": "Měi tiān pǎobù duì shēntǐ fēicháng hǎo.",
+          "en": "Jogging every day is very good for your health."
+        },
+        {
+          "zh": "王老师对每个学生都非常耐心。",
+          "pinyin": "Wáng lǎoshī duì měi gè xuésheng dōu fēicháng nàixīn.",
+          "en": "Teacher Wang is very patient with every student."
+        }
+      ]
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "after, afterwards, later",
+      "shortMeaning": "after, later",
+      "usage": [
+        [
+          "Placed AFTER a time or event (unlike English 'after'): ",
+          {
+            "pattern": "Event / Time + 以后"
+          },
+          " (下课以后, 吃饭以后, 两天以后)."
+        ],
+        "Used alone at the start of a sentence, means 'in the future / later': 以后我要少喝咖啡。",
+        "Opposite is 以前 (before, previously)."
+      ],
+      "examples": [
+        {
+          "zh": "下午下课以后，我们一起去喝咖啡吧。",
+          "pinyin": "Xiàwǔ xiàkè yǐhòu, wǒmen yìqǐ qù hē kāfēi ba.",
+          "en": "After class ends this afternoon, let's go drink coffee together."
+        },
+        {
+          "zh": "以后我要每天少喝一点儿咖啡，多喝水。",
+          "pinyin": "Yǐhòu wǒ yào měi tiān shǎo hē yìdiǎnr kāfēi, duō hē shuǐ.",
+          "en": "From now on, I want to drink a little less coffee and more water every day."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "intro": [
+        "Choose the best word for each blank: ",
+        {
+          "zh": "外面 · 准备 · 就 · 鱼 · 吧 · 件 · 还 · 可以 · 不错 · 考试 · 意思 · 咖啡 · 对 · 以后"
+        },
+        ". Each word is used once."
+      ],
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "",
+            {
+              "blank": ""
+            },
+            "下雨了，我们今天在家吃饭，不出去了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个周末你",
+            {
+              "blank": ""
+            },
+            "去哪里玩？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这件衣服很合适，我们",
+            {
+              "blank": ""
+            },
+            "买这件吧。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈在超市买了一条新鲜的",
+            {
+              "blank": ""
+            },
+            "，晚上给我们做菜。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "时间不早了，我们快回家",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我昨天在商店买了两",
+            {
+              "blank": ""
+            },
+            "新衣服。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他汉语说得",
+            {
+              "blank": ""
+            },
+            "行，日常交流没问题。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，我",
+            {
+              "blank": ""
+            },
+            "坐在这里吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你写的汉字真",
+            {
+              "blank": ""
+            },
+            "，老师表扬你了！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下星期一我们有汉语",
+            {
+              "blank": ""
+            },
+            "，我这几天要好好复习。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请问，这个词是什么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我每天早上上班以前都要喝一杯热",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "多吃水果和多运动",
+            {
+              "blank": ""
+            },
+            "身体非常好。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下午下课",
+            {
+              "blank": ""
+            },
+            "，我们一起去书店吧。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "外面（外面下雨了…… It's raining outside…）",
+            "准备（这个周末你准备去哪里玩？ Where do you plan to go this weekend?）",
+            "就（……我们就买这件吧。 …let's just buy this one.）",
+            "鱼（……买了一条新鲜的鱼…… …bought a fresh fish…）",
+            "吧（……我们快回家吧！ …let's hurry home!）",
+            "件（……买了两件新衣服。 …bought two new pieces of clothing.）",
+            "还（他汉语说得还行…… His Chinese is passable…）",
+            "可以（请问，我可以坐在这里吗？ Excuse me, may I sit here?）",
+            "不错（你写的汉字真不错…… The Chinese characters you write are really good…）",
+            "考试（下星期一我们有汉语考试…… Next Monday we have a Chinese exam…）",
+            "意思（请问，这个词是什么意思？ Excuse me, what does this word mean?）",
+            "咖啡（……喝一杯热咖啡。 …drink a cup of hot coffee.）",
+            "对（……对身体非常好。 …is very good for your health.）",
+            "以后（下午下课以后…… After class ends this afternoon…）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Let's just buy this piece of clothing.”",
+        "Translate into Chinese: “What does this word mean?”",
+        "Translate into Chinese: “After class ends, let's go drink coffee together.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "每天跑步对身体非常好。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "今天的考试我觉得还可以，不太难。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我买了一（　）新外套。"
+          },
+          " A. 件　B. 条　C. 杯"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "吃晚饭（　），我们去公园走走吧。"
+          },
+          " A. 以后　B. 外面　C. 意思"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这家饭馆的菜真（　），下次还来吃。"
+          },
+          " A. 不错　B. 准备　C. 对"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "晚上喝太多（　）对睡眠不好。"
+          },
+          " A. 咖啡　B. 考试　C. 鱼"
+        ],
+        [
+          "Correct the mistake: ",
+          {
+            "zh": "以后下课，我去图书馆看书。"
+          },
+          " Write the correct sentence."
+        ]
+      ],
+      "answers": {
+        "list": [
+          "就买这件衣服吧。",
+          "这个词是什么意思？",
+          "下课以后，我们一起去喝咖啡吧。",
+          "Jogging every day is very good for your health.",
+          "I thought today's exam was okay—not too difficult.",
+          "A. 件（一件外套 = a coat）",
+          "A. 以后（吃晚饭以后 = after eating dinner）",
+          "A. 不错（真不错 = really good）",
+          "A. 咖啡（喝咖啡 = drink coffee）",
+          "下课以后，我去图书馆看书。（以后 goes AFTER the event, never before it.）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小丽",
+          "text": [
+            "今天下午",
+            {
+              "blank": "（1）"
+            },
+            "考完了，你觉得怎么样？"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            {
+              "blank": "（2）"
+            },
+            {
+              "blank": "（3）"
+            },
+            "，不算太难。今天晚上你",
+            {
+              "blank": "（4）"
+            },
+            "做什么？"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            {
+              "blank": "（5）"
+            },
+            "不下雨了，我想去商店买一",
+            {
+              "blank": "（6）"
+            },
+            "新衣服，然后去吃晚饭。"
+          ]
+        },
+        {
+          "speaker": "小王",
+          "text": [
+            "学校旁边新开了一家饭馆，那里的",
+            {
+              "blank": "（7）"
+            },
+            "做得真",
+            {
+              "blank": "（8）"
+            },
+            "，我们",
+            {
+              "blank": "（9）"
+            },
+            "去那里吃吧！"
+          ]
+        },
+        {
+          "speaker": "小丽",
+          "text": [
+            "好啊！吃完饭",
+            {
+              "blank": "（10）"
+            },
+            "，我们再去喝杯茶。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "考试 · 还 · 可以 · 准备 · 外面 · 件 · 鱼 · 不错 · 就 · 以后"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小丽和小王今天晚上准备做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）考试　（2）还　（3）可以　（4）准备　（5）外面　（6）件　（7）鱼　（8）不错　（9）就　（10）以后"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小丽先去买一件新衣服，然后他们一起去学校旁边新开的饭馆吃鱼，吃完饭以后再去喝茶。"
+          },
+          "Xiao Li will first go buy a new piece of clothing, then they will go together to the new restaurant next to the school to eat fish, and after dinner they will go have tea."
+        ]
+      }
+    }
+  ]
+}

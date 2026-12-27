@@ -79,31 +79,41 @@
     return String((word && word.hanzi) || "").trim();
   }
 
+  var homographs = {};       /* { [hanzi]: true } for hanzi taught with more than one pinyin in this level */
+
+  function makeCard(w, chapterId) {
+    var hz = hanziOf(w);
+    return { word: w, chapterId: chapterId, hanzi: hz, flagId: H.wordFlagId(hz, w && w.pinyin, homographs) };
+  }
+
   function chapterCards(id) {
     var c = findChapter(id);
     if (!c) return [];
     return c.chapter.words.map(function (w) {
-      return { word: w, chapterId: id, hanzi: hanziOf(w) };
+      return makeCard(w, id);
     });
   }
 
-  /* Every word of the level, chapters in manifest order; a repeated hanzi appears once (first occurrence). */
+  /* Every word of the level, chapters in manifest order; a repeated hanzi with the same pinyin
+     appears once (first occurrence). A homograph (same hanzi, different pinyin) keeps one card per reading. */
   function levelCards() {
     var seen = {};
     var out = [];
     chapters.forEach(function (c) {
       c.chapter.words.forEach(function (w) {
         var hz = hanziOf(w);
-        if (!hz || seen[hz]) return;
-        seen[hz] = true;
-        out.push({ word: w, chapterId: c.entry.id, hanzi: hz });
+        if (!hz) return;
+        var card = makeCard(w, c.entry.id);
+        if (seen[card.flagId]) return;
+        seen[card.flagId] = true;
+        out.push(card);
       });
     });
     return out;
   }
 
   function flaggedCards() {
-    return levelCards().filter(function (c) { return H.isFlagged(levelId, c.hanzi); });
+    return levelCards().filter(function (c) { return H.isFlagged(levelId, c.flagId); });
   }
 
   function flaggedCount() {
@@ -242,7 +252,7 @@
   }
 
   function flagButton(card) {
-    var on = H.isFlagged(levelId, card.hanzi);
+    var on = H.isFlagged(levelId, card.flagId);
     return el("button", { type: "button", class: "flag-btn", "aria-pressed": on ? "true" : "false" },
       on ? "★ Flagged for review" : "☆ Flag for review");
   }
@@ -451,8 +461,8 @@
   function toggleFlag() {
     if (!cards.length) return;
     var card = cards[index];
-    var wasFlagged = H.isFlagged(levelId, card.hanzi);
-    H.setFlag(levelId, card.hanzi, !wasFlagged);
+    var wasFlagged = H.isFlagged(levelId, card.flagId);
+    H.setFlag(levelId, card.flagId, !wasFlagged);
     if (deck === "flagged" && wasFlagged) {
       /* The card leaves the deck; the following card (or the new last card) takes its place, front up. */
       flipped = false;
@@ -590,7 +600,7 @@
     var after = buildDeck();
     var shown = after[Math.min(index, after.length - 1)] || null;
     /* If the word displayed at the current position changes, the new card starts on the front. */
-    if (!before || !shown || before.hanzi !== shown.hanzi || before.chapterId !== shown.chapterId) flipped = false;
+    if (!before || !shown || before.flagId !== shown.flagId || before.chapterId !== shown.chapterId) flipped = false;
     rerender(null);
   }
 
@@ -639,6 +649,7 @@
         });
       })).then(function (loaded) {
         chapters = loaded;
+        homographs = H.homographsOf(chapters);
         resolveDeck();
         index = 0;
         flipped = false;

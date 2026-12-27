@@ -147,7 +147,8 @@
   }
 
   /* Flags ("Flag for review"), shared by the home page and the flash card page.
-     Stored in localStorage["chinese-lessons.flags"] as { "<levelId>:<hanzi>": true }.
+     Stored in localStorage["chinese-lessons.flags"] as { "<levelId>:<hanzi>": true },
+     or { "<levelId>:<hanzi>:<pinyin>": true } for a homograph (see wordFlagId).
      If storage is unavailable, flags live in memory for the current page visit. */
   var FLAGS_KEY = "chinese-lessons.flags";
   var memoryFlags = null;
@@ -236,6 +237,45 @@
     return { present: id !== "", id: id };
   }
 
+  /* Homographs: a hanzi taught with more than one distinct pinyin in the same level
+     (Level 2 长 cháng "long" and zhǎng "to grow"). Such words are kept as separate
+     flash cards and flags; a repeated hanzi with the same pinyin (Level 4 省 shěng)
+     stays one card with the plain "<levelId>:<hanzi>" key. */
+  function normPinyin(p) {
+    return String(p || "").trim().toLowerCase();
+  }
+
+  function wordsOf(c) {
+    if (!c) return [];
+    if (Array.isArray(c.words)) return c.words;
+    if (c.chapter && Array.isArray(c.chapter.words)) return c.chapter.words;
+    return [];
+  }
+
+  /* chapters: array of { words } or { chapter: { words } }. Returns { [hanzi]: true }. */
+  function homographsOf(chapters) {
+    var readings = {};
+    (Array.isArray(chapters) ? chapters : []).forEach(function (c) {
+      wordsOf(c).forEach(function (w) {
+        var hz = String((w && w.hanzi) || "").trim();
+        if (!hz) return;
+        if (!readings[hz]) readings[hz] = {};
+        readings[hz][normPinyin(w.pinyin)] = true;
+      });
+    });
+    var out = {};
+    Object.keys(readings).forEach(function (hz) {
+      if (Object.keys(readings[hz]).length > 1) out[hz] = true;
+    });
+    return out;
+  }
+
+  /* Identity of a word within its level, used for deduplication and as the flag id. */
+  function wordFlagId(hanzi, pinyin, homographs) {
+    var hz = String(hanzi || "").trim();
+    return homographs && homographs[hz] ? hz + ":" + normPinyin(pinyin) : hz;
+  }
+
   window.ChineseLessons = {
     el: el,
     append: append,
@@ -256,6 +296,9 @@
     readFlags: readFlags,
     isFlagged: isFlagged,
     setFlag: setFlag,
+    normPinyin: normPinyin,
+    homographsOf: homographsOf,
+    wordFlagId: wordFlagId,
     levelUrl: levelUrl,
     defaultLevel: defaultLevel,
     findLevel: findLevel,

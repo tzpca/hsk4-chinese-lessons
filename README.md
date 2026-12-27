@@ -1,8 +1,10 @@
 # Chinese Lessons
 
-A small static website of ongoing Mandarin Chinese practice lessons, hosted on GitHub Pages. Lessons are organised by level; Level 4 is the first level with chapters.
+A small static website of ongoing Mandarin Chinese practice lessons, hosted on GitHub Pages. Lessons are organised by level. Level 2 and Level 4 are available; Level 2 currently has Chapters 1 to 5 (70 words).
 
 - Site: https://tzpca.github.io/hsk4-chinese-lessons/
+- Level 2: https://tzpca.github.io/hsk4-chinese-lessons/index.html?level=2
+- Level 2 Chapter 1: https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?level=2&chapter=01
 - Level 4: https://tzpca.github.io/hsk4-chinese-lessons/index.html?level=4
 - Level 4 Chapter 1: https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?level=4&chapter=01
   (the older URLs https://tzpca.github.io/hsk4-chinese-lessons/lesson.html?chapter=01 and https://tzpca.github.io/hsk4-chinese-lessons/lessons/chapter-01.html still work and open the same chapter)
@@ -15,7 +17,7 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 
 - All lesson content lives in JSON files under `data/`. `data/index.json` is the manifest: the site text, the default level, and the ordered list of levels, each with its ordered list of chapters. Each chapter has its own file inside its level's folder, e.g. `data/chapters/level-4/chapter-01.json`.
 - `index.html` (home page) and `lesson.html` (the single lesson page) are HTML shells. Plain JavaScript in the browser (`assets/common.js`, `assets/index.js`, `assets/lesson.js`) fetches the JSON and builds the page.
-- The home page shows a level selector. Choosing a level opens `index.html?level=<level>` and lists that level's chapters. `index.html` without `?level=` shows the default level (`4`).
+- The home page shows a level selector with one pill per level, in manifest order (**Level 2 | Level 4**). Choosing a level opens `index.html?level=<level>` and lists that level's chapters. The current level's pill is highlighted. `index.html` without `?level=` shows the default level (`4`).
 - A lesson URL is `lesson.html?level=<level>&chapter=<NN>`. A URL without `?level=` (for example the older `lesson.html?chapter=01`) uses the default level.
 - There is no build step, framework or backend. GitHub Pages serves the files as-is.
 - Search engines are asked not to index the site: every HTML page has `<meta name="robots" content="noindex, nofollow">`, and `robots.txt` at the repository root disallows all crawling. See [DESIGN.md](DESIGN.md) for why the meta tag is the primary mechanism on a GitHub Pages project site.
@@ -23,6 +25,7 @@ Every word card also has a collapsible **Stroke order & writing practice** panel
 - A chapter can include an optional **Dialogues** section, shown after the word cards and before Practice Exercises. Each dialogue line is shown in Chinese characters, pinyin and English, and the chapter's study words are highlighted in the Chinese and pinyin (not in the English or the speaker names). Only Level 4 Chapter 1 currently has dialogues.
 - The site header has a small **Pinyin** button ("Pinyin on" / "Pinyin off") on the home page and on lesson pages. Pinyin is on by default. Turning it off hides pinyin completely on the home-page word chips, the chapter word menu, word cards, example sentences and dialogues. The header stays at the top of the window while you scroll, so the button is always within reach. Your choice is remembered in the browser (`localStorage`) across chapters and later visits.
 - **Flash cards**: each lesson page has a "Flash cards for this chapter" link under the word menu and in the bottom navigation, and the home page has a "Flash cards · <level>" panel with "Flagged words (N)" and "Review all <level> words (M)". The flash card page (`flashcards.html`) has three decks: the words of one chapter, the words you flagged for review, and all words of the level (review). The front of a card shows only the characters; tap the card or press **Show answer** to see the back with pinyin, part of speech, meaning, usage notes and example sentences, and use **← Previous** / **Next →** to move through the deck. The Previous / Next buttons and the "Card k of n" counter appear both above and below the card, and on a touch screen you can also swipe left or right on the card to move to the next or previous card. Every card you move to starts on the front, with only the characters showing. The Previous / Next buttons and the "Card k of n" counter appear both above and below the card, and on a touch screen you can also swipe left or right on the card to move to the next or previous card. Every card you move to starts on the front, with only the characters showing. Use **☆ Flag for review** on a card to add it to the flagged deck; flags are remembered in the browser (`localStorage`). The Pinyin button in the header also hides and shows pinyin on the back of the cards. New chapters and levels appear in the flash cards automatically, because the decks are built from the manifest and the chapter files.
+- **Homographs**: if the same characters appear in one level with different pronunciations, they are kept as separate flash cards with separate review flags. Level 2 长 is the example: `cháng` ("long", Chapter 4) and `zhǎng` ("to grow", Chapter 13) will be two cards with the flag keys `2:长:cháng` and `2:长:zhǎng` once Chapter 13 is published. A word repeated with the same pronunciation, such as Level 4 省 (`shěng`, Chapters 13 and 14), stays one card with its existing key `4:省`, so flags saved earlier keep working. Until both readings of 长 are published, Level 2 长 keeps the plain key `2:长`.
 - **Word popovers**: on lesson pages, learning words of the current level that appear in dialogues, usage notes, example sentences and practice exercises (including answer keys) are shown with a subtle dotted underline. Tap or click one (or focus it and press Enter or Space) to see a small card with the characters, pinyin, part of speech, meaning, a short usage note and the source chapter. The card has a "Flag for review" button, shared with the flash cards, and a "Jump to word card" link. On phones the card opens as a bottom sheet. The Pinyin button also hides pinyin in the card.
 - Each lesson starts with an 'In this chapter' word menu. It is a compact grid of numbered word chips (with pinyin on wider screens) inside a collapsible panel that is open by default, so chapters with 30 or more words stay easy to scan on a phone.
 - Because the pages load JSON with `fetch()`, opening the HTML files directly from disk (`file://`) will not show the content. To preview locally, start a static server from the repository root and open http://localhost:8000/ :
@@ -94,6 +97,12 @@ The test files are committed and can be reached by URL on GitHub Pages, but noth
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
+│       ├── level-2/
+│       │   ├── chapter-01.json # Level 2 Chapter 1: 九月去北京旅游最好 (September Is the Best Time to Visit Beijing)
+│       │   ├── chapter-02.json # Level 2 Chapter 2: 我每天六点起床 (I Get Up at Six Every Day)
+│       │   ├── chapter-03.json # Level 2 Chapter 3: 左边那个红色的是我的 (The Red One on the Left Is Mine)
+│       │   ├── chapter-04.json # Level 2 Chapter 4: 这个工作是他帮我介绍的 (He Recommended Me for This Job)
+│       │   └── chapter-05.json # Level 2 Chapter 5: 就买这件吧 (Let's Just Buy This One)
 │       ├── level-4/
 │       │   ├── chapter-01.json # Level 4 Chapter 1: 简单的爱情 (Simple Love)
 │       │   ├── chapter-02.json # Level 4 Chapter 2: 真正的朋友 (True Friends)
