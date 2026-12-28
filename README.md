@@ -40,7 +40,10 @@ See [DESIGN.md](DESIGN.md) for the architecture and the full JSON schema.
 
 ## Testing
 
-The repository has a small [Playwright](https://playwright.dev/) test suite (`tests/`) that drives the real pages in a browser. It is only used for development; the website itself still has no build step and no dependencies.
+The repository uses a two-layer test suite for development (the website itself still has no build step and no runtime dependencies):
+
+1. **Fast Node data check (`scripts/check-data.mjs`)**: zero-dependency check (<1 s locally) that validates `data/index.json`, all chapter JSON schemas and counts, headwords in examples, exercise blanks, multi-sense/homograph tags, `noindex`/`robots.txt`, zero forbidden DOM sinks in `assets/*.js`, and zero old branding. When `BASE_URL` is set, it also fetches live manifest, chapter JSONs, HTML shells, and `robots.txt` and verifies byte-for-byte parity with the local checkout.
+2. **Browser suite (`tests/`, [Playwright](https://playwright.dev/))**: drives the real pages in Chrome across `desktop-1280`, `mobile-390` (`@mobile`), and `mobile-320` (`@small`) with `retries: 0` and `failOnFlakyTests: true`. Lesson pages signal popover completion via `html[data-popovers="ready"]` (or `failed`/`skipped`/`none`).
 
 The suite covers:
 
@@ -54,16 +57,20 @@ The suite covers:
 ### Running the tests
 
 ```bash
-npm ci          # installs `@playwright/test` (no browser download)
-npm test        # starts a local static server under /hsk4-chinese-lessons/ and runs the suite
+npm ci               # installs `@playwright/test` (no browser download)
+npm test             # runs scripts/check-data.mjs first, then Playwright against a local static server
+npm run check:data   # runs the fast Node data check alone (<1 s)
+npm run test:browser # runs Playwright alone (does not run check:data)
 
-# the same suite against the live site:
+# the same two-layer suite against the live site (includes live JSON byte-parity check):
 BASE_URL=https://tzpca.github.io/hsk4-chinese-lessons npm test
 ```
 
 The tests use the installed Google Chrome. If Google Chrome is not installed, run `npx playwright install chromium` once and the suite uses Playwright's Chromium instead (`PW_CHANNEL` or `PW_EXECUTABLE_PATH` can select another browser).
 
 ### Useful commands
+
+Note: running `npx playwright test <file>` directly skips `scripts/check-data.mjs`; use `npm run check:data` or `npm test` to include it.
 
 ```bash
 npx playwright test tests/flashcards.spec.js    # one file

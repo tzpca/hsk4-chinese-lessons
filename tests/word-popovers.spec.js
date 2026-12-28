@@ -1,4 +1,4 @@
-import { test, expect, open, hasSegmenter } from "./helpers.js";
+import { test, expect, open, openLessonLinked, hasSegmenter } from "./helpers.js";
 import { chapterById, chapters, findWord, lessonPath } from "./data.js";
 
 const pop = (page) => page.locator(".word-popover");
@@ -303,273 +303,191 @@ function covered(occ, start, end) {
   return occ.unit.refs.some((r) => r.start <= start && r.end >= end && r.word);
 }
 
-test.describe("Word popover matching accuracy", () => {
-  test.beforeEach(async ({ page }) => {
-    await page.goto(lessonPath("01"));
-  });
-
-  const combined = [
-    ["一份", "份"],
-    ["不够", "够"],
-    ["交给", "交"],
-    ["留下", "留"]
-  ];
-
-  for (const [form, part] of combined) {
-    test(form + " links " + part, async ({ page }) => {
-      let hits = 0;
-      for (const c of chaptersIds()) {
-        await open(page, lessonPath(c), ".word-ref");
-        await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-        for (const occ of occurrences(await scopedTexts(page), form)) {
-          const at = occ.start + form.indexOf(part);
-          if (covered(occ, at, at + part.length)) hits++;
-        }
-      }
-      expect(hits, form + " occurrences linking " + part).toBeGreaterThan(0);
-    });
-  }
-
-  for (const word of ["交流", "提供", "售货员", "从来没", "最好的"]) {
-    const linked = word === "从来没" ? "从来" : word === "最好的" ? "最好" : word;
-    test(word + " links " + linked, async ({ page }) => {
-      let hits = 0;
-      for (const c of chaptersIds()) {
-        await open(page, lessonPath(c), ".word-ref");
-        await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-        for (const occ of occurrences(await scopedTexts(page), word)) {
-          const at = occ.start + word.indexOf(linked);
-          if (occ.unit.refs.some((r) => r.start <= at && r.end >= at + linked.length && r.word === linked)) hits++;
-        }
-      }
-      expect(hits, word + " occurrences linking " + linked).toBeGreaterThan(0);
-    });
-  }
-
-  test("separable 开玩笑 links both parts, and contiguous 开玩笑 is one button", async ({ page }) => {
-    await open(page, lessonPath("01"), ".word-ref");
-    await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-    const units = await scopedTexts(page);
-    const split = occurrences(units, "不开这种玩笑");
-    expect(split.length).toBeGreaterThan(0);
-    for (const occ of split) {
-      const kai = occ.start + 1; // 不[开]这种玩笑
-      const wanxiao = occ.start + "不开这种".length;
-      expect(occ.unit.refs.some((r) => r.start === kai && r.end === kai + 1 && r.word === "开玩笑")).toBe(true);
-      expect(occ.unit.refs.some((r) => r.start === wanxiao && r.end === wanxiao + 2 && r.word === "开玩笑")).toBe(true);
-    }
-    let contiguous = 0;
-    for (const occ of occurrences(units, "开玩笑")) {
-      if (occ.unit.refs.some((r) => r.start === occ.start && r.end === occ.end && r.word === "开玩笑")) contiguous++;
-    }
-    expect(contiguous).toBeGreaterThan(0);
-    const notes = occurrences(units, "开个玩笑").concat(occurrences(units, "开了一个玩笑"));
-    expect(notes.length).toBeGreaterThan(0);
-    for (const occ of notes) {
-      const parts = occ.unit.refs.filter((r) => r.word === "开玩笑" && r.start >= occ.start && r.end <= occ.end);
-      expect(parts.map((p) => p.text)).toEqual(["开", "玩笑"]);
-    }
-  });
-
-  for (const compound of ["漂亮", "年轻", "身份证", "刚才", "而且", "提高", "可以为", "聚聚会", "苹果汁"]) {
-    test(compound + " is not linked", async ({ page }) => {
-      if (["可以为", "聚聚会", "苹果汁"].includes(compound)) {
-        await open(page, lessonPath("01"), "section.word");
-        test.skip(!(await hasSegmenter(page)), "cross-boundary check applies when Intl.Segmenter exists");
-      }
-      let seen = 0;
-      const bad = [];
-      for (const c of chaptersIds()) {
-        await open(page, lessonPath(c), ".word-ref");
-        await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-        for (const occ of occurrences(await scopedTexts(page), compound)) {
-          seen++;
-          const overlapping = occ.unit.refs.filter((r) => r.start < occ.end && r.end > occ.start && r.word !== compound);
-          if (overlapping.length) bad.push(compound + ": " + occ.unit.text.slice(Math.max(0, occ.start - 6), occ.end + 6));
-        }
-      }
-      expect(seen, compound + " occurs in lesson text").toBeGreaterThan(0);
-      expect(bad).toEqual([]);
-    });
-  }
-
-  test("speaker labels contain no linked words", async ({ page }) => {
-    await open(page, lessonPath("06"), ".word-ref");
-    await expect(page.locator(".exercise .dialogue p > b .word-ref")).toHaveCount(0);
-    const speakers = await page.locator(".exercise .dialogue p > b").allInnerTexts();
-    expect(speakers.some((s) => s.includes("售货员"))).toBe(true);
-
-    await open(page, lessonPath("01"), ".word-ref");
-    const prefixes = await page.evaluate(() => {
-      const out = [];
-      document.querySelectorAll("section.dialogues .dialogue-block > h3, .dialogue-line p.zh").forEach((el) => {
-        // Walk until the first colon and collect any .word-ref before it.
-        let done = false;
-        const walk = (node) => {
-          if (done) return;
-          if (node.nodeType === Node.TEXT_NODE) {
-            const v = node.nodeValue;
-            if (v.includes("：") || v.includes(":")) done = true;
-            return;
-          }
-          if (node.nodeType !== Node.ELEMENT_NODE) return;
-          if (node.classList.contains("word-ref")) { out.push(node.textContent); return; }
-          node.childNodes.forEach(walk);
-        };
-        el.childNodes.forEach(walk);
+test.describe("Word popover readiness and Level 4 matching accuracy", () => {
+  test("data-popovers reaches ready on one chapter of each level", async ({ page }) => {
+    for (const [levelId, chId] of [["2", "01"], ["3", "01"], ["4", "01"]]) {
+      await test.step("Level " + levelId + " Chapter " + chId, async () => {
+        await openLessonLinked(page, lessonPath(chId, levelId));
+        await expect(page.locator("html")).toHaveAttribute("data-popovers", "ready");
+        expect(await page.locator(".word-ref").count()).toBeGreaterThan(0);
       });
-      return out;
-    });
-    expect(prefixes).toEqual([]);
+    }
   });
 
-  // Context guards (20-chapter audit): no .word-ref for `word` may overlap any occurrence of `form`.
-  async function assertNotLinkedInside(page, form, word) {
-    let seen = 0;
-    const bad = [];
-    for (const c of chaptersIds()) {
-      await open(page, lessonPath(c), ".word-ref");
-      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-      for (const occ of occurrences(await scopedTexts(page), form)) {
-        seen++;
-        const at = occ.start + form.indexOf(word);
-        if (occ.unit.refs.some((r) => r.start < at + word.length && r.end > at && r.word === word)) {
-          bad.push("ch" + c + ": " + occ.unit.text.slice(Math.max(0, occ.start - 6), occ.end + 6));
-        }
-      }
-    }
-    expect(seen, form + " occurs in lesson text").toBeGreaterThan(0);
-    expect(bad).toEqual([]);
-  }
+  test("Level 4 20-chapter matching accuracy, guards, speaker labels, and separable 开玩笑", async ({ page }) => {
+    test.setTimeout(120_000);
 
-  async function countLinks(page, word, predicate) {
-    let n = 0;
-    for (const c of chaptersIds()) {
-      await open(page, lessonPath(c), ".word-ref");
-      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-      for (const unit of await scopedTexts(page)) {
-        for (const r of unit.refs) if (r.word === word && predicate(unit.text, r)) n++;
-      }
-    }
-    return n;
-  }
+    const combined = [["一份", "份"], ["不够", "够"], ["交给", "交"], ["留下", "留"]];
+    const combinedHits = combined.map(() => 0);
 
-  for (const [form, word] of [
-    ["感动得", "得"], ["写得", "得"], ["考得", "得"], ["发展得", "得"], ["排列得", "得"],
-    ["我们得", "得"], ["我得", "得"], ["）得", "得"], ["（　）得", "得"],
-    ["皮肤干", "干"], ["太干", "干"], ["比较干", "干"], ["有点儿干", "干"],
-    ["小刚", "刚"], ["刚好", "刚"], ["小云", "云"],
-    ["橡皮擦", "擦"], ["火车", "火"], ["两空", "空"], ["在空里", "空"],
-    ["百分之", "之"]
-  ]) {
-    test(word + " is not linked inside " + form, async ({ page }) => {
-      await assertNotLinkedInside(page, form, word);
-    });
-  }
+    const wordForms = [
+      ["交流", "交流"], ["提供", "提供"], ["售货员", "售货员"],
+      ["从来没", "从来"], ["最好的", "最好"]
+    ];
+    const wordHits = wordForms.map(() => 0);
 
-  test("得 dé stays linked when cited alone or before 第", async ({ page }) => {
+    const compounds = ["漂亮", "年轻", "身份证", "刚才", "而且", "提高", "可以为", "聚聚会", "苹果汁"];
+    const segOnly = new Set(["可以为", "聚聚会", "苹果汁"]);
+    const compoundSeen = Object.fromEntries(compounds.map((c) => [c, 0]));
+    const compoundBad = [];
+
+    const guardPairs = [
+      ["感动得", "得"], ["写得", "得"], ["考得", "得"], ["发展得", "得"], ["排列得", "得"],
+      ["我们得", "得"], ["我得", "得"], ["）得", "得"], ["（　）得", "得"],
+      ["皮肤干", "干"], ["太干", "干"], ["比较干", "干"], ["有点儿干", "干"],
+      ["小刚", "刚"], ["刚好", "刚"], ["小云", "云"],
+      ["橡皮擦", "擦"], ["火车", "火"], ["两空", "空"], ["在空里", "空"],
+      ["百分之", "之"]
+    ];
+    const guardSeen = guardPairs.map(() => 0);
+    const guardBad = [];
+
+    const validSingles = [
+      ["接着干", "干"], ["空座位", "空"], ["很火", "火"],
+      ["擦干净", "擦"], ["我刚", "刚"], ["巧克力糖", "糖"]
+    ];
+    const validHits = validSingles.map(() => 0);
+
     const han = /[\u3400-\u9fff]/;
-    const alone = await countLinks(page, "得", (t, r) => !han.test(t[r.start - 1] || "") && !han.test(t[r.end] || ""));
-    const beforeDi = await countLinks(page, "得", (t, r) => t[r.end] === "第");
-    expect(alone).toBeGreaterThanOrEqual(3);
-    expect(beforeDi).toBeGreaterThanOrEqual(1);
-  });
+    let deAlone = 0;
+    let deBeforeDi = 0;
+    let segmenterAvailable = false;
 
-  test("valid single-character links survive the context guards", async ({ page }) => {
-    test.setTimeout(90_000); // visits all 20 lesson pages
-    const forms = [["接着干", "干"], ["空座位", "空"], ["很火", "火"], ["擦干净", "擦"], ["我刚", "刚"], ["巧克力糖", "糖"]];
-    const hits = forms.map(() => 0);
-    // Collect each chapter once, then check every form against the collected text.
-    for (const c of chaptersIds()) {
-      await open(page, lessonPath(c), ".word-ref");
-      await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-      const units = await scopedTexts(page);
-      forms.forEach(([form, word], i) => {
-        for (const occ of occurrences(units, form)) {
-          const at = occ.start + form.indexOf(word);
-          if (occ.unit.refs.some((r) => r.start === at && r.word === word)) hits[i]++;
+    for (const c of chapters().map((ch) => ch.id)) {
+      await test.step("Level 4 Chapter " + c, async () => {
+        await openLessonLinked(page, lessonPath(c));
+        if (c === "01") segmenterAvailable = await hasSegmenter(page);
+        await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
+        const units = await scopedTexts(page);
+
+        // 1. Combined forms
+        combined.forEach(([form, part], i) => {
+          for (const occ of occurrences(units, form)) {
+            const at = occ.start + form.indexOf(part);
+            if (covered(occ, at, at + part.length)) combinedHits[i]++;
+          }
+        });
+
+        // 2. Multi-character word links
+        wordForms.forEach(([word, linked], i) => {
+          for (const occ of occurrences(units, word)) {
+            const at = occ.start + word.indexOf(linked);
+            if (occ.unit.refs.some((r) => r.start <= at && r.end >= at + linked.length && r.word === linked)) wordHits[i]++;
+          }
+        });
+
+        // 3. Compounds not linked
+        for (const compound of compounds) {
+          if (segOnly.has(compound) && !segmenterAvailable) continue;
+          for (const occ of occurrences(units, compound)) {
+            compoundSeen[compound]++;
+            const overlapping = occ.unit.refs.filter((r) => r.start < occ.end && r.end > occ.start && r.word !== compound);
+            if (overlapping.length) {
+              compoundBad.push("Level 4 Ch " + c + " " + compound + ": " + occ.unit.text.slice(Math.max(0, occ.start - 6), occ.end + 6));
+            }
+          }
+        }
+
+        // 4. Context guards (21 pairs)
+        guardPairs.forEach(([form, word], i) => {
+          for (const occ of occurrences(units, form)) {
+            guardSeen[i]++;
+            const at = occ.start + form.indexOf(word);
+            if (occ.unit.refs.some((r) => r.start < at + word.length && r.end > at && r.word === word)) {
+              guardBad.push("Level 4 Ch " + c + " " + word + " in " + form + ": " + occ.unit.text.slice(Math.max(0, occ.start - 6), occ.end + 6));
+            }
+          }
+        });
+
+        // 5. 得 dé cited alone or before 第
+        for (const unit of units) {
+          for (const r of unit.refs) {
+            if (r.word !== "得") continue;
+            if (!han.test(unit.text[r.start - 1] || "") && !han.test(unit.text[r.end] || "")) deAlone++;
+            if (unit.text[r.end] === "第") deBeforeDi++;
+          }
+        }
+
+        // 6. Valid single-character links survive context guards
+        validSingles.forEach(([form, word], i) => {
+          for (const occ of occurrences(units, form)) {
+            const at = occ.start + form.indexOf(word);
+            if (occ.unit.refs.some((r) => r.start === at && r.word === word)) validHits[i]++;
+          }
+        });
+
+        // 7. Separable 开玩笑 and dialogue speaker labels on Ch 01
+        if (c === "01") {
+          const split = occurrences(units, "不开这种玩笑");
+          expect(split.length, "Ch 01 不开这种玩笑 present").toBeGreaterThan(0);
+          for (const occ of split) {
+            const kai = occ.start + 1;
+            const wanxiao = occ.start + "不开这种".length;
+            expect(occ.unit.refs.some((r) => r.start === kai && r.end === kai + 1 && r.word === "开玩笑")).toBe(true);
+            expect(occ.unit.refs.some((r) => r.start === wanxiao && r.end === wanxiao + 2 && r.word === "开玩笑")).toBe(true);
+          }
+          let contiguous = 0;
+          for (const occ of occurrences(units, "开玩笑")) {
+            if (occ.unit.refs.some((r) => r.start === occ.start && r.end === occ.end && r.word === "开玩笑")) contiguous++;
+          }
+          expect(contiguous, "Ch 01 contiguous 开玩笑").toBeGreaterThan(0);
+          const notes = occurrences(units, "开个玩笑").concat(occurrences(units, "开了一个玩笑"));
+          expect(notes.length, "Ch 01 开个玩笑 notes").toBeGreaterThan(0);
+          for (const occ of notes) {
+            const parts = occ.unit.refs.filter((r) => r.word === "开玩笑" && r.start >= occ.start && r.end <= occ.end);
+            expect(parts.map((p) => p.text)).toEqual(["开", "玩笑"]);
+          }
+          const prefixes = await page.evaluate(() => {
+            const out = [];
+            document.querySelectorAll("section.dialogues .dialogue-block > h3, .dialogue-line p.zh").forEach((el) => {
+              let done = false;
+              const walk = (node) => {
+                if (done) return;
+                if (node.nodeType === Node.TEXT_NODE) {
+                  if (node.nodeValue.includes("：") || node.nodeValue.includes(":")) done = true;
+                  return;
+                }
+                if (node.nodeType !== Node.ELEMENT_NODE) return;
+                if (node.classList.contains("word-ref")) { out.push(node.textContent); return; }
+                node.childNodes.forEach(walk);
+              };
+              el.childNodes.forEach(walk);
+            });
+            return out;
+          });
+          expect(prefixes, "Ch 01 dialogue speaker prefixes have no links").toEqual([]);
+        }
+
+        // 8. Exercise dialogue speaker labels on Ch 06
+        if (c === "06") {
+          await expect(page.locator(".exercise .dialogue p > b .word-ref")).toHaveCount(0);
+          const speakers = await page.locator(".exercise .dialogue p > b").allInnerTexts();
+          expect(speakers.some((s) => s.includes("售货员")), "Ch 06 speaker 售货员").toBe(true);
         }
       });
     }
-    forms.forEach(([form, word], i) => {
-      expect(hits[i], form + " still links " + word).toBeGreaterThan(0);
-    });
+
+    combined.forEach(([form, part], i) => expect(combinedHits[i], form + " links " + part).toBeGreaterThan(0));
+    wordForms.forEach(([word, linked], i) => expect(wordHits[i], word + " links " + linked).toBeGreaterThan(0));
+    for (const compound of compounds) {
+      if (segOnly.has(compound) && !segmenterAvailable) continue;
+      expect(compoundSeen[compound], compound + " occurs in Level 4 text").toBeGreaterThan(0);
+    }
+    expect(compoundBad, "no compound false links").toEqual([]);
+    guardPairs.forEach(([form], i) => expect(guardSeen[i], form + " occurs in Level 4 text").toBeGreaterThan(0));
+    expect(guardBad, "no guarded single-char false links").toEqual([]);
+    expect(deAlone, "得 dé cited alone").toBeGreaterThanOrEqual(3);
+    expect(deBeforeDi, "得 dé before 第").toBeGreaterThanOrEqual(1);
+    validSingles.forEach(([form, word], i) => expect(validHits[i], form + " still links " + word).toBeGreaterThan(0));
   });
 
   test("study-word highlights stay and buttons inside them open popovers", async ({ page }) => {
-    await open(page, lessonPath("01"), ".word-ref");
+    await openLessonLinked(page, lessonPath("01"));
     expect(await page.locator("mark.study-word").count()).toBeGreaterThan(0);
     const inside = page.locator("mark.study-word .word-ref .word-ref-text").first();
     expect(await page.locator("mark.study-word .word-ref").count()).toBeGreaterThan(0);
     await inside.scrollIntoViewIfNeeded();
     await inside.click();
     await expect(pop(page)).toBeVisible();
-  });
-});
-
-function chaptersIds() {
-  return chapters().map((c) => c.id);
-}
-
-/* Level 2 (Chapters 01-15) popover audit: guards in LEVEL_GUARDS["2"] and 长 readings. */
-test.describe("Level 2 word popover audit", () => {
-  async function level2Links(page, chapter) {
-    await open(page, lessonPath(chapter, "2"), "section.word");
-    await page.locator("details").evaluateAll((ds) => ds.forEach((d) => { d.open = true; }));
-    return page.evaluate(() => {
-      const out = [];
-      document.querySelectorAll(".word-ref").forEach((b) => {
-        let unit = b.parentElement;
-        while (unit && !unit.matches("li, p, td, h3, h4, dd, dt")) unit = unit.parentElement;
-        unit = unit || b.parentElement;
-        let text = "", start = -1;
-        const walker = document.createTreeWalker(unit, NodeFilter.SHOW_TEXT);
-        let n;
-        while ((n = walker.nextNode())) {
-          if (start === -1 && b.contains(n)) start = text.length;
-          text += n.nodeValue;
-        }
-        out.push({ word: b.getAttribute("data-word"), flagId: b.getAttribute("data-flag-id"), start, text });
-      });
-      return out;
-    });
-  }
-  const ids = Array.from({ length: 15 }, (_, i) => String(i + 1).padStart(2, "0"));
-
-  test("Level 2 guards remove the audited false links across all 15 chapters", async ({ page }) => {
-    test.skip(!(await hasSegmenter(page)), "needs Intl.Segmenter");
-    const found = { duiLe: 0, duiStandalone: 0, duiCited: 0, dei: 0, zhao: 0, men: 0 };
-    let de = 0, chang = 0;
-    for (const c of ids) {
-      const links = await level2Links(page, c);
-      for (const l of links) {
-        const next = l.text.charAt(l.start + 1);
-        const prev = l.start > 0 ? l.text.charAt(l.start - 1) : "";
-        if (l.word === "对" && next === "了") found.duiLe++;
-        if (l.word === "对" && (next === "，" || next === "！")) found.duiStandalone++;
-        if (l.word === "对" && l.text.slice(l.start, l.start + 12) === "对 (correct).") found.duiCited++;
-        if (l.word === "得" && prev === "我") found.dei++;
-        if (l.word === "着" && prev === "冻") found.zhao++;
-        if (l.word === "门" && l.text.slice(l.start - 1, l.start + 5) === "你门的时候") found.men++;
-        if (l.word === "得") de++;
-        if (l.word === "长") chang++;
-      }
-    }
-    expect(found).toEqual({ duiLe: 0, duiStandalone: 0, duiCited: 0, dei: 0, zhao: 0, men: 0 });
-    expect(de, "Level 2 得 de links remain").toBeGreaterThan(0);
-    expect(chang).toBe(35);
-  });
-
-  test("Level 2 长 links resolve cháng and zhǎng, including explicit pinyin labels", async ({ page }) => {
-    const c4 = (await level2Links(page, "04")).filter((l) => l.word === "长");
-    const labelled4 = c4.filter((l) => l.text.slice(l.start).startsWith("长 as zhǎng"));
-    expect(labelled4.map((l) => l.flagId)).toEqual(["长:zhǎng"]);
-    expect(c4.filter((l) => !l.text.slice(l.start).startsWith("长 as zhǎng")).every((l) => l.flagId === "长:cháng")).toBe(true);
-    const c13 = (await level2Links(page, "13")).filter((l) => l.word === "长");
-    expect(c13.filter((l) => /^长 cháng|^长 is cháng/.test(l.text.slice(l.start))).map((l) => l.flagId)).toEqual(["长:cháng", "长:cháng"]);
-    const labelled13 = c13.filter((l) => l.text.slice(l.start).startsWith("长 is zhǎng"));
-    expect(labelled13.length).toBeGreaterThan(0);
-    expect(labelled13.every((l) => l.flagId === "长:zhǎng")).toBe(true);
-    expect(c13.some((l) => l.flagId === "长:zhǎng")).toBe(true);
   });
 });

@@ -913,7 +913,10 @@
     var chapter = options.chapter;
     var entries = options.entries || [];
     var main = options.main || document.getElementById("content");
-    if (!level || !chapter || !main) return;
+    if (!level || !chapter || !main) {
+      document.documentElement.setAttribute("data-popovers", "skipped");
+      return;
+    }
     state.levelId = String(level.id || "");
     state.currentChapterId = String(options.chapterId || "");
 
@@ -942,7 +945,10 @@
       state.dict.levelId = state.levelId;
       linkLesson(main, state.dict);
       attachUI(main);
+      document.documentElement.setAttribute("data-popover-dict", String(Object.keys(state.dict.map || {}).length));
+      document.documentElement.setAttribute("data-popovers", "ready");
     }).catch(function () {
+      document.documentElement.setAttribute("data-popovers", "failed");
       /* Leave the lesson as rendered. */
     });
   }

@@ -1,67 +1,66 @@
-import { test, expect, open, expectNoHorizontalOverflow, expectNoIndex, expectNoHskBranding, widths } from "./helpers.js";
+import { test, expect, open, expectNoHorizontalOverflow, expectNoIndex, expectNoHskBranding } from "./helpers.js";
 import { chapters, lessonPath } from "./data.js";
 
-function pages() {
-  const out = [
+function shellPages() {
+  return [
     ["home", "index.html", "#chapter-list .chapter-card"],
     ["home level 4", "index.html?level=4", "#chapter-list .chapter-card"],
     ["home level 2", "index.html?level=2", "#chapter-list .chapter-card"],
-    ["home level 3", "index.html?level=3", "#chapter-list .chapter-card"]
-  ];
-  for (const c of chapters()) {
-    out.push(["lesson chapter " + c.id, lessonPath(c.id), "section.word"]);
-  }
-  for (const c of chapters("2")) {
-    out.push(["Level 2 lesson chapter " + c.id, "lesson.html?level=2&chapter=" + c.id, "section.word"]);
-  }
-  for (const c of chapters("3")) {
-    out.push(["Level 3 lesson chapter " + c.id, "lesson.html?level=3&chapter=" + c.id, "section.word"]);
-  }
-  out.push(
+    ["home level 3", "index.html?level=3", "#chapter-list .chapter-card"],
     ["Level 2 flash cards chapter deck", "flashcards.html?level=2&deck=chapter&chapter=01", ".flash-card"],
     ["Level 2 flash cards all deck", "flashcards.html?level=2&deck=all", ".flash-card"],
     ["Level 3 flash cards chapter deck", "flashcards.html?level=3&deck=chapter&chapter=01", ".flash-card"],
-    ["Level 3 flash cards all deck", "flashcards.html?level=3&deck=all", ".flash-card"]
-  );
-  out.push(
+    ["Level 3 flash cards all deck", "flashcards.html?level=3&deck=all", ".flash-card"],
     ["flash cards chapter deck", "flashcards.html?level=4&deck=chapter&chapter=01", ".flash-card"],
     ["flash cards flagged deck", "flashcards.html?level=4&deck=flagged", ".status-message, .flash-card"],
     ["flash cards all deck", "flashcards.html?level=4&deck=all", ".flash-card"],
     ["legacy chapter 1 redirect", "lessons/chapter-01.html", "section.word"]
-  );
-  return out;
+  ];
+}
+
+function levelLessonPages(levelId, labelPrefix) {
+  return chapters(levelId).map((c) => [
+    labelPrefix + c.id,
+    levelId === "4" ? lessonPath(c.id) : "lesson.html?level=" + levelId + "&chapter=" + c.id,
+    "section.word"
+  ]);
+}
+
+async function runSweep(page, isMobile, list) {
+  for (const [name, target, ready] of list) {
+    await test.step(name, async () => {
+      await open(page, target, ready);
+      if (!isMobile) {
+        await expectNoIndex(page);
+        await expectNoHskBranding(page);
+      }
+      await expectNoHorizontalOverflow(page);
+    });
+  }
 }
 
 test.describe("Site rules", () => {
-  for (const [name, path, ready] of pages()) {
-    test(name + " has no errors, noindex and no HSK branding", { tag: ["@mobile", "@small"] }, async ({ page }) => {
-      await open(page, path, ready);
-      await expectNoIndex(page);
-      await expectNoHskBranding(page);
-      await expectNoHorizontalOverflow(page);
-    });
+  test("home, flash cards and legacy redirect pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    await runSweep(page, isMobile, shellPages());
+  });
 
-    test(name + " has no horizontal overflow at 1280, 390 and 320", { tag: ["@mobile", "@small"] }, async ({ browser, baseURL }) => {
-      for (const w of widths) {
-        const context = await browser.newContext({
-          baseURL,
-          viewport: { width: w.width, height: w.height },
-          isMobile: w.mobile,
-          hasTouch: w.mobile
-        });
-        const page = await context.newPage();
-        await open(page, path, ready);
-        try {
-          await expectNoHorizontalOverflow(page);
-        } catch (e) {
-          throw new Error("overflow at " + w.name + " px: " + e.message);
-        }
-        await context.close();
-      }
-    });
-  }
+  test("Level 4 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    await runSweep(page, isMobile, levelLessonPages("4", "Level 4 chapter "));
+  });
 
-  test("robots.txt disallows all crawling", { tag: ["@mobile", "@small"] }, async ({ request }) => {
+  test("Level 2 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    await runSweep(page, isMobile, levelLessonPages("2", "Level 2 chapter "));
+  });
+
+  test("Level 3 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    await runSweep(page, isMobile, levelLessonPages("3", "Level 3 chapter "));
+  });
+
+  test("robots.txt disallows all crawling", async ({ request }) => {
     const res = await request.get("robots.txt");
     expect(res.status()).toBe(200);
     expect(await res.text()).toContain("Disallow: /");

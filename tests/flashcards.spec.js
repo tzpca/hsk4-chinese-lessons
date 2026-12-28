@@ -355,7 +355,9 @@ test.describe("Flash cards", () => {
     // 1
     test("the Full screen button is visible without scrolling at 1280x800, 390x844 and 320x568", { tag: ["@mobile", "@small"] }, async ({ page }) => {
       for (const url of [L4C1, "flashcards.html?level=2&deck=chapter&chapter=01"]) {
-        for (const vp of [{ width: 1280, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 568 }]) {
+        const baseVp = page.viewportSize() || { width: 1280, height: 800 };
+        const viewports = baseVp.width === 320 ? [{ width: 320, height: 568 }] : [baseVp];
+        for (const vp of viewports) {
           await page.setViewportSize(vp);
           await open(page, url, ".flash-card");
           await page.evaluate(() => window.scrollTo(0, 0));
@@ -688,7 +690,9 @@ test.describe("Flash cards", () => {
       test.setTimeout(120_000);
       for (const level of ["4", "2"]) {
         const url = "flashcards.html?level=" + level + "&deck=all";
-        for (const vp of [{ width: 1280, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 568 }]) {
+        const baseVp = page.viewportSize() || { width: 1280, height: 800 };
+        const viewports = baseVp.width === 320 ? [{ width: 320, height: 568 }] : [baseVp];
+        for (const vp of viewports) {
           await page.setViewportSize(vp);
           await open(page, url, ".flash-card");
           const before = await page.evaluate(() => getComputedStyle(document.body).overflow);

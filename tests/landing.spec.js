@@ -1,24 +1,26 @@
-import { test, expect, open } from "./helpers.js";
+import { test, expect, open, openLessonLinked } from "./helpers.js";
 import { chapterById, chapters, chapterNumber, defaultLevelId, lessonPath } from "./data.js";
 
 const list = chapters();
 const last = list[list.length - 1];
 
 test.describe("Landing page and chapter navigation", () => {
-  for (const url of ["index.html", "index.html?level=" + defaultLevelId]) {
-    test(url + " lists every chapter in manifest order", async ({ page }) => {
-      await open(page, url, "#chapter-list .chapter-card");
-      await expect(page.locator("#level-heading")).toHaveText("Level " + defaultLevelId);
-      const cards = page.locator("#chapter-list .chapter-card");
-      await expect(cards).toHaveCount(list.length);
-      const titles = await cards.locator("h2").allInnerTexts();
-      titles.forEach((title, i) => {
-        expect(title.trim().startsWith("Chapter " + chapterNumber(list[i].id) + " · ")).toBe(true);
+  test("index.html and index.html?level=4 list every Level 4 chapter in manifest order", async ({ page }) => {
+    for (const url of ["index.html", "index.html?level=" + defaultLevelId]) {
+      await test.step(url, async () => {
+        await open(page, url, "#chapter-list .chapter-card");
+        await expect(page.locator("#level-heading")).toHaveText("Level " + defaultLevelId);
+        const cards = page.locator("#chapter-list .chapter-card");
+        await expect(cards).toHaveCount(list.length);
+        const titles = await cards.locator("h2").allInnerTexts();
+        titles.forEach((title, i) => {
+          expect(title.trim().startsWith("Chapter " + chapterNumber(list[i].id) + " · ")).toBe(true);
+        });
+        const hrefs = await cards.locator("h2 a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
+        expect(hrefs).toEqual(list.map((c) => lessonPath(c.id)));
       });
-      const hrefs = await cards.locator("h2 a").evaluateAll((as) => as.map((a) => a.getAttribute("href")));
-      expect(hrefs).toEqual(list.map((c) => lessonPath(c.id)));
-    });
-  }
+    }
+  });
 
   test("clicking the Chapter 2 card opens Chapter 2", async ({ page }) => {
     await open(page, "index.html", "#chapter-list .chapter-card");
@@ -93,20 +95,14 @@ test.describe("Landing page and chapter navigation", () => {
     await expect(page.locator(".status-message")).toContainText("Level not found.");
   });
 
-  test("Level 4 lists Chapters 1 to 20 in order", async ({ page }) => {
-    const ids = chapters().map((c) => c.id);
-    expect(ids).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(2, "0")));
-    await open(page, "index.html?level=4", "#chapter-list .chapter-card");
-    await expect(page.locator("#chapter-list .chapter-card")).toHaveCount(20);
-    await expect(page.locator("#chapter-list .chapter-card h2 a").last()).toContainText("Chapter 20 ·");
-  });
-
-  test("every chapter 01-20 renders word cards and links popover words", async ({ page }) => {
-    test.setTimeout(90_000); // visits all 20 lesson pages
+  test("every Level 4 chapter 01-20 renders word cards and links popover words", async ({ page }) => {
+    test.setTimeout(120_000); // visits all 20 lesson pages
     for (const c of chapters().map((ch) => ch.id)) {
-      await open(page, lessonPath(c), "section.word");
-      await expect(page.locator("section.word"), "word cards in chapter " + c).toHaveCount(chapterById(c).words.length);
-      await expect(page.locator(".word-ref").first(), "linked words in chapter " + c).toBeVisible();
+      await test.step("Level 4 Chapter " + c, async () => {
+        await openLessonLinked(page, lessonPath(c));
+        await expect(page.locator("section.word"), "word cards in chapter " + c).toHaveCount(chapterById(c).words.length);
+        await expect(page.locator(".word-ref").first(), "linked words in chapter " + c).toBeVisible();
+      });
     }
   });
 
