@@ -304,7 +304,7 @@
           {
             "pattern": "我们去吃饭吧。"
           },
-          " (Let's go eat.)."
+          " (Let's go eat.)"
         ],
         "Always neutral tone: ba."
       ],
@@ -362,7 +362,7 @@
             {
               "blank": ""
             },
-            "呢。"
+            "呢。他很累，想休息。"
           ]
         },
         {
@@ -410,7 +410,7 @@
           "content": [
             "喂（喂，请问大卫在吗？ Hello, is David there?）",
             "上午；学习（今天上午我在学校学习汉语。 This morning I studied Chinese at school.）",
-            "电视；睡觉（他不看电视，他在睡觉呢。 He is not watching TV; he is sleeping.）",
+            "电视；睡觉（他不看电视，他在睡觉呢。他很累，想休息。 He is not watching TV; he is sleeping. He is very tired and wants to rest.）",
             "喜欢；也（我喜欢看书，我朋友也喜欢看书。 I like reading, and my friend also likes reading.）",
             "给；打电话（下午请你给我打电话，好吗？ Please call me this afternoon, OK?）",
             "吧（我们一起去吃饭吧！ Let's go eat together!）"

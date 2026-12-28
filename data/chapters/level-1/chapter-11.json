@@ -87,7 +87,7 @@
         {
           "zh": "现在十点十分。",
           "pinyin": "Xiànzài shí diǎn shí fēn.",
-          "en": "It is ten ten now."
+          "en": "It is 10:10 now."
         },
         {
           "zh": "电影两点二十分开始。",
@@ -348,7 +348,7 @@
         {
           "zh": "星期五前我都在北京。",
           "pinyin": "Xīngqīwǔ qián wǒ dōu zài Běijīng.",
-          "en": "I am in Beijing until Friday."
+          "en": "I will be in Beijing the whole time before Friday."
         }
       ]
     }
@@ -379,14 +379,15 @@
         {
           "lang": "zh-Hans",
           "content": [
+            "今天",
             {
               "blank": ""
             },
-            "十二点，我们去",
+            "十二点，我们",
             {
               "blank": ""
             },
-            "。"
+            "，不看电影。"
           ]
         },
         {
@@ -416,7 +417,7 @@
             {
               "blank": ""
             },
-            "去看",
+            "一起去看",
             {
               "blank": ""
             },
@@ -430,7 +431,7 @@
             {
               "blank": ""
             },
-            "三天，星期五",
+            "三天，五点",
             {
               "blank": ""
             },
@@ -443,11 +444,11 @@
           "lang": "zh-Hans",
           "content": [
             "现在；点；分（现在几点？——八点十分。 What time is it now? — 8:10.）",
-            "中午；吃饭（中午十二点，我们去吃饭。 At twelve noon, we are going to eat.）",
+            "中午；吃饭（今天中午十二点，我们吃饭，不看电影。 At twelve noon today, we are going to eat, not watch a movie.）",
             "时候（你什么时候回家？ When are you going home?）",
             "回（我下午五点回家。 I go home at five in the afternoon.）",
-            "我们；电影（下午我们去看电影。 In the afternoon we are going to watch a movie.）",
-            "住；前（我在北京住三天，星期五前回家。 I am staying in Beijing for three days and going home before Friday.）"
+            "我们；电影（下午我们一起去看电影。 In the afternoon we are going to watch a movie together.）",
+            "住；前（我在北京住三天，五点前回家。 I am staying in Beijing for three days and going home before five o'clock.）"
           ]
         }
       }

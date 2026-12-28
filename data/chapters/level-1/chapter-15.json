@@ -50,8 +50,8 @@
       ],
       "examples": [
         {
-          "zh": "我们是去年认识的，今年一年了。",
-          "pinyin": "Wǒmen shì qùnián rènshi de, jīnnián yì nián le.",
+          "zh": "我们是去年认识的，已经一年了。",
+          "pinyin": "Wǒmen shì qùnián rènshi de, yǐjīng yì nián le.",
           "en": "We met last year; it has been a year now."
         },
         {
@@ -304,7 +304,7 @@
             {
               "blank": ""
             },
-            "认识的，已经三",
+            "上学的时候认识的，已经三",
             {
               "blank": ""
             },
@@ -318,7 +318,7 @@
             {
               "blank": ""
             },
-            "来北京的，然后坐",
+            "从美国来北京的，然后坐",
             {
               "blank": ""
             },
@@ -326,7 +326,7 @@
             {
               "blank": ""
             },
-            "。"
+            "，她不是学生，在那里住了一个星期。"
           ]
         },
         {
@@ -349,8 +349,8 @@
           "lang": "zh-Hans",
           "content": [
             "认识；高兴（今天能认识你，我真高兴！ I am really glad to meet you today!）",
-            "大学；年（我们是在大学认识的，已经三年了。 We met at university; it has already been three years.）",
-            "飞机；出租车；饭店（她是坐飞机来北京的，然后坐出租车去饭店。 She came to Beijing by plane and then took a taxi to the hotel.）",
+            "大学；年（我们是在大学上学的时候认识的，已经三年了。 We met when we were studying at university; it has already been three years.）",
+            "飞机；出租车；饭店（她是坐飞机从美国来北京的，然后坐出租车去饭店，她不是学生，在那里住了一个星期。 She came to Beijing from America by plane, then took a taxi to the hotel; she is not a student, and she stayed there for a week.）",
             "听；一起（我听朋友说你来了，我们一起去吃饭吧！ I heard from a friend that you arrived; let's go eat together!）"
           ]
         }
@@ -463,7 +463,7 @@
             {
               "blank": "（8）"
             },
-            "认识的。今晚我们",
+            "上学的时候认识的。今晚我们",
             {
               "blank": "（9）"
             },

@@ -535,11 +535,11 @@
             {
               "blank": ""
             },
-            "了，她买了",
+            "了，吃的、喝的、用的都买了，她还买了",
             {
               "blank": ""
             },
-            "漂亮的",
+            "件漂亮的",
             {
               "blank": ""
             },
@@ -557,7 +557,7 @@
             {
               "blank": ""
             },
-            "，买得很",
+            "，很好吃，买得很",
             {
               "blank": ""
             },
@@ -631,8 +631,8 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "东西；不少；衣服（妈妈去商店买东西了，她买了不少漂亮的衣服。 Mom went shopping and bought quite a few pretty clothes.）",
-            "一点儿；苹果；少（我只买了一点儿红苹果，买得很少。 I only bought a few red apples; I bought very few.）",
+            "东西；不少；衣服（妈妈去商店买东西了，吃的、喝的、用的都买了，她还买了不少件漂亮的衣服。 Mom went shopping and bought food, drinks, and things to use; she also bought quite a few pretty pieces of clothing.）",
+            "一点儿（或这些）；苹果；少（我只买了一点儿红苹果，很好吃，买得很少。 I only bought a few red apples; they are delicious, and I bought very few.）",
             "看见；先生；开；车（你看见张先生了吗？——他开着车出去了。 Did you see Mr. Zhang? — He drove out.）",
             "分钟；后；回来（他二十分钟以后才回来。 He won't come back until twenty minutes later.）",
             "啊；这些；都；漂亮（是啊，这些衣服都很漂亮。 Yes indeed, all of these clothes are very pretty.）"
@@ -663,7 +663,7 @@
           {
             "zh": "她买了（　）衣服。"
           },
-          " A. 不少　B. 很少　C. 分钟"
+          " A. 不少　B. 回来　C. 分钟"
         ],
         [
           "Choose the correct word: ",
@@ -713,7 +713,7 @@
             {
               "blank": "（4）"
             },
-            "，还买了",
+            "，很多，我想明天穿，还买了",
             {
               "blank": "（5）"
             },
@@ -721,7 +721,7 @@
             {
               "blank": "（6）"
             },
-            "。"
+            "，不多，很好吃。"
           ]
         },
         {
