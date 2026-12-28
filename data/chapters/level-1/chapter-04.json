@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 2,
+  "id": "04",
+  "title": "她是我的汉语老师 (She Is My Chinese Teacher)",
+  "words": [
+    {
+      "hanzi": "她",
+      "pinyin": "tā",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "she, her",
+      "shortMeaning": "she, her",
+      "usage": [
+        [
+          "Used for a female person: ",
+          {
+            "pattern": "她是……"
+          },
+          " (she is ...)."
+        ],
+        "Sounds the same as 他 (tā, he), but is written with 女."
+      ],
+      "examples": [
+        {
+          "zh": "她是我的汉语老师。",
+          "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī.",
+          "en": "She is my Chinese teacher."
+        },
+        {
+          "zh": "她叫王月。",
+          "pinyin": "Tā jiào Wáng Yuè.",
+          "en": "Her name is Wang Yue."
+        }
+      ]
+    },
+    {
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "who, whom",
+      "shortMeaning": "who",
+      "usage": [
+        [
+          "Question word, placed where the answer goes: ",
+          {
+            "pattern": "她是谁？"
+          },
+          " (Who is she?)."
+        ],
+        "Also read shuí."
+      ],
+      "examples": [
+        {
+          "zh": "她是谁？——她是我的老师。",
+          "pinyin": "Tā shì shéi? — Tā shì wǒ de lǎoshī.",
+          "en": "Who is she? — She is my teacher."
+        },
+        {
+          "zh": "谁是李明？",
+          "pinyin": "Shéi shì Lǐ Míng?",
+          "en": "Who is Li Ming?"
+        }
+      ]
+    },
+    {
+      "hanzi": "的",
+      "pinyin": "de",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "possessive or descriptive particle",
+      "shortMeaning": "possessive particle",
+      "usage": [
+        [
+          "Shows possession: ",
+          {
+            "pattern": "pronoun/noun + 的 + noun"
+          },
+          " (我的老师 my teacher, 她的名字 her name)."
+        ],
+        "Always neutral tone: de."
+      ],
+      "examples": [
+        {
+          "zh": "他是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou.",
+          "en": "He is my friend."
+        },
+        {
+          "zh": "这是她的书。",
+          "pinyin": "Zhè shì tā de shū.",
+          "en": "This is her book."
+        }
+      ]
+    },
+    {
+      "hanzi": "汉语",
+      "pinyin": "hànyǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Chinese (language)",
+      "shortMeaning": "Chinese (language)",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "汉语老师"
+          },
+          " (Chinese teacher), ",
+          {
+            "pattern": "学汉语"
+          },
+          " (study Chinese), 说汉语 (speak Chinese)."
+        ],
+        "Also called 中文 (Zhōngwén)."
+      ],
+      "examples": [
+        {
+          "zh": "她是我的汉语老师。",
+          "pinyin": "Tā shì wǒ de Hànyǔ lǎoshī.",
+          "en": "She is my Chinese teacher."
+        },
+        {
+          "zh": "我的同学也学汉语。",
+          "pinyin": "Wǒ de tóngxué yě xué Hànyǔ.",
+          "en": "My classmate also studies Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "which",
+      "shortMeaning": "which",
+      "usage": [
+        [
+          "Asks \"which\": ",
+          {
+            "pattern": "哪 + measure word + noun"
+          },
+          " (哪个学生 which student)."
+        ],
+        [
+          "Asking nationality: ",
+          {
+            "pattern": "你是哪国人？"
+          },
+          " (Which country are you from?)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "en": "Which country are you from?"
+        },
+        {
+          "zh": "哪个是你的汉语老师？",
+          "pinyin": "Nǎge shì nǐ de Hànyǔ lǎoshī?",
+          "en": "Which one is your Chinese teacher?"
+        }
+      ]
+    },
+    {
+      "hanzi": "国",
+      "pinyin": "guó",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "country, nation",
+      "shortMeaning": "country",
+      "usage": [
+        [
+          "In ",
+          {
+            "pattern": "哪国人"
+          },
+          " (person of which country) and country names: 中国 (China), 美国 (America)."
+        ],
+        "中国人 = Chinese person."
+      ],
+      "examples": [
+        {
+          "zh": "她是哪国人？——她是中国人。",
+          "pinyin": "Tā shì nǎ guó rén? — Tā shì Zhōngguórén.",
+          "en": "Which country is she from? — She is Chinese."
+        },
+        {
+          "zh": "中国是一个很大的国家。",
+          "pinyin": "Zhōngguó shì yí ge hěn dà de guójiā.",
+          "en": "China is a very large country."
+        }
+      ]
+    },
+    {
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "question particle used to ask back (and what about ...?)",
+      "shortMeaning": "and ...?",
+      "usage": [
+        [
+          "After a noun or pronoun to repeat the previous question: ",
+          {
+            "pattern": "我是学生。你呢？"
+          },
+          " (I'm a student. And you?)."
+        ],
+        "Always neutral tone: ne."
+      ],
+      "examples": [
+        {
+          "zh": "我是美国人，你呢？",
+          "pinyin": "Wǒ shì Měiguórén, nǐ ne?",
+          "en": "I'm American. And you?"
+        },
+        {
+          "zh": "我很好，你呢？",
+          "pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "en": "I'm fine. And you?"
+        }
+      ]
+    },
+    {
+      "hanzi": "他",
+      "pinyin": "tā",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "he, him",
+      "shortMeaning": "he, him",
+      "usage": [
+        [
+          "Used for a male person: ",
+          {
+            "pattern": "他是……"
+          },
+          " (he is ...)."
+        ],
+        "Sounds the same as 她 (tā, she), but is written with 亻."
+      ],
+      "examples": [
+        {
+          "zh": "他是我的同学。",
+          "pinyin": "Tā shì wǒ de tóngxué.",
+          "en": "He is my classmate."
+        },
+        {
+          "zh": "他叫大卫。",
+          "pinyin": "Tā jiào Dàwèi.",
+          "en": "His name is David."
+        }
+      ]
+    },
+    {
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "classmate",
+      "shortMeaning": "classmate",
+      "usage": [
+        [
+          "Common phrases: 我的同学 (my classmate), 同学们 (students, as a group)."
+        ],
+        "Also used by teachers to address students."
+      ],
+      "examples": [
+        {
+          "zh": "他是我的同学。",
+          "pinyin": "Tā shì wǒ de tóngxué.",
+          "en": "He is my classmate."
+        },
+        {
+          "zh": "同学们，你们好！",
+          "pinyin": "Tóngxuémen, nǐmen hǎo!",
+          "en": "Hello, students!"
+        }
+      ]
+    },
+    {
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "friend",
+      "shortMeaning": "friend",
+      "usage": [
+        [
+          "Common phrases: 我的朋友 (my friend), 好朋友 (good friend)."
+        ],
+        "Note the neutral second syllable: péngyou."
+      ],
+      "examples": [
+        {
+          "zh": "她是我的好朋友。",
+          "pinyin": "Tā shì wǒ de hǎo péngyou.",
+          "en": "She is my good friend."
+        },
+        {
+          "zh": "我的朋友是汉语老师。",
+          "pinyin": "Wǒ de péngyou shì Hànyǔ lǎoshī.",
+          "en": "My friend is a Chinese teacher."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "是我的汉语老师。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她是",
+            {
+              "blank": ""
+            },
+            "？——她是我的同学。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他是我",
+            {
+              "blank": ""
+            },
+            "朋友。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你是",
+            {
+              "blank": ""
+            },
+            "国人？——我是中国人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我是美国人，你",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "是我的同学，他叫大卫。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "她（她是我的汉语老师。 She is my Chinese teacher.）",
+            "谁（她是谁？——她是我的同学。 Who is she? — She is my classmate.）",
+            "的（他是我的朋友。 He is my friend.）",
+            "哪（你是哪国人？——我是中国人。 Which country are you from? — I am Chinese.）",
+            "呢（我是美国人，你呢？ I'm American. And you?）",
+            "他（他是我的同学，他叫大卫。 He is my classmate; his name is David.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “She is my Chinese teacher.”",
+        "Translate into Chinese: “Which country are you from?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "她是谁？——她是我的朋友。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我是美国人，你呢？"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我很好，你（　）？"
+          },
+          " A. 吗　B. 呢　C. 的"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）是你的汉语老师？"
+          },
+          " A. 谁　B. 什么　C. 呢"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "她是我的汉语老师。",
+          "你是哪国人？",
+          "Who is she? — She is my friend.",
+          "I'm American. And you?",
+          "B. 呢（asking back: and you?）",
+          "A. 谁（who）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，",
+            {
+              "blank": "（1）"
+            },
+            "是谁？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（2）"
+            },
+            "是我的",
+            {
+              "blank": "（3）"
+            },
+            "老师，她姓王。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "她是",
+            {
+              "blank": "（4）"
+            },
+            "国",
+            {
+              "blank": "（5）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "她是中国人。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "那个男生是谁？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（6）"
+            },
+            "是我的",
+            {
+              "blank": "（7）"
+            },
+            "，也是我的好",
+            {
+              "blank": "（8）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我是美国人，你",
+            {
+              "blank": "（9）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我也是美国人。你的",
+            {
+              "blank": "（10）"
+            },
+            "是谁？"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "她 · 汉语 · 哪 · 人 · 谁 · 他 · 同学 · 朋友 · 呢 · 老师"
+        },
+        ". Then answer: ",
+        {
+          "zh": "那位女士教什么语言？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）她　（2）她　（3）汉语　（4）哪　（5）人　（6）他　（7）同学　（8）朋友　（9）呢　（10）老师"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "王老师教汉语。"
+          },
+          "Teacher Wang teaches Chinese."
+        ]
+      }
+    }
+  ]
+}

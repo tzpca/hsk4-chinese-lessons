@@ -305,7 +305,7 @@ function covered(occ, start, end) {
 
 test.describe("Word popover readiness and Level 4 matching accuracy", () => {
   test("data-popovers reaches ready on one chapter of each level", async ({ page }) => {
-    for (const [levelId, chId] of [["2", "01"], ["3", "01"], ["4", "01"]]) {
+    for (const [levelId, chId] of [["1", "01"], ["2", "01"], ["3", "01"], ["4", "01"]]) {
       await test.step("Level " + levelId + " Chapter " + chId, async () => {
         await openLessonLinked(page, lessonPath(chId, levelId));
         await expect(page.locator("html")).toHaveAttribute("data-popovers", "ready");

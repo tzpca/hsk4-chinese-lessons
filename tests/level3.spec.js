@@ -18,10 +18,10 @@ test.describe("Level 3 landing page and switcher", () => {
     await expect(page.locator("#flash-panel").getByRole("link", { name: "Review all Level 3 words (314)" })).toHaveAttribute("href", "flashcards.html?level=3&deck=all");
   });
 
-  test("three-level switcher orders Level 2, Level 3, Level 4 and switches to Level 3", { tag: ["@mobile", "@small"] }, async ({ page }) => {
+  test("four-level switcher orders Level 1, Level 2, Level 3, Level 4 and switches to Level 3", { tag: ["@mobile", "@small"] }, async ({ page }) => {
     await open(page, "index.html?level=4", "#chapter-list .chapter-card");
     const pills = page.locator(".level-nav .level-pill");
-    await expect(pills).toHaveText(["Level 2", "Level 3", "Level 4"]);
+    await expect(pills).toHaveText(["Level 1", "Level 2", "Level 3", "Level 4"]);
     await page.locator(".level-nav .level-pill", { hasText: "Level 3" }).click();
     await expect(page).toHaveURL(/index\.html\?level=3$/);
     await expect(page.locator("#level-heading")).toHaveText("Level 3");

@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 2,
+  "id": "03",
+  "title": "你叫什么名字 (What's Your Name?)",
+  "words": [
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be called, to call",
+      "shortMeaning": "to be called",
+      "usage": [
+        [
+          "Asking a name: ",
+          {
+            "pattern": "你叫什么名字？"
+          },
+          " (What's your name?)."
+        ],
+        [
+          "Answering: ",
+          {
+            "pattern": "我叫 + name"
+          },
+          " (我叫李明 My name is Li Ming)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "en": "What's your name?"
+        },
+        {
+          "zh": "我叫李明。",
+          "pinyin": "Wǒ jiào Lǐ Míng.",
+          "en": "My name is Li Ming."
+        }
+      ]
+    },
+    {
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "what",
+      "shortMeaning": "what",
+      "usage": [
+        [
+          "Question word, placed where the answer goes: ",
+          {
+            "pattern": "你叫什么名字？"
+          },
+          "."
+        ],
+        "Note the neutral second syllable: shénme."
+      ],
+      "examples": [
+        {
+          "zh": "这是什么？",
+          "pinyin": "Zhè shì shénme?",
+          "en": "What is this?"
+        },
+        {
+          "zh": "你叫什么名字？——我叫王月。",
+          "pinyin": "Nǐ jiào shénme míngzi? — Wǒ jiào Wáng Yuè.",
+          "en": "What's your name? — My name is Wang Yue."
+        }
+      ]
+    },
+    {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "name",
+      "shortMeaning": "name",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "叫什么名字"
+          },
+          " (what's the name)."
+        ],
+        "Note the neutral second syllable: míngzi."
+      ],
+      "examples": [
+        {
+          "zh": "你的名字很好听。",
+          "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+          "en": "Your name sounds very nice."
+        },
+        {
+          "zh": "老师，我不知道他的名字。",
+          "pinyin": "Lǎoshī, wǒ bù zhīdào tā de míngzi.",
+          "en": "Teacher, I don't know his name."
+        }
+      ]
+    },
+    {
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "I, me",
+      "shortMeaning": "I, me",
+      "usage": [
+        [
+          "First person singular: ",
+          {
+            "pattern": "我是……"
+          },
+          " (I am ...), ",
+          {
+            "pattern": "我叫……"
+          },
+          " (my name is ...)."
+        ],
+        "Plural is 我们 (wǒmen, we)."
+      ],
+      "examples": [
+        {
+          "zh": "我是学生。",
+          "pinyin": "Wǒ shì xuésheng.",
+          "en": "I am a student."
+        },
+        {
+          "zh": "我叫大卫。",
+          "pinyin": "Wǒ jiào Dàwèi.",
+          "en": "My name is David."
+        }
+      ]
+    },
+    {
+      "hanzi": "是",
+      "pinyin": "shì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be (am, is, are)",
+      "shortMeaning": "to be",
+      "usage": [
+        [
+          "Links two nouns: ",
+          {
+            "pattern": "A + 是 + B"
+          },
+          " (我是学生 I am a student)."
+        ],
+        [
+          "Negated with 不: ",
+          {
+            "pattern": "不是"
+          },
+          " (bú shì, is not)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她是我的老师。",
+          "pinyin": "Tā shì wǒ de lǎoshī.",
+          "en": "She is my teacher."
+        },
+        {
+          "zh": "他不是学生。",
+          "pinyin": "Tā bú shì xuésheng.",
+          "en": "He is not a student."
+        }
+      ]
+    },
+    {
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "teacher",
+      "shortMeaning": "teacher",
+      "usage": [
+        [
+          "Used as a title after a surname: 王老师 (Teacher Wang)."
+        ],
+        "Note the neutral second syllable: lǎoshī."
+      ],
+      "examples": [
+        {
+          "zh": "王老师是汉语老师。",
+          "pinyin": "Wáng lǎoshī shì Hànyǔ lǎoshī.",
+          "en": "Teacher Wang is a Chinese teacher."
+        },
+        {
+          "zh": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "en": "Hello, teacher!"
+        }
+      ]
+    },
+    {
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "question particle for yes/no questions",
+      "shortMeaning": "yes/no question particle",
+      "usage": [
+        [
+          "Added to the end of a statement to make a yes/no question: ",
+          {
+            "pattern": "statement + 吗？"
+          },
+          " (你是学生吗？ Are you a student?)."
+        ],
+        "Always neutral tone: ma."
+      ],
+      "examples": [
+        {
+          "zh": "你是老师吗？",
+          "pinyin": "Nǐ shì lǎoshī ma?",
+          "en": "Are you a teacher?"
+        },
+        {
+          "zh": "她是中国人吗？",
+          "pinyin": "Tā shì Zhōngguórén ma?",
+          "en": "Is she Chinese?"
+        }
+      ]
+    },
+    {
+      "hanzi": "学生",
+      "pinyin": "xuésheng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "student",
+      "shortMeaning": "student",
+      "usage": [
+        [
+          "Common phrases: 大学生 (university student), 学生证 (student ID)."
+        ],
+        "Note the neutral second syllable: xuésheng."
+      ],
+      "examples": [
+        {
+          "zh": "我是学生，她也是学生。",
+          "pinyin": "Wǒ shì xuésheng, tā yě shì xuésheng.",
+          "en": "I am a student, and she is a student too."
+        },
+        {
+          "zh": "我们班有二十个学生。",
+          "pinyin": "Wǒmen bān yǒu èrshí ge xuésheng.",
+          "en": "There are twenty students in our class."
+        }
+      ]
+    },
+    {
+      "hanzi": "人",
+      "pinyin": "rén",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "person, people; person from (a place)",
+      "shortMeaning": "person",
+      "usage": [
+        [
+          "After a country or place: ",
+          {
+            "pattern": "place + 人"
+          },
+          " (中国人 Chinese person, 美国人 American)."
+        ],
+        "Measure word is 个: 一个人 (one person)."
+      ],
+      "examples": [
+        {
+          "zh": "我是中国人。",
+          "pinyin": "Wǒ shì Zhōngguórén.",
+          "en": "I am Chinese."
+        },
+        {
+          "zh": "他是美国人吗？",
+          "pinyin": "Tā shì Měiguórén ma?",
+          "en": "Is he American?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "什么",
+            {
+              "blank": ""
+            },
+            "？——我叫李明。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "是学生，她是老师。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她",
+            {
+              "blank": ""
+            },
+            "我的汉语",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你是",
+            {
+              "blank": ""
+            },
+            "吗？——是，我是学生。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他是中国",
+            {
+              "blank": ""
+            },
+            "吗？"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "叫；名字（你叫什么名字？——我叫李明。 What's your name? — My name is Li Ming.）",
+            "我（我是学生，她是老师。 I am a student; she is a teacher.）",
+            "是；老师（她是我的汉语老师。 She is my Chinese teacher.）",
+            "学生（你是学生吗？——是，我是学生。 Are you a student? — Yes, I am a student.）",
+            "人（他是中国人吗？ Is he Chinese?）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “What's your name?”",
+        "Translate into Chinese: “I am a student.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "你是老师吗？"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我是中国人。"
+          }
+        ],
+        [
+          "Choose the correct question particle: ",
+          {
+            "zh": "她是学生（　）？"
+          },
+          " A. 吗　B. 呢　C. 的"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你（　）什么名字？"
+          },
+          " A. 是　B. 叫　C. 人"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你叫什么名字？",
+          "我是学生。",
+          "Are you a teacher?",
+          "I am Chinese.",
+          "A. 吗（yes/no question particle）",
+          "B. 叫（叫什么名字 = what's your name）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小美",
+          "text": [
+            "你好！你",
+            {
+              "blank": "（1）"
+            },
+            "什么",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（3）"
+            },
+            "叫大卫。你呢？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我叫小美。你",
+            {
+              "blank": "（4）"
+            },
+            "老师",
+            {
+              "blank": "（5）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "不，我不是",
+            {
+              "blank": "（6）"
+            },
+            "，我是",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "你是美国",
+            {
+              "blank": "（8）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "是，我是美国人。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "叫 · 名字 · 我 · 是 · 吗 · 老师 · 学生 · 人"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫从哪里来？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）叫　（2）名字　（3）我　（4）是　（5）吗　（6）老师　（7）学生　（8）人"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫是美国人。"
+          },
+          "David is American."
+        ]
+      }
+    }
+  ]
+}

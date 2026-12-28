@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 2,
+  "id": "05",
+  "title": "她女儿今年二十岁 (Her Daughter Is Twenty Years Old This Year)",
+  "words": [
+    {
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "family; home",
+      "shortMeaning": "family, home",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "我家"
+          },
+          " (my family/home), ",
+          {
+            "pattern": "回家"
+          },
+          " (go home)."
+        ],
+        "Also a measure word for families and businesses: 一家商店 (a shop)."
+      ],
+      "examples": [
+        {
+          "zh": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "en": "There are four people in my family."
+        },
+        {
+          "zh": "我的家在北京。",
+          "pinyin": "Wǒ de jiā zài Běijīng.",
+          "en": "My home is in Beijing."
+        }
+      ]
+    },
+    {
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to have; there is, there are",
+      "shortMeaning": "to have; there is",
+      "usage": [
+        [
+          "To have: ",
+          {
+            "pattern": "subject + 有 + object"
+          },
+          " (我有一个女儿 I have a daughter)."
+        ],
+        [
+          "Negated with 没: ",
+          {
+            "pattern": "没有"
+          },
+          " (méiyǒu, do not have)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我有一个女儿。",
+          "pinyin": "Wǒ yǒu yí ge nǚ'ér.",
+          "en": "I have a daughter."
+        },
+        {
+          "zh": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "en": "How many people are there in your family?"
+        }
+      ]
+    },
+    {
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for family members",
+      "shortMeaning": "m.w. for family members",
+      "usage": [
+        [
+          "Used for family members: ",
+          {
+            "pattern": "number + 口 + 人"
+          },
+          " (三口人 three people in the family)."
+        ],
+        "Also means \"mouth\" and is used for mouthfuls (一口水 a sip of water)."
+      ],
+      "examples": [
+        {
+          "zh": "我家有三口人。",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén.",
+          "en": "There are three people in my family."
+        },
+        {
+          "zh": "你家有几口人？——五口人。",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén? — Wǔ kǒu rén.",
+          "en": "How many people are in your family? — Five."
+        }
+      ]
+    },
+    {
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "daughter",
+      "shortMeaning": "daughter",
+      "usage": [
+        [
+          "Common phrases: 我的女儿 (my daughter), 她女儿 (her daughter)."
+        ],
+        "Note the apostrophe in pinyin: nǚ'ér. Son is 儿子 (érzi)."
+      ],
+      "examples": [
+        {
+          "zh": "她女儿今年二十岁。",
+          "pinyin": "Tā nǚ'ér jīnnián èrshí suì.",
+          "en": "Her daughter is twenty years old this year."
+        },
+        {
+          "zh": "我有一个女儿。",
+          "pinyin": "Wǒ yǒu yí ge nǚ'ér.",
+          "en": "I have a daughter."
+        }
+      ]
+    },
+    {
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "how many (usually fewer than ten)",
+      "shortMeaning": "how many",
+      "usage": [
+        [
+          "Asks about a small number: ",
+          {
+            "pattern": "几 + measure word + noun"
+          },
+          " (几口人 how many people, 几个学生 how many students)."
+        ],
+        [
+          "Asking age (for children): ",
+          {
+            "pattern": "你几岁？"
+          },
+          " (How old are you?)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "en": "How many people are there in your family?"
+        },
+        {
+          "zh": "你女儿几岁了？",
+          "pinyin": "Nǐ nǚ'ér jǐ suì le?",
+          "en": "How old is your daughter?"
+        }
+      ]
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "year (of age)",
+      "shortMeaning": "year (of age)",
+      "usage": [
+        [
+          "Stating age: ",
+          {
+            "pattern": "number + 岁"
+          },
+          " (二十岁 twenty years old)."
+        ],
+        [
+          "No 是 is needed: 我二十岁 (I am twenty)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我今年二十岁。",
+          "pinyin": "Wǒ jīnnián èrshí suì.",
+          "en": "I am twenty years old this year."
+        },
+        {
+          "zh": "她女儿五岁了。",
+          "pinyin": "Tā nǚ'ér wǔ suì le.",
+          "en": "Her daughter is five years old."
+        }
+      ]
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "particle indicating a change or a new situation",
+      "shortMeaning": "change-of-state particle",
+      "usage": [
+        [
+          "At the end of a sentence, shows a change: ",
+          {
+            "pattern": "……了"
+          },
+          " (她五岁了 She is five now)."
+        ],
+        "Always neutral tone: le."
+      ],
+      "examples": [
+        {
+          "zh": "我女儿今年八岁了。",
+          "pinyin": "Wǒ nǚ'ér jīnnián bā suì le.",
+          "en": "My daughter is eight years old this year."
+        },
+        {
+          "zh": "天气冷了。",
+          "pinyin": "Tiānqì lěng le.",
+          "en": "The weather has turned cold."
+        }
+      ]
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "this year",
+      "shortMeaning": "this year",
+      "usage": [
+        [
+          "Time word, placed before or after the subject: ",
+          {
+            "pattern": "今年 + subject + ……"
+          },
+          " or ",
+          {
+            "pattern": "subject + 今年 + ……"
+          },
+          "."
+        ],
+        "Compare 今天 (jīntiān, today)."
+      ],
+      "examples": [
+        {
+          "zh": "今年我二十岁。",
+          "pinyin": "Jīnnián wǒ èrshí suì.",
+          "en": "This year I am twenty."
+        },
+        {
+          "zh": "她女儿今年上大学了。",
+          "pinyin": "Tā nǚ'ér jīnnián shàng dàxué le.",
+          "en": "Her daughter started university this year."
+        }
+      ]
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "how (to what degree), used before an adjective in questions",
+      "shortMeaning": "how (degree)",
+      "usage": [
+        [
+          "Asks about degree: ",
+          {
+            "pattern": "多 + adjective"
+          },
+          " (多大 how old, 多少 how many/much)."
+        ],
+        [
+          "Asking an adult's age: ",
+          {
+            "pattern": "你多大？"
+          },
+          " (How old are you?)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你女儿多大了？",
+          "pinyin": "Nǐ nǚ'ér duō dà le?",
+          "en": "How old is your daughter?"
+        },
+        {
+          "zh": "你今年多大？",
+          "pinyin": "Nǐ jīnnián duō dà?",
+          "en": "How old are you this year?"
+        }
+      ]
+    },
+    {
+      "hanzi": "大",
+      "pinyin": "dà",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "big, large; (of age) old",
+      "shortMeaning": "big; old (age)",
+      "usage": [
+        [
+          "Big: 很大 (very big)."
+        ],
+        [
+          "Age: ",
+          {
+            "pattern": "多大"
+          },
+          " (how old), ",
+          {
+            "pattern": "number + 岁"
+          },
+          " answers it. 他比我大 (he is older than me)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你今年多大了？——我十八岁。",
+          "pinyin": "Nǐ jīnnián duō dà le? — Wǒ shíbā suì.",
+          "en": "How old are you this year? — I'm eighteen."
+        },
+        {
+          "zh": "北京很大。",
+          "pinyin": "Běijīng hěn dà.",
+          "en": "Beijing is very big."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "有四",
+            {
+              "blank": ""
+            },
+            "人。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "一个",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你女儿",
+            {
+              "blank": ""
+            },
+            "岁",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她",
+            {
+              "blank": ""
+            },
+            "二十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你今年多",
+            {
+              "blank": ""
+            },
+            "了？"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "家；口（我家有四口人。 There are four people in my family.）",
+            "有；女儿（我有一个女儿。 I have a daughter.）",
+            "几；了（你女儿几岁了？ How old is your daughter?）",
+            "今年；岁（她今年二十岁。 She is twenty years old this year.）",
+            "大（你今年多大了？ How old are you this year?）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “There are four people in my family.”",
+        "Translate into Chinese: “Her daughter is twenty years old this year.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "你家有几口人？"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "你女儿多大了？"
+          }
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "我家有三（　）人。"
+          },
+          " A. 口　B. 个　C. 岁"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你今年（　）大？"
+          },
+          " A. 几　B. 多　C. 了"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我家有四口人。",
+          "她女儿今年二十岁。",
+          "How many people are there in your family?",
+          "How old is your daughter?",
+          "A. 口（measure word for family members）",
+          "B. 多（多大 = how old）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，你家有",
+            {
+              "blank": "（1）"
+            },
+            "口人？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我",
+            {
+              "blank": "（2）"
+            },
+            "有三",
+            {
+              "blank": "（3）"
+            },
+            "人：爸爸、妈妈和我。你呢？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我家有四口人，我有一个",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "你女儿",
+            {
+              "blank": "（5）"
+            },
+            "多",
+            {
+              "blank": "（6）"
+            },
+            "了？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "她",
+            {
+              "blank": "（7）"
+            },
+            "五",
+            {
+              "blank": "（8）"
+            },
+            "了。她很可爱。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我妹妹今年八岁",
+            {
+              "blank": "（9）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "几 · 家 · 口 · 女儿 · 今年 · 大 · 今年 · 岁 · 了"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小美和谁住在一起？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）几　（2）家　（3）口　（4）女儿　（5）今年　（6）大　（7）今年　（8）岁　（9）了"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小美和爸爸、妈妈住在一起。"
+          },
+          "Xiaomei lives with her father and mother."
+        ]
+      }
+    }
+  ]
+}
