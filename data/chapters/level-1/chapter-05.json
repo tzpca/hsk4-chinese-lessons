@@ -375,7 +375,7 @@
             {
               "blank": ""
             },
-            "。"
+            "，她今年五岁。"
           ]
         },
         {
@@ -403,7 +403,7 @@
             {
               "blank": ""
             },
-            "。"
+            "，不是十九岁。"
           ]
         },
         {
@@ -422,9 +422,9 @@
           "lang": "zh-Hans",
           "content": [
             "家；口（我家有四口人。 There are four people in my family.）",
-            "有；女儿（我有一个女儿。 I have a daughter.）",
+            "有；女儿（我有一个女儿，她今年五岁。 I have a daughter; she is five years old this year.）",
             "几；了（你女儿几岁了？ How old is your daughter?）",
-            "今年；岁（她今年二十岁。 She is twenty years old this year.）",
+            "今年；岁（她今年二十岁，不是十九岁。 She is twenty years old this year, not nineteen.）",
             "大（你今年多大了？ How old are you this year?）"
           ]
         }
