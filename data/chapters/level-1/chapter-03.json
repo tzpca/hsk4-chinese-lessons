@@ -97,7 +97,7 @@
         },
         {
           "zh": "老师，我不知道他的名字。",
-          "pinyin": "Lǎoshī, wǒ bù zhīdào tā de míngzi.",
+          "pinyin": "Lǎoshī, wǒ bù zhīdao tā de míngzi.",
           "en": "Teacher, I don't know his name."
         }
       ]
@@ -186,7 +186,7 @@
         [
           "Used as a title after a surname: 王老师 (Teacher Wang)."
         ],
-        "Note the neutral second syllable: lǎoshī."
+        "Both syllables keep their full tones: lǎoshī."
       ],
       "examples": [
         {
@@ -491,7 +491,7 @@
         },
         ". Then answer: ",
         {
-          "zh": "大卫从哪里来？"
+          "zh": "大卫是哪国人？"
         }
       ],
       "answers": {

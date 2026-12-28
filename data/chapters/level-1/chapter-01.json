@@ -217,6 +217,7 @@
         {
           "lang": "zh-Hans",
           "content": [
+            "同学，",
             {
               "blank": ""
             },
@@ -268,7 +269,7 @@
           "lang": "zh-Hans",
           "content": [
             "您（老师，您好！ Hello, teacher!）",
-            "你（你好！我叫李明。 Hello! My name is Li Ming.）",
+            "你（同学，你好！我叫李明。 Hello! My name is Li Ming.）",
             "你们（同学们，你们好！ Hello, students!）",
             "对不起（对不起，我来晚了。 Sorry, I'm late.）",
             "没关系（对不起！——没关系。 Sorry! — That's OK.）",
