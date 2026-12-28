@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 2,
+  "id": "12",
+  "title": "明天天气怎么样 (How Will the Weather Be Tomorrow?)",
+  "words": [
+    {
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "weather",
+      "shortMeaning": "weather",
+      "usage": [
+        [
+          "Asking about weather: ",
+          {
+            "pattern": "天气怎么样？"
+          },
+          " (How is the weather?)."
+        ],
+        "Common phrases: 天气很好 (the weather is very good), 天气太热了 (the weather is too hot)."
+      ],
+      "examples": [
+        {
+          "zh": "明天天气怎么样？",
+          "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+          "en": "How will the weather be tomorrow?"
+        },
+        {
+          "zh": "今天天气很冷。",
+          "pinyin": "Jīntiān tiānqì hěn lěng.",
+          "en": "The weather is very cold today."
+        }
+      ]
+    },
+    {
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "how, how is it",
+      "shortMeaning": "how is it",
+      "usage": [
+        [
+          "At the end of a question to ask about condition or opinion: ",
+          {
+            "pattern": "subject + 怎么样？"
+          },
+          "."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "北京的天气怎么样？",
+          "pinyin": "Běijīng de tiānqì zěnmeyàng?",
+          "en": "How is the weather in Beijing?"
+        },
+        {
+          "zh": "你妈妈身体怎么样？",
+          "pinyin": "Nǐ māma shēntǐ zěnmeyàng?",
+          "en": "How is your mother's health?"
+        }
+      ]
+    },
+    {
+      "hanzi": "太",
+      "pinyin": "tài",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "too, excessively",
+      "shortMeaning": "too",
+      "usage": [
+        [
+          "Before an adjective: ",
+          {
+            "pattern": "太 + adjective"
+          },
+          " (太冷 too cold)."
+        ],
+        [
+          "In negation, 不太 means \"not very / not too\": ",
+          {
+            "pattern": "不太 + adjective"
+          },
+          " (bú tài rè, not too hot)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "今天不太热。",
+          "pinyin": "Jīntiān bú tài rè.",
+          "en": "Today is not too hot."
+        },
+        {
+          "zh": "这件衣服不太大。",
+          "pinyin": "Zhè jiàn yīfu bú tài dà.",
+          "en": "This piece of clothing is not too big."
+        }
+      ]
+    },
+    {
+      "hanzi": "太……了",
+      "pinyin": "tài ... le",
+      "pos": [
+        "phrase"
+      ],
+      "meaning": "too, extremely",
+      "shortMeaning": "too ... (extremely)",
+      "usage": [
+        [
+          "Exclamatory pattern: ",
+          {
+            "pattern": "太 + adjective + 了"
+          },
+          " (太热了 too hot, 太好了 great!)."
+        ],
+        "了 at the end softens the tone and makes the sentence sound natural."
+      ],
+      "examples": [
+        {
+          "zh": "今天太热了。",
+          "pinyin": "Jīntiān tài rè le.",
+          "en": "Today is too hot."
+        },
+        {
+          "zh": "这个水果太好吃了！",
+          "pinyin": "Zhège shuǐguǒ tài hǎochī le!",
+          "en": "This fruit is so delicious!"
+        }
+      ]
+    },
+    {
+      "hanzi": "热",
+      "pinyin": "rè",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "hot",
+      "shortMeaning": "hot",
+      "usage": [
+        [
+          "Describing weather or drinks: 很热 (very hot), 热茶 (hot tea)."
+        ],
+        "Opposite: 冷 (cold)."
+      ],
+      "examples": [
+        {
+          "zh": "今天天气太热了。",
+          "pinyin": "Jīntiān tiānqì tài rè le.",
+          "en": "The weather is too hot today."
+        },
+        {
+          "zh": "请喝一杯热水。",
+          "pinyin": "Qǐng hē yì bēi rè shuǐ.",
+          "en": "Please drink a glass of hot water."
+        }
+      ]
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "cold",
+      "shortMeaning": "cold",
+      "usage": [
+        [
+          "Describing weather or drinks: 很冷 (very cold), 冷水 (cold water)."
+        ],
+        "Opposite: 热 (hot)."
+      ],
+      "examples": [
+        {
+          "zh": "昨天很冷，今天不冷。",
+          "pinyin": "Zuótiān hěn lěng, jīntiān bù lěng.",
+          "en": "Yesterday was very cold; today is not cold."
+        },
+        {
+          "zh": "明天天气太冷了。",
+          "pinyin": "Míngtiān tiānqì tài lěng le.",
+          "en": "Tomorrow's weather is too cold."
+        }
+      ]
+    },
+    {
+      "hanzi": "下雨",
+      "pinyin": "xiàyǔ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to rain",
+      "shortMeaning": "to rain",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "今天下雨"
+          },
+          " (it rains today), ",
+          {
+            "pattern": "会下雨吗？"
+          },
+          " (will it rain?)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "明天会下雨吗？",
+          "pinyin": "Míngtiān huì xiàyǔ ma?",
+          "en": "Will it rain tomorrow?"
+        },
+        {
+          "zh": "今天下午下雨了。",
+          "pinyin": "Jīntiān xiàwǔ xiàyǔ le.",
+          "en": "It rained this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "(of rain, snow, etc.) to fall",
+      "shortMeaning": "to fall (rain/snow)",
+      "usage": [
+        [
+          "Used before weather nouns: ",
+          {
+            "pattern": "下 + 雨/雪"
+          },
+          " (下雨 rain falls, 下雪 snow falls)."
+        ],
+        "Compare 下面 (under) and 下午 (afternoon)."
+      ],
+      "examples": [
+        {
+          "zh": "今天下午下大雨了。",
+          "pinyin": "Jīntiān xiàwǔ xià dà yǔ le.",
+          "en": "It rained heavily this afternoon."
+        },
+        {
+          "zh": "明天不会下雨。",
+          "pinyin": "Míngtiān bú huì xiàyǔ.",
+          "en": "It will not rain tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "rain",
+      "shortMeaning": "rain",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "大雨"
+          },
+          " (heavy rain), ",
+          {
+            "pattern": "小雨"
+          },
+          " (light rain), 下雨 (to rain)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "今天的雨很大。",
+          "pinyin": "Jīntiān de yǔ hěn dà.",
+          "en": "Today's rain is very heavy."
+        },
+        {
+          "zh": "明天有小雨。",
+          "pinyin": "Míngtiān yǒu xiǎo yǔ.",
+          "en": "There will be light rain tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "小姐",
+      "pinyin": "xiǎojiě",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Miss, young lady",
+      "shortMeaning": "Miss",
+      "usage": [
+        [
+          "After a surname: ",
+          {
+            "pattern": "surname + 小姐"
+          },
+          " (王小姐 Miss Wang)."
+        ],
+        "Dictionary form: xiǎojiě. In speech, third-tone sandhi changes the first syllable to a rising tone: xiáojiě."
+      ],
+      "examples": [
+        {
+          "zh": "王小姐今天不来。",
+          "pinyin": "Wáng xiǎojiě jīntiān bù lái.",
+          "en": "Miss Wang is not coming today."
+        },
+        {
+          "zh": "李小姐是我的朋友。",
+          "pinyin": "Lǐ xiǎojiě shì wǒ de péngyou.",
+          "en": "Miss Li is my friend."
+        }
+      ]
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to come",
+      "shortMeaning": "to come",
+      "usage": [
+        [
+          "Come to a place: ",
+          {
+            "pattern": "来 + place"
+          },
+          " (来我家 come to my home)."
+        ],
+        "Opposite: 去 (to go)."
+      ],
+      "examples": [
+        {
+          "zh": "王小姐今天会来吗？",
+          "pinyin": "Wáng xiǎojiě jīntiān huì lái ma?",
+          "en": "Will Miss Wang come today?"
+        },
+        {
+          "zh": "明天请你来我家吃饭。",
+          "pinyin": "Míngtiān qǐng nǐ lái wǒ jiā chīfàn.",
+          "en": "Please come to my home for a meal tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "body; health",
+      "shortMeaning": "body, health",
+      "usage": [
+        [
+          "Asking about health: ",
+          {
+            "pattern": "身体怎么样？"
+          },
+          " (How is your health?), 身体很好 (in good health)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "爸爸的身体很好。",
+          "pinyin": "Bàba de shēntǐ hěn hǎo.",
+          "en": "Dad is in very good health."
+        },
+        {
+          "zh": "你身体怎么样？",
+          "pinyin": "Nǐ shēntǐ zěnmeyàng?",
+          "en": "How is your health?"
+        }
+      ]
+    },
+    {
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to love; to like (doing something)",
+      "shortMeaning": "to love, to like",
+      "usage": [
+        [
+          "To love someone: 我爱我的家人 (I love my family)."
+        ],
+        [
+          "To love doing something: ",
+          {
+            "pattern": "爱 + verb"
+          },
+          " (爱吃水果 love eating fruit)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我爱吃水果。",
+          "pinyin": "Wǒ ài chī shuǐguǒ.",
+          "en": "I love eating fruit."
+        },
+        {
+          "zh": "妈妈很爱我。",
+          "pinyin": "Māma hěn ài wǒ.",
+          "en": "Mom loves me very much."
+        }
+      ]
+    },
+    {
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "some, a few",
+      "shortMeaning": "some",
+      "usage": [
+        [
+          "After 一, 这, 那: ",
+          {
+            "pattern": "一些"
+          },
+          " (some), ",
+          {
+            "pattern": "这些"
+          },
+          " (these), 那些 (those)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "多吃些水果。",
+          "pinyin": "Duō chī xiē shuǐguǒ.",
+          "en": "Eat some more fruit."
+        },
+        {
+          "zh": "我买了一些茶。",
+          "pinyin": "Wǒ mǎi le yìxiē chá.",
+          "en": "I bought some tea."
+        }
+      ]
+    },
+    {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "fruit",
+      "shortMeaning": "fruit",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "吃水果"
+          },
+          " (eat fruit), 买水果 (buy fruit)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我爱吃水果。",
+          "pinyin": "Wǒ ài chī shuǐguǒ.",
+          "en": "I love eating fruit."
+        },
+        {
+          "zh": "妈妈买了一些水果。",
+          "pinyin": "Māma mǎi le yìxiē shuǐguǒ.",
+          "en": "Mom bought some fruit."
+        }
+      ]
+    },
+    {
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "water",
+      "shortMeaning": "water",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "喝水"
+          },
+          " (drink water), 热水 (hot water), 一杯水 (a glass of water)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "多喝水，身体会更好。",
+          "pinyin": "Duō hē shuǐ, shēntǐ huì gèng hǎo.",
+          "en": "Drink more water and your health will be better."
+        },
+        {
+          "zh": "请给我一杯水。",
+          "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+          "en": "Please give me a glass of water."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天",
+            {
+              "blank": ""
+            },
+            "怎么样？——明天很",
+            {
+              "blank": ""
+            },
+            "，不太热。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "北京的天气",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天",
+            {
+              "blank": ""
+            },
+            "热",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "明天会",
+            {
+              "blank": ""
+            },
+            "吗？——会，明天有大",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "王",
+            {
+              "blank": ""
+            },
+            "今天不",
+            {
+              "blank": ""
+            },
+            "学校。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "吃",
+            {
+              "blank": ""
+            },
+            "，也多喝",
+            {
+              "blank": ""
+            },
+            "，所以",
+            {
+              "blank": ""
+            },
+            "很好。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "天气；冷（明天天气怎么样？——明天很冷，不太热。 How will the weather be tomorrow? — Tomorrow will be very cold, not too hot.）",
+            "怎么样（北京的天气怎么样？ How is the weather in Beijing?）",
+            "太；了（今天太热了！ Today is too hot!）",
+            "下雨；雨（明天会下雨吗？——会，明天有大雨。 Will it rain tomorrow? — Yes, there will be heavy rain tomorrow.）",
+            "小姐；来（王小姐今天不来学校。 Miss Wang is not coming to school today.）",
+            "爱；水果；水；身体（我爱吃水果，也多喝水，所以身体很好。 I love eating fruit and drink plenty of water, so my health is very good.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “How will the weather be tomorrow?”",
+        "Translate into Chinese: “Today is too hot.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "明天会下雨吗？"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "多吃些水果，多喝水。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天（　）冷了！"
+          },
+          " A. 太　B. 些　C. 几"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你爸爸（　）怎么样？"
+          },
+          " A. 身体　B. 下雨　C. 水果"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "明天天气怎么样？",
+          "今天太热了。",
+          "Will it rain tomorrow?",
+          "Eat some more fruit and drink more water.",
+          "A. 太（太……了 = too/extremely）",
+          "A. 身体（how is your father's health）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "明天的",
+            {
+              "blank": "（1）"
+            },
+            "会",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "王小姐",
+          "text": [
+            "明天不",
+            {
+              "blank": "（3）"
+            },
+            "，也不",
+            {
+              "blank": "（4）"
+            },
+            "，很好。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "会",
+            {
+              "blank": "（5）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "王小姐",
+          "text": [
+            "不会。明天我",
+            {
+              "blank": "（6）"
+            },
+            "你家，好吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（7）"
+            },
+            "好了！你最近",
+            {
+              "blank": "（8）"
+            },
+            "怎么样？"
+          ]
+        },
+        {
+          "speaker": "王小姐",
+          "text": [
+            "很好。我",
+            {
+              "blank": "（9）"
+            },
+            "吃",
+            {
+              "blank": "（10）"
+            },
+            "，也多喝",
+            {
+              "blank": "（11）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "天气 · 怎么样 · 热 · 冷 · 下雨 · 来 · 太 · 身体 · 爱 · 水果 · 水"
+        },
+        ". Then answer: ",
+        {
+          "zh": "明天谁去大卫家？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）天气　（2）怎么样　（3）热（或冷）　（4）冷（或热）　（5）下雨　（6）来　（7）太　（8）身体　（9）爱　（10）水果　（11）水"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "王小姐明天去大卫家。"
+          },
+          "Miss Wang is going to David's home tomorrow."
+        ]
+      }
+    }
+  ]
+}

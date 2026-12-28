@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 2,
+  "id": "13",
+  "title": "他在学做中国菜呢 (He Is Learning to Cook Chinese Food)",
+  "words": [
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "pos": [
+        "interjection"
+      ],
+      "meaning": "hello, hey (answering the phone)",
+      "shortMeaning": "hello (on phone)",
+      "usage": [
+        [
+          "Used when answering or starting a phone call: ",
+          {
+            "pattern": "喂，你好！"
+          },
+          " (Hello!)."
+        ],
+        "Also read wéi when calling out."
+      ],
+      "examples": [
+        {
+          "zh": "喂，请问李明在吗？",
+          "pinyin": "Wèi, qǐngwèn Lǐ Míng zài ma?",
+          "en": "Hello, is Li Ming there?"
+        },
+        {
+          "zh": "喂，你在做什么呢？",
+          "pinyin": "Wèi, nǐ zài zuò shénme ne?",
+          "en": "Hello, what are you doing?"
+        }
+      ]
+    },
+    {
+      "hanzi": "也",
+      "pinyin": "yě",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "also, too",
+      "shortMeaning": "also, too",
+      "usage": [
+        [
+          "Placed before the verb or adjective: ",
+          {
+            "pattern": "subject + 也 + verb"
+          },
+          " (我也喜欢 I also like it)."
+        ],
+        "Never placed at the end of a sentence."
+      ],
+      "examples": [
+        {
+          "zh": "我是学生，他也是学生。",
+          "pinyin": "Wǒ shì xuésheng, tā yě shì xuésheng.",
+          "en": "I am a student, and he is a student too."
+        },
+        {
+          "zh": "我也喜欢看电视。",
+          "pinyin": "Wǒ yě xǐhuan kàn diànshì.",
+          "en": "I also like watching TV."
+        }
+      ]
+    },
+    {
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to study, to learn",
+      "shortMeaning": "to study, to learn",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "学习汉语"
+          },
+          " (study Chinese), 在学校学习 (study at school)."
+        ],
+        "The short form 学 (xué) is also very common: 学做中国菜 (learn to cook Chinese food)."
+      ],
+      "examples": [
+        {
+          "zh": "他在学习汉语。",
+          "pinyin": "Tā zài xuéxí Hànyǔ.",
+          "en": "He is studying Chinese."
+        },
+        {
+          "zh": "我每天上午学习一小时。",
+          "pinyin": "Wǒ měitiān shàngwǔ xuéxí yì xiǎoshí.",
+          "en": "I study for one hour every morning."
+        }
+      ]
+    },
+    {
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "morning, before noon",
+      "shortMeaning": "morning",
+      "usage": [
+        [
+          "Time word: ",
+          {
+            "pattern": "上午 + subject + ……"
+          },
+          " or ",
+          {
+            "pattern": "subject + 上午 + ……"
+          },
+          "."
+        ],
+        "Compare 中午 (noon) and 下午 (afternoon)."
+      ],
+      "examples": [
+        {
+          "zh": "上午我在学校学习。",
+          "pinyin": "Shàngwǔ wǒ zài xuéxiào xuéxí.",
+          "en": "In the morning I study at school."
+        },
+        {
+          "zh": "今天上午你做什么了？",
+          "pinyin": "Jīntiān shàngwǔ nǐ zuò shénme le?",
+          "en": "What did you do this morning?"
+        }
+      ]
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to sleep, to go to bed",
+      "shortMeaning": "to sleep",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "去睡觉"
+          },
+          " (go to sleep), 在睡觉 (is sleeping)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "弟弟在睡觉呢。",
+          "pinyin": "Dìdi zài shuìjiào ne.",
+          "en": "My younger brother is sleeping."
+        },
+        {
+          "zh": "我晚上十点睡觉。",
+          "pinyin": "Wǒ wǎnshang shí diǎn shuìjiào.",
+          "en": "I go to bed at ten in the evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "television, TV",
+      "shortMeaning": "TV",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "看电视"
+          },
+          " (watch TV)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "爸爸在看电视呢。",
+          "pinyin": "Bàba zài kàn diànshì ne.",
+          "en": "Dad is watching TV."
+        },
+        {
+          "zh": "我不喜欢看电视。",
+          "pinyin": "Wǒ bù xǐhuan kàn diànshì.",
+          "en": "I don't like watching TV."
+        }
+      ]
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to like, to be fond of",
+      "shortMeaning": "to like",
+      "usage": [
+        [
+          "Before a noun or verb: ",
+          {
+            "pattern": "喜欢 + noun/verb"
+          },
+          " (喜欢看书 like reading, 喜欢中国菜 like Chinese food)."
+        ],
+        "Note the neutral second syllable: xǐhuan."
+      ],
+      "examples": [
+        {
+          "zh": "我很喜欢学习汉语。",
+          "pinyin": "Wǒ hěn xǐhuan xuéxí Hànyǔ.",
+          "en": "I really like studying Chinese."
+        },
+        {
+          "zh": "你喜欢看电影吗？",
+          "pinyin": "Nǐ xǐhuan kàn diànyǐng ma?",
+          "en": "Do you like watching movies?"
+        }
+      ]
+    },
+    {
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "pos": [
+        "preposition",
+        "verb"
+      ],
+      "meaning": "to, for; to give",
+      "shortMeaning": "to, for; to give",
+      "usage": [
+        [
+          "Preposition before a verb: ",
+          {
+            "pattern": "给 + person + 打电话"
+          },
+          " (call someone)."
+        ],
+        [
+          "Verb \"to give\": ",
+          {
+            "pattern": "给 + person + thing"
+          },
+          " (给我一杯水 give me a glass of water)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "请给我打电话。",
+          "pinyin": "Qǐng gěi wǒ dǎdiànhuà.",
+          "en": "Please give me a call."
+        },
+        {
+          "zh": "我明天给妈妈打电话。",
+          "pinyin": "Wǒ míngtiān gěi māma dǎdiànhuà.",
+          "en": "I will call Mom tomorrow."
+        }
+      ]
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎdiànhuà",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to make a phone call",
+      "shortMeaning": "to make a phone call",
+      "usage": [
+        [
+          "Calling someone: ",
+          {
+            "pattern": "给 + person + 打电话"
+          },
+          " (给老师打电话 call the teacher)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我在给朋友打电话。",
+          "pinyin": "Wǒ zài gěi péngyou dǎdiànhuà.",
+          "en": "I am calling a friend."
+        },
+        {
+          "zh": "晚上请你给我打电话。",
+          "pinyin": "Wǎnshang qǐng nǐ gěi wǒ dǎdiànhuà.",
+          "en": "Please call me in the evening."
+        }
+      ]
+    },
+    {
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "modal particle for suggestions or polite requests",
+      "shortMeaning": "suggestion particle",
+      "usage": [
+        [
+          "At the end of a sentence to make a suggestion: ",
+          {
+            "pattern": "我们去吃饭吧。"
+          },
+          " (Let's go eat.)"
+        ],
+        "Always neutral tone: ba."
+      ],
+      "examples": [
+        {
+          "zh": "我们去看电影吧。",
+          "pinyin": "Wǒmen qù kàn diànyǐng ba.",
+          "en": "Let's go watch a movie."
+        },
+        {
+          "zh": "请喝茶吧。",
+          "pinyin": "Qǐng hē chá ba.",
+          "en": "Please have some tea."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "，请问大卫在吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天",
+            {
+              "blank": ""
+            },
+            "我在学校",
+            {
+              "blank": ""
+            },
+            "汉语。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他不看",
+            {
+              "blank": ""
+            },
+            "，他在",
+            {
+              "blank": ""
+            },
+            "呢。他很累，想休息。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "看书，我朋友",
+            {
+              "blank": ""
+            },
+            "喜欢看书。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下午请你",
+            {
+              "blank": ""
+            },
+            "我",
+            {
+              "blank": ""
+            },
+            "，好吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们一起去吃饭",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "喂（喂，请问大卫在吗？ Hello, is David there?）",
+            "上午；学习（今天上午我在学校学习汉语。 This morning I studied Chinese at school.）",
+            "电视；睡觉（他不看电视，他在睡觉呢。他很累，想休息。 He is not watching TV; he is sleeping. He is very tired and wants to rest.）",
+            "喜欢；也（我喜欢看书，我朋友也喜欢看书。 I like reading, and my friend also likes reading.）",
+            "给；打电话（下午请你给我打电话，好吗？ Please call me this afternoon, OK?）",
+            "吧（我们一起去吃饭吧！ Let's go eat together!）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Please give me a call.”",
+        "Translate into Chinese: “Let's go watch a movie.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "他在学习汉语。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "爸爸在看电视呢。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "请你（　）我打电话。"
+          },
+          " A. 给　B. 在　C. 也"
+        ],
+        [
+          "Choose the correct particle: ",
+          {
+            "zh": "我们去吃饭（　）。"
+          },
+          " A. 吧　B. 吗　C. 呢"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "请给我打电话。",
+          "我们去看电影吧。",
+          "He is studying Chinese.",
+          "Dad is watching TV.",
+          "A. 给（给 + person + 打电话）",
+          "A. 吧（suggestion particle）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（1）"
+            },
+            "，小美，你在做什么呢？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我在看",
+            {
+              "blank": "（2）"
+            },
+            "呢。你呢？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我今天",
+            {
+              "blank": "（3）"
+            },
+            "在",
+            {
+              "blank": "（4）"
+            },
+            "汉语，现在想休息。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我",
+            {
+              "blank": "（5）"
+            },
+            "很",
+            {
+              "blank": "（6）"
+            },
+            "学汉语。你弟弟在家吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "在，他在",
+            {
+              "blank": "（7）"
+            },
+            "呢。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "那下午你再",
+            {
+              "blank": "（8）"
+            },
+            "我",
+            {
+              "blank": "（9）"
+            },
+            "，我们晚上一起吃饭",
+            {
+              "blank": "（10）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "喂 · 电视 · 上午 · 学习 · 也 · 喜欢 · 睡觉 · 给 · 打电话 · 吧"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫的弟弟现在在干什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）喂　（2）电视　（3）上午　（4）学习　（5）也　（6）喜欢　（7）睡觉　（8）给　（9）打电话　（10）吧"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫的弟弟现在在睡觉。"
+          },
+          "David's younger brother is sleeping right now."
+        ]
+      }
+    }
+  ]
+}

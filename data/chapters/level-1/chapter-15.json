@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 2,
+  "id": "15",
+  "title": "我是坐飞机来的 (I Came by Plane)",
+  "words": [
+    {
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to know, to meet (a person)",
+      "shortMeaning": "to know, to meet",
+      "usage": [
+        [
+          "Meeting someone: ",
+          {
+            "pattern": "很高兴认识你"
+          },
+          " (Nice to meet you)."
+        ],
+        "Note the neutral second syllable: rènshi."
+      ],
+      "examples": [
+        {
+          "zh": "很高兴认识你！",
+          "pinyin": "Hěn gāoxìng rènshi nǐ!",
+          "en": "Nice to meet you!"
+        },
+        {
+          "zh": "我是在大学认识他的。",
+          "pinyin": "Wǒ shì zài dàxué rènshi tā de.",
+          "en": "I met him at university."
+        }
+      ]
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "year",
+      "shortMeaning": "year",
+      "usage": [
+        [
+          "No measure word needed: 一年 (one year), 2020年 (the year 2020)."
+        ],
+        "Compare 今年 (this year)."
+      ],
+      "examples": [
+        {
+          "zh": "我们是去年认识的，已经一年了。",
+          "pinyin": "Wǒmen shì qùnián rènshi de, yǐjīng yì nián le.",
+          "en": "We met last year; it has been a year now."
+        },
+        {
+          "zh": "他在中国住了三年。",
+          "pinyin": "Tā zài Zhōngguó zhù le sān nián.",
+          "en": "He lived in China for three years."
+        }
+      ]
+    },
+    {
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "university, college",
+      "shortMeaning": "university",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "上大学"
+          },
+          " (attend university), 在大学 (at university), 大学生 (university student)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我们是在大学认识的。",
+          "pinyin": "Wǒmen shì zài dàxué rènshi de.",
+          "en": "We met at university."
+        },
+        {
+          "zh": "她女儿今年上大学了。",
+          "pinyin": "Tā nǚ'ér jīnnián shàng dàxué le.",
+          "en": "Her daughter started university this year."
+        }
+      ]
+    },
+    {
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hotel; restaurant",
+      "shortMeaning": "hotel, restaurant",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "在饭店"
+          },
+          " (at the hotel/restaurant), 去饭店吃饭 (go to a restaurant to eat)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她在饭店工作。",
+          "pinyin": "Tā zài fàndiàn gōngzuò.",
+          "en": "She works at a hotel."
+        },
+        {
+          "zh": "我们一起去饭店吃饭吧。",
+          "pinyin": "Wǒmen yìqǐ qù fàndiàn chīfàn ba.",
+          "en": "Let's go to the restaurant to eat together."
+        }
+      ]
+    },
+    {
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "taxi, cab",
+      "shortMeaning": "taxi",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "坐出租车"
+          },
+          " (take a taxi)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我是坐出租车来的。",
+          "pinyin": "Wǒ shì zuò chūzūchē lái de.",
+          "en": "I came by taxi."
+        },
+        {
+          "zh": "我们坐出租车去饭店吧。",
+          "pinyin": "Wǒmen zuò chūzūchē qù fàndiàn ba.",
+          "en": "Let's take a taxi to the hotel."
+        }
+      ]
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "together",
+      "shortMeaning": "together",
+      "usage": [
+        [
+          "Placed before the verb: ",
+          {
+            "pattern": "一起 + verb"
+          },
+          " (一起去 go together, 一起吃饭 eat together)."
+        ],
+        "一 becomes yì before the third tone qǐ."
+      ],
+      "examples": [
+        {
+          "zh": "我们一起去吃饭吧。",
+          "pinyin": "Wǒmen yìqǐ qù chīfàn ba.",
+          "en": "Let's go eat together."
+        },
+        {
+          "zh": "他们是一起来北京的。",
+          "pinyin": "Tāmen shì yìqǐ lái Běijīng de.",
+          "en": "They came to Beijing together."
+        }
+      ]
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "glad, happy",
+      "shortMeaning": "happy, glad",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "很高兴"
+          },
+          " (very happy), ",
+          {
+            "pattern": "很高兴认识你"
+          },
+          " (nice to meet you)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "认识你我很高兴。",
+          "pinyin": "Rènshi nǐ wǒ hěn gāoxìng.",
+          "en": "I'm very glad to meet you."
+        },
+        {
+          "zh": "今天我很高兴。",
+          "pinyin": "Jīntiān wǒ hěn gāoxìng.",
+          "en": "I am very happy today."
+        }
+      ]
+    },
+    {
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to listen, to hear",
+      "shortMeaning": "to listen",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "听音乐"
+          },
+          " (listen to music), 听老师说 (listen to the teacher)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我听朋友说你来北京了。",
+          "pinyin": "Wǒ tīng péngyou shuō nǐ lái Běijīng le.",
+          "en": "I heard from a friend that you came to Beijing."
+        },
+        {
+          "zh": "请听我说。",
+          "pinyin": "Qǐng tīng wǒ shuō.",
+          "en": "Please listen to me."
+        }
+      ]
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "airplane, plane",
+      "shortMeaning": "airplane",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "坐飞机"
+          },
+          " (take a plane, fly)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我是坐飞机来的。",
+          "pinyin": "Wǒ shì zuò fēijī lái de.",
+          "en": "I came by plane."
+        },
+        {
+          "zh": "他坐飞机去北京了。",
+          "pinyin": "Tā zuò fēijī qù Běijīng le.",
+          "en": "He flew to Beijing."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天能",
+            {
+              "blank": ""
+            },
+            "你，我真",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我们是在",
+            {
+              "blank": ""
+            },
+            "上学的时候认识的，已经三",
+            {
+              "blank": ""
+            },
+            "了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "她是坐",
+            {
+              "blank": ""
+            },
+            "从美国来北京的，然后坐",
+            {
+              "blank": ""
+            },
+            "去",
+            {
+              "blank": ""
+            },
+            "，她不是学生，在那里住了一个星期。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "朋友说你来了，我们",
+            {
+              "blank": ""
+            },
+            "去吃饭吧！"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "认识；高兴（今天能认识你，我真高兴！ I am really glad to meet you today!）",
+            "大学；年（我们是在大学上学的时候认识的，已经三年了。 We met when we were studying at university; it has already been three years.）",
+            "飞机；出租车；饭店（她是坐飞机从美国来北京的，然后坐出租车去饭店，她不是学生，在那里住了一个星期。 She came to Beijing from America by plane, then took a taxi to the hotel; she is not a student, and she stayed there for a week.）",
+            "听；一起（我听朋友说你来了，我们一起去吃饭吧！ I heard from a friend that you arrived; let's go eat together!）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I came by plane.”",
+        "Translate into Chinese: “Nice to meet you!”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们是在大学认识的。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们坐出租车去饭店吧。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我是坐（　）来北京的。"
+          },
+          " A. 飞机　B. 饭店　C. 大学"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我们（　）去吃饭吧。"
+          },
+          " A. 一起　B. 认识　C. 听"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我是坐飞机来的。",
+          "很高兴认识你！",
+          "We met at university.",
+          "Let's take a taxi to the hotel.",
+          "A. 飞机（坐飞机 = take a plane）",
+          "A. 一起（一起去 = go together）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "你好！今天",
+            {
+              "blank": "（1）"
+            },
+            "你，我真",
+            {
+              "blank": "（2）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "李明",
+          "text": [
+            "你好！你是什么时候来北京的？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我是坐",
+            {
+              "blank": "（3）"
+            },
+            "来的，然后坐",
+            {
+              "blank": "（4）"
+            },
+            "到",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "李明",
+          "text": [
+            "我",
+            {
+              "blank": "（6）"
+            },
+            "朋友说你在中国住了三",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "是的，我们是在",
+            {
+              "blank": "（8）"
+            },
+            "上学的时候认识的。今晚我们",
+            {
+              "blank": "（9）"
+            },
+            "去吃饭吧！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "认识 · 高兴 · 飞机 · 出租车 · 饭店 · 听 · 年 · 大学 · 一起"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫是怎么来北京的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）认识　（2）高兴　（3）飞机　（4）出租车　（5）饭店　（6）听　（7）年　（8）大学　（9）一起"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫是坐飞机来北京的。"
+          },
+          "David came to Beijing by plane."
+        ]
+      }
+    }
+  ]
+}
