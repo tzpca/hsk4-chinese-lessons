@@ -71,13 +71,30 @@ function checkRobotsMeta(html, label) {
   }
 }
 
+// Level 1 counts are pinned to the chapters present, so intermediate batches pass.
+function level1Pinned(manifest) {
+  const level = (manifest.levels || []).find((l) => String(l.id) === "1");
+  const n = level && Array.isArray(level.chapters) ? level.chapters.length : 0;
+  const table = {
+    5: { chapters: 5, words: 39, unique: 39, perChapter: [6, 4, 9, 10, 10] },
+    10: { chapters: 10, words: 104, unique: 103, perChapter: [6, 4, 9, 10, 10, 12, 12, 15, 14, 12] },
+    15: { chapters: 15, words: 167, unique: 166, perChapter: [6, 4, 9, 10, 10, 12, 12, 15, 14, 12, 11, 16, 10, 17, 9] },
+  };
+  if (!table[n]) {
+    errors.push("Level 1: chapter count " + n + " is not a batch size (expected 5, 10, or 15)");
+    return { chapters: n };
+  }
+  return table[n];
+}
+
 function checkManifestAndChapters(manifest, chapterMap, prefix) {
   check(Array.isArray(manifest.levels), `${prefix}data/index.json: levels must be an array`);
   const levelIds = (manifest.levels || []).map((l) => String(l.id));
-  check(JSON.stringify(levelIds) === JSON.stringify(["2", "3", "4"]), `${prefix}data/index.json: levels=${JSON.stringify(levelIds)}, expected ["2","3","4"]`);
+  check(JSON.stringify(levelIds) === JSON.stringify(["1", "2", "3", "4"]), `${prefix}data/index.json: levels=${JSON.stringify(levelIds)}, expected ["1","2","3","4"]`);
   check(String(manifest.defaultLevel) === "4", `${prefix}data/index.json: defaultLevel=${manifest.defaultLevel}, expected "4"`);
 
   const pinned = {
+    "1": level1Pinned(manifest),
     "2": { chapters: 15, words: 172, unique: 172 },
     "3": {
       chapters: 20,
@@ -169,7 +186,14 @@ for (const level of manifest.levels || []) {
           errors.push(`${rel} ${hz}: example missing zh`);
           continue;
         }
-        if (lid === "2" || lid === "3") {
+        if (lid === "1") {
+          if (hz === "太……了") {
+            const sentence = ex.zh.split(/[。！？!?]/).some((part) => containsCharsInOrder(part, "太了"));
+            check(sentence && !ex.zh.includes("…"), rel + " " + hz + ": example must contain 太 and a later 了 in the same sentence: " + ex.zh);
+          } else {
+            check(ex.zh.includes(hz), rel + " " + hz + ": example missing headword: " + ex.zh);
+          }
+        } else if (lid === "2" || lid === "3") {
           check(ex.zh.includes(hz), `${rel} ${hz}: example missing headword: ${ex.zh}`);
         } else {
           check(ex.zh.includes(hz) || containsCharsInOrder(ex.zh, hz), `${rel} ${hz}: example missing headword: ${ex.zh}`);
@@ -251,6 +275,29 @@ check(JSON.stringify(findEntries("3", "只").map((e) => e.pinyin)) === JSON.stri
 check(JSON.stringify(findEntries("3", "花").map((e) => e.sense)) === JSON.stringify(["flower", "spend"]), "Level 3 花 must have senses [flower, spend]");
 check(JSON.stringify(findEntries("3", "又").map((e) => e.sense)) === JSON.stringify(["both", "again"]), "Level 3 又 must have senses [both, again]");
 check(JSON.stringify(findEntries("3", "口").map((e) => e.sense)) === JSON.stringify(["mw", "mouth"]), "Level 3 口 must have senses [mw, mouth]");
+// Level 1 headword and sense rules
+const l1 = manifest.levels.find((l) => String(l.id) === "1");
+const l1Chapters = (l1 ? l1.chapters : []).map((entry) => ({ id: String(entry.id), ch: localChapters.get(entry.file) })).filter((c) => c.ch);
+const l1Words = l1Chapters.flatMap((c) => (c.ch.words || []).map((w) => ({ chapter: c.id, ...w })));
+for (const w of l1Words) {
+  check(!/[（）()]/.test(String(w.hanzi || "")), "Level 1 Ch " + w.chapter + ": hanzi " + w.hanzi + " contains parentheses");
+  if (w.hanzi === "女儿") check(w.pinyin === "nǚ'ér", "Level 1 Ch " + w.chapter + ": 女儿 pinyin " + w.pinyin + ", expected nǚ'ér");
+}
+const l1Has = (id) => l1Chapters.some((c) => c.id === id);
+const l1ChapterHas = (id, hanzi) => l1Chapters.some((c) => c.id === id && (c.ch.words || []).some((w) => w.hanzi === hanzi));
+if (l1Has("09")) {
+  const zai = l1Words.filter((w) => w.hanzi === "在");
+  check(zai.length === 2 && zai.every((w) => w.chapter === "09" && normPinyin(w.pinyin) === "zài") && JSON.stringify(zai.map((w) => w.sense || "")) === JSON.stringify(["verb", "prep"]), "Level 1 在 must be two Chapter 09 entries, pinyin zài, senses [verb, prep]");
+  for (const w of l1Words) {
+    if (w.hanzi !== "在") check(!String(w.sense || "").trim(), "Level 1 Ch " + w.chapter + " " + w.hanzi + ": unexpected sense");
+  }
+  check(l1ChapterHas("09", "下面"), "Level 1 Chapter 09 must contain 下面");
+}
+if (l1Has("10")) check(l1ChapterHas("10", "没有"), "Level 1 Chapter 10 must contain 没有");
+if (l1Has("12")) for (const hz of ["太……了", "下", "雨", "下雨"]) check(l1ChapterHas("12", hz), "Level 1 Chapter 12 must contain " + hz);
+if (l1Has("13")) check(l1ChapterHas("13", "学习"), "Level 1 Chapter 13 must contain 学习");
+if (l1Has("14")) check(l1ChapterHas("14", "不少"), "Level 1 Chapter 14 must contain 不少");
+
 const l4Sheng = findEntries("4", "省");
 check(l4Sheng.length === 2 && l4Sheng.every((e) => e.pinyin === "shěng" && e.sense === ""), "Level 4 省 must be 2 same-reading entries without sense tags");
 

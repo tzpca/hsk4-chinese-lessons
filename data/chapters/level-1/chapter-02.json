@@ -1,0 +1,320 @@
+{
+  "schemaVersion": 2,
+  "id": "02",
+  "title": "谢谢你 (Thank You)",
+  "words": [
+    {
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to thank; thanks, thank you",
+      "shortMeaning": "thank you",
+      "usage": [
+        [
+          "Say ",
+          {
+            "pattern": "谢谢"
+          },
+          " or ",
+          {
+            "pattern": "谢谢你"
+          },
+          " (thank you)."
+        ],
+        "The usual reply is 不客气 (búkèqi, you're welcome). Note the neutral second syllable: xièxie."
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "en": "Thank you!"
+        },
+        {
+          "zh": "谢谢老师！——不客气。",
+          "pinyin": "Xièxie lǎoshī! — Búkèqi.",
+          "en": "Thank you, teacher! — You're welcome."
+        }
+      ]
+    },
+    {
+      "hanzi": "不",
+      "pinyin": "bù",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "no, not",
+      "shortMeaning": "not",
+      "usage": [
+        [
+          "Placed before a verb or adjective to negate it: ",
+          {
+            "pattern": "不 + verb/adjective"
+          },
+          " (不是 is not, 不好 not good)."
+        ],
+        "不 is bù, but becomes bú before a fourth-tone syllable: 不是 bú shì, 不客气 búkèqi."
+      ],
+      "examples": [
+        {
+          "zh": "我不是老师，我是学生。",
+          "pinyin": "Wǒ bú shì lǎoshī, wǒ shì xuésheng.",
+          "en": "I am not a teacher; I am a student."
+        },
+        {
+          "zh": "今天不冷。",
+          "pinyin": "Jīntiān bù lěng.",
+          "en": "It is not cold today."
+        }
+      ]
+    },
+    {
+      "hanzi": "不客气",
+      "pinyin": "búkèqi",
+      "pos": [
+        "phrase"
+      ],
+      "meaning": "you're welcome, don't mention it",
+      "shortMeaning": "you're welcome",
+      "usage": [
+        [
+          "The usual reply to 谢谢: ",
+          {
+            "pattern": "谢谢！——不客气。"
+          },
+          "."
+        ],
+        "不 is pronounced bú here because 客 (kè) is fourth tone: búkèqi."
+      ],
+      "examples": [
+        {
+          "zh": "谢谢你！——不客气。",
+          "pinyin": "Xièxie nǐ! — Búkèqi.",
+          "en": "Thank you! — You're welcome."
+        },
+        {
+          "zh": "谢谢您，王老师！——不客气。",
+          "pinyin": "Xièxie nín, Wáng lǎoshī! — Búkèqi.",
+          "en": "Thank you, Teacher Wang! — You're welcome."
+        }
+      ]
+    },
+    {
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "goodbye, see you again",
+      "shortMeaning": "goodbye",
+      "usage": [
+        [
+          "Said when leaving: ",
+          {
+            "pattern": "再见！"
+          },
+          " (Goodbye!)."
+        ],
+        "Literally \"again\" + \"see\": see you again."
+      ],
+      "examples": [
+        {
+          "zh": "老师，再见！",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "en": "Goodbye, teacher!"
+        },
+        {
+          "zh": "明天见！——再见！",
+          "pinyin": "Míngtiān jiàn! — Zàijiàn!",
+          "en": "See you tomorrow! — Goodbye!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "你！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "谢谢！——",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "是老师，我是学生。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师，",
+            {
+              "blank": ""
+            },
+            "！"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "谢谢（谢谢你！ Thank you!）",
+            "不客气（谢谢！——不客气。 Thank you! — You're welcome.）",
+            "不（我不是老师，我是学生。 I am not a teacher; I am a student.）",
+            "再见（老师，再见！ Goodbye, teacher!）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Thank you, teacher!”",
+        "Translate into Chinese: “Goodbye, everyone!” (to several people)",
+        [
+          "Translate into English: ",
+          {
+            "zh": "谢谢你！——不客气。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我不是老师，我是学生。"
+          }
+        ],
+        [
+          "Choose the correct reply: ",
+          {
+            "zh": "谢谢你！——（　）"
+          },
+          " A. 对不起　B. 不客气　C. 没关系"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她（　）是学生。"
+          },
+          " A. 不　B. 再见　C. 谢谢"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "谢谢老师！",
+          "你们再见！",
+          "Thank you! — You're welcome.",
+          "I am not a teacher; I am a student.",
+          "B. 不客气（the usual reply to 谢谢）",
+          "A. 不（不是 = is not）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小美",
+          "text": [
+            "这是你的书。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（1）"
+            },
+            "你！"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（2）"
+            },
+            "。你是新同学吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我",
+            {
+              "blank": "（3）"
+            },
+            "是新同学，我是新老师。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "对不起！老师，",
+            {
+              "blank": "（4）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（5）"
+            },
+            "！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "谢谢 · 不客气 · 不 · 再见"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫是做什么的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）谢谢　（2）不客气　（3）不　（4）再见　（5）再见"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫是新老师。"
+          },
+          "David is a new teacher."
+        ]
+      }
+    }
+  ]
+}

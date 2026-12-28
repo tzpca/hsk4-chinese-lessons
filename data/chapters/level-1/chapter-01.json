@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "id": "01",
+  "title": "你好 (Hello)",
+  "words": [
+    {
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "you (singular)",
+      "shortMeaning": "you",
+      "usage": [
+        [
+          "The everyday singular \"you\": ",
+          {
+            "pattern": "你好"
+          },
+          " (hello), ",
+          {
+            "pattern": "你是……"
+          },
+          "."
+        ],
+        "For more than one person, use 你们 (nǐmen). For a polite \"you\", use 您 (nín)."
+      ],
+      "examples": [
+        {
+          "zh": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "en": "Hello!"
+        },
+        {
+          "zh": "你是学生吗？",
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "en": "Are you a student?"
+        }
+      ]
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "good, fine, well",
+      "shortMeaning": "good, fine",
+      "usage": [
+        [
+          "Greeting: ",
+          {
+            "pattern": "你好"
+          },
+          " (hello). Asking how someone is: ",
+          {
+            "pattern": "你好吗？"
+          },
+          " (How are you?)."
+        ],
+        "Replying: 我很好 (I'm fine), 很好 (very good)."
+      ],
+      "examples": [
+        {
+          "zh": "你好吗？——我很好。",
+          "pinyin": "Nǐ hǎo ma? — Wǒ hěn hǎo.",
+          "en": "How are you? — I'm fine."
+        },
+        {
+          "zh": "今天天气很好。",
+          "pinyin": "Jīntiān tiānqì hěn hǎo.",
+          "en": "The weather is very good today."
+        }
+      ]
+    },
+    {
+      "hanzi": "您",
+      "pinyin": "nín",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "you (polite)",
+      "shortMeaning": "you (polite)",
+      "usage": [
+        [
+          "A polite form of 你, used for teachers, older people, or customers: ",
+          {
+            "pattern": "您好"
+          },
+          " (hello, polite)."
+        ],
+        "您 has no plural form; for several people use 你们."
+      ],
+      "examples": [
+        {
+          "zh": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "en": "Hello, teacher!"
+        },
+        {
+          "zh": "您是王老师吗？",
+          "pinyin": "Nín shì Wáng lǎoshī ma?",
+          "en": "Are you Teacher Wang?"
+        }
+      ]
+    },
+    {
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "you (plural)",
+      "shortMeaning": "you (plural)",
+      "usage": [
+        [
+          "Plural of 你: ",
+          {
+            "pattern": "你们好"
+          },
+          " (hello, everyone)."
+        ],
+        "Note the neutral second syllable: nǐmen."
+      ],
+      "examples": [
+        {
+          "zh": "同学们，你们好！",
+          "pinyin": "Tóngxuémen, nǐmen hǎo!",
+          "en": "Hello, students!"
+        },
+        {
+          "zh": "你们是中国人吗？",
+          "pinyin": "Nǐmen shì Zhōngguórén ma?",
+          "en": "Are you Chinese?"
+        }
+      ]
+    },
+    {
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "sorry, to be sorry",
+      "shortMeaning": "sorry",
+      "usage": [
+        [
+          "Said to apologize: ",
+          {
+            "pattern": "对不起"
+          },
+          " (Sorry)."
+        ],
+        "The usual reply is 没关系 (méiguānxi, that's OK). Note the neutral middle syllable: duìbuqǐ."
+      ],
+      "examples": [
+        {
+          "zh": "对不起，我来晚了。",
+          "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+          "en": "Sorry, I'm late."
+        },
+        {
+          "zh": "对不起，这是你的书吗？",
+          "pinyin": "Duìbuqǐ, zhè shì nǐ de shū ma?",
+          "en": "Excuse me, is this your book?"
+        }
+      ]
+    },
+    {
+      "hanzi": "没关系",
+      "pinyin": "méiguānxi",
+      "pos": [
+        "phrase"
+      ],
+      "meaning": "that's OK, it doesn't matter",
+      "shortMeaning": "that's OK",
+      "usage": [
+        [
+          "The usual reply to 对不起: ",
+          {
+            "pattern": "对不起。——没关系。"
+          },
+          "."
+        ],
+        "Also used to say something is not a problem: 没关系，明天也可以。"
+      ],
+      "examples": [
+        {
+          "zh": "对不起！——没关系。",
+          "pinyin": "Duìbuqǐ! — Méiguānxi.",
+          "en": "Sorry! — That's OK."
+        },
+        {
+          "zh": "没关系，我们明天再去。",
+          "pinyin": "Méiguānxi, wǒmen míngtiān zài qù.",
+          "en": "It doesn't matter; we'll go again tomorrow."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "老师，",
+            {
+              "blank": ""
+            },
+            "好！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "同学，",
+            {
+              "blank": ""
+            },
+            "好！我叫李明。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "同学们，",
+            {
+              "blank": ""
+            },
+            "好！"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "，我来晚了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "对不起！——",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天天气很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "您（老师，您好！ Hello, teacher!）",
+            "你（同学，你好！我叫李明。 Hello! My name is Li Ming.）",
+            "你们（同学们，你们好！ Hello, students!）",
+            "对不起（对不起，我来晚了。 Sorry, I'm late.）",
+            "没关系（对不起！——没关系。 Sorry! — That's OK.）",
+            "好（今天天气很好。 The weather is very good today.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Hello, teacher!” (polite)",
+        "Translate into Chinese: “Sorry, I'm late.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "对不起！——没关系。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "同学们，你们好！"
+          }
+        ],
+        [
+          "Choose the polite word: ",
+          {
+            "zh": "王老师，（　）好！"
+          },
+          " A. 你　B. 您　C. 你们"
+        ],
+        [
+          "Choose the correct reply: ",
+          {
+            "zh": "对不起！——（　）"
+          },
+          " A. 没关系　B. 再见　C. 谢谢"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "老师，您好！",
+          "对不起，我来晚了。",
+          "Sorry! — That's OK.",
+          "Hello, students!",
+          "B. 您（polite \"you\", used for a teacher）",
+          "A. 没关系（the usual reply to 对不起）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "老师，",
+            {
+              "blank": "（1）"
+            },
+            "好！"
+          ]
+        },
+        {
+          "speaker": "王老师",
+          "text": [
+            {
+              "blank": "（2）"
+            },
+            "好，大卫！"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（3）"
+            },
+            "，我来晚了。"
+          ]
+        },
+        {
+          "speaker": "王老师",
+          "text": [
+            {
+              "blank": "（4）"
+            },
+            "，请进。今天",
+            {
+              "blank": "（5）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我很",
+            {
+              "blank": "（6）"
+            },
+            "，谢谢老师！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "您 · 你 · 对不起 · 没关系 · 好"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫为什么道歉？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）您　（2）你　（3）对不起　（4）没关系　（5）好　（6）好"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "因为他来晚了。"
+          },
+          "Because he was late."
+        ]
+      }
+    }
+  ]
+}

@@ -5,8 +5,11 @@ function shellPages() {
   return [
     ["home", "index.html", "#chapter-list .chapter-card"],
     ["home level 4", "index.html?level=4", "#chapter-list .chapter-card"],
+    ["home level 1", "index.html?level=1", "#chapter-list .chapter-card"],
     ["home level 2", "index.html?level=2", "#chapter-list .chapter-card"],
     ["home level 3", "index.html?level=3", "#chapter-list .chapter-card"],
+    ["Level 1 flash cards chapter deck", "flashcards.html?level=1&deck=chapter&chapter=01", ".flash-card"],
+    ["Level 1 flash cards all deck", "flashcards.html?level=1&deck=all", ".flash-card"],
     ["Level 2 flash cards chapter deck", "flashcards.html?level=2&deck=chapter&chapter=01", ".flash-card"],
     ["Level 2 flash cards all deck", "flashcards.html?level=2&deck=all", ".flash-card"],
     ["Level 3 flash cards chapter deck", "flashcards.html?level=3&deck=chapter&chapter=01", ".flash-card"],
@@ -48,6 +51,11 @@ test.describe("Site rules", () => {
   test("Level 4 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
     test.setTimeout(120_000);
     await runSweep(page, isMobile, levelLessonPages("4", "Level 4 chapter "));
+  });
+
+  test("Level 1 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
+    test.setTimeout(120_000);
+    await runSweep(page, isMobile, levelLessonPages("1", "Level 1 chapter "));
   });
 
   test("Level 2 chapters pass site rules and overflow", { tag: ["@mobile", "@small"] }, async ({ page, isMobile }) => {
