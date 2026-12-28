@@ -152,7 +152,7 @@
         [
           "Dates: ",
           {
-            "pattern": "month + 月 + day + 号"
+            "pattern": "number + 月 + number + 号"
           },
           " (十月五号 October fifth)."
         ]
@@ -419,7 +419,7 @@
             {
               "blank": ""
             },
-            "是十月五号。"
+            "是十月五号，明天是十月六号。"
           ]
         },
         {
@@ -458,7 +458,7 @@
           "lang": "zh-Hans",
           "content": [
             "请（请问，今天几号？ Excuse me, what's the date today?）",
-            "昨天；今天（昨天是十月四号，今天是十月五号。 Yesterday was October fourth; today is October fifth.）",
+            "昨天；今天（昨天是十月四号，今天是十月五号，明天是十月六号。 Yesterday was October fourth, today is October fifth, and tomorrow is October sixth.）",
             "星期（今天星期几？——今天星期五。 What day is it today? — Today is Friday.）",
             "去（我明天去学校。 I'm going to school tomorrow.）",
             "看（我喜欢看书。 I like reading books.）"
@@ -487,7 +487,7 @@
         [
           "Choose the correct word: ",
           {
-            "zh": "今天几（　）？"
+            "zh": "今天十月几（　）？"
           },
           " A. 号　B. 月　C. 星期"
         ],
@@ -496,7 +496,7 @@
           {
             "zh": "（　）我在家，明天我去学校。"
           },
-          " A. 昨天　B. 今天　C. 明天"
+          " A. 学校　B. 今天　C. 明天"
         ]
       ],
       "answers": {

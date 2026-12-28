@@ -549,8 +549,8 @@
             "想；茶（我想喝茶。 I'd like to drink tea.）",
             "想；米饭（我想吃米饭。 I'd like to eat rice.）",
             "下午；商店（下午我想去商店买杯子。 In the afternoon I'd like to go to the shop to buy a cup.）",
-            "这；多少（这个杯子多少钱？——五块。 How much is this cup? — Five yuan.）",
-            "那（那个杯子是我的。 That cup is mine.）"
+            "这（或那）；多少（这个杯子多少钱？——五块。 How much is this cup? — Five yuan.）",
+            "那（或这）（那个杯子是我的。 That cup is mine.）"
           ]
         }
       }
@@ -700,7 +700,7 @@
         "paragraphs": [
           {
             "lang": "zh-Hans",
-            "content": "（1）下午　（2）商店　（3）买　（4）买　（5）杯子　（6）想　（7）茶　（8）这　（9）多少　（10）那　（11）块　（12）吃"
+            "content": "（1）下午　（2）商店　（3）买　（4）买　（5）杯子　（6）想　（7）茶　（8）这（或那）　（9）多少　（10）那（或这）　（11）块　（12）吃"
           },
           {
             "lang": "zh-Hans",

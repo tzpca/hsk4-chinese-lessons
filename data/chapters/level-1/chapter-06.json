@@ -157,7 +157,7 @@
         {
           "zh": "这个菜很好吃。",
           "pinyin": "Zhège cài hěn hǎochī.",
-          "en": "This dish is very delicious."
+          "en": "This dish is delicious."
         },
         {
           "zh": "我很好，谢谢！",
@@ -405,17 +405,17 @@
         {
           "lang": "zh-Hans",
           "content": [
-            "我",
+            "A：你",
             {
               "blank": ""
             },
-            "说汉语。"
+            "说汉语吗？ B：会。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            "我",
+            "我的",
             {
               "blank": ""
             },
@@ -433,15 +433,11 @@
         {
           "lang": "zh-Hans",
           "content": [
-            "你",
+            "A：你",
             {
               "blank": ""
             },
-            "写",
-            {
-              "blank": ""
-            },
-            "吗？"
+            "写汉字吗？ B：会，我会写。"
           ]
         },
         {
@@ -455,7 +451,7 @@
             {
               "blank": ""
             },
-            "？"
+            "？——读“好”。"
           ]
         },
         {
@@ -473,10 +469,10 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "会（我会说汉语。 I can speak Chinese.）",
-            "妈妈；菜；好吃（我妈妈做的菜很好吃。 The dishes my mother makes are delicious.）",
-            "会；汉字（你会写汉字吗？ Can you write Chinese characters?）",
-            "字；读（这个字怎么读？ How do you read this character?）",
+            "会（A：你会说汉语吗？ B：会。 A: Can you speak Chinese? B: Yes, I can.）",
+            "妈妈；菜；好吃（我的妈妈做的菜很好吃。 The dishes my mother makes are delicious.）",
+            "会（A：你会写汉字吗？ B：会，我会写。 A: Can you write Chinese characters? B: Yes, I can write them.）",
+            "字（或汉字）；读（这个字怎么读？——读“好”。 How do you read this character? — It is read “hǎo”.）",
             "说（请你说汉语。 Please speak Chinese.）"
           ]
         }
