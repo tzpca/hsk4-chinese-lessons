@@ -29,7 +29,8 @@ const mobile = (width, height) => ({
 export default defineConfig({
   testDir: "./tests",
   fullyParallel: true,
-  retries: 1,
+  retries: 0,
+  failOnFlakyTests: true,
   timeout: 30_000,
   expect: { timeout: 7_000 },
   reporter: [["list"], ["html", { open: "never" }]],

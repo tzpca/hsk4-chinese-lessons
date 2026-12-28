@@ -44,6 +44,19 @@ export async function open(page, target, readySelector) {
   if (readySelector) await page.locator(readySelector).first().waitFor({ state: "attached" });
 }
 
+// Navigate to a lesson page and wait for WordPopover linking to finish deterministically.
+export async function openLessonLinked(page, target) {
+  await page.goto(target);
+  const state = await page.waitForFunction(() => {
+    const v = document.documentElement.getAttribute("data-popovers");
+    return v ? v : false;
+  });
+  const val = await state.jsonValue();
+  if (val !== "ready") {
+    throw new Error(`openLessonLinked(${target}): expected data-popovers="ready", got "${val}"`);
+  }
+}
+
 export async function expectNoHorizontalOverflow(page) {
   const sizes = await page.evaluate(() => ({
     doc: document.documentElement.scrollWidth,

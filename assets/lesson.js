@@ -415,7 +415,13 @@
     }
   }
 
+  function setPopoversState(val) {
+    document.documentElement.setAttribute("data-popovers", val);
+  }
+
   function render(chapter, level, entries, index) {
+    document.documentElement.removeAttribute("data-popovers");
+    document.documentElement.removeAttribute("data-popover-dict");
     var id = entries[index].id;
     var frag = document.createDocumentFragment();
     frag.appendChild(renderHead(chapter, id, level));
@@ -435,8 +441,11 @@
       try {
         window.WordPopover.linkLesson({ level: level, chapter: chapter, chapterId: id, entries: entries, main: main });
       } catch (e) {
+        setPopoversState("failed");
         /* Leave the lesson as rendered. */
       }
+    } else {
+      setPopoversState("skipped");
     }
   }
 
@@ -464,9 +473,10 @@
         return "rendered";
       });
     }).then(function (result) {
-      if (result === "level-not-found") showLevelNotFound();
-      else if (result === "chapter-not-found") showNotFound(level);
+      if (result === "level-not-found") { setPopoversState("none"); showLevelNotFound(); }
+      else if (result === "chapter-not-found") { setPopoversState("none"); showNotFound(level); }
     }).catch(function () {
+      setPopoversState("none");
       showLoadError(level);
     });
   }
