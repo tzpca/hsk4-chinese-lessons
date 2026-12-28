@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 2,
+  "id": "09",
+  "title": "你儿子在哪儿工作 (Where Does Your Son Work?)",
+  "words": [
+    {
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "small, little; young",
+      "shortMeaning": "small",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "很小"
+          },
+          " (very small), 小猫 (kitten, little cat)."
+        ],
+        "Before a surname, 小 is a friendly form of address: 小王 (Xiao Wang)."
+      ],
+      "examples": [
+        {
+          "zh": "我家的猫很小。",
+          "pinyin": "Wǒ jiā de māo hěn xiǎo.",
+          "en": "My family's cat is very small."
+        },
+        {
+          "zh": "这把椅子很小。",
+          "pinyin": "Zhè bǎ yǐzi hěn xiǎo.",
+          "en": "This chair is very small."
+        }
+      ]
+    },
+    {
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cat",
+      "shortMeaning": "cat",
+      "usage": [
+        [
+          "Measure word 只: 一只猫 (a cat)."
+        ],
+        "Common phrases: 小猫 (little cat), 我家的猫 (my family's cat)."
+      ],
+      "examples": [
+        {
+          "zh": "猫在哪儿？——猫在椅子下面。",
+          "pinyin": "Māo zài nǎr? — Māo zài yǐzi xiàmiàn.",
+          "en": "Where is the cat? — The cat is under the chair."
+        },
+        {
+          "zh": "我有一只小猫。",
+          "pinyin": "Wǒ yǒu yì zhī xiǎo māo.",
+          "en": "I have a little cat."
+        }
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to be in, on, or at (a place)",
+      "shortMeaning": "to be at",
+      "usage": [
+        [
+          "The verb \"to be (somewhere)\": ",
+          {
+            "pattern": "subject + 在 + place"
+          },
+          " (猫在那儿 the cat is there, 我在家 I am at home)."
+        ],
+        [
+          "Asking where: ",
+          {
+            "pattern": "在哪儿？"
+          },
+          " (Where is ...?)."
+        ],
+        "Negated with 不: 不在 (is not there)."
+      ],
+      "examples": [
+        {
+          "zh": "猫在那儿。",
+          "pinyin": "Māo zài nàr.",
+          "en": "The cat is there."
+        },
+        {
+          "zh": "我爸爸在医院。",
+          "pinyin": "Wǒ bàba zài yīyuàn.",
+          "en": "My father is at the hospital."
+        }
+      ],
+      "sense": "verb"
+    },
+    {
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "there",
+      "shortMeaning": "there",
+      "usage": [
+        [
+          "Place word: ",
+          {
+            "pattern": "在那儿"
+          },
+          " (is there), 去那儿 (go there)."
+        ],
+        "Erhua: nàr. Also written 那里 (nàlǐ)."
+      ],
+      "examples": [
+        {
+          "zh": "我的狗在那儿。",
+          "pinyin": "Wǒ de gǒu zài nàr.",
+          "en": "My dog is there."
+        },
+        {
+          "zh": "那儿有一把椅子。",
+          "pinyin": "Nàr yǒu yì bǎ yǐzi.",
+          "en": "There is a chair over there."
+        }
+      ]
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dog",
+      "shortMeaning": "dog",
+      "usage": [
+        [
+          "Measure word 只: 一只狗 (a dog)."
+        ],
+        "Common phrases: 小狗 (little dog, puppy)."
+      ],
+      "examples": [
+        {
+          "zh": "狗在椅子下面。",
+          "pinyin": "Gǒu zài yǐzi xiàmiàn.",
+          "en": "The dog is under the chair."
+        },
+        {
+          "zh": "我儿子喜欢狗。",
+          "pinyin": "Wǒ érzi xǐhuan gǒu.",
+          "en": "My son likes dogs."
+        }
+      ]
+    },
+    {
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "chair",
+      "shortMeaning": "chair",
+      "usage": [
+        [
+          "Measure word 把: 一把椅子 (a chair)."
+        ],
+        "Note the neutral second syllable: yǐzi."
+      ],
+      "examples": [
+        {
+          "zh": "猫在椅子下面。",
+          "pinyin": "Māo zài yǐzi xiàmiàn.",
+          "en": "The cat is under the chair."
+        },
+        {
+          "zh": "这把椅子很小。",
+          "pinyin": "Zhè bǎ yǐzi hěn xiǎo.",
+          "en": "This chair is very small."
+        }
+      ]
+    },
+    {
+      "hanzi": "下面",
+      "pinyin": "xiàmiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "under, below; the underside",
+      "shortMeaning": "under, below",
+      "usage": [
+        [
+          "Place word after a noun: ",
+          {
+            "pattern": "noun + 下面"
+          },
+          " (椅子下面 under the chair)."
+        ],
+        "The short form 下 can be used the same way: 椅子下 (under the chair)."
+      ],
+      "examples": [
+        {
+          "zh": "狗在椅子下面。",
+          "pinyin": "Gǒu zài yǐzi xiàmiàn.",
+          "en": "The dog is under the chair."
+        },
+        {
+          "zh": "书在桌子下面。",
+          "pinyin": "Shū zài zhuōzi xiàmiàn.",
+          "en": "The book is under the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "pos": [
+        "preposition"
+      ],
+      "meaning": "in, on, at (introducing the place where an action happens)",
+      "shortMeaning": "in, at (before a verb)",
+      "usage": [
+        [
+          "Place phrase before a verb: ",
+          {
+            "pattern": "在 + place + verb"
+          },
+          " (在医院工作 work at a hospital, 在家吃饭 eat at home)."
+        ],
+        [
+          "Asking where an action happens: ",
+          {
+            "pattern": "在哪儿 + verb？"
+          },
+          " (你儿子在哪儿工作？ Where does your son work?)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "你儿子在哪儿工作？",
+          "pinyin": "Nǐ érzi zài nǎr gōngzuò?",
+          "en": "Where does your son work?"
+        },
+        {
+          "zh": "我爸爸在医院工作。",
+          "pinyin": "Wǒ bàba zài yīyuàn gōngzuò.",
+          "en": "My father works at a hospital."
+        }
+      ],
+      "sense": "prep"
+    },
+    {
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "where",
+      "shortMeaning": "where",
+      "usage": [
+        [
+          "Question word for places: ",
+          {
+            "pattern": "在哪儿？"
+          },
+          " (Where is ...?), ",
+          {
+            "pattern": "去哪儿？"
+          },
+          " (Where are you going?)."
+        ],
+        "Erhua: nǎr. Also written 哪里 (nǎlǐ)."
+      ],
+      "examples": [
+        {
+          "zh": "你儿子在哪儿工作？",
+          "pinyin": "Nǐ érzi zài nǎr gōngzuò?",
+          "en": "Where does your son work?"
+        },
+        {
+          "zh": "我的猫在哪儿？",
+          "pinyin": "Wǒ de māo zài nǎr?",
+          "en": "Where is my cat?"
+        }
+      ]
+    },
+    {
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "pos": [
+        "verb",
+        "noun"
+      ],
+      "meaning": "to work; job, work",
+      "shortMeaning": "to work; job",
+      "usage": [
+        [
+          "Verb: ",
+          {
+            "pattern": "在 + place + 工作"
+          },
+          " (work at a place)."
+        ],
+        "Noun: 我的工作 (my job)."
+      ],
+      "examples": [
+        {
+          "zh": "我儿子在医院工作。",
+          "pinyin": "Wǒ érzi zài yīyuàn gōngzuò.",
+          "en": "My son works at a hospital."
+        },
+        {
+          "zh": "我爸爸的工作很忙。",
+          "pinyin": "Wǒ bàba de gōngzuò hěn máng.",
+          "en": "My father's job is very busy."
+        }
+      ]
+    },
+    {
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "son",
+      "shortMeaning": "son",
+      "usage": [
+        [
+          "Common phrases: 我儿子 (my son), 你儿子 (your son)."
+        ],
+        "Note the neutral second syllable: érzi. Daughter is 女儿 (nǚ'ér)."
+      ],
+      "examples": [
+        {
+          "zh": "我儿子今年二十岁。",
+          "pinyin": "Wǒ érzi jīnnián èrshí suì.",
+          "en": "My son is twenty years old this year."
+        },
+        {
+          "zh": "你儿子在哪儿工作？",
+          "pinyin": "Nǐ érzi zài nǎr gōngzuò?",
+          "en": "Where does your son work?"
+        }
+      ]
+    },
+    {
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "hospital",
+      "shortMeaning": "hospital",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "在医院工作"
+          },
+          " (work at a hospital), 去医院 (go to the hospital)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我爸爸在医院工作。",
+          "pinyin": "Wǒ bàba zài yīyuàn gōngzuò.",
+          "en": "My father works at a hospital."
+        },
+        {
+          "zh": "医院在哪儿？",
+          "pinyin": "Yīyuàn zài nǎr?",
+          "en": "Where is the hospital?"
+        }
+      ]
+    },
+    {
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "doctor",
+      "shortMeaning": "doctor",
+      "usage": [
+        [
+          "Common phrases: 我是医生 (I am a doctor), 看医生 (see a doctor)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我妈妈是医生。",
+          "pinyin": "Wǒ māma shì yīshēng.",
+          "en": "My mother is a doctor."
+        },
+        {
+          "zh": "我儿子是医生，他在医院工作。",
+          "pinyin": "Wǒ érzi shì yīshēng, tā zài yīyuàn gōngzuò.",
+          "en": "My son is a doctor; he works at a hospital."
+        }
+      ]
+    },
+    {
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "father, dad",
+      "shortMeaning": "father",
+      "usage": [
+        [
+          "Common phrases: 我爸爸 (my father), 你爸爸 (your father)."
+        ],
+        "Note the neutral second syllable: bàba."
+      ],
+      "examples": [
+        {
+          "zh": "我爸爸是医生。",
+          "pinyin": "Wǒ bàba shì yīshēng.",
+          "en": "My father is a doctor."
+        },
+        {
+          "zh": "爸爸在哪儿？——爸爸在家。",
+          "pinyin": "Bàba zài nǎr? — Bàba zài jiā.",
+          "en": "Where is Dad? — Dad is at home."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我的",
+            {
+              "blank": ""
+            },
+            "很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "在",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "狗在",
+            {
+              "blank": ""
+            },
+            "下面。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "在",
+            {
+              "blank": ""
+            },
+            "工作？——他在",
+            {
+              "blank": ""
+            },
+            "工作。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "是",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "猫；小（我的猫很小。 My cat is very small.）",
+            "猫；那儿（猫在那儿。 The cat is there.）",
+            "椅子（狗在椅子下面。 The dog is under the chair.）",
+            "儿子；哪儿；医院（你儿子在哪儿工作？——他在医院工作。 Where does your son work? — He works at a hospital.）",
+            "爸爸；医生（我爸爸是医生。 My father is a doctor.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Where does your son work?”",
+        "Translate into Chinese: “The cat is under the chair.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我爸爸在医院工作。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我的狗在那儿。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你儿子在（　）工作？"
+          },
+          " A. 哪儿　B. 那儿　C. 这儿"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "猫在椅子（　）。"
+          },
+          " A. 下面　B. 前面的人　C. 工作"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "你儿子在哪儿工作？",
+          "猫在椅子下面。",
+          "My father works at a hospital.",
+          "My dog is there.",
+          "A. 哪儿（where）",
+          "A. 下面（under the chair）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "小美",
+          "text": [
+            "大卫，你",
+            {
+              "blank": "（1）"
+            },
+            "在",
+            {
+              "blank": "（2）"
+            },
+            "工作？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我儿子是",
+            {
+              "blank": "（3）"
+            },
+            "，他在",
+            {
+              "blank": "（4）"
+            },
+            "工作。你",
+            {
+              "blank": "（5）"
+            },
+            "呢？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我爸爸在学校工作。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "你家的",
+            {
+              "blank": "（6）"
+            },
+            "在",
+            {
+              "blank": "（7）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "它在",
+            {
+              "blank": "（8）"
+            },
+            "。你看，它在",
+            {
+              "blank": "（9）"
+            },
+            "下面。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "它真",
+            {
+              "blank": "（10）"
+            },
+            "！"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "儿子 · 哪儿 · 医生 · 医院 · 爸爸 · 狗 · 哪儿 · 那儿 · 椅子 · 小"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫的孩子是做什么的？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）儿子　（2）哪儿　（3）医生　（4）医院　（5）爸爸　（6）狗　（7）哪儿　（8）那儿　（9）椅子　（10）小"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫的儿子在医院工作。"
+          },
+          "David's son works at a hospital."
+        ]
+      }
+    }
+  ]
+}

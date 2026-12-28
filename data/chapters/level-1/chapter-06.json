@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 2,
+  "id": "06",
+  "title": "我会说汉语 (I Can Speak Chinese)",
+  "words": [
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "can, to be able to (a learned skill)",
+      "shortMeaning": "can",
+      "usage": [
+        [
+          "A skill learned by study or practice: ",
+          {
+            "pattern": "会 + verb"
+          },
+          " (会说汉语 can speak Chinese, 会写汉字 can write Chinese characters)."
+        ],
+        [
+          "Negated with 不: ",
+          {
+            "pattern": "不会"
+          },
+          " (cannot)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我会说汉语。",
+          "pinyin": "Wǒ huì shuō Hànyǔ.",
+          "en": "I can speak Chinese."
+        },
+        {
+          "zh": "你会写汉字吗？",
+          "pinyin": "Nǐ huì xiě hànzì ma?",
+          "en": "Can you write Chinese characters?"
+        }
+      ]
+    },
+    {
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to speak, to say",
+      "shortMeaning": "to speak, to say",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "说汉语"
+          },
+          " (speak Chinese), ",
+          {
+            "pattern": "说英文"
+          },
+          " (speak English)."
+        ],
+        "Also \"to say\": 他说他明天来 (He says he will come tomorrow)."
+      ],
+      "examples": [
+        {
+          "zh": "我妈妈会说汉语。",
+          "pinyin": "Wǒ māma huì shuō Hànyǔ.",
+          "en": "My mother can speak Chinese."
+        },
+        {
+          "zh": "请你说汉语。",
+          "pinyin": "Qǐng nǐ shuō Hànyǔ.",
+          "en": "Please speak Chinese."
+        }
+      ]
+    },
+    {
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "mother, mom",
+      "shortMeaning": "mother",
+      "usage": [
+        [
+          "Common phrases: 我妈妈 (my mother), 你妈妈 (your mother)."
+        ],
+        "Note the neutral second syllable: māma."
+      ],
+      "examples": [
+        {
+          "zh": "我妈妈是医生。",
+          "pinyin": "Wǒ māma shì yīshēng.",
+          "en": "My mother is a doctor."
+        },
+        {
+          "zh": "妈妈做的菜很好吃。",
+          "pinyin": "Māma zuò de cài hěn hǎochī.",
+          "en": "The dishes Mom makes are delicious."
+        }
+      ]
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "dish, cuisine; vegetable",
+      "shortMeaning": "dish, cuisine",
+      "usage": [
+        [
+          "Cuisine: 中国菜 (Chinese food), 美国菜 (American food)."
+        ],
+        [
+          "Common phrases: ",
+          {
+            "pattern": "做菜"
+          },
+          " (cook), 买菜 (buy vegetables)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "中国菜很好吃。",
+          "pinyin": "Zhōngguó cài hěn hǎochī.",
+          "en": "Chinese food is delicious."
+        },
+        {
+          "zh": "我妈妈会做中国菜。",
+          "pinyin": "Wǒ māma huì zuò Zhōngguó cài.",
+          "en": "My mother can cook Chinese food."
+        }
+      ]
+    },
+    {
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "very, quite",
+      "shortMeaning": "very",
+      "usage": [
+        [
+          "Before an adjective: ",
+          {
+            "pattern": "很 + adjective"
+          },
+          " (很好 very good, 很好吃 very delicious)."
+        ],
+        "In 我很好, 很 often just links the subject to the adjective and is not strongly \"very\"."
+      ],
+      "examples": [
+        {
+          "zh": "这个菜很好吃。",
+          "pinyin": "Zhège cài hěn hǎochī.",
+          "en": "This dish is very delicious."
+        },
+        {
+          "zh": "我很好，谢谢！",
+          "pinyin": "Wǒ hěn hǎo, xièxie!",
+          "en": "I'm fine, thank you!"
+        }
+      ]
+    },
+    {
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "delicious, tasty",
+      "shortMeaning": "delicious",
+      "usage": [
+        [
+          "Literally \"good\" + \"eat\": ",
+          {
+            "pattern": "很好吃"
+          },
+          " (very delicious)."
+        ],
+        "For drinks, use 好喝 (hǎohē, tasty to drink)."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈做的米饭很好吃。",
+          "pinyin": "Māma zuò de mǐfàn hěn hǎochī.",
+          "en": "The rice Mom cooked is delicious."
+        },
+        {
+          "zh": "这个菜好吃吗？",
+          "pinyin": "Zhège cài hǎochī ma?",
+          "en": "Is this dish delicious?"
+        }
+      ]
+    },
+    {
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to make, to do, to cook",
+      "shortMeaning": "to make, to do",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "做菜"
+          },
+          " (cook dishes), ",
+          {
+            "pattern": "做饭"
+          },
+          " (cook a meal), 做作业 (do homework)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我爸爸会做中国菜。",
+          "pinyin": "Wǒ bàba huì zuò Zhōngguó cài.",
+          "en": "My father can cook Chinese food."
+        },
+        {
+          "zh": "你在做什么？",
+          "pinyin": "Nǐ zài zuò shénme?",
+          "en": "What are you doing?"
+        }
+      ]
+    },
+    {
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to write",
+      "shortMeaning": "to write",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "写汉字"
+          },
+          " (write Chinese characters), ",
+          {
+            "pattern": "写字"
+          },
+          " (write characters), 写名字 (write one's name)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我会写汉字。",
+          "pinyin": "Wǒ huì xiě hànzì.",
+          "en": "I can write Chinese characters."
+        },
+        {
+          "zh": "请写你的名字。",
+          "pinyin": "Qǐng xiě nǐ de míngzi.",
+          "en": "Please write your name."
+        }
+      ]
+    },
+    {
+      "hanzi": "汉字",
+      "pinyin": "hànzì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Chinese character",
+      "shortMeaning": "Chinese character",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "写汉字"
+          },
+          " (write Chinese characters), 学汉字 (learn Chinese characters), 读汉字 (read Chinese characters)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这个汉字怎么读？",
+          "pinyin": "Zhège hànzì zěnme dú?",
+          "en": "How do you read this Chinese character?"
+        },
+        {
+          "zh": "我会写很多汉字。",
+          "pinyin": "Wǒ huì xiě hěn duō hànzì.",
+          "en": "I can write many Chinese characters."
+        }
+      ]
+    },
+    {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "character, word",
+      "shortMeaning": "character",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "写字"
+          },
+          " (write characters), ",
+          {
+            "pattern": "这个字"
+          },
+          " (this character)."
+        ],
+        "汉字 is a Chinese character; 字 is any character."
+      ],
+      "examples": [
+        {
+          "zh": "这个字怎么读？",
+          "pinyin": "Zhège zì zěnme dú?",
+          "en": "How do you read this character?"
+        },
+        {
+          "zh": "老师在写字。",
+          "pinyin": "Lǎoshī zài xiě zì.",
+          "en": "The teacher is writing characters."
+        }
+      ]
+    },
+    {
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "how (asking about manner)",
+      "shortMeaning": "how",
+      "usage": [
+        [
+          "Asks how to do something: ",
+          {
+            "pattern": "怎么 + verb"
+          },
+          " (怎么读 how to read, 怎么写 how to write)."
+        ],
+        "Note the neutral second syllable: zěnme."
+      ],
+      "examples": [
+        {
+          "zh": "这个汉字怎么读？",
+          "pinyin": "Zhège hànzì zěnme dú?",
+          "en": "How do you read this Chinese character?"
+        },
+        {
+          "zh": "“谢谢”怎么写？",
+          "pinyin": "“Xièxie” zěnme xiě?",
+          "en": "How do you write \"xièxie\"?"
+        }
+      ]
+    },
+    {
+      "hanzi": "读",
+      "pinyin": "dú",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to read (aloud)",
+      "shortMeaning": "to read",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "怎么读"
+          },
+          " (how is it read/pronounced), ",
+          {
+            "pattern": "读书"
+          },
+          " (read books, study)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这个字怎么读？——我不会读。",
+          "pinyin": "Zhège zì zěnme dú? — Wǒ bú huì dú.",
+          "en": "How do you read this character? — I can't read it."
+        },
+        {
+          "zh": "请读这个汉字。",
+          "pinyin": "Qǐng dú zhège hànzì.",
+          "en": "Please read this Chinese character."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "说汉语。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "做的",
+            {
+              "blank": ""
+            },
+            "很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "写",
+            {
+              "blank": ""
+            },
+            "吗？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "这个",
+            {
+              "blank": ""
+            },
+            "怎么",
+            {
+              "blank": ""
+            },
+            "？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "请你",
+            {
+              "blank": ""
+            },
+            "汉语。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "会（我会说汉语。 I can speak Chinese.）",
+            "妈妈；菜；好吃（我妈妈做的菜很好吃。 The dishes my mother makes are delicious.）",
+            "会；汉字（你会写汉字吗？ Can you write Chinese characters?）",
+            "字；读（这个字怎么读？ How do you read this character?）",
+            "说（请你说汉语。 Please speak Chinese.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I can speak Chinese.”",
+        "Translate into Chinese: “How do you read this Chinese character?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我妈妈会做中国菜。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "这个菜很好吃。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "这个字（　）读？"
+          },
+          " A. 怎么　B. 什么　C. 哪"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我会（　）汉字。"
+          },
+          " A. 说　B. 写　C. 吃"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我会说汉语。",
+          "这个汉字怎么读？",
+          "My mother can cook Chinese food.",
+          "This dish is very delicious.",
+          "A. 怎么（how）",
+          "B. 写（写汉字 = write Chinese characters）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，这个",
+            {
+              "blank": "（1）"
+            },
+            "怎么",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "读“好”。你会",
+            {
+              "blank": "（3）"
+            },
+            "汉字吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我会",
+            {
+              "blank": "（4）"
+            },
+            "，也会说汉语。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "你",
+            {
+              "blank": "（5）"
+            },
+            "会做中国",
+            {
+              "blank": "（6）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "不会，我",
+            {
+              "blank": "（7）"
+            },
+            "会做。她做的菜",
+            {
+              "blank": "（8）"
+            },
+            "好吃。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "字 · 读 · 写 · 写 · 妈妈 · 菜 · 妈妈 · 很"
+        },
+        ". Then answer: ",
+        {
+          "zh": "谁会做饭？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）字　（2）读　（3）写　（4）写　（5）妈妈　（6）菜　（7）妈妈　（8）很"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫的妈妈会做中国菜。"
+          },
+          "David's mother can cook Chinese food."
+        ]
+      }
+    }
+  ]
+}

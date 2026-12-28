@@ -126,7 +126,17 @@ function checkManifestAndChapters(manifest, chapterMap, prefix) {
     }
 
     const totalWords = loaded.reduce((sum, ch) => sum + (ch.words || []).length, 0);
-    const uniqueWords = uniqueWordCount(loaded);
+    // Level 1 "unique" counts distinct headwords (在 appears twice in Chapter 09 with two senses),
+    // so count by hanzi; other levels count distinct (hanzi, pinyin, sense) entries.
+    let uniqueWords = uniqueWordCount(loaded);
+    if (lid === "1") {
+      const heads = new Set();
+      for (const ch of loaded) for (const w of ch.words || []) {
+        const hz = String(w.hanzi || "").trim();
+        if (hz) heads.add(hz);
+      }
+      uniqueWords = heads.size;
+    }
     if (exp && exp.words !== undefined) {
       check(totalWords === exp.words, `${prefix}Level ${lid}: total words ${totalWords} !== ${exp.words}`);
     }

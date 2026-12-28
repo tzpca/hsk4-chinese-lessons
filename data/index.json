@@ -35,6 +35,26 @@
         {
           "id": "05",
           "file": "chapters/level-1/chapter-05.json"
+        },
+        {
+          "id": "06",
+          "file": "chapters/level-1/chapter-06.json"
+        },
+        {
+          "id": "07",
+          "file": "chapters/level-1/chapter-07.json"
+        },
+        {
+          "id": "08",
+          "file": "chapters/level-1/chapter-08.json"
+        },
+        {
+          "id": "09",
+          "file": "chapters/level-1/chapter-09.json"
+        },
+        {
+          "id": "10",
+          "file": "chapters/level-1/chapter-10.json"
         }
       ]
     },

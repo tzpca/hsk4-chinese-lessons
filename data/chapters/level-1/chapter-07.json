@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 2,
+  "id": "07",
+  "title": "今天几号 (What's the Date Today?)",
+  "words": [
+    {
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "please; to invite, to ask (someone to do something)",
+      "shortMeaning": "please",
+      "usage": [
+        [
+          "Polite request: ",
+          {
+            "pattern": "请 + verb"
+          },
+          " (请坐 please sit down, 请进 please come in)."
+        ],
+        "Also \"to invite\": 请朋友吃饭 (invite a friend to a meal)."
+      ],
+      "examples": [
+        {
+          "zh": "请坐！",
+          "pinyin": "Qǐng zuò!",
+          "en": "Please sit down!"
+        },
+        {
+          "zh": "请问，今天几号？",
+          "pinyin": "Qǐngwèn, jīntiān jǐ hào?",
+          "en": "Excuse me, what's the date today?"
+        }
+      ]
+    },
+    {
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to ask, to inquire",
+      "shortMeaning": "to ask",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "请问"
+          },
+          " (qǐngwèn, excuse me; may I ask), used to start a polite question."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "请问，你叫什么名字？",
+          "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+          "en": "Excuse me, what's your name?"
+        },
+        {
+          "zh": "我想问你一个问题。",
+          "pinyin": "Wǒ xiǎng wèn nǐ yí ge wèntí.",
+          "en": "I'd like to ask you a question."
+        }
+      ]
+    },
+    {
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "today",
+      "shortMeaning": "today",
+      "usage": [
+        [
+          "Time word, placed before or after the subject: ",
+          {
+            "pattern": "今天 + subject + ……"
+          },
+          "."
+        ],
+        "Compare 昨天 (yesterday) and 明天 (tomorrow)."
+      ],
+      "examples": [
+        {
+          "zh": "今天几号？",
+          "pinyin": "Jīntiān jǐ hào?",
+          "en": "What's the date today?"
+        },
+        {
+          "zh": "今天我去学校。",
+          "pinyin": "Jīntiān wǒ qù xuéxiào.",
+          "en": "Today I'm going to school."
+        }
+      ]
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "day of the month; number",
+      "shortMeaning": "day of the month",
+      "usage": [
+        [
+          "Dates in speech: ",
+          {
+            "pattern": "number + 号"
+          },
+          " (五号 the fifth)."
+        ],
+        [
+          "Asking the date: ",
+          {
+            "pattern": "今天几号？"
+          },
+          " (What's the date today?)."
+        ],
+        "Also a number: 电话号码 (phone number)."
+      ],
+      "examples": [
+        {
+          "zh": "今天十月五号。",
+          "pinyin": "Jīntiān shí yuè wǔ hào.",
+          "en": "Today is October fifth."
+        },
+        {
+          "zh": "明天几号？——明天六号。",
+          "pinyin": "Míngtiān jǐ hào? — Míngtiān liù hào.",
+          "en": "What's the date tomorrow? — Tomorrow is the sixth."
+        }
+      ]
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "month; moon",
+      "shortMeaning": "month",
+      "usage": [
+        [
+          "Months: ",
+          {
+            "pattern": "number + 月"
+          },
+          " (一月 January, 十月 October)."
+        ],
+        [
+          "Dates: ",
+          {
+            "pattern": "month + 月 + day + 号"
+          },
+          " (十月五号 October fifth)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "今天十月五号。",
+          "pinyin": "Jīntiān shí yuè wǔ hào.",
+          "en": "Today is October fifth."
+        },
+        {
+          "zh": "这个月我很忙。",
+          "pinyin": "Zhège yuè wǒ hěn máng.",
+          "en": "I'm very busy this month."
+        }
+      ]
+    },
+    {
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "week; day of the week",
+      "shortMeaning": "week",
+      "usage": [
+        [
+          "Days of the week: ",
+          {
+            "pattern": "星期 + number"
+          },
+          " (星期一 Monday, 星期五 Friday)."
+        ],
+        "星期日 / 星期天 = Sunday. 这个星期 = this week."
+      ],
+      "examples": [
+        {
+          "zh": "今天星期几？——今天星期五。",
+          "pinyin": "Jīntiān xīngqī jǐ? — Jīntiān xīngqīwǔ.",
+          "en": "What day is it today? — Today is Friday."
+        },
+        {
+          "zh": "这个星期我去学校。",
+          "pinyin": "Zhège xīngqī wǒ qù xuéxiào.",
+          "en": "I'm going to school this week."
+        }
+      ]
+    },
+    {
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "yesterday",
+      "shortMeaning": "yesterday",
+      "usage": [
+        [
+          "Time word: ",
+          {
+            "pattern": "昨天 + subject + ……"
+          },
+          "."
+        ],
+        "Compare 今天 (today) and 明天 (tomorrow)."
+      ],
+      "examples": [
+        {
+          "zh": "昨天是十月四号。",
+          "pinyin": "Zuótiān shì shí yuè sì hào.",
+          "en": "Yesterday was October fourth."
+        },
+        {
+          "zh": "昨天我在家看书。",
+          "pinyin": "Zuótiān wǒ zài jiā kàn shū.",
+          "en": "Yesterday I read books at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tomorrow",
+      "shortMeaning": "tomorrow",
+      "usage": [
+        [
+          "Time word: ",
+          {
+            "pattern": "明天 + subject + ……"
+          },
+          "."
+        ],
+        "明天见 = see you tomorrow."
+      ],
+      "examples": [
+        {
+          "zh": "明天我去学校。",
+          "pinyin": "Míngtiān wǒ qù xuéxiào.",
+          "en": "Tomorrow I'm going to school."
+        },
+        {
+          "zh": "明天见！",
+          "pinyin": "Míngtiān jiàn!",
+          "en": "See you tomorrow!"
+        }
+      ]
+    },
+    {
+      "hanzi": "去",
+      "pinyin": "qù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to go",
+      "shortMeaning": "to go",
+      "usage": [
+        [
+          "Go to a place: ",
+          {
+            "pattern": "去 + place"
+          },
+          " (去学校 go to school)."
+        ],
+        [
+          "Go to do something: ",
+          {
+            "pattern": "去 + verb"
+          },
+          " (去看书 go to read)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我明天去学校。",
+          "pinyin": "Wǒ míngtiān qù xuéxiào.",
+          "en": "I'm going to school tomorrow."
+        },
+        {
+          "zh": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "en": "Where are you going?"
+        }
+      ]
+    },
+    {
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "school",
+      "shortMeaning": "school",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "去学校"
+          },
+          " (go to school), 在学校 (at school)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我们学校很大。",
+          "pinyin": "Wǒmen xuéxiào hěn dà.",
+          "en": "Our school is very big."
+        },
+        {
+          "zh": "我女儿今天去学校。",
+          "pinyin": "Wǒ nǚ'ér jīntiān qù xuéxiào.",
+          "en": "My daughter is going to school today."
+        }
+      ]
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to look at, to watch, to read",
+      "shortMeaning": "to look, to watch, to read",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "看书"
+          },
+          " (read a book), 看电视 (watch TV), 看电影 (watch a movie)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢看书。",
+          "pinyin": "Wǒ xǐhuan kàn shū.",
+          "en": "I like reading books."
+        },
+        {
+          "zh": "请看这本书。",
+          "pinyin": "Qǐng kàn zhè běn shū.",
+          "en": "Please look at this book."
+        }
+      ]
+    },
+    {
+      "hanzi": "书",
+      "pinyin": "shū",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "book",
+      "shortMeaning": "book",
+      "usage": [
+        [
+          "Measure word 本: 一本书 (one book)."
+        ],
+        [
+          "Common phrases: ",
+          {
+            "pattern": "看书"
+          },
+          " (read), 汉语书 (Chinese book)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这是我的汉语书。",
+          "pinyin": "Zhè shì wǒ de Hànyǔ shū.",
+          "en": "This is my Chinese book."
+        },
+        {
+          "zh": "我昨天买了一本书。",
+          "pinyin": "Wǒ zuótiān mǎi le yì běn shū.",
+          "en": "I bought a book yesterday."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "问，今天几号？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "是十月四号，",
+            {
+              "blank": ""
+            },
+            "是十月五号。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "今天星期几？——今天",
+            {
+              "blank": ""
+            },
+            "五。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我明天",
+            {
+              "blank": ""
+            },
+            "学校。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我喜欢",
+            {
+              "blank": ""
+            },
+            "书。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "请（请问，今天几号？ Excuse me, what's the date today?）",
+            "昨天；今天（昨天是十月四号，今天是十月五号。 Yesterday was October fourth; today is October fifth.）",
+            "星期（今天星期几？——今天星期五。 What day is it today? — Today is Friday.）",
+            "去（我明天去学校。 I'm going to school tomorrow.）",
+            "看（我喜欢看书。 I like reading books.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “Excuse me, what's the date today?”",
+        "Translate into Chinese: “Tomorrow I'm going to school.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "今天十月五号。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我喜欢看书。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "今天几（　）？"
+          },
+          " A. 号　B. 月　C. 星期"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）我在家，明天我去学校。"
+          },
+          " A. 昨天　B. 今天　C. 明天"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "请问，今天几号？",
+          "明天我去学校。",
+          "Today is October fifth.",
+          "I like reading books.",
+          "A. 号（几号 = what date）",
+          "B. 今天（today, contrasted with 明天）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（1）"
+            },
+            "问，今天几",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "今天十",
+            {
+              "blank": "（3）"
+            },
+            "五",
+            {
+              "blank": "（4）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "今天",
+            {
+              "blank": "（5）"
+            },
+            "几？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "今天星期五。",
+            {
+              "blank": "（6）"
+            },
+            "你做什么？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（7）"
+            },
+            "我",
+            {
+              "blank": "（8）"
+            },
+            "学校，我想",
+            {
+              "blank": "（9）"
+            },
+            "书。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "请 · 号 · 月 · 号 · 星期 · 明天 · 明天 · 去 · 看"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫要到哪里？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）请　（2）号　（3）月　（4）号　（5）星期　（6）明天　（7）明天　（8）去　（9）看"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫明天去学校。"
+          },
+          "David is going to school tomorrow."
+        ]
+      }
+    }
+  ]
+}
