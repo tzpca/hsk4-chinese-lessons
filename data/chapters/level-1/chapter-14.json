@@ -1,0 +1,810 @@
+{
+  "schemaVersion": 2,
+  "id": "14",
+  "title": "她买了不少衣服 (She Bought Quite a Few Clothes)",
+  "words": [
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "thing, stuff",
+      "shortMeaning": "thing, stuff",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "买东西"
+          },
+          " (go shopping, buy things)."
+        ],
+        "Note the neutral second syllable: dōngxi."
+      ],
+      "examples": [
+        {
+          "zh": "妈妈去商店买东西了。",
+          "pinyin": "Māma qù shāngdiàn mǎi dōngxi le.",
+          "en": "Mom went to the shop to buy things."
+        },
+        {
+          "zh": "这些东西都很漂亮。",
+          "pinyin": "Zhèxiē dōngxi dōu hěn piàoliang.",
+          "en": "All of these things are very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "a little, a bit, a few",
+      "shortMeaning": "a little",
+      "usage": [
+        [
+          "Before a noun: ",
+          {
+            "pattern": "一点儿 + noun"
+          },
+          " (一点儿水果 a little fruit, 一点儿水 a little water)."
+        ],
+        "Erhua: yìdiǎnr. 一 becomes yì before the third tone diǎn."
+      ],
+      "examples": [
+        {
+          "zh": "我买了一点儿苹果。",
+          "pinyin": "Wǒ mǎi le yìdiǎnr píngguǒ.",
+          "en": "I bought a few apples."
+        },
+        {
+          "zh": "请喝一点儿水。",
+          "pinyin": "Qǐng hē yìdiǎnr shuǐ.",
+          "en": "Please drink a little water."
+        }
+      ]
+    },
+    {
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "apple",
+      "shortMeaning": "apple",
+      "usage": [
+        [
+          "Measure word 个: 一个苹果 (an apple)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我买了一些苹果。",
+          "pinyin": "Wǒ mǎi le yìxiē píngguǒ.",
+          "en": "I bought some apples."
+        },
+        {
+          "zh": "这个苹果太好吃了。",
+          "pinyin": "Zhège píngguǒ tài hǎochī le.",
+          "en": "This apple is so delicious."
+        }
+      ]
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to see, to catch sight of",
+      "shortMeaning": "to see",
+      "usage": [
+        [
+          "Result of looking: ",
+          {
+            "pattern": "看见 + object"
+          },
+          " (看见李先生 see Mr. Li)."
+        ],
+        "Negated with 没: 没看见 (didn't see)."
+      ],
+      "examples": [
+        {
+          "zh": "你看见张先生了吗？",
+          "pinyin": "Nǐ kànjiàn Zhāng xiānsheng le ma?",
+          "en": "Did you see Mr. Zhang?"
+        },
+        {
+          "zh": "我在商店看见她了。",
+          "pinyin": "Wǒ zài shāngdiàn kànjiàn tā le.",
+          "en": "I saw her at the shop."
+        }
+      ]
+    },
+    {
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "Mr., sir; husband",
+      "shortMeaning": "Mr., sir",
+      "usage": [
+        [
+          "After a surname: ",
+          {
+            "pattern": "surname + 先生"
+          },
+          " (李先生 Mr. Li)."
+        ],
+        "Note the neutral second syllable: xiānsheng."
+      ],
+      "examples": [
+        {
+          "zh": "张先生开车去医院了。",
+          "pinyin": "Zhāng xiānsheng kāichē qù yīyuàn le.",
+          "en": "Mr. Zhang drove to the hospital."
+        },
+        {
+          "zh": "王先生是我们的老师。",
+          "pinyin": "Wáng xiānsheng shì wǒmen de lǎoshī.",
+          "en": "Mr. Wang is our teacher."
+        }
+      ]
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to drive (a vehicle); to open",
+      "shortMeaning": "to drive; to open",
+      "usage": [
+        [
+          "Driving: ",
+          {
+            "pattern": "开车"
+          },
+          " (drive a car)."
+        ],
+        "Also \"to open\": 开门 (open the door)."
+      ],
+      "examples": [
+        {
+          "zh": "张先生会开车。",
+          "pinyin": "Zhāng xiānsheng huì kāichē.",
+          "en": "Mr. Zhang can drive."
+        },
+        {
+          "zh": "他开车去学校了。",
+          "pinyin": "Tā kāichē qù xuéxiào le.",
+          "en": "He drove to school."
+        }
+      ]
+    },
+    {
+      "hanzi": "车",
+      "pinyin": "chē",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "car, vehicle",
+      "shortMeaning": "car, vehicle",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "开车"
+          },
+          " (drive a car), 出租车 (taxi), 坐车 (ride in a vehicle)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "张先生的车在学校前面。",
+          "pinyin": "Zhāng xiānsheng de chē zài xuéxiào qiánmiàn.",
+          "en": "Mr. Zhang's car is in front of the school."
+        },
+        {
+          "zh": "爸爸开车回家了。",
+          "pinyin": "Bàba kāichē huí jiā le.",
+          "en": "Dad drove home."
+        }
+      ]
+    },
+    {
+      "hanzi": "回来",
+      "pinyin": "huílai",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to come back, to return (here)",
+      "shortMeaning": "to come back",
+      "usage": [
+        [
+          "Used when the speaker is at the destination: ",
+          {
+            "pattern": "……回来了"
+          },
+          " (came back)."
+        ],
+        "Note the neutral second syllable: huílai."
+      ],
+      "examples": [
+        {
+          "zh": "他十分钟后回来。",
+          "pinyin": "Tā shí fēnzhōng hòu huílai.",
+          "en": "He will come back in ten minutes."
+        },
+        {
+          "zh": "妈妈买东西回来了。",
+          "pinyin": "Māma mǎi dōngxi huílai le.",
+          "en": "Mom came back from shopping."
+        }
+      ]
+    },
+    {
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "minute (duration)",
+      "shortMeaning": "minute",
+      "usage": [
+        [
+          "Duration of minutes: ",
+          {
+            "pattern": "number + 分钟"
+          },
+          " (十分钟 ten minutes, 二十分钟 twenty minutes)."
+        ],
+        "For clock time, use 分 (八点十分 8:10)."
+      ],
+      "examples": [
+        {
+          "zh": "他二十分钟后回来。",
+          "pinyin": "Tā èrshí fēnzhōng hòu huílai.",
+          "en": "He will come back in twenty minutes."
+        },
+        {
+          "zh": "从我家到学校要十分钟。",
+          "pinyin": "Cóng wǒ jiā dào xuéxiào yào shí fēnzhōng.",
+          "en": "It takes ten minutes from my home to school."
+        }
+      ]
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "after, afterwards, later",
+      "shortMeaning": "after, later",
+      "usage": [
+        [
+          "After a duration or time: ",
+          {
+            "pattern": "time + 后"
+          },
+          " (十分钟后 ten minutes later, 五点后 after five o'clock)."
+        ],
+        "Opposite: 前 (before)."
+      ],
+      "examples": [
+        {
+          "zh": "张先生二十分钟后回来。",
+          "pinyin": "Zhāng xiānsheng èrshí fēnzhōng hòu huílai.",
+          "en": "Mr. Zhang will come back in twenty minutes."
+        },
+        {
+          "zh": "下午三点后我在家。",
+          "pinyin": "Xiàwǔ sān diǎn hòu wǒ zài jiā.",
+          "en": "I am at home after three in the afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "clothes, clothing",
+      "shortMeaning": "clothes",
+      "usage": [
+        [
+          "Measure word 件: 一件衣服 (a piece of clothing)."
+        ],
+        "Note the neutral second syllable: yīfu."
+      ],
+      "examples": [
+        {
+          "zh": "她买了不少衣服。",
+          "pinyin": "Tā mǎi le bùshǎo yīfu.",
+          "en": "She bought quite a few clothes."
+        },
+        {
+          "zh": "这件衣服很漂亮。",
+          "pinyin": "Zhè jiàn yīfu hěn piàoliang.",
+          "en": "This piece of clothing is very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "beautiful, pretty",
+      "shortMeaning": "pretty, beautiful",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "很漂亮"
+          },
+          " (very pretty), 太漂亮了 (so pretty)."
+        ],
+        "Note the neutral second syllable: piàoliang."
+      ],
+      "examples": [
+        {
+          "zh": "这些衣服都很漂亮。",
+          "pinyin": "Zhèxiē yīfu dōu hěn piàoliang.",
+          "en": "All of these clothes are very pretty."
+        },
+        {
+          "zh": "她的女儿很漂亮。",
+          "pinyin": "Tā de nǚ'ér hěn piàoliang.",
+          "en": "Her daughter is very pretty."
+        }
+      ]
+    },
+    {
+      "hanzi": "啊",
+      "pinyin": "a",
+      "pos": [
+        "particle"
+      ],
+      "meaning": "modal particle showing confirmation or warmth",
+      "shortMeaning": "confirmation particle",
+      "usage": [
+        [
+          "At the end of a sentence to soften the tone or confirm: ",
+          {
+            "pattern": "是啊"
+          },
+          " (yes indeed), ",
+          {
+            "pattern": "好啊"
+          },
+          " (sure!)."
+        ],
+        "Always neutral tone: a."
+      ],
+      "examples": [
+        {
+          "zh": "是啊，这些衣服都很漂亮。",
+          "pinyin": "Shì a, zhèxiē yīfu dōu hěn piàoliang.",
+          "en": "Yes indeed, all of these clothes are very pretty."
+        },
+        {
+          "zh": "好啊，我们一起去吧。",
+          "pinyin": "Hǎo a, wǒmen yìqǐ qù ba.",
+          "en": "Sure, let's go together."
+        }
+      ]
+    },
+    {
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "little, few",
+      "shortMeaning": "few, little",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "很少"
+          },
+          " (very few), 不少 (quite a few)."
+        ],
+        "Opposite: 多 (many)."
+      ],
+      "examples": [
+        {
+          "zh": "今天商店里的人很少。",
+          "pinyin": "Jīntiān shāngdiàn lǐ de rén hěn shǎo.",
+          "en": "There are very few people in the shop today."
+        },
+        {
+          "zh": "我买的苹果很少。",
+          "pinyin": "Wǒ mǎi de píngguǒ hěn shǎo.",
+          "en": "I bought very few apples."
+        }
+      ]
+    },
+    {
+      "hanzi": "不少",
+      "pinyin": "bùshǎo",
+      "pos": [
+        "adjective"
+      ],
+      "meaning": "quite a few, many, not a few",
+      "shortMeaning": "quite a few",
+      "usage": [
+        [
+          "Literally \"not few\": ",
+          {
+            "pattern": "不少 + noun"
+          },
+          " (不少衣服 quite a few clothes, 不少学生 quite a few students)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "她买了不少衣服。",
+          "pinyin": "Tā mǎi le bùshǎo yīfu.",
+          "en": "She bought quite a few clothes."
+        },
+        {
+          "zh": "我们学校有不少中国学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu bùshǎo Zhōngguó xuésheng.",
+          "en": "Our school has quite a few Chinese students."
+        }
+      ]
+    },
+    {
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "these",
+      "shortMeaning": "these",
+      "usage": [
+        [
+          "Before a plural noun, with no measure word needed: ",
+          {
+            "pattern": "这些 + noun"
+          },
+          " (这些衣服 these clothes, 这些苹果 these apples)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这些衣服都很漂亮。",
+          "pinyin": "Zhèxiē yīfu dōu hěn piàoliang.",
+          "en": "All of these clothes are very pretty."
+        },
+        {
+          "zh": "这些苹果多少钱？",
+          "pinyin": "Zhèxiē píngguǒ duōshao qián?",
+          "en": "How much are these apples?"
+        }
+      ]
+    },
+    {
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "pos": [
+        "adverb"
+      ],
+      "meaning": "both, all",
+      "shortMeaning": "both, all",
+      "usage": [
+        [
+          "Placed before the verb or adjective: ",
+          {
+            "pattern": "subject + 都 + verb/adjective"
+          },
+          " (我们都是学生 we are all students)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这些东西都很漂亮。",
+          "pinyin": "Zhèxiē dōngxi dōu hěn piàoliang.",
+          "en": "All of these things are very pretty."
+        },
+        {
+          "zh": "我们都是汉语老师。",
+          "pinyin": "Wǒmen dōu shì Hànyǔ lǎoshī.",
+          "en": "We are all Chinese teachers."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "妈妈去商店买",
+            {
+              "blank": ""
+            },
+            "了，她买了",
+            {
+              "blank": ""
+            },
+            "漂亮的",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我只买了",
+            {
+              "blank": ""
+            },
+            "红",
+            {
+              "blank": ""
+            },
+            "，买得很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你",
+            {
+              "blank": ""
+            },
+            "张",
+            {
+              "blank": ""
+            },
+            "了吗？——他",
+            {
+              "blank": ""
+            },
+            "着",
+            {
+              "blank": ""
+            },
+            "出去了。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "他二十",
+            {
+              "blank": ""
+            },
+            "以",
+            {
+              "blank": ""
+            },
+            "才",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "是",
+            {
+              "blank": ""
+            },
+            "，",
+            {
+              "blank": ""
+            },
+            "衣服",
+            {
+              "blank": ""
+            },
+            "很",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "东西；不少；衣服（妈妈去商店买东西了，她买了不少漂亮的衣服。 Mom went shopping and bought quite a few pretty clothes.）",
+            "一点儿；苹果；少（我只买了一点儿红苹果，买得很少。 I only bought a few red apples; I bought very few.）",
+            "看见；先生；开；车（你看见张先生了吗？——他开着车出去了。 Did you see Mr. Zhang? — He drove out.）",
+            "分钟；后；回来（他二十分钟以后才回来。 He won't come back until twenty minutes later.）",
+            "啊；这些；都；漂亮（是啊，这些衣服都很漂亮。 Yes indeed, all of these clothes are very pretty.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “She bought quite a few clothes.”",
+        "Translate into Chinese: “He will come back in twenty minutes.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "这些苹果都很漂亮。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "你看见张先生了吗？"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "她买了（　）衣服。"
+          },
+          " A. 不少　B. 很少　C. 分钟"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "（　）东西都是我买的。"
+          },
+          " A. 这些　B. 这个　C. 几"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "她买了不少衣服。",
+          "他二十分钟后回来。",
+          "All of these apples are very pretty.",
+          "Did you see Mr. Zhang?",
+          "A. 不少（不少衣服 = quite a few clothes）",
+          "A. 这些（these, before a plural noun）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，你去买",
+            {
+              "blank": "（1）"
+            },
+            "了吗？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "是",
+            {
+              "blank": "（2）"
+            },
+            "！我买了",
+            {
+              "blank": "（3）"
+            },
+            "新",
+            {
+              "blank": "（4）"
+            },
+            "，还买了",
+            {
+              "blank": "（5）"
+            },
+            "红",
+            {
+              "blank": "（6）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（7）"
+            },
+            "衣服",
+            {
+              "blank": "（8）"
+            },
+            "很",
+            {
+              "blank": "（9）"
+            },
+            "！"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "谢谢！你",
+            {
+              "blank": "（10）"
+            },
+            "李",
+            {
+              "blank": "（11）"
+            },
+            "了吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "看见了，他",
+            {
+              "blank": "（12）"
+            },
+            "着",
+            {
+              "blank": "（13）"
+            },
+            "出去了，十",
+            {
+              "blank": "（14）"
+            },
+            "以",
+            {
+              "blank": "（15）"
+            },
+            "才",
+            {
+              "blank": "（16）"
+            },
+            "。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "东西 · 啊 · 不少 · 衣服 · 一点儿 · 苹果 · 这些 · 都 · 漂亮 · 看见 · 先生 · 开 · 车 · 分钟 · 后 · 回来"
+        },
+        ". Then answer: ",
+        {
+          "zh": "谁出去了？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）东西　（2）啊　（3）不少　（4）衣服　（5）一点儿　（6）苹果　（7）这些　（8）都　（9）漂亮　（10）看见　（11）先生　（12）开　（13）车　（14）分钟　（15）后　（16）回来"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "李先生开车出去了。"
+          },
+          "Mr. Li drove out."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 2,
+  "id": "11",
+  "title": "现在几点 (What Time Is It Now?)",
+  "words": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "now, at present",
+      "shortMeaning": "now",
+      "usage": [
+        [
+          "Time word, placed before or after the subject: ",
+          {
+            "pattern": "现在几点？"
+          },
+          " (What time is it now?)."
+        ],
+        "Compare 昨天 (yesterday) and 今天 (today)."
+      ],
+      "examples": [
+        {
+          "zh": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "en": "What time is it now?"
+        },
+        {
+          "zh": "我现在在学校。",
+          "pinyin": "Wǒ xiànzài zài xuéxiào.",
+          "en": "I am at school now."
+        }
+      ]
+    },
+    {
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "o'clock",
+      "shortMeaning": "o'clock",
+      "usage": [
+        [
+          "Telling the hour: ",
+          {
+            "pattern": "number + 点"
+          },
+          " (八点 eight o'clock, 两点 two o'clock)."
+        ],
+        "Use 两 (liǎng), not 二, for two o'clock: 两点."
+      ],
+      "examples": [
+        {
+          "zh": "现在八点。",
+          "pinyin": "Xiànzài bā diǎn.",
+          "en": "It is eight o'clock now."
+        },
+        {
+          "zh": "我们十二点吃饭。",
+          "pinyin": "Wǒmen shí'èr diǎn chīfàn.",
+          "en": "We eat at twelve o'clock."
+        }
+      ]
+    },
+    {
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "minute",
+      "shortMeaning": "minute",
+      "usage": [
+        [
+          "Telling minutes past the hour: ",
+          {
+            "pattern": "number + 点 + number + 分"
+          },
+          " (八点十分 8:10)."
+        ],
+        "For duration, use 分钟 (fēnzhōng): 十分钟 (ten minutes)."
+      ],
+      "examples": [
+        {
+          "zh": "现在十点十分。",
+          "pinyin": "Xiànzài shí diǎn shí fēn.",
+          "en": "It is ten ten now."
+        },
+        {
+          "zh": "电影两点二十分开始。",
+          "pinyin": "Diànyǐng liǎng diǎn èrshí fēn kāishǐ.",
+          "en": "The movie starts at 2:20."
+        }
+      ]
+    },
+    {
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "noon, midday",
+      "shortMeaning": "noon",
+      "usage": [
+        [
+          "Time word: ",
+          {
+            "pattern": "中午 + subject + ……"
+          },
+          " or ",
+          {
+            "pattern": "subject + 中午 + ……"
+          },
+          "."
+        ],
+        "Compare 上午 (morning) and 下午 (afternoon)."
+      ],
+      "examples": [
+        {
+          "zh": "中午我们去吃饭。",
+          "pinyin": "Zhōngwǔ wǒmen qù chīfàn.",
+          "en": "At noon we are going to eat."
+        },
+        {
+          "zh": "你中午吃什么？",
+          "pinyin": "Nǐ zhōngwǔ chī shénme?",
+          "en": "What are you eating at noon?"
+        }
+      ]
+    },
+    {
+      "hanzi": "吃饭",
+      "pinyin": "chīfàn",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to eat a meal, to have a meal",
+      "shortMeaning": "to eat a meal",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "去吃饭"
+          },
+          " (go eat), 在家吃饭 (eat at home)."
+        ],
+        "Literally \"eat\" + \"cooked rice/meal\"."
+      ],
+      "examples": [
+        {
+          "zh": "我们中午十二点吃饭。",
+          "pinyin": "Wǒmen zhōngwǔ shí'èr diǎn chīfàn.",
+          "en": "We eat at twelve noon."
+        },
+        {
+          "zh": "你想去哪儿吃饭？",
+          "pinyin": "Nǐ xiǎng qù nǎr chīfàn?",
+          "en": "Where would you like to go to eat?"
+        }
+      ]
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "time, moment",
+      "shortMeaning": "time, moment",
+      "usage": [
+        [
+          "Asking \"when\": ",
+          {
+            "pattern": "什么时候"
+          },
+          " (shénme shíhou, when)."
+        ],
+        "Note the neutral second syllable: shíhou."
+      ],
+      "examples": [
+        {
+          "zh": "你什么时候回家？",
+          "pinyin": "Nǐ shénme shíhou huí jiā?",
+          "en": "When are you going home?"
+        },
+        {
+          "zh": "我们什么时候去看电影？",
+          "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
+          "en": "When are we going to see a movie?"
+        }
+      ]
+    },
+    {
+      "hanzi": "回",
+      "pinyin": "huí",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to go back, to come back, to return",
+      "shortMeaning": "to return",
+      "usage": [
+        [
+          "Return to a place: ",
+          {
+            "pattern": "回 + place"
+          },
+          " (回家 go home, 回学校 return to school)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我下午五点回家。",
+          "pinyin": "Wǒ xiàwǔ wǔ diǎn huí jiā.",
+          "en": "I go home at five in the afternoon."
+        },
+        {
+          "zh": "他什么时候回北京？",
+          "pinyin": "Tā shénme shíhou huí Běijīng?",
+          "en": "When is he returning to Beijing?"
+        }
+      ]
+    },
+    {
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "we, us",
+      "shortMeaning": "we, us",
+      "usage": [
+        [
+          "Plural of 我: ",
+          {
+            "pattern": "我们 + verb"
+          },
+          " (我们去看电影 we are going to watch a movie)."
+        ],
+        "Note the neutral second syllable: wǒmen."
+      ],
+      "examples": [
+        {
+          "zh": "我们都是学生。",
+          "pinyin": "Wǒmen dōu shì xuésheng.",
+          "en": "We are all students."
+        },
+        {
+          "zh": "我们下午去看电影。",
+          "pinyin": "Wǒmen xiàwǔ qù kàn diànyǐng.",
+          "en": "We are going to watch a movie in the afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "movie, film",
+      "shortMeaning": "movie",
+      "usage": [
+        [
+          "Common phrase: ",
+          {
+            "pattern": "看电影"
+          },
+          " (watch a movie)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我喜欢看中国电影。",
+          "pinyin": "Wǒ xǐhuan kàn Zhōngguó diànyǐng.",
+          "en": "I like watching Chinese movies."
+        },
+        {
+          "zh": "下午我们去看电影吧。",
+          "pinyin": "Xiàwǔ wǒmen qù kàn diànyǐng ba.",
+          "en": "Let's go watch a movie this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to live, to stay",
+      "shortMeaning": "to live, to stay",
+      "usage": [
+        [
+          "Living somewhere: ",
+          {
+            "pattern": "住 + 在 + place"
+          },
+          " (住在北京 live in Beijing)."
+        ],
+        [
+          "Staying for a duration: ",
+          {
+            "pattern": "住 + duration"
+          },
+          " (住三天 stay for three days)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我在北京住三天。",
+          "pinyin": "Wǒ zài Běijīng zhù sān tiān.",
+          "en": "I am staying in Beijing for three days."
+        },
+        {
+          "zh": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "en": "Where do you live?"
+        }
+      ]
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "before, earlier than",
+      "shortMeaning": "before",
+      "usage": [
+        [
+          "Before a time or event: ",
+          {
+            "pattern": "time + 前"
+          },
+          " (五点前 before five o'clock, 星期五前 before Friday)."
+        ],
+        "Opposite: 后 (after)."
+      ],
+      "examples": [
+        {
+          "zh": "我五点前回家。",
+          "pinyin": "Wǒ wǔ diǎn qián huí jiā.",
+          "en": "I go home before five o'clock."
+        },
+        {
+          "zh": "星期五前我都在北京。",
+          "pinyin": "Xīngqīwǔ qián wǒ dōu zài Běijīng.",
+          "en": "I am in Beijing until Friday."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "几",
+            {
+              "blank": ""
+            },
+            "？——八点十",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "十二点，我们去",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "你什么",
+            {
+              "blank": ""
+            },
+            "回家？"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我下午五点",
+            {
+              "blank": ""
+            },
+            "家。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "下午",
+            {
+              "blank": ""
+            },
+            "去看",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我在北京",
+            {
+              "blank": ""
+            },
+            "三天，星期五",
+            {
+              "blank": ""
+            },
+            "回家。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "现在；点；分（现在几点？——八点十分。 What time is it now? — 8:10.）",
+            "中午；吃饭（中午十二点，我们去吃饭。 At twelve noon, we are going to eat.）",
+            "时候（你什么时候回家？ When are you going home?）",
+            "回（我下午五点回家。 I go home at five in the afternoon.）",
+            "我们；电影（下午我们去看电影。 In the afternoon we are going to watch a movie.）",
+            "住；前（我在北京住三天，星期五前回家。 I am staying in Beijing for three days and going home before Friday.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “What time is it now?”",
+        "Translate into Chinese: “When are you going home?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我们中午十二点吃饭。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "我五点前回家。"
+          }
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "现在八点十（　）。"
+          },
+          " A. 分　B. 点　C. 前"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "你在北京（　）几天？"
+          },
+          " A. 住　B. 回　C. 看"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "现在几点？",
+          "你什么时候回家？",
+          "We eat at twelve noon.",
+          "I go home before five o'clock.",
+          "A. 分（八点十分 = 8:10）",
+          "A. 住（住几天 = stay for how many days）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，",
+            {
+              "blank": "（1）"
+            },
+            "几",
+            {
+              "blank": "（2）"
+            },
+            "？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "现在十一点二十",
+            {
+              "blank": "（3）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            {
+              "blank": "（4）"
+            },
+            "十二点",
+            {
+              "blank": "（5）"
+            },
+            "去",
+            {
+              "blank": "（6）"
+            },
+            "，好吗？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "好！下午你想看",
+            {
+              "blank": "（7）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "想！你什么",
+            {
+              "blank": "（8）"
+            },
+            "回家？我五点",
+            {
+              "blank": "（9）"
+            },
+            "家。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我六点",
+            {
+              "blank": "（10）"
+            },
+            "回家。我爸爸在北京",
+            {
+              "blank": "（11）"
+            },
+            "三天，今晚在家等我。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "现在 · 点 · 分 · 中午 · 我们 · 吃饭 · 电影 · 时候 · 回 · 前 · 住"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小美的爸爸今晚在哪儿？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）现在　（2）点　（3）分　（4）中午　（5）我们　（6）吃饭　（7）电影　（8）时候　（9）回　（10）前　（11）住"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小美的爸爸今晚在家等她。"
+          },
+          "Xiaomei's father is waiting for her at home tonight."
+        ]
+      }
+    }
+  ]
+}

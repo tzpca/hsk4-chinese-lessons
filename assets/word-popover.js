@@ -183,6 +183,24 @@
      only on Level 4 pages. Other levels use LEVEL_GUARDS[levelId] (Level 2 is filled in
      from the Level 2 Chapters 1 to 15 audit). */
   var LEVEL_GUARDS = {
+    "1": {
+      names: ["王月"],
+      surnames: ["小美"],
+      left: {
+        "听": "好",
+        "喝": "好",
+        "看": "好",
+        "吃": "好",
+        "下": "子"
+      },
+      right: {
+        "多": "吃喝"
+      },
+      forms: {
+        "上": ["上大学"],
+        "下": ["short form 下"]
+      }
+    },
     "2": {
       names: [],
       left: { "得": "我", "着": "冻" },
@@ -376,8 +394,8 @@
     return null;
   }
 
-  var ZAI_PLACES = ["哪儿", "那儿", "这儿", "哪里", "那里", "这里", "医院", "学校", "前面", "后面", "上面", "下面", "桌子上", "椅子上", "家", "里", "上", "下"];
-  var ZAI_VERBS = ["工作", "学习", "学", "吃饭", "吃", "喝", "坐", "看", "写", "读", "买", "做", "住", "等", "睡", "玩", "玩儿", "上"];
+  var ZAI_PLACES = ["哪儿", "那儿", "这儿", "哪里", "那里", "这里", "医院", "学校", "大学", "饭店", "商店", "北京", "中国", "前面", "后面", "上面", "下面", "桌子上", "椅子上", "家", "里", "上", "下"];
+  var ZAI_VERBS = ["工作", "学习", "学", "吃饭", "吃", "喝", "坐", "看", "看见", "写", "读", "买", "做", "住", "等", "睡", "认识", "玩", "玩儿", "上"];
 
   function variantBySense(list, sense) {
     var s = String(sense || "").trim().toLowerCase();
@@ -601,6 +619,18 @@
     if (!matches.length) return;
     var minStart = isDialogueContainer(container) ? speakerPrefixLength(text) : 0;
     matches = matches.filter(function (m) { return m.start >= minStart; });
+    /* Level 1 太……了: retarget 太 to 太……了 when 了 follows in the same clause with at least
+       one character between them (太热了, 太冷了, 太漂亮了). Bare 太 stays on 太. */
+    if (String(state.levelId) === "1" && Object.prototype.hasOwnProperty.call(dict.map, "太……了")) {
+      matches.forEach(function (m) {
+        if (m.word !== "太") return;
+        var clause = text.slice(m.end).replace(/[，。！？；,.!?;（）()“”"].*$/, "");
+        if (clause.indexOf("了") >= 1) {
+          m.word = "太……了";
+          m.part = true;
+        }
+      });
+    }
     /* Homographs: choose the reading for this context and remember it on the button. */
     if (dict.variants) {
       matches.forEach(function (m) {

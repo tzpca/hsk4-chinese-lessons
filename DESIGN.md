@@ -1,6 +1,6 @@
 # Design: Chinese Lessons
 
-This document describes how the Chinese Lessons site is built, the JSON schema for levels and chapter content, and the reasons behind the design. Lessons are grouped by level; Level 4 is currently the only level with chapters.
+This document describes how the Chinese Lessons site is built, the JSON schema for levels and chapter content, and the reasons behind the design. Lessons are grouped by level: Levels 1, 2, 3 and 4 (Level 1 has 15 chapters, 167 entries / 166 unique headwords; Level 2 has 15 chapters; Levels 3 and 4 have 20 chapters each).
 
 ## Goals and constraints
 
@@ -33,6 +33,8 @@ This document describes how the Chinese Lessons site is built, the JSON schema f
 ├── data/
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
+│       ├── level-1/
+│       │   └── chapter-01.json … chapter-15.json # Level 1 Chapters 1 to 15 content (167 entries, 166 unique)
 │       ├── level-2/
 │       │   └── chapter-01.json … chapter-15.json # Level 2 Chapters 1 to 15 content
 │       ├── level-4/
@@ -92,7 +94,7 @@ On the last chapter of a level with no later chapter (e.g. Level 4 Chapter 20 to
 
 ## Levels and URLs
 
-- The manifest lists levels in display order: Level 2 (`id: "2"`) first, then Level 4 (`id: "4"`). `defaultLevel` stays `"4"`, so `index.html`, legacy `lesson.html?chapter=NN` links and `lessons/chapter-01.html` still open Level 4. Each level has an `id` (`"2"`, `"4"`), a `label` (`Level 4`), optional `labelZh` (`第四级`, stored for future use, not rendered yet), optional `kicker` (`Chinese Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
+- The manifest lists levels in ascending display order: Level 1 (`id: "1"`), Level 2 (`id: "2"`), Level 3 (`id: "3"`), and Level 4 (`id: "4"`). `defaultLevel` stays `"4"`, so `index.html`, legacy `lesson.html?chapter=NN` links and `lessons/chapter-01.html` still open Level 4. Each level has an `id` (`"1"`, `"2"`, `"3"`, `"4"`), a `label` (`Level 4`), optional `labelZh` (`第四级`, stored for future use, not rendered yet), optional `kicker` (`Chinese Level 4`, used in the lesson kicker), optional `summary`, and its ordered `chapters`.
 - Chapter files live in a per-level folder (`data/chapters/level-4/chapter-01.json`), so chapters with the same number in different levels never collide.
 - Home: `index.html` (default level) or `index.html?level=<id>`. Lesson: `lesson.html?level=<id>&chapter=<NN>`. Legacy `lesson.html?chapter=<NN>` uses `defaultLevel`.
 - `?level=` is trimmed and compared case-insensitively; an empty value counts as absent. Level and chapter values from the URL are only matched against manifest values and never used to build file paths.

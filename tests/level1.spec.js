@@ -146,3 +146,54 @@ test.describe("Level 1 Chapter 09 multi-sense 在", () => {
     await expect(sonCard.locator('.word-ref[data-word="在"]').first()).toHaveAttribute("data-flag-id", "在:prep");
   });
 });
+
+test.describe("Level 1 太……了 retargeting and LEVEL_GUARDS[1]", () => {
+  test("Chapter 12 links 太…了 frames to 太……了 and bare 太 to 太", async ({ page }) => {
+    await openLessonLinked(page, l1Path("12"));
+    const cards = page.locator("section.word");
+    const taiCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^太$/ }) });
+    const taiLeCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^太……了$/ }) });
+
+    // Bare 太 without following 了 (e.g. 太冷) stays on 太.
+    const bareTai = taiCard.locator('.word-ref[data-word="太"]').first();
+    await expect(bareTai).toBeVisible();
+    await bareTai.click();
+    await expect(page.locator(".word-popover")).toContainText("too, excessively");
+
+    // 太热了 retargets 太 to 太……了 without creating a visible ellipsis link.
+    const frameTai = taiLeCard.locator('.example .word-ref[data-word="太……了"]').first();
+    await expect(frameTai).toBeVisible();
+    await expect(frameTai).toHaveText("太");
+    await frameTai.click();
+    await expect(page.locator(".word-popover")).toContainText("too, extremely");
+  });
+
+  test("LEVEL_GUARDS[1] blocks audited single-character false positives", async ({ page }) => {
+    // Ch 03 王月: 月 is a personal name, not "month".
+    await openLessonLinked(page, l1Path("03"));
+    const wangYue = page.locator(".example", { hasText: "我叫王月" });
+    await expect(wangYue.locator('.word-ref[data-word="月"]')).toHaveCount(0);
+
+    // Ch 08 很好喝 / 很好看: 喝 and 看 are part of adjectives, not standalone verbs.
+    await openLessonLinked(page, l1Path("08"));
+    const haoHe = page.locator(".example", { hasText: "中国茶很好喝" });
+    await expect(haoHe.locator('.word-ref[data-word="喝"]')).toHaveCount(0);
+    const haoKan = page.locator(".example", { hasText: "这个杯子很好看" });
+    await expect(haoKan.locator('.word-ref[data-word="看"]')).toHaveCount(0);
+
+    // Ch 09 椅子下: 下 ("under") is not Level 1 下 ("to fall (rain/snow)").
+    await openLessonLinked(page, l1Path("09"));
+    const yiZiXia = page.locator("li", { hasText: "椅子下" });
+    await expect(yiZiXia.locator('.word-ref[data-word="下"]')).toHaveCount(0);
+
+    // Ch 12 多喝水: 多 ("more") is not Level 1 多 ("how (degree)").
+    await openLessonLinked(page, l1Path("12"));
+    const duoHe = page.locator(".example", { hasText: "多喝水" });
+    await expect(duoHe.locator('.word-ref[data-word="多"]')).toHaveCount(0);
+
+    // Ch 15 上大学: 上 ("attend") is not Level 1 上 ("up, above").
+    await openLessonLinked(page, l1Path("15"));
+    const shangDaxue = page.locator(".example", { hasText: "上大学了" });
+    await expect(shangDaxue.locator('.word-ref[data-word="上"]')).toHaveCount(0);
+  });
+});
