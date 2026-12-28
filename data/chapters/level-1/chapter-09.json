@@ -25,7 +25,7 @@
         {
           "zh": "我家的猫很小。",
           "pinyin": "Wǒ jiā de māo hěn xiǎo.",
-          "en": "My family's cat is very small."
+          "en": "Our cat is very small."
         },
         {
           "zh": "这把椅子很小。",
@@ -46,7 +46,7 @@
         [
           "Measure word 只: 一只猫 (a cat)."
         ],
-        "Common phrases: 小猫 (little cat), 我家的猫 (my family's cat)."
+        "Common phrases: 小猫 (little cat), 我家的猫 (our cat)."
       ],
       "examples": [
         {
@@ -449,16 +449,13 @@
             {
               "blank": ""
             },
-            "。"
+            "，它是一只猫。"
           ]
         },
         {
           "lang": "zh-Hans",
           "content": [
-            {
-              "blank": ""
-            },
-            "在",
+            "猫在",
             {
               "blank": ""
             },
@@ -486,7 +483,7 @@
             {
               "blank": ""
             },
-            "工作？——他在",
+            "工作？——我儿子在",
             {
               "blank": ""
             },
@@ -512,11 +509,11 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "猫；小（我的猫很小。 My cat is very small.）",
-            "猫；那儿（猫在那儿。 The cat is there.）",
+            "猫；小（我的猫很小，它是一只猫。 My cat is very small; it is a cat.）",
+            "那儿（猫在那儿。 The cat is there.）",
             "椅子（狗在椅子下面。 The dog is under the chair.）",
-            "儿子；哪儿；医院（你儿子在哪儿工作？——他在医院工作。 Where does your son work? — He works at a hospital.）",
-            "爸爸；医生（我爸爸是医生。 My father is a doctor.）"
+            "儿子；哪儿；医院（你儿子在哪儿工作？——我儿子在医院工作。 Where does your son work? — My son works at a hospital.）",
+            "爸爸（或儿子）；医生（我爸爸是医生。 My father is a doctor.）"
           ]
         }
       }
@@ -664,9 +661,9 @@
           },
           {
             "lang": "zh-Hans",
-            "content": "大卫的儿子在医院工作。"
+            "content": "大卫的儿子是医生。"
           },
-          "David's son works at a hospital."
+          "David's son is a doctor."
         ]
       }
     }

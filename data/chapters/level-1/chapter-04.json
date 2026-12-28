@@ -325,10 +325,11 @@
         {
           "lang": "zh-Hans",
           "content": [
+            "王月是我的汉语老师，",
             {
               "blank": ""
             },
-            "是我的汉语老师。"
+            "是中国人。"
           ]
         },
         {
@@ -385,7 +386,7 @@
         "list": {
           "lang": "zh-Hans",
           "content": [
-            "她（她是我的汉语老师。 She is my Chinese teacher.）",
+            "她（王月是我的汉语老师，她是中国人。 Wang Yue is my Chinese teacher; she is Chinese.）",
             "谁（她是谁？——她是我的同学。 Who is she? — She is my classmate.）",
             "的（他是我的朋友。 He is my friend.）",
             "哪（你是哪国人？——我是中国人。 Which country are you from? — I am Chinese.）",
@@ -522,7 +523,7 @@
         {
           "speaker": "小美",
           "text": [
-            "我也是美国人。你的",
+            "我也是美国人。你的汉语",
             {
               "blank": "（10）"
             },

@@ -450,11 +450,7 @@
             {
               "blank": ""
             },
-            "坐",
-            {
-              "blank": ""
-            },
-            "吗？——请坐。"
+            "坐这儿吗？——请坐。"
           ]
         },
         {
@@ -476,8 +472,8 @@
             "和（桌子上有书和电脑。 There are books and a computer on the desk.）",
             "本（桌子上有一本书。 There is a book on the desk.）",
             "里（杯子里有茶。 There is tea in the cup.）",
-            "前面；后面（学校前面有一个商店，学校后面有一个医院。 There is a shop in front of the school, and a hospital behind the school.）",
-            "能；这儿（我能坐这儿吗？——请坐。 May I sit here? — Please sit down.）",
+            "前面；后面（或后面；前面）（学校前面有一个商店，学校后面有一个医院。 There is a shop in front of the school, and a hospital behind the school.）",
+            "能（我能坐这儿吗？——请坐。 May I sit here? — Please sit down.）",
             "没有（桌子上没有电脑。 There is no computer on the desk.）"
           ]
         }
@@ -613,7 +609,7 @@
         "paragraphs": [
           {
             "lang": "zh-Hans",
-            "content": "（1）能　（2）这儿　（3）桌子　（4）和　（5）没有　（6）里　（7）前面　（8）后面"
+            "content": "（1）能　（2）这儿　（3）桌子　（4）和　（5）没有　（6）里　（7）前面（或后面）　（8）后面（或前面）"
           },
           {
             "lang": "zh-Hans",
