@@ -95,3 +95,54 @@ test.describe("Level 1 flash cards and full-screen mode", () => {
     await expect(page.locator("body")).not.toHaveClass(/fc-fullscreen/);
   });
 });
+
+test.describe("Level 1 Chapter 09 multi-sense 在", () => {
+  test("verb and prep 在 are two distinct flash cards with independent 1:在:verb and 1:在:prep flags", async ({ page }) => {
+    const ch09 = chapterById("09", L1);
+    const verbIndex = ch09.words.findIndex((w) => w.hanzi === "在" && w.sense === "verb");
+    const prepIndex = ch09.words.findIndex((w) => w.hanzi === "在" && w.sense === "prep");
+    expect(verbIndex).toBeGreaterThanOrEqual(0);
+    expect(prepIndex).toBeGreaterThan(verbIndex);
+    expect(ch09.words.filter((w) => w.hanzi === "在").map((w) => w.sense)).toEqual(["verb", "prep"]);
+
+    // Chapter deck keeps both entries (no dedupe inside a chapter deck).
+    await open(page, "flashcards.html?level=1&deck=chapter&chapter=09", ".flash-card");
+    await expect(page.locator(".flash-controls-top .flash-position")).toHaveText("Card 1 of " + ch09.words.length);
+    for (let i = 0; i < verbIndex; i++) await page.locator('.flash-controls-top [data-action="next"]').click();
+    await expect(page.locator(".flash-front .flash-hanzi")).toHaveText("在");
+    await page.locator(".flag-btn").click();
+    await expect(page.locator(".flag-btn")).toHaveAttribute("aria-pressed", "true");
+    expect(await flags(page)).toEqual({ "1:在:verb": true });
+
+    for (let i = verbIndex; i < prepIndex; i++) await page.locator('.flash-controls-top [data-action="next"]').click();
+    await expect(page.locator(".flash-front .flash-hanzi")).toHaveText("在");
+    await expect(page.locator(".flag-btn")).toHaveAttribute("aria-pressed", "false");
+    await page.locator(".flag-btn").click();
+    await expect(page.locator(".flag-btn")).toHaveAttribute("aria-pressed", "true");
+    expect(await flags(page)).toEqual({ "1:在:verb": true, "1:在:prep": true });
+
+    await open(page, "flashcards.html?level=1&deck=flagged", ".flash-card");
+    await expect(page.locator(".flash-controls-top .flash-position")).toHaveText("Card 1 of 2");
+
+    // All-words deck keeps both senses as separate cards.
+    await open(page, "flashcards.html?level=1&deck=all", ".flash-card");
+    const entries = l1.reduce((n, c) => n + c.words.length, 0);
+    await expect(page.locator(".flash-controls-top .flash-position")).toHaveText("Card 1 of " + entries);
+  });
+
+  test("Chapter 09 word cards and context examples link 在 to the matching sense", async ({ page }) => {
+    await openLessonLinked(page, l1Path("09"));
+    const cards = page.locator("section.word");
+    const verbCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^在$/ }) }).nth(0);
+    const prepCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^在$/ }) }).nth(1);
+    await expect(verbCard.locator('.word-ref[data-word="在"]').first()).toHaveAttribute("data-flag-id", "在:verb");
+    await expect(prepCard.locator('.word-ref[data-word="在"]').first()).toHaveAttribute("data-flag-id", "在:prep");
+
+    // Context outside the 在 cards: 狗 card example 狗在椅子下面 → verb.
+    const dogCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^狗$/ }) });
+    await expect(dogCard.locator('.word-ref[data-word="在"]').first()).toHaveAttribute("data-flag-id", "在:verb");
+    // 儿子 card example 你儿子在哪儿工作？ → prep.
+    const sonCard = cards.filter({ has: page.locator(".word-head .hanzi", { hasText: /^儿子$/ }) });
+    await expect(sonCard.locator('.word-ref[data-word="在"]').first()).toHaveAttribute("data-flag-id", "在:prep");
+  });
+});

@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 2,
+  "id": "08",
+  "title": "我想喝茶 (I'd Like Some Tea)",
+  "words": [
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to want, would like; to think",
+      "shortMeaning": "would like",
+      "usage": [
+        [
+          "Would like to do something: ",
+          {
+            "pattern": "想 + verb"
+          },
+          " (我想喝茶 I'd like to drink tea)."
+        ],
+        "Also \"to miss\" or \"to think\": 我想家 (I miss home)."
+      ],
+      "examples": [
+        {
+          "zh": "我想喝茶。",
+          "pinyin": "Wǒ xiǎng hē chá.",
+          "en": "I'd like to drink tea."
+        },
+        {
+          "zh": "你想吃什么？",
+          "pinyin": "Nǐ xiǎng chī shénme?",
+          "en": "What would you like to eat?"
+        }
+      ]
+    },
+    {
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to drink",
+      "shortMeaning": "to drink",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "喝茶"
+          },
+          " (drink tea), 喝水 (drink water), 喝咖啡 (drink coffee)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我想喝茶。",
+          "pinyin": "Wǒ xiǎng hē chá.",
+          "en": "I'd like to drink tea."
+        },
+        {
+          "zh": "你喝什么？",
+          "pinyin": "Nǐ hē shénme?",
+          "en": "What will you drink?"
+        }
+      ]
+    },
+    {
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "tea",
+      "shortMeaning": "tea",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "喝茶"
+          },
+          " (drink tea), 中国茶 (Chinese tea), 一杯茶 (a cup of tea)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "中国茶很好喝。",
+          "pinyin": "Zhōngguó chá hěn hǎohē.",
+          "en": "Chinese tea is delicious."
+        },
+        {
+          "zh": "请喝茶。",
+          "pinyin": "Qǐng hē chá.",
+          "en": "Please have some tea."
+        }
+      ]
+    },
+    {
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to eat",
+      "shortMeaning": "to eat",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "吃饭"
+          },
+          " (eat a meal), ",
+          {
+            "pattern": "吃米饭"
+          },
+          " (eat rice)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我想吃米饭。",
+          "pinyin": "Wǒ xiǎng chī mǐfàn.",
+          "en": "I'd like to eat rice."
+        },
+        {
+          "zh": "你吃什么？——我吃中国菜。",
+          "pinyin": "Nǐ chī shénme? — Wǒ chī Zhōngguó cài.",
+          "en": "What will you eat? — I'll eat Chinese food."
+        }
+      ]
+    },
+    {
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cooked rice",
+      "shortMeaning": "rice",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "吃米饭"
+          },
+          " (eat rice)."
+        ],
+        "生米 is uncooked rice; 米饭 is cooked rice."
+      ],
+      "examples": [
+        {
+          "zh": "我想吃米饭。",
+          "pinyin": "Wǒ xiǎng chī mǐfàn.",
+          "en": "I'd like to eat rice."
+        },
+        {
+          "zh": "米饭很好吃。",
+          "pinyin": "Mǐfàn hěn hǎochī.",
+          "en": "The rice is delicious."
+        }
+      ]
+    },
+    {
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "afternoon",
+      "shortMeaning": "afternoon",
+      "usage": [
+        [
+          "Time word: ",
+          {
+            "pattern": "下午 + subject + ……"
+          },
+          " or ",
+          {
+            "pattern": "subject + 下午 + ……"
+          },
+          "."
+        ],
+        "Compare 上午 (morning) and 中午 (noon)."
+      ],
+      "examples": [
+        {
+          "zh": "下午我想去商店。",
+          "pinyin": "Xiàwǔ wǒ xiǎng qù shāngdiàn.",
+          "en": "In the afternoon I'd like to go to the shop."
+        },
+        {
+          "zh": "今天下午我在家。",
+          "pinyin": "Jīntiān xiàwǔ wǒ zài jiā.",
+          "en": "I'm at home this afternoon."
+        }
+      ]
+    },
+    {
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "shop, store",
+      "shortMeaning": "shop",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "去商店"
+          },
+          " (go to the shop), 在商店 (at the shop)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我想去商店买杯子。",
+          "pinyin": "Wǒ xiǎng qù shāngdiàn mǎi bēizi.",
+          "en": "I'd like to go to the shop to buy a cup."
+        },
+        {
+          "zh": "那个商店很大。",
+          "pinyin": "Nàge shāngdiàn hěn dà.",
+          "en": "That shop is very big."
+        }
+      ]
+    },
+    {
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to buy",
+      "shortMeaning": "to buy",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "买东西"
+          },
+          " (buy things, go shopping), ",
+          {
+            "pattern": "买 + object"
+          },
+          "."
+        ],
+        "Opposite: 卖 (mài, sell)."
+      ],
+      "examples": [
+        {
+          "zh": "我想买一个杯子。",
+          "pinyin": "Wǒ xiǎng mǎi yí ge bēizi.",
+          "en": "I'd like to buy a cup."
+        },
+        {
+          "zh": "你想买什么？",
+          "pinyin": "Nǐ xiǎng mǎi shénme?",
+          "en": "What would you like to buy?"
+        }
+      ]
+    },
+    {
+      "hanzi": "个",
+      "pinyin": "gè",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "general measure word",
+      "shortMeaning": "general measure word",
+      "usage": [
+        [
+          "Between a number or 这/那 and a noun: ",
+          {
+            "pattern": "number + 个 + noun"
+          },
+          " (一个杯子 a cup, 三个人 three people)."
+        ],
+        "Usually neutral tone in speech: ge."
+      ],
+      "examples": [
+        {
+          "zh": "我想买一个杯子。",
+          "pinyin": "Wǒ xiǎng mǎi yí ge bēizi.",
+          "en": "I'd like to buy a cup."
+        },
+        {
+          "zh": "这个杯子多少钱？",
+          "pinyin": "Zhège bēizi duōshao qián?",
+          "en": "How much is this cup?"
+        }
+      ]
+    },
+    {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "cup, glass",
+      "shortMeaning": "cup",
+      "usage": [
+        [
+          "Measure word 个: 一个杯子 (a cup)."
+        ],
+        "Note the neutral second syllable: bēizi."
+      ],
+      "examples": [
+        {
+          "zh": "这个杯子很好看。",
+          "pinyin": "Zhège bēizi hěn hǎokàn.",
+          "en": "This cup looks nice."
+        },
+        {
+          "zh": "我想买两个杯子。",
+          "pinyin": "Wǒ xiǎng mǎi liǎng ge bēizi.",
+          "en": "I'd like to buy two cups."
+        }
+      ]
+    },
+    {
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "this",
+      "shortMeaning": "this",
+      "usage": [
+        [
+          "Before a measure word: ",
+          {
+            "pattern": "这 + measure word + noun"
+          },
+          " (这个杯子 this cup, 这本书 this book)."
+        ],
+        "Also read zhèi before a measure word."
+      ],
+      "examples": [
+        {
+          "zh": "这个杯子多少钱？",
+          "pinyin": "Zhège bēizi duōshao qián?",
+          "en": "How much is this cup?"
+        },
+        {
+          "zh": "这是我的书。",
+          "pinyin": "Zhè shì wǒ de shū.",
+          "en": "This is my book."
+        }
+      ]
+    },
+    {
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "how many, how much",
+      "shortMeaning": "how many, how much",
+      "usage": [
+        [
+          "Asking price: ",
+          {
+            "pattern": "……多少钱？"
+          },
+          " (How much is ...?)."
+        ],
+        "Used for numbers larger than about ten; for small numbers use 几."
+      ],
+      "examples": [
+        {
+          "zh": "这个杯子多少钱？",
+          "pinyin": "Zhège bēizi duōshao qián?",
+          "en": "How much is this cup?"
+        },
+        {
+          "zh": "你们学校有多少学生？",
+          "pinyin": "Nǐmen xuéxiào yǒu duōshao xuésheng?",
+          "en": "How many students does your school have?"
+        }
+      ]
+    },
+    {
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "money",
+      "shortMeaning": "money",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "多少钱"
+          },
+          " (how much money), 有钱 (have money)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "这个多少钱？",
+          "pinyin": "Zhège duōshao qián?",
+          "en": "How much is this?"
+        },
+        {
+          "zh": "我没有钱。",
+          "pinyin": "Wǒ méiyǒu qián.",
+          "en": "I don't have any money."
+        }
+      ]
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "unit of money, same as yuan",
+      "shortMeaning": "kuai (yuan)",
+      "usage": [
+        [
+          "Prices in speech: ",
+          {
+            "pattern": "number + 块"
+          },
+          " (五块 five yuan)."
+        ],
+        "The written form is 元 (yuán). Also a measure word for pieces: 一块蛋糕 (a piece of cake)."
+      ],
+      "examples": [
+        {
+          "zh": "这个杯子五块钱。",
+          "pinyin": "Zhège bēizi wǔ kuài qián.",
+          "en": "This cup is five yuan."
+        },
+        {
+          "zh": "那个杯子十块。",
+          "pinyin": "Nàge bēizi shí kuài.",
+          "en": "That cup is ten yuan."
+        }
+      ]
+    },
+    {
+      "hanzi": "那",
+      "pinyin": "nà",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "that",
+      "shortMeaning": "that",
+      "usage": [
+        [
+          "Before a measure word: ",
+          {
+            "pattern": "那 + measure word + noun"
+          },
+          " (那个杯子 that cup)."
+        ],
+        "Also read nèi before a measure word. Opposite of 这 (this)."
+      ],
+      "examples": [
+        {
+          "zh": "那个杯子多少钱？",
+          "pinyin": "Nàge bēizi duōshao qián?",
+          "en": "How much is that cup?"
+        },
+        {
+          "zh": "那是我的杯子。",
+          "pinyin": "Nà shì wǒ de bēizi.",
+          "en": "That is my cup."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "喝",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "吃",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "我想去",
+            {
+              "blank": ""
+            },
+            "买杯子。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "个杯子",
+            {
+              "blank": ""
+            },
+            "钱？——五块。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "个杯子是我的。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "想；茶（我想喝茶。 I'd like to drink tea.）",
+            "想；米饭（我想吃米饭。 I'd like to eat rice.）",
+            "下午；商店（下午我想去商店买杯子。 In the afternoon I'd like to go to the shop to buy a cup.）",
+            "这（或那）；多少（这个杯子多少钱？——五块。 How much is this cup? — Five yuan.）",
+            "那（或这）（那个杯子是我的。 That cup is mine.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “I'd like to drink tea.”",
+        "Translate into Chinese: “How much is this cup?”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "我想买一个杯子。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "下午我想去商店。"
+          }
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "我想买一（　）杯子。"
+          },
+          " A. 个　B. 块　C. 口"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "那个杯子（　）钱？"
+          },
+          " A. 多少　B. 几　C. 什么"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我想喝茶。",
+          "这个杯子多少钱？",
+          "I'd like to buy a cup.",
+          "In the afternoon I'd like to go to the shop.",
+          "A. 个（general measure word）",
+          "A. 多少（多少钱 = how much money）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "小美，",
+            {
+              "blank": "（1）"
+            },
+            "我想去",
+            {
+              "blank": "（2）"
+            },
+            "，你想",
+            {
+              "blank": "（3）"
+            },
+            "什么？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "我想",
+            {
+              "blank": "（4）"
+            },
+            "一个",
+            {
+              "blank": "（5）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我",
+            {
+              "blank": "（6）"
+            },
+            "喝",
+            {
+              "blank": "（7）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（8）"
+            },
+            "个杯子",
+            {
+              "blank": "（9）"
+            },
+            "钱？"
+          ]
+        },
+        {
+          "speaker": "店员",
+          "text": [
+            {
+              "blank": "（10）"
+            },
+            "个杯子五",
+            {
+              "blank": "（11）"
+            },
+            "。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "我还想",
+            {
+              "blank": "（12）"
+            },
+            "米饭。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "下午 · 商店 · 买 · 买 · 杯子 · 想 · 茶 · 这 · 多少 · 那 · 块 · 吃"
+        },
+        ". Then answer: ",
+        {
+          "zh": "小美要什么东西？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）下午　（2）商店　（3）买　（4）买　（5）杯子　（6）想　（7）茶　（8）这（或那）　（9）多少　（10）那（或这）　（11）块　（12）吃"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "小美想买一个杯子。"
+          },
+          "Xiaomei would like to buy a cup."
+        ]
+      }
+    }
+  ]
+}

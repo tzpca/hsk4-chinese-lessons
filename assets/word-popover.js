@@ -376,6 +376,9 @@
     return null;
   }
 
+  var ZAI_PLACES = ["哪儿", "那儿", "这儿", "哪里", "那里", "这里", "医院", "学校", "前面", "后面", "上面", "下面", "桌子上", "椅子上", "家", "里", "上", "下"];
+  var ZAI_VERBS = ["工作", "学习", "学", "吃饭", "吃", "喝", "坐", "看", "写", "读", "买", "做", "住", "等", "睡", "玩", "玩儿", "上"];
+
   function variantBySense(list, sense) {
     var s = String(sense || "").trim().toLowerCase();
     for (var i = 0; i < list.length; i++) {
@@ -480,6 +483,22 @@
       if (mw && ((prev && KOU_MW_PREV.indexOf(prev) !== -1) || startsWithAny(after, KOU_MW_NEXT))) return mw;
       if (String(currentChapterId) === "17" && mouth) return mouth;
       if (mw) return mw;
+    }
+    /* Level 1 在: same-reading multi-sense pair (verb "to be in/at" vs preposition "in/at" before a verb).
+       prep when 在 + place is followed by another verb before the clause ends; verb when 在 is the
+       predicate (在哪儿？, 猫在那儿, 书在桌子上). Fallback: verb. */
+    if (m.word === "在" && String(state.levelId) === "1") {
+      var zaiVerb = variantBySense(list, "verb");
+      var zaiPrep = variantBySense(list, "prep");
+      if (zaiVerb && zaiPrep) {
+        var zaiClause = after.replace(/[，。！？；、,.!?;：:（）()“”"].*$/, "");
+        var zaiPlace = ZAI_PLACES.find(function (pl) { return zaiClause.indexOf(pl) === 0; });
+        if (zaiPlace) {
+          var zaiRest = zaiClause.slice(zaiPlace.length);
+          if (zaiRest && ZAI_VERBS.some(function (v) { return zaiRest.indexOf(v) !== -1; })) return zaiPrep;
+        }
+        return zaiVerb;
+      }
     }
     return list[0];
   }

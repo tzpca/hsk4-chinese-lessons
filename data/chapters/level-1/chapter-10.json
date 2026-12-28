@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 2,
+  "id": "10",
+  "title": "我能坐这儿吗 (May I Sit Here?)",
+  "words": [
+    {
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "desk, table",
+      "shortMeaning": "desk, table",
+      "usage": [
+        [
+          "Measure word 张: 一张桌子 (a table)."
+        ],
+        "Note the neutral second syllable: zhuōzi."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上有一台电脑。",
+          "pinyin": "Zhuōzi shàng yǒu yì tái diànnǎo.",
+          "en": "There is a computer on the desk."
+        },
+        {
+          "zh": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shàng.",
+          "en": "The book is on the table."
+        }
+      ]
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "up, above; on top of",
+      "shortMeaning": "on, above",
+      "usage": [
+        [
+          "Place word after a noun: ",
+          {
+            "pattern": "noun + 上"
+          },
+          " (桌子上 on the desk, 椅子上 on the chair)."
+        ],
+        "Also 上面 (shàngmiàn, above)."
+      ],
+      "examples": [
+        {
+          "zh": "电脑在桌子上。",
+          "pinyin": "Diànnǎo zài zhuōzi shàng.",
+          "en": "The computer is on the desk."
+        },
+        {
+          "zh": "桌子上有一本书。",
+          "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+          "en": "There is a book on the desk."
+        }
+      ]
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "computer",
+      "shortMeaning": "computer",
+      "usage": [
+        [
+          "Measure word 台: 一台电脑 (a computer)."
+        ],
+        "Common phrases: 用电脑 (use a computer)."
+      ],
+      "examples": [
+        {
+          "zh": "我的电脑在桌子上。",
+          "pinyin": "Wǒ de diànnǎo zài zhuōzi shàng.",
+          "en": "My computer is on the desk."
+        },
+        {
+          "zh": "桌子上没有电脑。",
+          "pinyin": "Zhuōzi shàng méiyǒu diànnǎo.",
+          "en": "There is no computer on the desk."
+        }
+      ]
+    },
+    {
+      "hanzi": "和",
+      "pinyin": "hé",
+      "pos": [
+        "conjunction"
+      ],
+      "meaning": "and (joining nouns)",
+      "shortMeaning": "and",
+      "usage": [
+        [
+          "Joins nouns or pronouns: ",
+          {
+            "pattern": "A + 和 + B"
+          },
+          " (爸爸和妈妈 Dad and Mom)."
+        ],
+        "Not used to join two sentences."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上有书和电脑。",
+          "pinyin": "Zhuōzi shàng yǒu shū hé diànnǎo.",
+          "en": "There are books and a computer on the desk."
+        },
+        {
+          "zh": "我和我的朋友去商店。",
+          "pinyin": "Wǒ hé wǒ de péngyou qù shāngdiàn.",
+          "en": "My friend and I are going to the shop."
+        }
+      ]
+    },
+    {
+      "hanzi": "本",
+      "pinyin": "běn",
+      "pos": [
+        "measure word"
+      ],
+      "meaning": "measure word for books",
+      "shortMeaning": "m.w. for books",
+      "usage": [
+        [
+          "Used for books: ",
+          {
+            "pattern": "number + 本 + 书"
+          },
+          " (一本书 one book, 三本书 three books)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "桌子上有一本书。",
+          "pinyin": "Zhuōzi shàng yǒu yì běn shū.",
+          "en": "There is a book on the desk."
+        },
+        {
+          "zh": "我买了三本汉语书。",
+          "pinyin": "Wǒ mǎi le sān běn Hànyǔ shū.",
+          "en": "I bought three Chinese books."
+        }
+      ]
+    },
+    {
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "inside, in",
+      "shortMeaning": "inside",
+      "usage": [
+        [
+          "Place word after a noun: ",
+          {
+            "pattern": "noun + 里"
+          },
+          " (家里 at home, inside the home; 杯子里 in the cup)."
+        ],
+        "Also 里面 (lǐmiàn, inside)."
+      ],
+      "examples": [
+        {
+          "zh": "杯子里有茶。",
+          "pinyin": "Bēizi lǐ yǒu chá.",
+          "en": "There is tea in the cup."
+        },
+        {
+          "zh": "我在家里看书。",
+          "pinyin": "Wǒ zài jiā lǐ kàn shū.",
+          "en": "I'm reading at home."
+        }
+      ]
+    },
+    {
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "front; in front of",
+      "shortMeaning": "front",
+      "usage": [
+        [
+          "Place word: ",
+          {
+            "pattern": "noun + 前面"
+          },
+          " (桌子前面 in front of the desk)."
+        ],
+        "Opposite: 后面 (behind)."
+      ],
+      "examples": [
+        {
+          "zh": "学校前面有一个商店。",
+          "pinyin": "Xuéxiào qiánmiàn yǒu yí ge shāngdiàn.",
+          "en": "There is a shop in front of the school."
+        },
+        {
+          "zh": "我坐在前面。",
+          "pinyin": "Wǒ zuò zài qiánmiàn.",
+          "en": "I sit in the front."
+        }
+      ]
+    },
+    {
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "pos": [
+        "noun"
+      ],
+      "meaning": "back; behind",
+      "shortMeaning": "back, behind",
+      "usage": [
+        [
+          "Place word: ",
+          {
+            "pattern": "noun + 后面"
+          },
+          " (桌子后面 behind the desk)."
+        ],
+        "Opposite: 前面 (in front)."
+      ],
+      "examples": [
+        {
+          "zh": "椅子后面有一只猫。",
+          "pinyin": "Yǐzi hòumiàn yǒu yì zhī māo.",
+          "en": "There is a cat behind the chair."
+        },
+        {
+          "zh": "学校后面有一个医院。",
+          "pinyin": "Xuéxiào hòumiàn yǒu yí ge yīyuàn.",
+          "en": "There is a hospital behind the school."
+        }
+      ]
+    },
+    {
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "pos": [
+        "pronoun"
+      ],
+      "meaning": "here",
+      "shortMeaning": "here",
+      "usage": [
+        [
+          "Place word: ",
+          {
+            "pattern": "在这儿"
+          },
+          " (is here), ",
+          {
+            "pattern": "坐这儿"
+          },
+          " (sit here)."
+        ],
+        "Erhua: zhèr. Also written 这里 (zhèlǐ)."
+      ],
+      "examples": [
+        {
+          "zh": "我能坐这儿吗？",
+          "pinyin": "Wǒ néng zuò zhèr ma?",
+          "en": "May I sit here?"
+        },
+        {
+          "zh": "我的电脑在这儿。",
+          "pinyin": "Wǒ de diànnǎo zài zhèr.",
+          "en": "My computer is here."
+        }
+      ]
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "there is not; to not have",
+      "shortMeaning": "there is not",
+      "usage": [
+        [
+          "Negation of 有: ",
+          {
+            "pattern": "没有 + noun"
+          },
+          " (没有电脑 there is no computer)."
+        ],
+        "The short form 没 is also common: 桌子上没电脑 (there is no computer on the desk)."
+      ],
+      "examples": [
+        {
+          "zh": "桌子上没有电脑。",
+          "pinyin": "Zhuōzi shàng méiyǒu diànnǎo.",
+          "en": "There is no computer on the desk."
+        },
+        {
+          "zh": "我没有杯子。",
+          "pinyin": "Wǒ méiyǒu bēizi.",
+          "en": "I don't have a cup."
+        }
+      ]
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "can, may (permission or possibility)",
+      "shortMeaning": "can, may",
+      "usage": [
+        [
+          "Asking permission: ",
+          {
+            "pattern": "能 + verb + ……吗？"
+          },
+          " (我能坐这儿吗？ May I sit here?)."
+        ],
+        [
+          "Negated with 不: ",
+          {
+            "pattern": "不能"
+          },
+          " (cannot, may not)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "我能坐这儿吗？",
+          "pinyin": "Wǒ néng zuò zhèr ma?",
+          "en": "May I sit here?"
+        },
+        {
+          "zh": "这儿不能坐。",
+          "pinyin": "Zhèr bù néng zuò.",
+          "en": "You can't sit here."
+        }
+      ]
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "pos": [
+        "verb"
+      ],
+      "meaning": "to sit, to be seated",
+      "shortMeaning": "to sit",
+      "usage": [
+        [
+          "Common phrases: ",
+          {
+            "pattern": "请坐"
+          },
+          " (please sit down), ",
+          {
+            "pattern": "坐这儿"
+          },
+          " (sit here)."
+        ]
+      ],
+      "examples": [
+        {
+          "zh": "请坐！",
+          "pinyin": "Qǐng zuò!",
+          "en": "Please sit down!"
+        },
+        {
+          "zh": "我能坐这儿吗？——请坐。",
+          "pinyin": "Wǒ néng zuò zhèr ma? — Qǐng zuò.",
+          "en": "May I sit here? — Please sit down."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "A",
+      "title": "A. Fill in the blank",
+      "note": "Choose the best word from this chapter for each blank.",
+      "items": [
+        {
+          "lang": "zh-Hans",
+          "content": [
+            {
+              "blank": ""
+            },
+            "上有一台",
+            {
+              "blank": ""
+            },
+            "。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "桌子上有书",
+            {
+              "blank": ""
+            },
+            "电脑。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "桌子上有一",
+            {
+              "blank": ""
+            },
+            "书。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "杯子",
+            {
+              "blank": ""
+            },
+            "有茶。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "学校",
+            {
+              "blank": ""
+            },
+            "有一个商店，学校",
+            {
+              "blank": ""
+            },
+            "有一个医院。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "我",
+            {
+              "blank": ""
+            },
+            "坐这儿吗？——请坐。"
+          ]
+        },
+        {
+          "lang": "zh-Hans",
+          "content": [
+            "桌子上",
+            {
+              "blank": ""
+            },
+            "电脑。"
+          ]
+        }
+      ],
+      "answers": {
+        "list": {
+          "lang": "zh-Hans",
+          "content": [
+            "桌子；电脑（桌子上有一台电脑。 There is a computer on the desk.）",
+            "和（桌子上有书和电脑。 There are books and a computer on the desk.）",
+            "本（桌子上有一本书。 There is a book on the desk.）",
+            "里（杯子里有茶。 There is tea in the cup.）",
+            "前面；后面（或后面；前面）（学校前面有一个商店，学校后面有一个医院。 There is a shop in front of the school, and a hospital behind the school.）",
+            "能（我能坐这儿吗？——请坐。 May I sit here? — Please sit down.）",
+            "没有（桌子上没有电脑。 There is no computer on the desk.）"
+          ]
+        }
+      }
+    },
+    {
+      "id": "B",
+      "title": "B. Translation & usage choice",
+      "items": [
+        "Translate into Chinese: “May I sit here?”",
+        "Translate into Chinese: “There is no computer on the desk.”",
+        [
+          "Translate into English: ",
+          {
+            "zh": "桌子上有书和电脑。"
+          }
+        ],
+        [
+          "Translate into English: ",
+          {
+            "zh": "杯子里有茶。"
+          }
+        ],
+        [
+          "Choose the correct measure word: ",
+          {
+            "zh": "桌子上有一（　）书。"
+          },
+          " A. 本　B. 个　C. 块"
+        ],
+        [
+          "Choose the correct word: ",
+          {
+            "zh": "我（　）坐这儿吗？"
+          },
+          " A. 能　B. 会　C. 在"
+        ]
+      ],
+      "answers": {
+        "list": [
+          "我能坐这儿吗？",
+          "桌子上没有电脑。",
+          "There are books and a computer on the desk.",
+          "There is tea in the cup.",
+          "A. 本（measure word for books）",
+          "A. 能（asking permission）"
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C. Short dialogue",
+      "dialogue": [
+        {
+          "speaker": "大卫",
+          "text": [
+            "请问，我",
+            {
+              "blank": "（1）"
+            },
+            "坐",
+            {
+              "blank": "（2）"
+            },
+            "吗？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "请坐。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "这张",
+            {
+              "blank": "（3）"
+            },
+            "上有书",
+            {
+              "blank": "（4）"
+            },
+            "电脑吗？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            {
+              "blank": "（5）"
+            },
+            "。杯子",
+            {
+              "blank": "（6）"
+            },
+            "有茶。"
+          ]
+        },
+        {
+          "speaker": "大卫",
+          "text": [
+            "学校",
+            {
+              "blank": "（7）"
+            },
+            "有商店吗？"
+          ]
+        },
+        {
+          "speaker": "小美",
+          "text": [
+            "有，学校",
+            {
+              "blank": "（8）"
+            },
+            "也有一个。"
+          ]
+        }
+      ],
+      "note": [
+        "Word bank: ",
+        {
+          "zh": "能 · 这儿 · 桌子 · 和 · 没有 · 里 · 前面 · 后面"
+        },
+        ". Then answer: ",
+        {
+          "zh": "大卫想做什么？"
+        }
+      ],
+      "answers": {
+        "paragraphs": [
+          {
+            "lang": "zh-Hans",
+            "content": "（1）能　（2）这儿　（3）桌子　（4）和　（5）没有　（6）里　（7）前面（或后面）　（8）后面（或前面）"
+          },
+          {
+            "lang": "zh-Hans",
+            "content": "大卫想坐这儿。"
+          },
+          "David would like to sit here."
+        ]
+      }
+    }
+  ]
+}
