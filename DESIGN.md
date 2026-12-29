@@ -471,7 +471,7 @@ The flash card page (`assets/flashcards.js`) and the landing flash card panel (`
 
 ## Word popovers
 
-`assets/word-popover.js` (classic script, `defer`, loaded after `assets/lesson.js` on `lesson.html` only) turns occurrences of the current level's published learning words in lesson text into buttons that open a small popover. The home page and flash card page are unchanged.
+`assets/word-popover.js` (classic script, `defer`, loaded before `assets/lesson.js` on `lesson.html` only, so it is available when the lesson renders,) turns occurrences of the current level's published learning words in lesson text into buttons that open a small popover. The home page and flash card page are unchanged.
 
 **Loading and degradation.** After `lesson.js` has rendered the chapter and called `scrollToHash()`, it calls `window.WordPopover.linkLesson(...)` inside a `try`/`catch`. The module uses the current chapter's data already in memory and loads every other chapter of the current level from the manifest (`H.levelChapters`) in parallel, each with its own failure handler, so a missing or invalid sibling chapter only removes that chapter's words. The dictionary holds every word of every published chapter of the level, in manifest order; if a hanzi appeared in two chapters, the earliest wins. Each entry is `{ hanzi, pinyin, pos, meaning, usage, chapterId, anchor: "w" + (i + 1) }`. If `word-popover.js` fails to load or throws, the lesson works as before. Nothing under `data/` changes.
 
@@ -661,6 +661,15 @@ The site is a personal reference tool and should not be indexed.
 - **Speed**: the `1×` / `0.75×` toggle in the header of lesson and flash card pages, and in the full-screen flash card bar, switches between normal and slow playback. It applies to both MP3s and the device voice, and a change during an MP3 takes effect immediately. The choice is stored in localStorage under `chinese-lessons.audio-rate` (default `1`).
 - **Exclusive playback**: only one clip or utterance plays at a time. Starting another, clicking the active button again, or changing flash cards stops the current one.
 - **Data check**: `data/audio-manifest.json` still lists only native MP3 files. `node scripts/check-data.mjs` prints how many headword entries use native recordings and how many fall back to the device voice.
+
+## Global search
+
+- **Index**: `scripts/build-search-index.mjs` exports `buildSearchIndex(repoRoot)` and writes `data/search-index.json` when run directly. It reads every level and chapter in the order of `data/index.json`. The file is `{ "version": 1, "count": N, "items": [...] }`; each item has `level`, `chapter`, one-based `index`, `anchor` (`w<N>`), `hanzi`, `pinyin`, `plain` (lowercase, tones removed, ü preserved), `numbered` (tone numbers, ü written as v, neutral syllables unnumbered) and `meaning`, plus `sense` only when the word has one. The builder segments joined pinyin into standard Mandarin syllables, respecting apostrophes and erhua. `scripts/check-data.mjs` imports the same builder and requires an exact match.
+- **Lazy loading**: `assets/search.js` is loaded on `index.html`, `lesson.html` and `flashcards.html`. It does not request the index on page load. The first focus or input in the home-page search, or the first opening of the dialog, fetches the index once and caches the promise; a failed request can be retried. At the same time it calls `ChineseAudio.ready()` to load the audio manifest.
+- **Matching and ranking**: hanzi, pinyin (toned, plain, spaced, or numbered; v and u accepted for ü), and English meanings and senses. Results are ordered by exact hanzi, exact pinyin, hanzi or pinyin prefix, whole-word English, hanzi or pinyin substring, then English substring. Ties follow level, chapter and word order. The first 50 results are rendered. Toned and numbered queries match only the specified tones.
+- **UI**: the home page renders into `#search-section` above `#level-nav`. Lesson and flash card pages unhide `#search-toggle`, which opens a modal `role="dialog"` with `aria-modal="true"`. The dialog traps Tab focus, makes the rest of the page inert, and is placed inside the fullscreen element when flash cards are fullscreen. Closing stops audio and restores focus. The interface is built with DOM APIs only.
+- **Results**: each `li.search-result-item` contains a link to `lesson.html?level=<L>&chapter=<C>#w<N>` and a separate sibling speaker button from `ChineseAudio.createButton()`, so playing a word never navigates. If the result points to the lesson already open, the dialog closes and scrolls to the word.
+- **Tests**: `tests/search.spec.js` covers lazy loading, matching, ranking, filters, audio, navigation, keyboard behaviour and horizontal overflow on desktop and narrow screens.
 
 ## Audio credits
 
