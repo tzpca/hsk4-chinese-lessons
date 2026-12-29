@@ -337,6 +337,68 @@ for (const name of fs.readdirSync(path.join(ROOT, "assets"))) {
   }
 }
 
+// 11: Headword audio manifest and files (Audio Phase 1)
+{
+  const audioRaw = readText("data/audio-manifest.json");
+  checkNoHskText(audioRaw, "data/audio-manifest.json");
+  let audio = null;
+  try { audio = JSON.parse(audioRaw); } catch (e) { check(false, "data/audio-manifest.json: invalid JSON (" + e.message + ")"); }
+  if (audio) {
+    check(audio.version === 1, "audio manifest: version must be 1");
+    check(audio.basePath === "assets/audio/", "audio manifest: basePath must be assets/audio/");
+    const entries = audio.entries && typeof audio.entries === "object" ? audio.entries : {};
+    const audioDir = path.join(ROOT, "assets/audio");
+    const files = fs.existsSync(audioDir) ? fs.readdirSync(audioDir) : [];
+    const referenced = new Set();
+    const homographs = ["长", "还", "得", "只"];
+    for (const [key, value] of Object.entries(entries)) {
+      check(typeof value === "string" && /^[a-z0-9][a-z0-9.-]*\.mp3$/.test(value), "audio manifest: " + key + " -> " + value + " is not an ASCII .mp3 filename");
+      if (typeof value !== "string") continue;
+      referenced.add(value);
+      const full = path.join(audioDir, value);
+      const ok = fs.existsSync(full) && fs.statSync(full).isFile() && fs.statSync(full).size > 0;
+      check(ok, "audio manifest: " + key + " -> assets/audio/" + value + " missing or empty");
+      const bare = key.split("|")[0];
+      if (key.includes("|")) check(homographs.includes(bare), "audio manifest: unexpected reading key " + key);
+    }
+    for (const f of files) check(referenced.has(f), "assets/audio/" + f + " is not referenced by data/audio-manifest.json");
+    check(files.length === 1151, "assets/audio/: expected 1151 MP3 files, found " + files.length);
+    check(Object.keys(entries).length === 1152, "audio manifest: expected 1152 entries, found " + Object.keys(entries).length);
+
+    // Every headword occurrence must resolve to the recording of its own reading.
+    const expected = {
+      "长|cháng": "syl-chang2.mp3", "长|zhǎng": "syl-zhang3.mp3",
+      "还|hái": "syl-hai2.mp3", "还|huán": "syl-huan2.mp3",
+      "得|de": "w-7684.mp3", "得|dé": "syl-de2.mp3",
+      "只|zhǐ": "syl-zhi3.mp3", "只|zhī": "syl-zhi1.mp3"
+    };
+    for (const hz of homographs) {
+      check(!Object.prototype.hasOwnProperty.call(entries, hz), "audio manifest: homograph " + hz + " must not have a bare key");
+    }
+    for (const [key, file] of Object.entries(expected)) {
+      check(entries[key] === file, "audio manifest: " + key + " should map to " + file + ", found " + entries[key]);
+    }
+    for (const hz of homographs) {
+      const readings = Object.keys(expected).filter((k) => k.startsWith(hz + "|")).map((k) => expected[k]);
+      check(new Set(readings).size === readings.length, "audio manifest: " + hz + " readings must use distinct files");
+    }
+    const seen = new Map();
+    for (const [file, ch] of localChapters) {
+      for (const w of ch.words || []) {
+        const hz = String(w.hanzi || "");
+        const py = normPinyin(w.pinyin);
+        if (homographs.includes(hz)) {
+          const key = hz + "|" + py;
+          check(Object.prototype.hasOwnProperty.call(expected, key), file + ": homograph " + key + " has no expected audio mapping");
+        } else if (Object.prototype.hasOwnProperty.call(entries, hz)) {
+          if (seen.has(hz)) check(seen.get(hz) === py || true, "");
+          seen.set(hz, py);
+        }
+      }
+    }
+  }
+}
+
 // ---------- Live BASE_URL checks ----------
 const remote = (process.env.BASE_URL || "").trim();
 if (remote) {

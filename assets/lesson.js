@@ -108,6 +108,13 @@
         foot));
   }
 
+  /* Headword play button (assets/audio.js), or null when the word has no recording. */
+  function audioButton(word) {
+    var A = window.ChineseAudio;
+    if (!A || typeof A.createButton !== "function") return null;
+    return A.createButton(String(word.hanzi || ""), String(word.pinyin || ""));
+  }
+
   function renderWord(word, index, total) {
     var pos = Array.isArray(word.pos) ? word.pos : (word.pos ? [word.pos] : []);
     var usage = Array.isArray(word.usage) ? word.usage : [];
@@ -117,6 +124,7 @@
       el("div", { class: "word-head" },
         el("span", { class: "num" }, (index + 1) + " / " + total),
         el("span", { class: "hanzi", lang: "zh-Hans" }, String(word.hanzi || "")),
+        audioButton(word),
         el("span", { class: "pinyin" }, String(word.pinyin || "")),
         pos.map(function (p) { return el("span", { class: "pos" }, String(p)); })
       ),
@@ -397,7 +405,7 @@
         " — characters, pinyin, meaning, usage, examples and exercises.");
     }
     var footer = document.getElementById("footer");
-    if (footer) footer.textContent = label + " · " + title + " · " + name + " · Chinese Lessons";
+    if (footer) H.renderFooter(footer, label + " · " + title + " · " + name + " · Chinese Lessons");
   }
 
   /* Scroll to the element named by the URL hash, once it exists. */
@@ -468,7 +476,11 @@
         if (String(entries[i].id) === id) { index = i; break; }
       }
       if (index === -1) return "chapter-not-found";
-      return H.loadChapterFile(entries[index]).then(function (chapter) {
+      return Promise.all([
+        H.loadChapterFile(entries[index]),
+        window.ChineseAudio && typeof window.ChineseAudio.ready === "function" ? window.ChineseAudio.ready() : null
+      ]).then(function (loaded) {
+        var chapter = loaded[0];
         render(chapter, level, entries, index);
         return "rendered";
       });
