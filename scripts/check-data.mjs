@@ -3,6 +3,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
+import { buildSearchIndex, SEARCH_INDEX_PATH } from "./build-search-index.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const errors = [];
@@ -404,6 +406,41 @@ for (const name of fs.readdirSync(path.join(ROOT, "assets"))) {
       }
     }
     console.log("Audio coverage: " + nativeCount + " native, " + ttsFallbackCount + " tts-fallback (" + (nativeCount + ttsFallbackCount) + " entries)");
+  }
+}
+
+// 12: Global search index must match the published chapters exactly
+{
+  const searchRaw = fs.existsSync(path.join(ROOT, SEARCH_INDEX_PATH)) ? readText(SEARCH_INDEX_PATH) : "";
+  checkNoHskText(searchRaw, SEARCH_INDEX_PATH);
+  if (!searchRaw) {
+    check(false, SEARCH_INDEX_PATH + ": missing or empty; run node scripts/build-search-index.mjs");
+  } else {
+    let actual = null;
+    try { actual = JSON.parse(searchRaw); }
+    catch (e) { check(false, SEARCH_INDEX_PATH + ": invalid JSON (" + e.message + ")"); }
+    if (actual) {
+      const expected = buildSearchIndex(ROOT);
+      const fix = "; run node scripts/build-search-index.mjs";
+      const items = Array.isArray(actual.items) ? actual.items : [];
+      check(actual.version === expected.version, SEARCH_INDEX_PATH + ": version differs" + fix);
+      check(actual.count === expected.count && items.length === expected.items.length,
+        SEARCH_INDEX_PATH + ": count " + actual.count + " (" + items.length + " items), expected " + expected.count + fix);
+      const extra = Object.keys(actual).filter((k) => !["version", "count", "items"].includes(k));
+      check(extra.length === 0, SEARCH_INDEX_PATH + ": unexpected fields " + extra.join(", ") + fix);
+      let mismatches = 0;
+      for (let i = 0; i < Math.max(items.length, expected.items.length); i++) {
+        if (!isDeepStrictEqual(items[i], expected.items[i])) {
+          mismatches++;
+          if (mismatches <= 10) {
+            check(false, SEARCH_INDEX_PATH + ": entry " + (i + 1) + " differs: " +
+              JSON.stringify(items[i]) + " expected " + JSON.stringify(expected.items[i]) + fix);
+          }
+        }
+      }
+      if (mismatches > 10) check(false, SEARCH_INDEX_PATH + ": " + mismatches + " entries differ in total" + fix);
+      console.log("Search index: " + items.length + " entries (" + (Buffer.byteLength(searchRaw) / 1024).toFixed(1) + " KB)");
+    }
   }
 }
 

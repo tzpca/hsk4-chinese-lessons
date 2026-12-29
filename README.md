@@ -104,8 +104,10 @@ The test files are committed and can be reached by URL on GitHub Pages, but noth
 │   ├── hanzi-practice.js       # Stroke order & writing practice (Hanzi Writer, loaded on demand)
 │   ├── pinyin-toggle.js        # Header Pinyin on/off toggle (remembered in localStorage)
 │   ├── flashcards.js           # Renders the flash card page (chapter, flagged and level review decks)
+│   ├── search.js               # Global vocabulary search (loads data/search-index.json on demand)
 │   └── word-popover.js         # Word popovers on lesson pages
 ├── data/
+│   ├── search-index.json       # Generated search index: node scripts/build-search-index.mjs
 │   ├── index.json              # Manifest (site text, default level, levels and their ordered chapters)
 │   └── chapters/
 │       ├── level-1/
@@ -180,13 +182,14 @@ Example: Level 4 Chapter 2.
    python3 -m json.tool data/chapters/level-4/chapter-02.json
    python3 -m json.tool data/index.json
    ```
-4. Commit and push to `main`:
+4. Rebuild the search index with `node scripts/build-search-index.mjs`, then validate with `node scripts/check-data.mjs` and commit the updated `data/search-index.json`.
+5. Commit and push to `main`:
    ```bash
    git add .
    git commit -m "Add Level 4 Chapter 2"
    git push origin main
    ```
-5. GitHub Pages redeploys automatically from `main` (root `/`), usually within a minute. The new chapter is then at `lesson.html?level=4&chapter=02`.
+6. GitHub Pages redeploys automatically from `main` (root `/`), usually within a minute. The new chapter is then at `lesson.html?level=4&chapter=02`.
 
 ## Adding a new level
 
@@ -206,12 +209,12 @@ Example: adding Level 5 (only when its first chapter is ready; do not add empty 
    }
    ```
    An optional `"summary"` string is shown under the level heading on the home page.
-3. Validate, commit and push as above. The level selector, level heading and level-scoped navigation update automatically. The new level is at `index.html?level=5`, and its first chapter at `lesson.html?level=5&chapter=01`.
+3. Rebuild the search index, validate, commit and push as above. Add a filter pill for the new level in `assets/search.js` if it should be selectable (the **All** filter already includes it). The level selector, level heading and level-scoped navigation update automatically. The new level is at `index.html?level=5`, and its first chapter at `lesson.html?level=5&chapter=01`.
 4. `defaultLevel` decides which level opens from `index.html` and from legacy links without `?level=`. Change it only if the default landing level should change.
 
 ## Editing a chapter
 
-Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push. The home page, table of contents, subtitle, navigation and footer update automatically.
+Edit its `data/chapters/<level>/chapter-XX.json` file, then run `node scripts/build-search-index.mjs` and `node scripts/check-data.mjs`, and commit and push the chapter together with `data/search-index.json`. The home page, table of contents, subtitle, navigation and footer update automatically.
 
 ## Conventions
 
@@ -244,6 +247,14 @@ Each vocabulary headword that has a native recording shows a small speaker butto
 - **Speed**: the `1×` / `0.75×` toggle in the header of lesson and flash card pages, and in the full-screen flash card bar, switches between normal and slow playback. It applies to both MP3s and the device voice, and a change during an MP3 takes effect immediately. The choice is stored in localStorage under `chinese-lessons.audio-rate` (default `1`).
 - **Exclusive playback**: only one clip or utterance plays at a time. Starting another, clicking the active button again, or changing flash cards stops the current one.
 - **Data check**: `data/audio-manifest.json` still lists only native MP3 files. `node scripts/check-data.mjs` prints how many headword entries use native recordings and how many fall back to the device voice.
+
+## Global search
+
+The home page has a search box above the level selector. On lesson and flash card pages, click **Search** in the header or press **/** to open the search dialog. Press **Escape**, click **×**, or click outside the dialog to close it.
+
+- Search all four levels by hanzi (**时间**), pinyin with tones (**shíjiān**), pinyin without tones (**shijian**, **shi jian**), tone numbers (**shi2jian1**), or English (**time**). **ü** can be typed as **ü**, **v** or **u**. Filter results with **All**, **L1**, **L2**, **L3** and **L4**.
+- Up to 50 results are shown, most relevant first. Select a result to jump to that word in its lesson, or use the speaker button beside it to hear the pronunciation. The speaker uses the native recording or the device voice, at the saved playback speed.
+- The index is committed as `data/search-index.json`. After adding or editing any vocabulary, run `node scripts/build-search-index.mjs` and commit the updated file. `node scripts/check-data.mjs` fails if the index is stale.
 
 ## Audio credits
 
