@@ -138,7 +138,7 @@ test.describe("Headword audio on flash cards", () => {
     await expect(page.locator(".flash-card-top .flag-btn")).toHaveCount(1);
   });
 
-  test("playback requests the MP3 with HTTP 200, toggles off, and stops when switching cards", async ({ page }) => {
+  test("playback requests the MP3 with HTTP 200/206, toggles off, and stops when switching cards", async ({ page }) => {
     const responses = [];
     page.on("response", (res) => { if (res.url().includes("/assets/audio/")) responses.push({ url: res.url(), status: res.status() }); });
     await openLesson(page, lesson(1, "01"));
@@ -149,7 +149,7 @@ test.describe("Headword audio on flash cards", () => {
     await first.click();
     await expect(first).toHaveClass(/is-playing/);
     await expect(first).toHaveAttribute("aria-pressed", "true");
-    await expect.poll(() => responses.some((r) => r.url.endsWith("/assets/audio/" + file) && r.status === 200)).toBe(true);
+    await expect.poll(() => responses.some((r) => r.url.endsWith("/assets/audio/" + file) && (r.status === 200 || r.status === 206))).toBe(true);
     await expect.poll(() => page.evaluate(() => true)).toBe(true);
 
     // Toggle off.
@@ -165,7 +165,7 @@ test.describe("Headword audio on flash cards", () => {
     await expect(first).toHaveAttribute("aria-pressed", "false");
     await expect(first).not.toHaveClass(/is-playing/);
     await expect(second).toHaveAttribute("aria-pressed", "true");
-    await expect.poll(() => responses.some((r) => r.url.endsWith("/assets/audio/" + file2) && r.status === 200)).toBe(true);
+    await expect.poll(() => responses.some((r) => r.url.endsWith("/assets/audio/" + file2) && (r.status === 200 || r.status === 206))).toBe(true);
 
     // Flash cards: moving to the next card stops playback.
     await openDeck(page, deck(1, "01"));
