@@ -70,6 +70,15 @@ BASE_URL=https://tzpca.github.io/hsk4-chinese-lessons npm test
 
 The tests use the installed Google Chrome. If Google Chrome is not installed, run `npx playwright install chromium` once and the suite uses Playwright's Chromium instead (`PW_CHANNEL` or `PW_EXECUTABLE_PATH` can select another browser).
 
+### Continuous integration
+
+Alongside running `npm test` locally from the CLI, GitHub Actions CI (`.github/workflows/ci.yml`) runs on every pull request and on pushes to `main`:
+
+- `build-and-test` installs dependencies and Chromium, then runs `npm test -- --workers=2` (the data check followed by the Playwright suite).
+- `secret-and-pii-check` scans tracked text files for secrets and personal information and checks that commits use GitHub noreply addresses.
+
+Branch protection on `main` requires `build-and-test` to pass before a pull request can be merged.
+
 ### Useful commands
 
 Note: running `npx playwright test <file>` directly skips `scripts/check-data.mjs`; use `npm run check:data` or `npm test` to include it.

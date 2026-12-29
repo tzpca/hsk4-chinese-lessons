@@ -541,7 +541,7 @@ The development test suite lives in `tests/` and is run with `npm test` (`@playw
 - **CDN handling**: stroke practice depends on Hanzi Writer from jsDelivr. One test blocks `cdn.jsdelivr.net` on purpose and checks the fallback message; the blocked requests are allowed for that test only.
 - **Deliberately not tested**: subpixel layout (such as the known 1/64 px wrap difference in Chapter 6 at 390 px) and screenshot comparisons. Tests check user-facing behaviour instead.
 
-There are no GitHub Actions or other CI workflows; the suite is run manually, locally and against the live site.
+Alongside the local CLI `npm test` and manual runs against the live site, GitHub Actions CI (`.github/workflows/ci.yml`) is enabled on pull requests and pushes to `main`. The `build-and-test` job runs `npm test -- --workers=2`, and the `secret-and-pii-check` job scans for secrets, personal information and non-noreply commit identities. Branch protection on `main` requires `build-and-test` to pass before merging. The CI workflow has read-only repository permissions and does not change GitHub Pages deployment.
 
 ## Conventions
 
