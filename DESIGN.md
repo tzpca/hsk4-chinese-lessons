@@ -645,13 +645,22 @@ The site is a personal reference tool and should not be indexed.
 
 ## Headword audio (Phase 1)
 
-- **Scope**: native MP3 playback for vocabulary headwords on lesson pages and flash cards. Browser speech synthesis for missing headwords and example sentences is Phase 2 and not included.
+- **Scope**: native MP3 playback for vocabulary headwords on lesson pages and flash cards. Browser speech synthesis covers missing headwords and sentences (see Audio Phase 2 below).
 - **Data**: `data/audio-manifest.json` (`version` 1, `basePath` `"assets/audio/"`, `entries`). Keys are headwords; the homographs 长, 还, 得, 只 are keyed only by `headword|pinyin`. `resolve(hanzi, pinyin)` checks `hanzi|pinyin` first, then `hanzi`, so a homograph never falls back to another reading.
 - **Files**: `assets/audio/` contains 1,151 unchanged 64k MP3s with ASCII names (`w-<hex>-<hex>.mp3`, `syl-<syllable><tone>.mp3`). 1,144 are exact headword matches from the Yue Tan word set. Seven toned syllables from the Chen Wang `64k/syllabs/` set give 长 cháng/zhǎng, 还 hái/huán, 得 dé, 只 zhǐ/zhī. 得 de (neutral particle) reuses `w-7684.mp3`, the recording of 的 de.
 - **Player**: `assets/audio.js` exposes `window.ChineseAudio` (`ready`, `resolve`, `stop`, `createButton`). It uses one shared `Audio` element with `preload = "none"`. The button is a `<button type="button" class="audio-btn">` with `data-audio-file`, `aria-label` "Listen to <hanzi> (<pinyin>)" and `aria-pressed`; the speaker icon is an inline SVG built with `createElementNS`. `.is-playing` marks the active button; the pulse animation is disabled under `prefers-reduced-motion`.
 - **Placement**: lesson pages insert the button directly after `.hanzi` in each `.word-head`. Flash cards put it in `.flash-card-top` before the flag button, outside the `role="button"` flip area, so it shows on both faces and in full-screen mode and never flips the card. Unmatched headwords get no button.
 - **Footer credit**: `H.renderFooter(footerEl, primaryText)` in `assets/common.js` renders the page's footer text and the line "Word audio: Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez · CC BY-SA 4.0", linking to the Audio-CMN repository and the CC BY-SA 4.0 license. `index.js`, `lesson.js` and `flashcards.js` use it, and the three HTML shells contain the same markup.
 - **Checks**: `scripts/check-data.mjs` validates the manifest and `assets/audio/` (existing non-empty ASCII MP3s, no orphan files, 1,151 files, 1,152 entries, homograph readings distinct and without bare keys). `tests/audio.spec.js` covers buttons, homograph mappings, playback, the footer credit and overflow.
+
+## Audio Phase 2: device voice, sentences and playback speed
+
+- **TTS fallback**: a headword without a native recording uses the browser's `speechSynthesis` API (Mandarin Chinese, `zh-CN`). The site prefers a `zh-CN` voice, then a `zh-Hans` or `zh-SG` voice, then any Chinese voice, and updates the choice when the browser's voice list changes. This works on lesson pages and on both faces of flash cards, including full-screen mode. If the browser has no speech synthesis, only native-recording buttons are shown.
+- **Sentences**: lesson example sentences and dialogue lines have a smaller speaker button that reads the sentence with the device voice. Dialogue playback skips the speaker's name. Each button is a sibling of the Chinese text (`.example-zh-row`, `.dialogue-zh-row`), not inside `.zh`, so word popovers still work.
+- **Source tagging**: all speaker buttons share the same icon. `data-audio-source="native"` marks a recorded MP3 ("Play native recording"); `data-audio-source="tts"` marks the browser voice ("Play device voice"). The title and accessible label identify the source.
+- **Speed**: the `1×` / `0.75×` toggle in the header of lesson and flash card pages, and in the full-screen flash card bar, switches between normal and slow playback. It applies to both MP3s and the device voice, and a change during an MP3 takes effect immediately. The choice is stored in localStorage under `chinese-lessons.audio-rate` (default `1`).
+- **Exclusive playback**: only one clip or utterance plays at a time. Starting another, clicking the active button again, or changing flash cards stops the current one.
+- **Data check**: `data/audio-manifest.json` still lists only native MP3 files. `node scripts/check-data.mjs` prints how many headword entries use native recordings and how many fall back to the device voice.
 
 ## Audio credits
 

@@ -229,12 +229,21 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 
 ## Headword audio (Phase 1)
 
-Each vocabulary headword that has a native recording shows a small speaker button next to the headword on lesson pages, and in the top bar of flash cards (normal and full-screen mode, on both faces). Words without an exact recording simply have no button. Example sentences are not voiced in Phase 1.
+Each vocabulary headword that has a native recording shows a small speaker button next to the headword on lesson pages, and in the top bar of flash cards (normal and full-screen mode, on both faces). Words without an exact recording use the device voice (see Audio Phase 2 below).
 
 - `data/audio-manifest.json` maps headwords to files: `{ "version": 1, "basePath": "assets/audio/", "entries": { ... } }`. Unambiguous headwords are keyed by the headword. The multi-reading homographs 长, 还, 得 and 只 are keyed only as `headword|pinyin` (`长|cháng`, `长|zhǎng`, `还|hái`, `还|huán`, `得|de`, `得|dé`, `只|zhǐ`, `只|zhī`), so they never fall back to a recording of the wrong reading.
 - `assets/audio/` holds 1,151 MP3 files with ASCII names: `w-<codepoint hex joined by hyphens>.mp3` for word recordings (for example `你好` → `w-4f60-597d.mp3`) and `syl-<syllable><tone>.mp3` for the toned syllable recordings. 1,144 word recordings are exact headword matches; variant or erhua recordings are not substituted for a different headword.
 - `assets/audio.js` (`window.ChineseAudio`) loads the manifest once, resolves a headword and pinyin to a file, and plays clips through one shared `Audio` element. Starting a clip stops the previous one; clicking the playing button stops it. Flash cards stop playback when the card, deck or mode changes.
 - `node scripts/check-data.mjs` checks that every manifest file exists and is non-empty, that no file in `assets/audio/` is unreferenced, and that the four homographs have distinct per-reading files and no bare key.
+
+## Audio Phase 2: device voice, sentences and playback speed
+
+- **TTS fallback**: a headword without a native recording uses the browser's `speechSynthesis` API (Mandarin Chinese, `zh-CN`). The site prefers a `zh-CN` voice, then a `zh-Hans` or `zh-SG` voice, then any Chinese voice, and updates the choice when the browser's voice list changes. This works on lesson pages and on both faces of flash cards, including full-screen mode. If the browser has no speech synthesis, only native-recording buttons are shown.
+- **Sentences**: lesson example sentences and dialogue lines have a smaller speaker button that reads the sentence with the device voice. Dialogue playback skips the speaker's name. Each button is a sibling of the Chinese text (`.example-zh-row`, `.dialogue-zh-row`), not inside `.zh`, so word popovers still work.
+- **Source tagging**: all speaker buttons share the same icon. `data-audio-source="native"` marks a recorded MP3 ("Play native recording"); `data-audio-source="tts"` marks the browser voice ("Play device voice"). The title and accessible label identify the source.
+- **Speed**: the `1×` / `0.75×` toggle in the header of lesson and flash card pages, and in the full-screen flash card bar, switches between normal and slow playback. It applies to both MP3s and the device voice, and a change during an MP3 takes effect immediately. The choice is stored in localStorage under `chinese-lessons.audio-rate` (default `1`).
+- **Exclusive playback**: only one clip or utterance plays at a time. Starting another, clicking the active button again, or changing flash cards stops the current one.
+- **Data check**: `data/audio-manifest.json` still lists only native MP3 files. `node scripts/check-data.mjs` prints how many headword entries use native recordings and how many fall back to the device voice.
 
 ## Audio credits
 

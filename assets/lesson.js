@@ -115,6 +115,19 @@
     return A.createButton(String(word.hanzi || ""), String(word.pinyin || ""));
   }
 
+  /* Device-voice button beside a sentence; kept outside .zh so word popovers are unaffected. */
+  function sentenceAudioButton(text) {
+    var A = window.ChineseAudio;
+    if (!A || typeof A.createSentenceButton !== "function") return null;
+    return A.createSentenceButton(text);
+  }
+
+  /* Dialogue lines start with a speaker name: 孙月：... Speak only what follows the colon. */
+  function dialogueSpeech(text) {
+    var m = /[：:]/.exec(text);
+    return (m ? text.slice(m.index + 1) : text).trim();
+  }
+
   function renderWord(word, index, total) {
     var pos = Array.isArray(word.pos) ? word.pos : (word.pos ? [word.pos] : []);
     var usage = Array.isArray(word.usage) ? word.usage : [];
@@ -135,8 +148,9 @@
       ),
       el("h3", null, "Example sentences"),
       el("div", { class: "examples" }, examples.map(function (ex) {
+        var zh = H.richEl("div", { class: "zh", lang: "zh-Hans" }, ex.zh);
         return el("div", { class: "example" },
-          H.richEl("div", { class: "zh", lang: "zh-Hans" }, ex.zh),
+          el("div", { class: "example-zh-row" }, zh, sentenceAudioButton(zh.textContent.trim())),
           el("div", { class: "py" }, String(ex.pinyin || "")),
           el("div", { class: "en" }, String(ex.en || ""))
         );
@@ -353,8 +367,9 @@
           zhEl("h3", null, String(d.title || ""), ":"),
           lines.map(function (line) {
             line = line && typeof line === "object" ? line : {};
+            var zh = zhEl("p", { class: "zh", lang: "zh-Hans" }, String(line.zh || ""), "：");
             return el("div", { class: "dialogue-line" },
-              zhEl("p", { class: "zh", lang: "zh-Hans" }, String(line.zh || ""), "："),
+              el("div", { class: "dialogue-zh-row" }, zh, sentenceAudioButton(dialogueSpeech(zh.textContent))),
               pyEl(String(line.pinyin || "")),
               el("p", { class: "en" }, String(line.en || "")));
           }));

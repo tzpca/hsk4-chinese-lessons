@@ -313,6 +313,8 @@
       el("button", { type: "button", class: "flash-btn", "data-action": "next", disabled: last }, "Next →"),
       el("button", { type: "button", class: "pinyin-toggle flash-fs-pinyin", "data-action": "pinyin",
         "aria-pressed": on ? "true" : "false" }, on ? "Pinyin on" : "Pinyin off"),
+      window.ChineseAudio && typeof window.ChineseAudio.createSpeedButton === "function"
+        ? window.ChineseAudio.createSpeedButton("flash-fs-speed") : null,
       el("button", { type: "button", class: "flash-btn flash-fs-exit", "data-action": "exit-fullscreen",
         "aria-label": "Exit full screen" },
         el("span", { "aria-hidden": "true" }, "×"), " Exit")
