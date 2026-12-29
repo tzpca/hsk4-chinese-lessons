@@ -452,3 +452,32 @@ body.fc-fullscreen .flash-back { max-width: 760px; margin: 0 auto; }
 footer.site-footer .footer-primary { display: block; }
 footer.site-footer .footer-credit { margin: 6px 0 0; font-size: 0.82rem; line-height: 1.5; overflow-wrap: anywhere; }
 footer.site-footer .footer-credit a { color: var(--teal); text-decoration: underline; }
+
+/* Audio Phase 2: sentence playback and speed control */
+.audio-btn-sm { width: 30px; height: 30px; margin-top: 1px; }
+.audio-btn-sm .audio-icon { width: 16px; height: 16px; }
+.example-zh-row, .dialogue-zh-row { display: flex; align-items: flex-start; gap: 8px; min-width: 0; }
+.example-zh-row > .zh, .dialogue-zh-row > .zh { flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; }
+.dialogue-zh-row { align-items: center; }
+
+.speed-toggle { font: inherit; font-size: 0.85rem; font-weight: 600; line-height: 1.2; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; min-height: 36px; min-width: 44px; cursor: pointer; white-space: nowrap; }
+.speed-toggle[aria-pressed="true"] { color: var(--teal); background: var(--teal-soft); border-color: var(--teal); }
+.speed-toggle:focus-visible { outline: 3px solid var(--pinyin); outline-offset: 2px; }
+.speed-toggle[hidden] { display: none; }
+.site-header .speed-toggle + nav a { margin-left: 12px; }
+body.fc-fullscreen .flash-fs-bar .speed-toggle { min-height: 44px; margin: 0; }
+@media (max-width: 560px) {
+  .site-header .wrap:has(#speed-toggle) { column-gap: 6px; row-gap: 8px; padding-top: 12px; padding-bottom: 12px; }
+  .site-header .wrap:has(#speed-toggle) > .brand { flex: 0 0 100%; }
+  .site-header .wrap:has(#speed-toggle) .pinyin-toggle { margin-left: 0; }
+  .site-header .wrap:has(#speed-toggle) .speed-toggle + nav { margin-left: auto; }
+  .site-header .wrap:has(#speed-toggle) .speed-toggle + nav a { margin-left: 0; }
+}
+@media (max-width: 360px) {
+  .site-header .wrap:has(#speed-toggle) { padding-left: 12px; padding-right: 12px; }
+  .site-header .wrap:has(#speed-toggle) .pinyin-toggle,
+  .site-header .wrap:has(#speed-toggle) .speed-toggle { padding-left: 8px; padding-right: 8px; font-size: 0.8rem; }
+  .site-header .wrap:has(#speed-toggle) .speed-toggle { min-width: 40px; }
+  .site-header .wrap:has(#speed-toggle) .speed-toggle + nav a { font-size: 0.82rem; }
+  .example { padding-left: 12px; padding-right: 12px; }
+}

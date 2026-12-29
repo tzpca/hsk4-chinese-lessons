@@ -382,11 +382,18 @@ for (const name of fs.readdirSync(path.join(ROOT, "assets"))) {
       const readings = Object.keys(expected).filter((k) => k.startsWith(hz + "|")).map((k) => expected[k]);
       check(new Set(readings).size === readings.length, "audio manifest: " + hz + " readings must use distinct files");
     }
+    let nativeCount = 0;
+    let ttsFallbackCount = 0;
     const seen = new Map();
     for (const [file, ch] of localChapters) {
       for (const w of ch.words || []) {
         const hz = String(w.hanzi || "");
         const py = normPinyin(w.pinyin);
+        const rawHz = String(w.hanzi || "").trim();
+        const rawPy = String(w.pinyin || "").trim();
+        const own = (key) => Object.prototype.hasOwnProperty.call(entries, key) && typeof entries[key] === "string";
+        if (own(rawHz + "|" + rawPy) || own(rawHz)) nativeCount++;
+        else ttsFallbackCount++;
         if (homographs.includes(hz)) {
           const key = hz + "|" + py;
           check(Object.prototype.hasOwnProperty.call(expected, key), file + ": homograph " + key + " has no expected audio mapping");
@@ -396,6 +403,7 @@ for (const name of fs.readdirSync(path.join(ROOT, "assets"))) {
         }
       }
     }
+    console.log("Audio coverage: " + nativeCount + " native, " + ttsFallbackCount + " tts-fallback (" + (nativeCount + ttsFallbackCount) + " entries)");
   }
 }
 

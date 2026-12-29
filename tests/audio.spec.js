@@ -31,7 +31,7 @@ async function noOverflow(page) {
 const CREDIT = "Word audio: Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez · CC BY-SA 4.0";
 
 test.describe("Headword audio buttons on lesson pages", () => {
-  test("matched headwords get a play button and unmatched words get none", async ({ page }) => {
+  test("matched headwords get a native play button and unmatched words get a device-voice button", async ({ page }) => {
     await openLesson(page, lesson(1, "09"));
     const cards = page.locator("section.word");
     const count = await cards.count();
@@ -45,18 +45,24 @@ test.describe("Headword audio buttons on lesson pages", () => {
       if (expected) {
         await expect(btn, hanzi).toHaveCount(1);
         await expect(btn).toHaveAttribute("data-audio-file", expected);
-        await expect(btn).toHaveAttribute("aria-label", "Listen to " + hanzi + " (" + pinyin + ")");
+        await expect(btn).toHaveAttribute("data-audio-source", "native");
+        await expect(btn).toHaveAttribute("title", "Play native recording");
+        await expect(btn).toHaveAttribute("aria-label", "Play native recording: " + hanzi + " (" + pinyin + ")");
         await expect(btn).toHaveAttribute("aria-pressed", "false");
         await expect(btn.locator("svg.audio-icon")).toHaveCount(1);
         // The button sits right after the headword.
         const next = await card.locator(".word-head .hanzi").evaluate((n) => n.nextElementSibling && n.nextElementSibling.className);
         expect(next).toContain("audio-btn");
       } else {
-        await expect(btn, hanzi).toHaveCount(0);
+        await expect(btn, hanzi).toHaveCount(1);
+        await expect(btn).toHaveAttribute("data-audio-source", "tts");
+        await expect(btn).toHaveAttribute("title", "Play device voice");
+        await expect(btn).toHaveAttribute("aria-label", "Play device voice: " + hanzi + " (" + pinyin + ")");
+        await expect(btn).not.toHaveAttribute("data-audio-file", /.*/);
       }
     }
-    await expect(wordCard(page, "那儿").locator(".audio-btn")).toHaveCount(0);
-    await expect(wordCard(page, "猫").locator(".audio-btn")).toHaveCount(1);
+    await expect(wordCard(page, "那儿").locator(".word-head .audio-btn")).toHaveAttribute("data-audio-source", "tts");
+    await expect(wordCard(page, "猫").locator(".word-head .audio-btn")).toHaveCount(1);
   });
 });
 
@@ -100,7 +106,7 @@ test.describe("Homograph readings use their own recordings", () => {
 });
 
 test.describe("Headword audio on flash cards", () => {
-  test("play button is on matched cards in normal and full-screen mode, omitted on unmatched cards, and does not flip", async ({ page }) => {
+  test("play buttons use native or device voice in normal and full-screen mode and do not flip", async ({ page }) => {
     await openDeck(page, deck(1, "01"));
     const btn = page.locator(".flash-card-top .audio-btn");
     await expect(btn).toHaveCount(1);
@@ -134,8 +140,34 @@ test.describe("Headword audio on flash cards", () => {
       await page.locator('.flash-controls-top [data-action="next"]').click();
     }
     expect(found).toBe(true);
-    await expect(page.locator(".flash-card-top .audio-btn")).toHaveCount(0);
+    const fallback = page.locator(".flash-card-top .audio-btn");
+    await expect(fallback).toHaveCount(1);
+    await expect(fallback).toHaveAttribute("data-audio-source", "tts");
+    await expect(fallback).toHaveAttribute("title", "Play device voice");
+    await expect(fallback).toHaveAttribute("aria-label", "Play device voice: 那儿 (nàr)");
     await expect(page.locator(".flash-card-top .flag-btn")).toHaveCount(1);
+
+    for (const fullscreen of [false, true]) {
+      if (fullscreen) {
+        await page.locator('.flash-controls-top [data-action="fullscreen"]').click();
+        await expect(page.locator("body")).toHaveClass(/fc-fullscreen/);
+      }
+      const fb = page.locator(".flash-card-top .audio-btn");
+      await expect(fb).toBeVisible();
+      await expect(page.locator('.flash-card .audio-btn, [role="button"] .audio-btn')).toHaveCount(0);
+      await page.locator(".flash-card").click();
+      await expect(page.locator(".flash-card")).toHaveClass(/is-back/);
+      await fb.click();
+      await expect(page.locator(".flash-card")).toHaveClass(/is-back/);
+      await expect(fb).toHaveAttribute("aria-pressed", "true");
+      await fb.click();
+      await expect(fb).toHaveAttribute("aria-pressed", "false");
+      await page.locator(".flash-card").click();
+      await expect(page.locator(".flash-card")).toHaveClass(/is-front/);
+      await fb.click();
+      await expect(page.locator(".flash-card")).toHaveClass(/is-front/);
+      await fb.click();
+    }
   });
 
   test("playback requests the MP3 with HTTP 200/206, toggles off, and stops when switching cards", async ({ page }) => {
@@ -219,6 +251,313 @@ test.describe("Audio layout across viewports", () => {
       await page.locator('.flash-controls-top [data-action="fullscreen"]').click();
       await expect(page.locator("body")).toHaveClass(/fc-fullscreen/);
       await expect(page.locator(".flash-card-top .audio-btn")).toBeVisible();
+      await noOverflow(page);
+    });
+  }
+});
+
+// Deterministic speech synthesis and a record of every Audio element.
+async function mockSpeech(page) {
+  await page.addInitScript(() => {
+    const listeners = [];
+    const state = {
+      spoken: [],
+      cancels: 0,
+      speaking: false,
+      current: null,
+      audio: [],
+      voices: [
+        { lang: "en-US", name: "English" },
+        { lang: "zh-TW", name: "Taiwan" },
+        { lang: "zh-Hans", name: "Hans" }
+      ]
+    };
+    window.__speech = state;
+    class Utterance {
+      constructor(text) {
+        this.text = text;
+        this.lang = "";
+        this.rate = 1;
+        this.voice = null;
+        this.onend = null;
+        this.onerror = null;
+      }
+    }
+    const synth = {
+      getVoices: () => state.voices,
+      addEventListener: (name, fn) => { if (name === "voiceschanged") listeners.push(fn); },
+      removeEventListener: () => {},
+      speak: (u) => {
+        state.spoken.push({ text: u.text, lang: u.lang, rate: u.rate, voice: u.voice ? u.voice.name : null });
+        state.current = u;
+        state.previous = state.last;
+        state.last = u;
+        state.speaking = true;
+      },
+      cancel: () => {
+        state.cancels++;
+        if (state.current) {
+          const u = state.current;
+          state.current = null;
+          // Browsers may report cancellation asynchronously.
+          setTimeout(() => { if (u.onerror) u.onerror({ error: "canceled" }); }, 0);
+        }
+        state.speaking = false;
+      }
+    };
+    state.changeVoices = (voices) => {
+      state.voices = voices;
+      listeners.forEach((fn) => fn());
+    };
+    Object.defineProperty(window, "speechSynthesis", { value: synth, configurable: true });
+    Object.defineProperty(window, "SpeechSynthesisUtterance", { value: Utterance, configurable: true });
+    const NativeAudio = window.Audio;
+    window.Audio = function (...args) {
+      const a = new NativeAudio(...args);
+      state.audio.push(a);
+      return a;
+    };
+    window.Audio.prototype = NativeAudio.prototype;
+  });
+}
+
+test.beforeEach(async ({ page }) => { await mockSpeech(page); });
+
+const spoken = (page) => page.evaluate(() => window.__speech.spoken);
+const audioState = (page) => page.evaluate(() => {
+  const a = window.__speech.audio[0];
+  return a ? { paused: a.paused, currentTime: a.currentTime, rate: a.playbackRate } : null;
+});
+
+test.describe("Audio Phase 2: device voice and speed", () => {
+  test("device voice speaks unmatched headwords, toggles off, and prefers the best Chinese voice", async ({ page }) => {
+    await openLesson(page, lesson(1, "09"));
+    const btn = wordCard(page, "那儿").locator(".word-head .audio-btn");
+    await btn.click();
+    await expect(btn).toHaveClass(/is-playing/);
+    await expect(btn).toHaveAttribute("aria-pressed", "true");
+    expect((await spoken(page)).at(-1)).toEqual({ text: "那儿", lang: "zh-CN", rate: 1, voice: "Hans" });
+    await btn.click();
+    await expect(btn).not.toHaveClass(/is-playing/);
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+    expect(await page.evaluate(() => window.__speech.speaking)).toBe(false);
+
+    await page.evaluate(() => window.__speech.changeVoices([
+      { lang: "zh-TW", name: "Taiwan" },
+      { lang: "zh_CN", name: "Mainland" }
+    ]));
+    await btn.click();
+    expect((await spoken(page)).at(-1).voice).toBe("Mainland");
+    await page.evaluate(() => window.__speech.current.onend());
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+
+    await btn.click();
+    await page.evaluate(() => window.__speech.current.onerror({ error: "synthesis-failed" }));
+    await expect(btn).toHaveAttribute("aria-pressed", "false");
+
+    await page.evaluate(() => window.__speech.changeVoices([{ lang: "zh-TW", name: "Taiwan" }]));
+    await btn.click();
+    expect((await spoken(page)).at(-1)).toMatchObject({ lang: "zh-CN", voice: "Taiwan" });
+  });
+
+  test("without speech synthesis, native buttons remain and all device-voice buttons are omitted", async ({ page }) => {
+    // Registered after the default mock, so this one runs last.
+    await page.addInitScript(() => {
+      Object.defineProperty(window, "speechSynthesis", { value: undefined, configurable: true });
+    });
+    await openLesson(page, lesson(1, "09"));
+    await expect(wordCard(page, "猫").locator(".word-head .audio-btn")).toHaveAttribute("data-audio-source", "native");
+    await expect(wordCard(page, "那儿").locator(".word-head .audio-btn")).toHaveCount(0);
+    await expect(page.locator('[data-audio-source="tts"]')).toHaveCount(0);
+    expect(await page.evaluate(() => window.ChineseAudio.hasTts())).toBe(false);
+
+    await openLesson(page, lesson(4, "01"));
+    await expect(page.locator("#dialogues .dialogue-line").first()).toBeVisible();
+    expect(await page.locator('section.word .word-head .audio-btn[data-audio-source="native"]').count()).toBeGreaterThan(0);
+    await expect(page.locator('[data-audio-source="tts"]')).toHaveCount(0);
+
+    await openDeck(page, deck(1, "01"));
+    await expect(page.locator(".flash-card-top .audio-btn")).toHaveAttribute("data-audio-source", "native");
+    await openDeck(page, deck(1, "09"));
+    for (let i = 0; i < 20; i++) {
+      if ((await page.locator(".flash-card .flash-hanzi").innerText()).trim() === "那儿") break;
+      await page.locator('.flash-controls-top [data-action="next"]').click();
+    }
+    await expect(page.locator(".flash-card .flash-hanzi")).toHaveText("那儿");
+    await expect(page.locator(".audio-btn")).toHaveCount(0);
+  });
+
+  test("example sentences and dialogue lines play without the speaker prefix, and word popovers still work", async ({ page }) => {
+    await openLesson(page, lesson(4, "01"));
+    await expect(page.locator("html")).toHaveAttribute("data-popovers", "ready");
+    const examples = page.locator("section.word .example");
+    const exampleCount = await examples.count();
+    expect(exampleCount).toBeGreaterThan(0);
+    await expect(page.locator('section.word .example .example-zh-row > .audio-btn.audio-btn-sm[data-audio-source="tts"]')).toHaveCount(exampleCount);
+    const ex = examples.first();
+    const exText = (await ex.locator(".zh").textContent()).trim();
+    const exBtn = ex.locator(".audio-btn");
+    await expect(exBtn).toHaveAttribute("aria-label", "Play device voice: " + exText);
+    await exBtn.click();
+    expect((await spoken(page)).at(-1)).toMatchObject({ text: exText, lang: "zh-CN", rate: 1 });
+
+    const lines = page.locator("#dialogues .dialogue-line");
+    const lineCount = await lines.count();
+    expect(lineCount).toBeGreaterThan(0);
+    await expect(page.locator('#dialogues .dialogue-line .dialogue-zh-row > .audio-btn[data-audio-source="tts"]')).toHaveCount(lineCount);
+    await expect(page.locator(".zh .audio-btn")).toHaveCount(0);
+    for (let i = 0; i < lineCount; i++) {
+      const line = lines.nth(i);
+      const full = (await line.locator("p.zh").textContent()).trim();
+      const expected = full.slice(full.search(/[：:]/) + 1).trim();
+      await expect(line.locator(".audio-btn")).toHaveAttribute("aria-label", "Play device voice: " + expected);
+    }
+    await lines.first().locator(".audio-btn").click();
+    expect((await spoken(page)).at(-1).text).toBe("你们俩是怎么认识的？");
+
+    const nativeIcon = await page.locator('.audio-btn[data-audio-source="native"] svg').first().evaluate((n) => new XMLSerializer().serializeToString(n));
+    const ttsIcon = await exBtn.locator("svg").evaluate((n) => new XMLSerializer().serializeToString(n));
+    expect(ttsIcon).toBe(nativeIcon);
+
+    for (const sel of ["section.word .example .zh .word-ref", "#dialogues .dialogue-line p.zh .word-ref"]) {
+      await page.evaluate(() => window.ChineseAudio.stop());
+      const ref = page.locator(sel).first();
+      await expect(ref).toBeVisible();
+      await ref.click();
+      await expect(page.locator(".word-popover")).toBeVisible();
+      await page.keyboard.press("Escape");
+    }
+  });
+
+  test("speed toggle defaults to 1×, persists 0.75× across reloads, and applies to both audio sources", async ({ page }) => {
+    await openLesson(page, lesson(1, "09"));
+    const speed = page.locator(".site-header #speed-toggle");
+    await expect(speed).toBeVisible();
+    await expect(speed).toHaveText("1×");
+    await expect(speed).toHaveAttribute("aria-pressed", "false");
+    await expect(speed).toHaveAttribute("aria-label", "Playback speed 1× — switch to 0.75×");
+
+    const native = wordCard(page, "猫").locator(".word-head .audio-btn");
+    await native.evaluate((b) => b.click());
+    await expect(native).toHaveAttribute("aria-pressed", "true");
+    expect((await audioState(page)).rate).toBe(1);
+    await speed.evaluate((b) => b.click());
+    await expect(speed).toHaveText("0.75×");
+    await expect(speed).toHaveAttribute("aria-pressed", "true");
+    await expect(speed).toHaveAttribute("aria-label", "Playback speed 0.75× — switch to 1×");
+    expect((await audioState(page)).rate).toBe(0.75);
+    expect(await page.evaluate(() => localStorage.getItem("chinese-lessons.audio-rate"))).toBe("0.75");
+
+    await page.reload();
+    await expect(page.locator("section.word").first()).toBeVisible();
+    await expect(speed).toHaveText("0.75×");
+    await expect(speed).toHaveAttribute("aria-pressed", "true");
+    await native.click();
+    await expect(native).toHaveAttribute("aria-pressed", "true");
+    expect((await audioState(page)).rate).toBe(0.75);
+    await wordCard(page, "那儿").locator(".word-head .audio-btn").click();
+    expect((await spoken(page)).at(-1).rate).toBe(0.75);
+    await page.locator("section.word .example .audio-btn").first().click();
+    expect((await spoken(page)).at(-1).rate).toBe(0.75);
+
+    await openDeck(page, deck(1, "01"));
+    await expect(speed).toHaveText("0.75×");
+    await page.locator('.flash-controls-top [data-action="fullscreen"]').click();
+    const fsSpeed = page.locator(".flash-fs-bar .speed-toggle.flash-fs-speed");
+    await expect(fsSpeed).toBeVisible();
+    await expect(fsSpeed).toHaveText("0.75×");
+    await expect(fsSpeed).toHaveAttribute("aria-pressed", "true");
+    await fsSpeed.click();
+    await expect(fsSpeed).toHaveText("1×");
+    await expect(fsSpeed).toHaveAttribute("aria-pressed", "false");
+    await expect(speed).toHaveText("1×");
+    await fsSpeed.click();
+    await expect(fsSpeed).toHaveText("0.75×");
+    await page.locator(".flash-card-top .audio-btn").click();
+    expect((await audioState(page)).rate).toBe(0.75);
+
+    await page.locator('.flash-fs-bar [data-action="next"]').click();
+    await expect(page.locator(".flash-fs-bar .flash-fs-speed")).toHaveText("0.75×");
+    await page.locator('.flash-fs-bar [data-action="exit-fullscreen"]').click();
+    await page.reload();
+    await expect(page.locator(".flash-card")).toBeVisible();
+    await expect(speed).toHaveText("0.75×");
+    await speed.click();
+    await expect(speed).toHaveText("1×");
+    expect(await page.evaluate(() => localStorage.getItem("chinese-lessons.audio-rate"))).toBe("1");
+  });
+
+  test("starting native audio cancels device voice, and starting device voice stops native audio", async ({ page }) => {
+    await openLesson(page, lesson(1, "09"));
+    const native = wordCard(page, "猫").locator(".word-head .audio-btn");
+    const tts = wordCard(page, "那儿").locator(".word-head .audio-btn");
+    const sentence = page.locator("section.word .example .audio-btn").first();
+
+    await tts.click();
+    await expect(tts).toHaveAttribute("aria-pressed", "true");
+    const before = await page.evaluate(() => window.__speech.cancels);
+    await native.click();
+    expect(await page.evaluate(() => window.__speech.cancels)).toBeGreaterThan(before);
+    expect(await page.evaluate(() => window.__speech.speaking)).toBe(false);
+    await expect(tts).toHaveAttribute("aria-pressed", "false");
+    await expect(native).toHaveAttribute("aria-pressed", "true");
+
+    await expect.poll(async () => (await audioState(page)).paused).toBe(false);
+    await sentence.click();
+    await expect(sentence).toHaveAttribute("aria-pressed", "true");
+    await expect(native).toHaveAttribute("aria-pressed", "false");
+    const stopped = await audioState(page);
+    expect(stopped.paused).toBe(true);
+    expect(stopped.currentTime).toBe(0);
+
+    // Delayed events from the cancelled utterance must not clear the new one.
+    await tts.click();
+    await page.evaluate(() => {
+      const prev = window.__speech.previous;
+      if (prev && prev.onend) prev.onend();
+    });
+    await expect(tts).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator(".audio-btn.is-playing")).toHaveCount(1);
+
+    await openDeck(page, deck(1, "09"));
+    for (let i = 0; i < 20; i++) {
+      if ((await page.locator(".flash-card .flash-hanzi").innerText()).trim() === "那儿") break;
+      await page.locator('.flash-controls-top [data-action="next"]').click();
+    }
+    await page.locator(".flash-card-top .audio-btn").click();
+    expect(await page.evaluate(() => window.__speech.speaking)).toBe(true);
+    await page.locator('.flash-controls-top [data-action="next"]').click();
+    expect(await page.evaluate(() => window.__speech.speaking)).toBe(false);
+    await expect(page.locator(".audio-btn.is-playing")).toHaveCount(0);
+  });
+
+  for (const size of [{ width: 1280, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 640 }]) {
+    test("device-voice buttons and speed controls fit at " + size.width + "x" + size.height, async ({ page }) => {
+      await page.setViewportSize(size);
+      await openLesson(page, lesson(4, "01"));
+      await expect(page.locator("#speed-toggle")).toBeVisible();
+      await page.locator("#speed-toggle").click();
+      await noOverflow(page);
+      const headerOk = await page.locator(".site-header").evaluate((h) =>
+        Array.from(h.querySelectorAll("a, button")).filter((e) => e.getClientRects().length).every((e) => {
+          const r = e.getBoundingClientRect();
+          return r.left >= 0 && r.right <= document.documentElement.clientWidth + 0.5;
+        }));
+      expect(headerOk).toBe(true);
+      await openLesson(page, lesson(1, "09"));
+      await noOverflow(page);
+
+      await openDeck(page, deck(1, "09"));
+      await expect(page.locator("#speed-toggle")).toBeVisible();
+      await noOverflow(page);
+      await page.locator('.flash-controls-top [data-action="fullscreen"]').click();
+      const fsSpeed = page.locator(".flash-fs-speed");
+      await expect(fsSpeed).toBeVisible();
+      const inside = await fsSpeed.evaluate((e) => {
+        const r = e.getBoundingClientRect();
+        return r.left >= 0 && r.right <= document.documentElement.clientWidth + 0.5;
+      });
+      expect(inside).toBe(true);
       await noOverflow(page);
     });
   }
