@@ -409,3 +409,46 @@ body.fc-fullscreen .flash-back { max-width: 760px; margin: 0 auto; }
   .flash-controls-top .flash-fs-enter { padding: 6px 6px; }
   .flash-controls-top .flash-end { grid-column: 1 / -1; }
 }
+
+/* Headword audio play button (Audio Phase 1) */
+.audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--teal-soft);
+  color: var(--teal);
+  cursor: pointer;
+  vertical-align: middle;
+  align-self: center;
+  line-height: 1;
+}
+.audio-btn:hover { border-color: var(--teal); }
+.audio-btn:focus-visible { outline: 3px solid var(--pinyin); outline-offset: 2px; }
+.audio-btn .audio-icon { display: block; pointer-events: none; }
+.audio-btn.is-playing {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+  box-shadow: 0 0 0 3px var(--teal-soft);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .audio-btn { transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease; }
+  .audio-btn.is-playing .audio-icon { animation: audio-pulse 1s ease-in-out infinite; }
+}
+@keyframes audio-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+.word-head .audio-btn { margin-left: -6px; }
+.flash-card-top { align-items: center; gap: 10px; }
+
+/* Footer audio credit */
+footer.site-footer .footer-primary { display: block; }
+footer.site-footer .footer-credit { margin: 6px 0 0; font-size: 0.82rem; line-height: 1.5; overflow-wrap: anywhere; }
+footer.site-footer .footer-credit a { color: var(--teal); text-decoration: underline; }

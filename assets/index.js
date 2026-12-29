@@ -23,7 +23,7 @@
     setText("site-kicker", site.kicker);
     setText("site-heading", site.heading);
     setText("site-intro", site.intro);
-    setText("site-footer", site.footer);
+    if (typeof site.footer === "string") H.renderFooter(document.getElementById("site-footer"), site.footer);
   }
 
   function levelLabel(level) {

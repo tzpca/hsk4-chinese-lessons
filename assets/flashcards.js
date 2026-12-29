@@ -251,6 +251,18 @@
     );
   }
 
+  /* Headword play button beside the flag button (outside the flip area), or null. */
+  function audioButton(card) {
+    var A = window.ChineseAudio;
+    if (!A || typeof A.createButton !== "function") return null;
+    return A.createButton(String(card.word.hanzi || ""), String(card.word.pinyin || ""));
+  }
+
+  function stopAudio() {
+    var A = window.ChineseAudio;
+    if (A && typeof A.stop === "function") A.stop();
+  }
+
   function flagButton(card) {
     var on = H.isFlagged(levelId, card.flagId);
     return el("button", { type: "button", class: "flag-btn", "aria-pressed": on ? "true" : "false" },
@@ -268,7 +280,7 @@
       "aria-label": hanzi + (flipped ? " — Show front" : " — Show answer")
     }, flipped ? renderBack(card) : renderFront(card));
     return el("div", { class: "flash-card-area" },
-      el("div", { class: "flash-card-top" }, flagButton(card)),
+      el("div", { class: "flash-card-top" }, audioButton(card), flagButton(card)),
       flip
     );
   }
@@ -360,7 +372,7 @@
     var name = chapterMissing ? "Chapter not found" : deckName();
     document.title = "Flash cards · " + name + " · " + levelLabel(level) + " · " + SITE_NAME;
     var footer = document.getElementById("footer");
-    if (footer) footer.textContent = "Flash cards · " + levelLabel(level) + " · " + SITE_NAME;
+    if (footer) H.renderFooter(footer, "Flash cards · " + levelLabel(level) + " · " + SITE_NAME);
   }
 
   /* Full render of chooser + stage (initial load). */
@@ -378,6 +390,7 @@
 
   /* Re-render the chooser and stage in place, keeping focus when possible. */
   function rerender(focusSelector) {
+    stopAudio(); /* changing cards, decks, flags or modes stops the current clip */
     cards = buildDeck();
     /* The deck became empty (or lost its cards) while in full-screen mode: leave it. */
     if (fullscreen && !cards.length) leaveFullscreen();
@@ -417,6 +430,7 @@
 
   function flip(focusCard) {
     if (!cards.length) return;
+    stopAudio();
     flipped = !flipped;
     rerender(focusCard ? ".flash-card" : null);
   }
@@ -766,11 +780,13 @@
       }
       levelId = String(level.id || "");
       var entries = H.levelChapters(level);
-      return Promise.all(entries.map(function (entry) {
+      var audioReady = window.ChineseAudio && typeof window.ChineseAudio.ready === "function" ? window.ChineseAudio.ready() : null;
+      return Promise.all([Promise.all(entries.map(function (entry) {
         return H.loadChapterFile(entry).then(function (chapter) {
           return { entry: entry, chapter: chapter };
         });
-      })).then(function (loaded) {
+      })), audioReady]).then(function (results) {
+        var loaded = results[0];
         chapters = loaded;
         homographs = H.homographsOf(chapters);
         resolveDeck();

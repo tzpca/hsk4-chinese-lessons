@@ -226,3 +226,22 @@ Edit its `data/chapters/<level>/chapter-XX.json` file only, then commit and push
 - Word popovers match lesson text against the published learning words of the current level, using the browser's word segmentation plus a small audited list of combined forms. When adding chapters, no data changes are needed; new words are picked up from the chapter files automatically.
 - Level 4 Chapters 1 to 20 follow textbook Lessons 1 to 20 and list every vocabulary item of those lessons (623 entries, 622 distinct words, because 省 is listed in both Chapter 13 and Chapter 14). For chapters with many words, each word has 2–3 usage notes and 2 example sentences, and Exercise A has one blank per word.
 - The home page lists a level's chapters in the order of that level's "chapters" list in data/index.json. "Latest chapter" opens the last chapter in that list, and previous/next links follow the same order, so adding a chapter to the list updates all three.
+
+## Headword audio (Phase 1)
+
+Each vocabulary headword that has a native recording shows a small speaker button next to the headword on lesson pages, and in the top bar of flash cards (normal and full-screen mode, on both faces). Words without an exact recording simply have no button. Example sentences are not voiced in Phase 1.
+
+- `data/audio-manifest.json` maps headwords to files: `{ "version": 1, "basePath": "assets/audio/", "entries": { ... } }`. Unambiguous headwords are keyed by the headword. The multi-reading homographs 长, 还, 得 and 只 are keyed only as `headword|pinyin` (`长|cháng`, `长|zhǎng`, `还|hái`, `还|huán`, `得|de`, `得|dé`, `只|zhǐ`, `只|zhī`), so they never fall back to a recording of the wrong reading.
+- `assets/audio/` holds 1,151 MP3 files with ASCII names: `w-<codepoint hex joined by hyphens>.mp3` for word recordings (for example `你好` → `w-4f60-597d.mp3`) and `syl-<syllable><tone>.mp3` for the toned syllable recordings. 1,144 word recordings are exact headword matches; variant or erhua recordings are not substituted for a different headword.
+- `assets/audio.js` (`window.ChineseAudio`) loads the manifest once, resolves a headword and pinyin to a file, and plays clips through one shared `Audio` element. Starting a clip stops the previous one; clicking the playing button stops it. Flash cards stop playback when the card, deck or mode changes.
+- `node scripts/check-data.mjs` checks that every manifest file exists and is non-empty, that no file in `assets/audio/` is unreferenced, and that the four homographs have distinct per-reading files and no bare key.
+
+## Audio credits
+
+Word audio: [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- Word recordings (`w-*.mp3`) are from the Audio-CMN 64k word-recording set, recorded by Yue Tan, with Nicolas Vion and Hugo Pierre Lopez. They come from the Shtooka collection `cmn-caen-tan`, recorded by the University of Caen (Copyright (c) 2009 Yue Tan) and originally released under [CC BY-SA 3.0 United States](https://creativecommons.org/licenses/by-sa/3.0/us/).
+- Toned syllable recordings (`syl-*.mp3`, used for the readings of 长, 还, 得 and 只) are from the Audio-CMN `64k/syllabs/` set, recorded by Chen Wang, with Hugo Pierre Lopez.
+- The neutral-tone particle 得 (de) uses the recording of 的 (de) from the Yue Tan word set.
+
+Audio files are used unchanged (the repository's 64k MP3s, commit `3b48e380c5eb5d23c1d3d815d52c182a812c81c8`) and renamed to ASCII filenames. The audio files remain available under CC BY-SA 4.0. The site footer shows the short credit with links to the source and the license.

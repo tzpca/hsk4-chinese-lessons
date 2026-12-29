@@ -278,7 +278,25 @@
     return s ? hz + ":" + s : hz;
   }
 
+
+  /* Site footer: primary text plus the word-audio credit line (CC BY-SA 4.0).
+     Built with DOM APIs; the static HTML shells carry the same credit markup. */
+  var AUDIO_REPO_URL = "https://github.com/hugolpz/audio-cmn/";
+  var AUDIO_LICENSE_URL = "https://creativecommons.org/licenses/by-sa/4.0/";
+
+  function renderFooter(footerEl, primaryText) {
+    if (!footerEl) return;
+    var primary = el("span", { class: "footer-primary" }, String(primaryText === null || primaryText === undefined ? "" : primaryText));
+    var credit = el("p", { class: "footer-credit" },
+      "Word audio: ",
+      el("a", { href: AUDIO_REPO_URL, rel: "noopener noreferrer" }, "Audio-CMN"),
+      " (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez · ",
+      el("a", { href: AUDIO_LICENSE_URL, rel: "noopener noreferrer" }, "CC BY-SA 4.0"));
+    footerEl.replaceChildren(primary, credit);
+  }
+
   window.ChineseLessons = {
+    renderFooter: renderFooter,
     el: el,
     append: append,
     isLangWrapper: isLangWrapper,
