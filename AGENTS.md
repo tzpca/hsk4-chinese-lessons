@@ -42,9 +42,13 @@ BASE_URL=https://tzpca.github.io/hsk4-chinese-lessons/ npm test   # run against 
 
 ## Rules for this project
 
-- Follow the v2 build workflow: full features through `@Code Planner`, trivial edits on the fast path.
+- Follow the v2 build workflow in `tzpca/agent-config/workflows/build-workflow.md`. The
+  full path uses a frozen spec and independent QA by `@Test`. The fast path (copy/doc
+  tweaks, CI/config tweaks, test-only fixes, small single-concern bugfixes) goes Project
+  Manager → Code → Code Planner, with no spec and no `@Test`.
 - Code and permanent tests are the source of truth for what this project does. Keep `DESIGN.md` a compact guardrail document; update it in place only when architecture, constraints or hard-to-reverse decisions change.
-- `specs/` holds only active work; archive merged specs to `specs/archive/` or delete them.
+- `specs/` holds only active full-path work; archive merged specs to `specs/archive/` or delete
+  them. Fast-path changes use the intake Issue and have no spec file.
 - Track tasks, bugs and blockers in GitHub Issues; use the pointer handoffs in `tzpca/agent-config/standards/handoffs.md`.
 - Commit as `tzpca <370948749+tzpca@users.noreply.github.com>`.
 - No personal information or secrets in code, docs, data files or commits.
@@ -61,5 +65,8 @@ BASE_URL=https://tzpca.github.io/hsk4-chinese-lessons/ npm test   # run against 
 
 ## Release
 
-- Merge requires CI pass (`build-and-test` and `secret-and-pii-check`), `@Code Planner` review and independent QA PASS from `@Test`.
+- Merge requires CI pass (`build-and-test` and `secret-and-pii-check`) and `@Code Planner` review.
+  The full path also requires independent QA PASS from `@Test`; the fast path does not.
+- On the full path, `@Test` must not re-run suites that CI already passed on the exact PR head SHA;
+  its independent QA covers checks that CI does not cover.
 - Merging to `main` publishes the site on GitHub Pages automatically.
