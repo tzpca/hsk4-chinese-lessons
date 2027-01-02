@@ -13,7 +13,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  guardrails:
+    uses: tzpca/.github/.github/workflows/guardrails.yml@main
+
   build-and-test:
+    needs: [guardrails]
+    if: needs.guardrails.outputs.code_changed == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Check out
@@ -35,63 +40,3 @@ jobs:
 
       - name: Check data and run tests
         run: npm test -- --workers=2
-
-  secret-and-pii-check:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out
-        uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Scan tracked files for secrets and personal information
-        shell: bash
-        run: |
-          set -euo pipefail
-          status=0
-          files=$(git ls-files | grep -vE '(^|/)(package-lock\.json|.*\.min\.js|.*\.(svg|mp3|ogg|png|jpg|jpeg|webp|ico|woff|woff2|pdf))$' || true)
-          scan() {
-            local label="$1" pattern="$2"
-            local hits
-            hits=$(printf '%s\n' "$files" | xargs -r grep -nEI -- "$pattern" 2>/dev/null || true)
-            if [ -n "$hits" ]; then
-              echo "::error::$label found (values hidden). Review these locations:"
-              printf '%s\n' "$hits" | cut -d: -f1,2 | sed 's/^/  /'
-              status=1
-            else
-              echo "OK: no $label"
-            fi
-          }
-          scan "private key" '-----BEGIN [A-Z ]*PRIVATE KEY-----'
-          scan "GitHub token" '(gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})'
-          scan "cloud access key" 'AKIA[0-9A-Z]{16}'
-          scan "generic secret assignment" '(api[_-]?key|secret|password|token)["'"'"']?\s*[:=]\s*["'"'"'][A-Za-z0-9_\-]{16,}'
-          # Personal email addresses: any email that is not a GitHub noreply or example address.
-          emails=$(printf '%s\n' "$files" | xargs -r grep -nEIo -- '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}' 2>/dev/null \
-            | grep -vE '@(users\.noreply\.github\.com|example\.(com|org|net))$' || true)
-          if [ -n "$emails" ]; then
-            echo "::warning::Email addresses found (values hidden). Confirm none are personal:"
-            printf '%s\n' "$emails" | cut -d: -f1,2 | sed 's/^/  /'
-          else
-            echo "OK: no non-noreply email addresses"
-          fi
-          # North American phone numbers.
-          scan "phone number" '(^|[^0-9])(\+?1[ .-]?)?\(?[2-9][0-9]{2}\)?[ .-][0-9]{3}[ .-][0-9]{4}([^0-9]|$)'
-          exit $status
-
-      - name: Check commit identity uses the noreply address
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            range="${{ github.event.pull_request.base.sha }}..${{ github.event.pull_request.head.sha }}"
-          else
-            range="-1 HEAD"
-          fi
-          bad=$(git log $range --format='%h %ae%n%h %ce' | grep -v 'users\.noreply\.github\.com$' || true)
-          if [ -n "$bad" ]; then
-            echo "::warning::Commits whose author or committer email is not a noreply address:"
-            printf '%s\n' "$bad" | awk '{print "  " $1}' | sort -u
-          else
-            echo "OK: commit emails use a noreply address"
-          fi
